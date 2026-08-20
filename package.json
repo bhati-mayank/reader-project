@@ -1,0 +1,24 @@
+{
+  "name": "reader-project",
+  "version": "2.0.0",
+  "description": "A personalized book recommendation web app built with Express and Node's built-in SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node db/seed.js",
+    "test:recommend": "node db/test-recommend.js",
+    "test": "node db/check.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.2",
+    "express-session": "^1.19.0"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

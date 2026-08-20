@@ -1,0 +1,98 @@
+CREATE TABLE IF NOT EXISTS users (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  email TEXT UNIQUE NOT NULL,
+  password_hash TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS genres (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT UNIQUE NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS authors (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT UNIQUE NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS moods (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT UNIQUE NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS user_genre_interest (
+  user_id INTEGER NOT NULL,
+  genre_id INTEGER NOT NULL,
+  score REAL NOT NULL DEFAULT 1.0,
+  PRIMARY KEY (user_id, genre_id),
+  FOREIGN KEY (user_id) REFERENCES users(id),
+  FOREIGN KEY (genre_id) REFERENCES genres(id)
+);
+
+CREATE TABLE IF NOT EXISTS user_author_interest (
+  user_id INTEGER NOT NULL,
+  author_id INTEGER NOT NULL,
+  score REAL NOT NULL DEFAULT 1.0,
+  PRIMARY KEY (user_id, author_id),
+  FOREIGN KEY (user_id) REFERENCES users(id),
+  FOREIGN KEY (author_id) REFERENCES authors(id)
+);
+
+CREATE TABLE IF NOT EXISTS user_mood_interest (
+  user_id INTEGER NOT NULL,
+  mood_id INTEGER NOT NULL,
+  score REAL NOT NULL DEFAULT 1.0,
+  PRIMARY KEY (user_id, mood_id),
+  FOREIGN KEY (user_id) REFERENCES users(id),
+  FOREIGN KEY (mood_id) REFERENCES moods(id)
+);
+
+CREATE TABLE IF NOT EXISTS books (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  title TEXT NOT NULL,
+  author_id INTEGER NOT NULL,
+  description TEXT,
+  FOREIGN KEY (author_id) REFERENCES authors(id)
+);
+
+CREATE TABLE IF NOT EXISTS book_genres (
+  book_id INTEGER NOT NULL,
+  genre_id INTEGER NOT NULL,
+  PRIMARY KEY (book_id, genre_id),
+  FOREIGN KEY (book_id) REFERENCES books(id),
+  FOREIGN KEY (genre_id) REFERENCES genres(id)
+);
+
+CREATE TABLE IF NOT EXISTS book_moods (
+  book_id INTEGER NOT NULL,
+  mood_id INTEGER NOT NULL,
+  PRIMARY KEY (book_id, mood_id),
+  FOREIGN KEY (book_id) REFERENCES books(id),
+  FOREIGN KEY (mood_id) REFERENCES moods(id)
+);
+
+CREATE TABLE IF NOT EXISTS feedback (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id INTEGER NOT NULL,
+  book_id INTEGER NOT NULL,
+
+  rating INTEGER NOT NULL
+    CHECK (rating IN (1, -1)),
+
+  reason_type TEXT NOT NULL DEFAULT 'overall'
+    CHECK (reason_type IN ('overall', 'genre', 'mood', 'author')),
+
+  reason_genre_id INTEGER,
+  reason_mood_id INTEGER,
+  reason_author_id INTEGER,
+
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+
+  UNIQUE (user_id, book_id),
+
+  FOREIGN KEY (user_id) REFERENCES users(id),
+  FOREIGN KEY (book_id) REFERENCES books(id),
+  FOREIGN KEY (reason_genre_id) REFERENCES genres(id),
+  FOREIGN KEY (reason_mood_id) REFERENCES moods(id),
+  FOREIGN KEY (reason_author_id) REFERENCES authors(id)
+);
