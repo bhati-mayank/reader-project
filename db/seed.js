@@ -223,6 +223,37 @@ const insertBook = db.prepare(`
   VALUES (?, ?, ?)
 `);
 
+const insertBookContent = db.prepare(`
+  INSERT OR IGNORE INTO book_content (
+    book_id,
+    about,
+    story_behind,
+    historical_context,
+    author_bio,
+    atmosphere,
+    pacing,
+    difficulty,
+    length
+  )
+  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+`);
+
+const insertBookTheme = db.prepare(`
+  INSERT INTO book_themes (
+    book_id,
+    theme,
+    description
+  )
+  SELECT ?, ?, ?
+  WHERE NOT EXISTS (
+    SELECT 1
+    FROM book_themes
+    WHERE book_id = ?
+    AND theme = ?
+  )
+`);
+
+
 const addGenre = db.prepare(`
   INSERT OR IGNORE INTO book_genres (
     book_id,
@@ -302,6 +333,57 @@ db.transaction(() => {
       );
 
     });
+
+    if (title === 'Pride and Prejudice') {
+
+    insertBookContent.run(
+      bookId,
+
+      'A witty novel about love, family, social expectations, pride, and the misunderstandings that can grow between people.',
+
+      'Jane Austen wrote the novel during a period of major social and economic change in England. The story draws heavily on the world of marriage, class, family expectations, and the limited choices available to women.',
+
+      'The novel reflects early nineteenth-century English society, particularly its class structure, marriage customs, inheritance laws, and expectations placed on women.',
+
+      'Jane Austen was an English novelist known for her sharp observation of society, understated humour, and memorable characters. Her novels often examine relationships, class, money, and social behaviour.',
+
+      'Witty, warm, social, and quietly romantic.',
+
+      'Moderate — driven more by conversations, relationships, and social situations than constant action.',
+
+      'Easy to moderate — the language is older, but the story and characters are approachable.',
+
+      'Around 280–350 pages, depending on the edition.'
+    );
+
+
+    insertBookTheme.run(
+      bookId,
+      'Pride and first impressions',
+      'The novel explores how quickly people judge one another and how difficult it can be to see beyond those first impressions.',
+      bookId,
+      'Pride and first impressions'
+    );
+
+
+    insertBookTheme.run(
+      bookId,
+      'Marriage and social expectations',
+      'Love is closely tied to money, family, status, and the expectations placed upon women in Austen’s society.',
+      bookId,
+      'Marriage and social expectations'
+    );
+
+
+    insertBookTheme.run(
+      bookId,
+      'Class and social status',
+      'Characters constantly navigate the boundaries created by wealth, family background, manners, and social position.',
+      bookId,
+      'Class and social status'
+    );
+
+}
 
   }
 

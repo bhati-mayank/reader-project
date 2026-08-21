@@ -15,4 +15,8 @@ ON CONFLICT(user_id, genre_id) DO UPDATE SET score = 2.0`).run(user.id, mystery.
 db.prepare(`INSERT INTO user_mood_interest (user_id, mood_id, score) VALUES (?, ?, 1.5)
 ON CONFLICT(user_id, mood_id) DO UPDATE SET score = 1.5`).run(user.id, dark.id);
 
-console.log('Recommendation test:', getRecommendation(user.id));
+const assert = require('node:assert');
+const rec = getRecommendation(user.id);
+assert(rec, 'Expected a recommendation to be returned');
+assert.strictEqual(rec.author, 'Agatha Christie', `Expected the Mystery/Dark-weighted pick to be by Agatha Christie, got ${rec.author}`);
+console.log('OK — recommendation test passed:', rec);

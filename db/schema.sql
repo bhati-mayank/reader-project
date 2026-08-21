@@ -52,7 +52,8 @@ CREATE TABLE IF NOT EXISTS books (
   title TEXT NOT NULL,
   author_id INTEGER NOT NULL,
   description TEXT,
-  FOREIGN KEY (author_id) REFERENCES authors(id)
+  FOREIGN KEY (author_id) REFERENCES authors(id),
+  UNIQUE (author_id, title)
 );
 
 CREATE TABLE IF NOT EXISTS book_genres (
@@ -95,4 +96,43 @@ CREATE TABLE IF NOT EXISTS feedback (
   FOREIGN KEY (reason_genre_id) REFERENCES genres(id),
   FOREIGN KEY (reason_mood_id) REFERENCES moods(id),
   FOREIGN KEY (reason_author_id) REFERENCES authors(id)
+);
+
+
+CREATE TABLE IF NOT EXISTS book_content (
+
+  book_id INTEGER PRIMARY KEY,
+
+  about TEXT,
+
+  story_behind TEXT,
+
+  historical_context TEXT,
+
+  author_bio TEXT,
+
+  atmosphere TEXT,
+
+  pacing TEXT,
+
+  difficulty TEXT,
+
+  length TEXT,
+
+  FOREIGN KEY (book_id)
+    REFERENCES books(id)
+);
+
+CREATE TABLE IF NOT EXISTS book_themes (
+
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+
+  book_id INTEGER NOT NULL,
+
+  theme TEXT NOT NULL,
+
+  description TEXT,
+
+  FOREIGN KEY (book_id)
+    REFERENCES books(id)
 );

@@ -1,5 +1,27 @@
 node_modules/
+
 .env
+.env.*
+!.env.example
+
 *.log
+
 cookies.txt
+
+# SQLite database
 db/reader.db
+db/*.db
+db/*.db-shm
+db/*.db-wal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp

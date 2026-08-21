@@ -26,6 +26,10 @@ const SESSION_SECRET =
   crypto.randomBytes(32).toString('hex');
 
 app.use(express.json({ limit: '16kb' }));
+app.use((req, res, next) => {
+  if (req.body === undefined) req.body = {};
+  next();
+});
 
 
 // =========================
@@ -477,9 +481,76 @@ app.get(
         .map(x => x.id)
 
     });
+
   }
 );
 
+
+// NEW PROFILE ENDPOINT
+app.get('/api/profile', requireAuth, (req, res) => {
+  const userId = req.session.userId;
+
+  const user = db.prepare(`
+    SELECT id, email, created_at
+    FROM users
+    WHERE id = ?
+  `).get(userId);
+
+  if (!user) {
+    return res.status(404).json({ error: 'User not found.' });
+  }
+
+  const genres = db.prepare(`
+    SELECT g.id, g.name, ugi.score
+    FROM user_genre_interest ugi
+    JOIN genres g ON g.id = ugi.genre_id
+    WHERE ugi.user_id = ?
+    ORDER BY ugi.score DESC, g.name ASC
+  `).all(userId);
+
+  const authors = db.prepare(`
+    SELECT a.id, a.name, uai.score
+    FROM user_author_interest uai
+    JOIN authors a ON a.id = uai.author_id
+    WHERE uai.user_id = ?
+    ORDER BY uai.score DESC, a.name ASC
+  `).all(userId);
+
+  const moods = db.prepare(`
+    SELECT m.id, m.name, umi.score
+    FROM user_mood_interest umi
+    JOIN moods m ON m.id = umi.mood_id
+    WHERE umi.user_id = ?
+    ORDER BY umi.score DESC, m.name ASC
+  `).all(userId);
+
+  const feedback = db.prepare(`
+    SELECT
+      f.id,
+      f.book_id,
+      b.title,
+      f.rating,
+      f.reason_type,
+      f.reason_genre_id,
+      f.reason_mood_id,
+      f.reason_author_id,
+      f.created_at
+    FROM feedback f
+    JOIN books b ON b.id = f.book_id
+    WHERE f.user_id = ?
+    ORDER BY f.created_at DESC, f.id DESC
+  `).all(userId);
+
+  res.json({
+    user,
+    preferences: {
+      genres,
+      authors,
+      moods
+    },
+    feedback
+  });
+});
 
 // =========================
 // SAVE PREFERENCES
@@ -664,12 +735,213 @@ app.get(
 
 
 // =========================
+// BOOK LIST
+// =========================
+
+app.get(
+  '/api/books',
+  (req, res) => {
+
+    try {
+
+      const genre =
+        req.query.genre
+          ? String(req.query.genre).trim()
+          : null;
+
+      const mood =
+        req.query.mood
+          ? String(req.query.mood).trim()
+          : null;
+
+
+      // Validate genre if provided
+
+      if (genre) {
+
+        const validGenre = db.prepare(`
+          SELECT id
+          FROM genres
+          WHERE name = ?
+        `).get(genre);
+
+        if (!validGenre) {
+
+          return res.status(400).json({
+            error: 'Invalid genre.'
+          });
+
+        }
+      }
+
+
+      // Validate mood if provided
+
+      if (mood) {
+
+        const validMood = db.prepare(`
+          SELECT id
+          FROM moods
+          WHERE name = ?
+        `).get(mood);
+
+        if (!validMood) {
+
+          return res.status(400).json({
+            error: 'Invalid mood.'
+          });
+
+        }
+      }
+
+
+      let query = `
+        SELECT
+          b.id,
+          b.title,
+          b.description,
+          a.id AS authorId,
+          a.name AS authorName
+
+        FROM books b
+
+        JOIN authors a
+          ON a.id = b.author_id
+      `;
+
+
+      const conditions = [];
+      const params = [];
+
+
+      // Filter by genre
+
+      if (genre) {
+
+        conditions.push(`
+          EXISTS (
+            SELECT 1
+            FROM book_genres bg
+            JOIN genres g
+              ON g.id = bg.genre_id
+            WHERE bg.book_id = b.id
+            AND g.name = ?
+          )
+        `);
+
+        params.push(genre);
+      }
+
+
+      // Filter by mood
+
+      if (mood) {
+
+        conditions.push(`
+          EXISTS (
+            SELECT 1
+            FROM book_moods bm
+            JOIN moods m
+              ON m.id = bm.mood_id
+            WHERE bm.book_id = b.id
+            AND m.name = ?
+          )
+        `);
+
+        params.push(mood);
+      }
+
+
+      if (conditions.length > 0) {
+
+        query += `
+          WHERE ${conditions.join(' AND ')}
+        `;
+
+      }
+
+
+      query += `
+        ORDER BY b.title
+      `;
+
+
+      const books =
+        db.prepare(query).all(...params);
+
+
+      const getGenres = db.prepare(`
+        SELECT
+          g.id,
+          g.name
+
+        FROM book_genres bg
+
+        JOIN genres g
+          ON g.id = bg.genre_id
+
+        WHERE bg.book_id = ?
+
+        ORDER BY g.name
+      `);
+
+
+      const getMoods = db.prepare(`
+        SELECT
+          m.id,
+          m.name
+
+        FROM book_moods bm
+
+        JOIN moods m
+          ON m.id = bm.mood_id
+
+        WHERE bm.book_id = ?
+
+        ORDER BY m.name
+      `);
+
+
+      const result = books.map(book => ({
+
+        id: book.id,
+
+        title: book.title,
+
+        description: book.description,
+
+        author: {
+          id: book.authorId,
+          name: book.authorName
+        },
+
+        genres: getGenres.all(book.id),
+
+        moods: getMoods.all(book.id)
+
+      }));
+
+
+      res.json(result);
+
+    } catch (error) {
+
+      console.error(error);
+
+      res.status(500).json({
+        error: 'Could not load books.'
+      });
+
+    }
+  }
+);
+
+// =========================
 // BOOK DETAILS
 // =========================
 
 app.get(
   '/api/book/:id',
-  requireAuth,
   (req, res) => {
 
     const bookId = Number(req.params.id);
@@ -706,6 +978,28 @@ app.get(
       });
     }
 
+    const content = db.prepare(`
+      SELECT
+        about,
+        story_behind,
+        historical_context,
+        author_bio,
+        atmosphere,
+        pacing,
+        difficulty,
+        length
+      FROM book_content
+      WHERE book_id = ?
+    `).get(bookId);
+
+    const themes = db.prepare(`
+      SELECT
+        theme,
+        description
+      FROM book_themes
+      WHERE book_id = ?
+      ORDER BY id
+    `).all(bookId);
 
     const genres = db.prepare(`
       SELECT
@@ -754,7 +1048,11 @@ app.get(
 
       genres,
 
-      moods
+      moods,
+
+      content,
+
+      themes
 
     });
   }
@@ -1005,11 +1303,9 @@ app.post(
 // START SERVER
 // =========================
 
-app.listen(
-  PORT,
-  () => {
-    console.log(
-      `Server running on http://localhost:${PORT}`
-    );
-  }
-);
+app.use((err, req, res, next) => {
+  console.error(err);
+  res.status(500).json({ error: 'Something went wrong.' });
+});
+
+app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));

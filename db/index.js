@@ -11,15 +11,26 @@ const schema = fs.readFileSync(path.join(__dirname, 'schema.sql'), 'utf8');
 db.exec(schema);
 
 db.transaction = function transaction(callback) {
+
   db.exec('BEGIN');
+
   try {
+
     const result = callback();
+
     db.exec('COMMIT');
+
     return result;
+
   } catch (error) {
-    try { db.exec('ROLLBACK'); } catch (_) {}
+
+    try {
+      db.exec('ROLLBACK');
+    } catch (_) {}
+
     throw error;
   }
+
 };
 
 module.exports = db;
