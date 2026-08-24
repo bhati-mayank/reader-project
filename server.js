@@ -569,32 +569,32 @@ app.post(
 
       const genreIds = Array.isArray(req.body.genreIds)
         ? [
-            ...new Set(
-              req.body.genreIds
-                .map(Number)
-                .filter(Number.isInteger)
-            )
-          ]
+          ...new Set(
+            req.body.genreIds
+              .map(Number)
+              .filter(Number.isInteger)
+          )
+        ]
         : [];
 
       const authorIds = Array.isArray(req.body.authorIds)
         ? [
-            ...new Set(
-              req.body.authorIds
-                .map(Number)
-                .filter(Number.isInteger)
-            )
-          ]
+          ...new Set(
+            req.body.authorIds
+              .map(Number)
+              .filter(Number.isInteger)
+          )
+        ]
         : [];
 
       const moodIds = Array.isArray(req.body.moodIds)
         ? [
-            ...new Set(
-              req.body.moodIds
-                .map(Number)
-                .filter(Number.isInteger)
-            )
-          ]
+          ...new Set(
+            req.body.moodIds
+              .map(Number)
+              .filter(Number.isInteger)
+          )
+        ]
         : [];
 
 
@@ -744,69 +744,88 @@ app.get(
 
     try {
 
-      const genre =
-        req.query.genre
-          ? String(req.query.genre).trim()
-          : null;
+      const genres =
+        req.query.genres
+          ? String(req.query.genres)
+            .split(',')
+            .map(value => value.trim())
+            .filter(Boolean)
+          : [];
 
-      const mood =
-        req.query.mood
-          ? String(req.query.mood).trim()
-          : null;
+      const moods =
+        req.query.moods
+          ? String(req.query.moods)
+            .split(',')
+            .map(value => value.trim())
+            .filter(Boolean)
+          : [];
 
+      // Validate genres if provided
 
-      // Validate genre if provided
+      for (const genre of genres) {
 
-      if (genre) {
-
-        const validGenre = db.prepare(`
-          SELECT id
-          FROM genres
-          WHERE name = ?
-        `).get(genre);
+        const validGenre =
+          db.prepare(`
+      SELECT id
+      FROM genres
+      WHERE name = ?
+    `).get(genre);
 
         if (!validGenre) {
 
           return res.status(400).json({
-            error: 'Invalid genre.'
+            error: `Invalid genre: ${genre}.`
           });
 
         }
+
       }
 
 
-      // Validate mood if provided
+      // Validate moods if provided
 
-      if (mood) {
+      for (const mood of moods) {
 
-        const validMood = db.prepare(`
-          SELECT id
-          FROM moods
-          WHERE name = ?
-        `).get(mood);
+        const validMood =
+          db.prepare(`
+      SELECT id
+      FROM moods
+      WHERE name = ?
+    `).get(mood);
 
         if (!validMood) {
 
           return res.status(400).json({
-            error: 'Invalid mood.'
+            error: `Invalid mood: ${mood}.`
           });
 
         }
+
       }
 
 
       let query = `
         SELECT
-          b.id,
-          b.title,
-          b.description,
-          a.id AS authorId,
-          a.name AS authorName
+        b.id,
+        b.title,
+        b.description,
+        a.id AS authorId,
+        a.name AS authorName,
+        c.id AS countryId,
+        c.name AS countryName,
+        r.id AS regionId,
+        r.name AS regionName
 
         FROM books b
 
-        JOIN authors a
-          ON a.id = b.author_id
+      JOIN authors a
+        ON b.author_id = a.id
+
+      LEFT JOIN countries c
+        ON a.country_id = c.id
+
+      LEFT JOIN regions r
+        ON c.region_id = r.id
       `;
 
 
@@ -814,42 +833,51 @@ app.get(
       const params = [];
 
 
-      // Filter by genre
+      // Filter by genres
 
-      if (genre) {
+      if (genres.length > 0) {
+
+        const placeholders =
+          genres.map(() => '?').join(',');
 
         conditions.push(`
-          EXISTS (
-            SELECT 1
-            FROM book_genres bg
-            JOIN genres g
-              ON g.id = bg.genre_id
-            WHERE bg.book_id = b.id
-            AND g.name = ?
-          )
-        `);
+    EXISTS (
+      SELECT 1
+      FROM book_genres bg
+      JOIN genres g
+        ON g.id = bg.genre_id
+      WHERE bg.book_id = b.id
+      AND g.name IN (${placeholders})
+    )
+  `);
 
-        params.push(genre);
+        params.push(...genres);
+
       }
 
 
-      // Filter by mood
+      // Filter by moods
 
-      if (mood) {
+      if (moods.length > 0) {
+
+        const placeholders =
+          moods.map(() => '?').join(',');
 
         conditions.push(`
-          EXISTS (
-            SELECT 1
-            FROM book_moods bm
-            JOIN moods m
-              ON m.id = bm.mood_id
-            WHERE bm.book_id = b.id
-            AND m.name = ?
-          )
-        `);
+    EXISTS (
+      SELECT 1
+      FROM book_moods bm
+      JOIN moods m
+        ON m.id = bm.mood_id
+      WHERE bm.book_id = b.id
+      AND m.name IN (${placeholders})
+    )
+  `);
 
-        params.push(mood);
+        params.push(...moods);
+
       }
+
 
 
       if (conditions.length > 0) {
@@ -912,7 +940,32 @@ app.get(
 
         author: {
           id: book.authorId,
-          name: book.authorName
+          name: book.authorName,
+
+          country: book.countryId
+            ? {
+              id: book.countryId,
+              name: book.countryName
+            }
+            : null,
+
+          region: book.regionId
+            ? {
+              id: book.regionId,
+              name: book.regionName
+            }
+            : null,
+
+          profile: {
+            biography: book.authorBiography,
+            literaryPeriod: book.authorLiteraryPeriod,
+            literaryStyle: book.authorLiteraryStyle,
+            influences: book.authorInfluences,
+            majorThemes: book.authorMajorThemes,
+            historicalContext: book.authorHistoricalContext,
+            whyTheyMatter: book.authorWhyTheyMatter,
+            whereToStart: book.authorWhereToStart
+          }
         },
 
         genres: getGenres.all(book.id),
@@ -956,21 +1009,42 @@ app.get(
     }
 
     const book = db.prepare(`
-      SELECT
-        b.id,
-        b.title,
-        b.description,
-        a.id AS authorId,
-        a.name AS authorName
+    SELECT
+      b.id,
+      b.title,
+      b.description,
 
-      FROM books b
+      a.id AS authorId,
+      a.name AS authorName,
 
-      JOIN authors a
-        ON a.id = b.author_id
+      a.biography AS authorBiography,
+      a.literary_period AS authorLiteraryPeriod,
+      a.literary_style AS authorLiteraryStyle,
+      a.influences AS authorInfluences,
+      a.major_themes AS authorMajorThemes,
+      a.historical_context AS authorHistoricalContext,
+      a.why_they_matter AS authorWhyTheyMatter,
+      a.where_to_start AS authorWhereToStart,
 
-      WHERE b.id = ?
-    `).get(bookId);
+      c.id AS countryId,
+      c.name AS countryName,
 
+      r.id AS regionId,
+      r.name AS regionName
+
+    FROM books b
+
+    JOIN authors a
+      ON a.id = b.author_id
+
+    LEFT JOIN countries c
+      ON a.country_id = c.id
+
+    LEFT JOIN regions r
+      ON c.region_id = r.id
+
+    WHERE b.id = ?
+  `).get(bookId);
 
     if (!book) {
       return res.status(404).json({
@@ -1043,7 +1117,32 @@ app.get(
 
       author: {
         id: book.authorId,
-        name: book.authorName
+        name: book.authorName,
+
+        country: book.countryId
+          ? {
+            id: book.countryId,
+            name: book.countryName
+          }
+          : null,
+
+        region: book.regionId
+          ? {
+            id: book.regionId,
+            name: book.regionName
+          }
+          : null,
+
+        profile: {
+          biography: book.authorBiography,
+          literaryPeriod: book.authorLiteraryPeriod,
+          literaryStyle: book.authorLiteraryStyle,
+          influences: book.authorInfluences,
+          majorThemes: book.authorMajorThemes,
+          historicalContext: book.authorHistoricalContext,
+          whyTheyMatter: book.authorWhyTheyMatter,
+          whereToStart: book.authorWhereToStart
+        }
       },
 
       genres,
@@ -1055,6 +1154,154 @@ app.get(
       themes
 
     });
+  }
+);
+
+
+// NEW AUTHOR API ROUTE
+
+app.get(
+  '/api/author/:id',
+  (req, res) => {
+
+    const authorId =
+      Number(req.params.id);
+
+    if (
+      !Number.isInteger(authorId) ||
+      authorId <= 0
+    ) {
+      return res.status(400).json({
+        error: 'Invalid author ID.'
+      });
+    }
+
+    const author = db.prepare(`
+      SELECT
+        a.id,
+        a.name,
+
+        a.biography,
+        a.literary_period,
+        a.literary_style,
+        a.influences,
+        a.major_themes,
+        a.historical_context,
+        a.why_they_matter,
+        a.where_to_start,
+
+        c.id AS countryId,
+        c.name AS countryName,
+
+        r.id AS regionId,
+        r.name AS regionName
+
+      FROM authors a
+
+      LEFT JOIN countries c
+        ON a.country_id = c.id
+
+      LEFT JOIN regions r
+        ON c.region_id = r.id
+
+      WHERE a.id = ?
+    `).get(authorId);
+
+    if (!author) {
+      return res.status(404).json({
+        error: 'Author not found.'
+      });
+    }
+
+    const books = db.prepare(`
+      SELECT
+        b.id,
+        b.title,
+        b.description
+
+      FROM books b
+
+      WHERE b.author_id = ?
+
+      ORDER BY b.title
+    `).all(authorId);
+
+
+
+    for (const book of books) {
+
+      book.genres = db.prepare(`
+      SELECT g.id, g.name
+      FROM genres g
+      JOIN book_genres bg
+        ON bg.genre_id = g.id
+      WHERE bg.book_id = ?
+      ORDER BY g.name
+    `).all(book.id);
+
+      book.moods = db.prepare(`
+      SELECT m.id, m.name
+      FROM moods m
+      JOIN book_moods bm
+        ON bm.mood_id = m.id
+      WHERE bm.book_id = ?
+      ORDER BY m.name
+    `).all(book.id);
+
+    }
+
+    res.json({
+
+      id: author.id,
+
+      name: author.name,
+
+      country: author.countryId
+        ? {
+          id: author.countryId,
+          name: author.countryName
+        }
+        : null,
+
+      region: author.regionId
+        ? {
+          id: author.regionId,
+          name: author.regionName
+        }
+        : null,
+
+      profile: {
+
+        biography:
+          author.biography,
+
+        literaryPeriod:
+          author.literary_period,
+
+        literaryStyle:
+          author.literary_style,
+
+        influences:
+          author.influences,
+
+        majorThemes:
+          author.major_themes,
+
+        historicalContext:
+          author.historical_context,
+
+        whyTheyMatter:
+          author.why_they_matter,
+
+        whereToStart:
+          author.where_to_start
+
+      },
+
+      books
+
+    });
+
   }
 );
 
@@ -1297,6 +1544,325 @@ app.post(
     }
   }
 );
+
+
+// =========================
+// REGION / COUNTRY API
+// =========================
+
+app.get('/api/regions', (req, res) => {
+
+  try {
+
+    const regions = db.prepare(`
+      SELECT
+        id,
+        name,
+        description
+      FROM regions
+      ORDER BY name
+    `).all();
+
+    res.json(regions);
+
+  } catch (error) {
+
+    console.error(error);
+
+    res.status(500).json({
+      error: 'Could not load regions.'
+    });
+
+  }
+
+});
+
+
+app.get('/api/countries', (req, res) => {
+
+  try {
+
+    const countries = db.prepare(`
+      SELECT
+        c.id,
+        c.name,
+        c.description,
+        r.id AS regionId,
+        r.name AS regionName
+      FROM countries c
+      JOIN regions r
+        ON c.region_id = r.id
+      ORDER BY r.name, c.name
+    `).all();
+
+    res.json(countries);
+
+  } catch (error) {
+
+    console.error(error);
+
+    res.status(500).json({
+      error: 'Could not load countries.'
+    });
+
+  }
+
+});
+
+
+// =========================
+// GENRE / MOOD API
+// =========================
+
+app.get('/api/genres', (req, res) => {
+
+  try {
+
+    const genres = db.prepare(`
+      SELECT
+        id,
+        name
+      FROM genres
+      ORDER BY name
+    `).all();
+
+    res.json(genres);
+
+  } catch (error) {
+
+    console.error(error);
+
+    res.status(500).json({
+      error: 'Could not load genres.'
+    });
+
+  }
+
+});
+
+
+app.get('/api/moods', (req, res) => {
+
+  try {
+
+    const moods = db.prepare(`
+      SELECT
+        id,
+        name
+      FROM moods
+      ORDER BY name
+    `).all();
+
+    res.json(moods);
+
+  } catch (error) {
+
+    console.error(error);
+
+    res.status(500).json({
+      error: 'Could not load moods.'
+    });
+
+  }
+
+});
+
+
+
+// =========================
+// AUTHORS API
+// =========================
+
+app.get('/api/authors', (req, res) => {
+
+  try {
+
+    const authors = db.prepare(`
+      SELECT
+        a.id,
+        a.name,
+        a.biography,
+        a.literary_period,
+        a.literary_style,
+        a.influences,
+        a.major_themes,
+        a.historical_context,
+        a.why_they_matter,
+        a.where_to_start,
+
+        c.id AS countryId,
+        c.name AS countryName,
+
+        r.id AS regionId,
+        r.name AS regionName
+
+      FROM authors a
+
+      LEFT JOIN countries c
+        ON a.country_id = c.id
+
+      LEFT JOIN regions r
+        ON c.region_id = r.id
+
+      ORDER BY a.name
+    `).all();
+
+    res.json(
+      authors.map(author => ({
+        id: author.id,
+        name: author.name,
+
+        country: author.countryId
+          ? {
+            id: author.countryId,
+            name: author.countryName
+          }
+          : null,
+
+        region: author.regionId
+          ? {
+            id: author.regionId,
+            name: author.regionName
+          }
+          : null,
+
+        profile: {
+          biography: author.biography,
+          literaryPeriod: author.literary_period,
+          literaryStyle: author.literary_style,
+          influences: author.influences,
+          majorThemes: author.major_themes,
+          historicalContext: author.historical_context,
+          whyTheyMatter: author.why_they_matter,
+          whereToStart: author.where_to_start
+        }
+      }))
+    );
+
+  } catch (error) {
+
+    console.error(error);
+
+    res.status(500).json({
+      error: 'Could not load authors.'
+    });
+
+  }
+
+});
+
+
+// =========================
+// BOOKS API
+// =========================
+
+app.get('/api/books', (req, res) => {
+
+  try {
+
+    const books = db.prepare(`
+      SELECT
+        b.id,
+        b.title,
+        b.description,
+
+        a.id AS authorId,
+        a.name AS authorName,
+
+        c.id AS countryId,
+        c.name AS countryName,
+
+        r.id AS regionId,
+        r.name AS regionName
+
+      FROM books b
+
+      JOIN authors a
+        ON b.author_id = a.id
+
+      LEFT JOIN countries c
+        ON a.country_id = c.id
+
+      LEFT JOIN regions r
+        ON c.region_id = r.id
+
+      ORDER BY b.title
+    `).all();
+
+    const getGenres = db.prepare(`
+      SELECT
+        g.id,
+        g.name
+      FROM genres g
+
+      JOIN book_genres bg
+        ON bg.genre_id = g.id
+
+      WHERE bg.book_id = ?
+
+      ORDER BY g.name
+    `);
+
+    const getMoods = db.prepare(`
+      SELECT
+        m.id,
+        m.name
+      FROM moods m
+
+      JOIN book_moods bm
+        ON bm.mood_id = m.id
+
+      WHERE bm.book_id = ?
+
+      ORDER BY m.name
+    `);
+
+    const result = books.map(book => ({
+
+      id: book.id,
+
+      title: book.title,
+
+      description: book.description,
+
+      author: {
+        id: book.authorId,
+        name: book.authorName,
+
+        country: book.countryId
+          ? {
+            id: book.countryId,
+            name: book.countryName
+          }
+          : null,
+
+        region: book.regionId
+          ? {
+            id: book.regionId,
+            name: book.regionName
+          }
+          : null
+      },
+
+      genres: getGenres.all(book.id),
+
+      moods: getMoods.all(book.id)
+
+    }));
+
+    res.json(result);
+
+  } catch (error) {
+
+    console.error(error);
+
+    res.status(500).json({
+      error: 'Could not load books.'
+    });
+
+  }
+
+});
 
 
 // =========================

@@ -10,6 +10,37 @@ db.exec('PRAGMA foreign_keys = ON');
 const schema = fs.readFileSync(path.join(__dirname, 'schema.sql'), 'utf8');
 db.exec(schema);
 
+
+const authorColumns = [
+  ['country_id', 'INTEGER'],
+  ['biography', 'TEXT'],
+  ['literary_period', 'TEXT'],
+  ['literary_style', 'TEXT'],
+  ['influences', 'TEXT'],
+  ['major_themes', 'TEXT'],
+  ['historical_context', 'TEXT'],
+  ['why_they_matter', 'TEXT'],
+  ['where_to_start', 'TEXT']
+];
+
+const existingAuthorColumns = db
+  .prepare(`PRAGMA table_info(authors)`)
+  .all()
+  .map(column => column.name);
+
+for (const [name, type] of authorColumns) {
+
+  if (!existingAuthorColumns.includes(name)) {
+
+    db.exec(`
+      ALTER TABLE authors
+      ADD COLUMN ${name} ${type}
+    `);
+
+  }
+
+}
+
 db.transaction = function transaction(callback) {
 
   db.exec('BEGIN');
@@ -26,7 +57,7 @@ db.transaction = function transaction(callback) {
 
     try {
       db.exec('ROLLBACK');
-    } catch (_) {}
+    } catch (_) { }
 
     throw error;
   }

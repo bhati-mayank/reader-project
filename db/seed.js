@@ -1,132 +1,241 @@
 const db = require('./index.js');
 
 const catalog = [
-  [
-    'Mystery',
-    ['Agatha Christie'],
-    ['Dark', 'Fast-Paced'],
-    'And Then There Were None',
-    'Ten strangers are invited to an isolated island where an unseen killer begins picking them off one by one.'
-  ],
-  [
-    'Fantasy',
-    ['N.K. Jemisin'],
-    ['Dark', 'Mind-Bending'],
-    'The Fifth Season',
-    'A shattered world faces catastrophic climate upheaval while a mother searches for her missing daughter.'
-  ],
-  [
-    'Science Fiction',
-    ['Andy Weir'],
-    ['Fast-Paced', 'Emotional'],
-    'The Martian',
-    'An astronaut stranded on Mars must survive through science, improvisation, and stubborn optimism.'
-  ],
-  [
-    'Romance',
-    ['Jane Austen'],
-    ['Cozy', 'Emotional'],
-    'Pride and Prejudice',
-    'Wit, misunderstandings, family pressure, and an unexpectedly complicated love story.'
-  ],
-  [
-    'Literary Fiction',
-    ['Kazuo Ishiguro'],
-    ['Emotional', 'Dark'],
-    'Never Let Me Go',
-    'Three friends grow up at an unusual school and gradually discover the disturbing truth about their lives.'
-  ],
-  [
-    'Literary Fiction',
-    ['John Steinbeck'],
-    ['Emotional', 'Dark'],
-    'The Grapes of Wrath',
-    'A family travels west during the Great Depression, searching for dignity and a place to rebuild.'
-  ],
-  [
-    'Literary Fiction',
-    ['F. Scott Fitzgerald'],
-    ['Emotional', 'Cozy'],
-    'The Great Gatsby',
-    'A mysterious millionaire throws lavish parties while longing for a past that cannot quite return.'
-  ],
-  [
-    'Fantasy',
-    ['J.R.R. Tolkien'],
-    ['Cozy', 'Fast-Paced'],
-    'The Hobbit',
-    'A reluctant hobbit leaves home for an adventure involving dwarves, dragons, riddles, and treasure.'
-  ],
-  [
-    'Science Fiction',
-    ['Frank Herbert'],
-    ['Dark', 'Mind-Bending'],
-    'Dune',
-    'A young heir is drawn into politics, prophecy, ecology, and rebellion on a desert planet.'
-  ],
-  [
-    'Mystery',
-    ['Arthur Conan Doyle'],
-    ['Fast-Paced', 'Mind-Bending'],
-    'The Hound of the Baskervilles',
-    'Sherlock Holmes investigates a terrifying legend surrounding a family estate on the English moors.'
-  ],
-  [
-    'Literary Fiction',
-    ['Leo Tolstoy'],
-    ['Emotional', 'Dark'],
-    'Anna Karenina',
-    'Love, society, family, and personal freedom collide in a sweeping Russian classic.'
-  ],
-  [
-    'Fantasy',
-    ['Ursula K. Le Guin'],
-    ['Cozy', 'Mind-Bending'],
-    'A Wizard of Earthsea',
-    'A gifted young wizard learns that mastering power also means confronting his own shadow.'
-  ],
-  [
-    'Science Fiction',
-    ['Philip K. Dick'],
-    ['Dark', 'Mind-Bending'],
-    'Do Androids Dream of Electric Sheep?',
-    'A bounty hunter questions identity and empathy in a future where artificial beings resemble humans.'
-  ],
-  [
-    'Mystery',
-    ['Raymond Chandler'],
-    ['Dark', 'Fast-Paced'],
-    'The Big Sleep',
-    'Private detective Philip Marlowe gets tangled in a dangerous web of blackmail, secrets, and murder.'
-  ],
-  [
-    'Romance',
-    ['Emily Brontë'],
-    ['Dark', 'Emotional'],
-    'Wuthering Heights',
-    'A consuming relationship unfolds across generations on the Yorkshire moors.'
-  ],
-  [
-    'Literary Fiction',
-    ['Albert Camus'],
-    ['Dark', 'Mind-Bending'],
-    'The Stranger',
-    'An emotionally detached man confronts an absurd world and the consequences of his actions.'
-  ],
-  [
-    'Science Fiction',
-    ['Aldous Huxley'],
-    ['Mind-Bending', 'Dark'],
-    'Brave New World',
-    'A highly controlled future society forces questions about freedom, pleasure, and what makes a human life meaningful.'
-  ],
-  [
-    'Mystery',
-    ['Daphne du Maurier'],
-    ['Dark', 'Emotional'],
-    'Rebecca',
-    'A young woman enters a grand estate haunted by the memory of her husband’s first wife.'
-  ]
+
+  {
+    genre: 'Mystery',
+    author: {
+      name: 'Agatha Christie',
+      country: 'United Kingdom',
+      region: 'Europe'
+    },
+    moods: ['Dark', 'Fast-Paced'],
+    title: 'And Then There Were None',
+    description:
+      'Ten strangers are invited to an isolated island where an unseen killer begins picking them off one by one.'
+  },
+
+  {
+    genre: 'Fantasy',
+    author: {
+      name: 'N.K. Jemisin',
+      country: 'United States',
+      region: 'North America'
+    },
+    moods: ['Dark', 'Mind-Bending'],
+    title: 'The Fifth Season',
+    description:
+      'A shattered world faces catastrophic climate upheaval while a mother searches for her missing daughter.'
+  },
+
+  {
+    genre: 'Science Fiction',
+    author: {
+      name: 'Andy Weir',
+      country: 'United States',
+      region: 'North America'
+    },
+    moods: ['Fast-Paced', 'Emotional'],
+    title: 'The Martian',
+    description:
+      'An astronaut stranded on Mars must survive through science, improvisation, and stubborn optimism.'
+  },
+
+  {
+    genre: 'Romance',
+    author: {
+      name: 'Jane Austen',
+      country: 'United Kingdom',
+      region: 'Europe'
+    },
+    moods: ['Cozy', 'Emotional'],
+    title: 'Pride and Prejudice',
+    description:
+      'Wit, misunderstandings, family pressure, and an unexpectedly complicated love story.'
+  },
+
+  {
+    genre: 'Literary Fiction',
+    author: {
+      name: 'Kazuo Ishiguro',
+      country: 'United Kingdom',
+      region: 'Europe'
+    },
+    moods: ['Emotional', 'Dark'],
+    title: 'Never Let Me Go',
+    description:
+      'Three friends grow up at an unusual school and gradually discover the disturbing truth about their lives.'
+  },
+
+  {
+    genre: 'Literary Fiction',
+    author: {
+      name: 'John Steinbeck',
+      country: 'United States',
+      region: 'North America'
+    },
+    moods: ['Emotional', 'Dark'],
+    title: 'The Grapes of Wrath',
+    description:
+      'A family travels west during the Great Depression, searching for dignity and a place to rebuild.'
+  },
+
+  {
+    genre: 'Literary Fiction',
+    author: {
+      name: 'F. Scott Fitzgerald',
+      country: 'United States',
+      region: 'North America'
+    },
+    moods: ['Emotional', 'Cozy'],
+    title: 'The Great Gatsby',
+    description:
+      'A mysterious millionaire throws lavish parties while longing for a past that cannot quite return.'
+  },
+
+  {
+    genre: 'Fantasy',
+    author: {
+      name: 'J.R.R. Tolkien',
+      country: 'United Kingdom',
+      region: 'Europe'
+    },
+    moods: ['Cozy', 'Fast-Paced'],
+    title: 'The Hobbit',
+    description:
+      'A reluctant hobbit leaves home for an adventure involving dwarves, dragons, riddles, and treasure.'
+  },
+
+  {
+    genre: 'Science Fiction',
+    author: {
+      name: 'Frank Herbert',
+      country: 'United States',
+      region: 'North America'
+    },
+    moods: ['Dark', 'Mind-Bending'],
+    title: 'Dune',
+    description:
+      'A young heir is drawn into politics, prophecy, ecology, and rebellion on a desert planet.'
+  },
+
+  {
+    genre: 'Mystery',
+    author: {
+      name: 'Arthur Conan Doyle',
+      country: 'United Kingdom',
+      region: 'Europe'
+    },
+    moods: ['Fast-Paced', 'Mind-Bending'],
+    title: 'The Hound of the Baskervilles',
+    description:
+      'Sherlock Holmes investigates a terrifying legend surrounding a family estate on the English moors.'
+  },
+
+  {
+    genre: 'Literary Fiction',
+    author: {
+      name: 'Leo Tolstoy',
+      country: 'Russia',
+      region: 'Europe'
+    },
+    moods: ['Emotional', 'Dark'],
+    title: 'Anna Karenina',
+    description:
+      'Love, society, family, and personal freedom collide in a sweeping Russian classic.'
+  },
+
+  {
+    genre: 'Fantasy',
+    author: {
+      name: 'Ursula K. Le Guin',
+      country: 'United States',
+      region: 'North America'
+    },
+    moods: ['Cozy', 'Mind-Bending'],
+    title: 'A Wizard of Earthsea',
+    description:
+      'A gifted young wizard learns that mastering power also means confronting his own shadow.'
+  },
+
+  {
+    genre: 'Science Fiction',
+    author: {
+      name: 'Philip K. Dick',
+      country: 'United States',
+      region: 'North America'
+    },
+    moods: ['Dark', 'Mind-Bending'],
+    title: 'Do Androids Dream of Electric Sheep?',
+    description:
+      'A bounty hunter questions identity and empathy in a future where artificial beings resemble humans.'
+  },
+
+  {
+    genre: 'Mystery',
+    author: {
+      name: 'Raymond Chandler',
+      country: 'United States',
+      region: 'North America'
+    },
+    moods: ['Dark', 'Fast-Paced'],
+    title: 'The Big Sleep',
+    description:
+      'Private detective Philip Marlowe gets tangled in a dangerous web of blackmail, secrets, and murder.'
+  },
+
+  {
+    genre: 'Romance',
+    author: {
+      name: 'Emily Brontë',
+      country: 'United Kingdom',
+      region: 'Europe'
+    },
+    moods: ['Dark', 'Emotional'],
+    title: 'Wuthering Heights',
+    description:
+      'A consuming relationship unfolds across generations on the Yorkshire moors.'
+  },
+
+  {
+    genre: 'Literary Fiction',
+    author: {
+      name: 'Albert Camus',
+      country: 'France',
+      region: 'Europe'
+    },
+    moods: ['Dark', 'Mind-Bending'],
+    title: 'The Stranger',
+    description:
+      'An emotionally detached man confronts an absurd world and the consequences of his actions.'
+  },
+
+  {
+    genre: 'Science Fiction',
+    author: {
+      name: 'Aldous Huxley',
+      country: 'United Kingdom',
+      region: 'Europe'
+    },
+    moods: ['Mind-Bending', 'Dark'],
+    title: 'Brave New World',
+    description:
+      'A highly controlled future society forces questions about freedom, pleasure, and what makes a human life meaningful.'
+  },
+
+  {
+    genre: 'Mystery',
+    author: {
+      name: 'Daphne du Maurier',
+      country: 'United Kingdom',
+      region: 'Europe'
+    },
+    moods: ['Dark', 'Emotional'],
+    title: 'Rebecca',
+    description:
+      'A young woman enters a grand estate haunted by the memory of her husband’s first wife.'
+  }
+
 ];
 
 const moods = [
@@ -138,15 +247,59 @@ const moods = [
 ];
 
 const genres = [
-  ...new Set(catalog.map(book => book[0]))
+  ...new Set(
+    catalog.map(book => book.genre)
+  )
 ];
 
 const authors = [
   ...new Set(
-    catalog.flatMap(book => book[1])
+    catalog.map(book => book.author.name)
   )
 ];
 
+const authorProfiles = {
+
+  'Jane Austen': {
+    biography:
+      'Jane Austen was an English novelist known for her sharp observation of society, understated humour, and memorable characters.',
+
+    literary_period:
+      'Early 19th century',
+
+    literary_style:
+      'Social observation, irony, wit, and understated character-driven storytelling.',
+
+    influences:
+      'English social life, family relationships, class, marriage, and the conventions of her time.',
+
+    major_themes:
+      'Marriage, class, money, family, social expectations, reputation, and personal judgement.',
+
+    historical_context:
+      'Austen wrote during a period when class, inheritance, marriage, and social position strongly influenced people’s lives, particularly those of women.',
+
+    why_they_matter:
+      'Austen remains influential for combining sharp social criticism with humour, memorable characters, and remarkably controlled storytelling.',
+
+    where_to_start:
+      'Pride and Prejudice is an accessible starting point, followed by Emma or Sense and Sensibility.'
+  }
+
+};
+
+const regions = [
+  ...new Set(
+    catalog.map(book => book.author.region)
+  )
+];
+
+const countries = new Map(
+  catalog.map(book => [
+    book.author.country,
+    book.author.region
+  ])
+);
 
 // =========================
 // INSERT BASIC DATA
@@ -167,6 +320,21 @@ const insertAuthor = db.prepare(`
   VALUES (?)
 `);
 
+const insertRegion = db.prepare(`
+  INSERT OR IGNORE INTO regions (
+    name
+  )
+  VALUES (?)
+`);
+
+const insertCountry = db.prepare(`
+  INSERT OR IGNORE INTO countries (
+    name,
+    region_id
+  )
+  VALUES (?, ?)
+`);
+
 
 genres.forEach(genre => {
   insertGenre.run(genre);
@@ -176,10 +344,29 @@ moods.forEach(mood => {
   insertMood.run(mood);
 });
 
+
+regions.forEach(region => {
+  insertRegion.run(region);
+});
+
+
+countries.forEach((region, country) => {
+
+  const regionId = getId(
+    'regions',
+    region
+  );
+
+  insertCountry.run(
+    country,
+    regionId
+  );
+
+});
+
 authors.forEach(author => {
   insertAuthor.run(author);
 });
-
 
 // =========================
 // HELPERS
@@ -274,23 +461,58 @@ const addMood = db.prepare(`
 // =========================
 // SEED
 // =========================
-
 db.transaction(() => {
 
-  for (
-    const [
+  for (const bookData of catalog) {
+
+    const {
       genre,
-      authorList,
-      moodList,
+      author,
+      moods: moodList,
       title,
       description
-    ]
-    of catalog
-  ) {
+    } = bookData;
 
     const authorId =
-      getId('authors', authorList[0]);
+      getId('authors', author.name);
 
+    const countryId =
+      getId('countries', author.country);
+
+    const profile =
+      authorProfiles[author.name];
+
+    if (profile) {
+
+      db.prepare(`
+        UPDATE authors
+
+        SET
+          biography = ?,
+          literary_period = ?,
+          literary_style = ?,
+          influences = ?,
+          major_themes = ?,
+          historical_context = ?,
+          why_they_matter = ?,
+          where_to_start = ?
+
+        WHERE id = ?
+      `).run(
+
+        profile.biography,
+        profile.literary_period,
+        profile.literary_style,
+        profile.influences,
+        profile.major_themes,
+        profile.historical_context,
+        profile.why_they_matter,
+        profile.where_to_start,
+
+        authorId
+      );
+
+    }
 
     // IMPORTANT:
     // Do not rely on INSERT OR IGNORE here because
@@ -318,6 +540,15 @@ db.transaction(() => {
 
     const bookId = book.id;
 
+    db.prepare(`
+      UPDATE authors
+      SET country_id = ?
+      WHERE id = ?
+    `).run(
+      countryId,
+      authorId
+    );
+
 
     addGenre.run(
       bookId,
@@ -336,54 +567,54 @@ db.transaction(() => {
 
     if (title === 'Pride and Prejudice') {
 
-    insertBookContent.run(
-      bookId,
+      insertBookContent.run(
+        bookId,
 
-      'A witty novel about love, family, social expectations, pride, and the misunderstandings that can grow between people.',
+        'A witty novel about love, family, social expectations, pride, and the misunderstandings that can grow between people.',
 
-      'Jane Austen wrote the novel during a period of major social and economic change in England. The story draws heavily on the world of marriage, class, family expectations, and the limited choices available to women.',
+        'Jane Austen wrote the novel during a period of major social and economic change in England. The story draws heavily on the world of marriage, class, family expectations, and the limited choices available to women.',
 
-      'The novel reflects early nineteenth-century English society, particularly its class structure, marriage customs, inheritance laws, and expectations placed on women.',
+        'The novel reflects early nineteenth-century English society, particularly its class structure, marriage customs, inheritance laws, and expectations placed on women.',
 
-      'Jane Austen was an English novelist known for her sharp observation of society, understated humour, and memorable characters. Her novels often examine relationships, class, money, and social behaviour.',
+        'Jane Austen was an English novelist known for her sharp observation of society, understated humour, and memorable characters. Her novels often examine relationships, class, money, and social behaviour.',
 
-      'Witty, warm, social, and quietly romantic.',
+        'Witty, warm, social, and quietly romantic.',
 
-      'Moderate — driven more by conversations, relationships, and social situations than constant action.',
+        'Moderate — driven more by conversations, relationships, and social situations than constant action.',
 
-      'Easy to moderate — the language is older, but the story and characters are approachable.',
+        'Easy to moderate — the language is older, but the story and characters are approachable.',
 
-      'Around 280–350 pages, depending on the edition.'
-    );
-
-
-    insertBookTheme.run(
-      bookId,
-      'Pride and first impressions',
-      'The novel explores how quickly people judge one another and how difficult it can be to see beyond those first impressions.',
-      bookId,
-      'Pride and first impressions'
-    );
+        'Around 280–350 pages, depending on the edition.'
+      );
 
 
-    insertBookTheme.run(
-      bookId,
-      'Marriage and social expectations',
-      'Love is closely tied to money, family, status, and the expectations placed upon women in Austen’s society.',
-      bookId,
-      'Marriage and social expectations'
-    );
+      insertBookTheme.run(
+        bookId,
+        'Pride and first impressions',
+        'The novel explores how quickly people judge one another and how difficult it can be to see beyond those first impressions.',
+        bookId,
+        'Pride and first impressions'
+      );
 
 
-    insertBookTheme.run(
-      bookId,
-      'Class and social status',
-      'Characters constantly navigate the boundaries created by wealth, family background, manners, and social position.',
-      bookId,
-      'Class and social status'
-    );
+      insertBookTheme.run(
+        bookId,
+        'Marriage and social expectations',
+        'Love is closely tied to money, family, status, and the expectations placed upon women in Austen’s society.',
+        bookId,
+        'Marriage and social expectations'
+      );
 
-}
+
+      insertBookTheme.run(
+        bookId,
+        'Class and social status',
+        'Characters constantly navigate the boundaries created by wealth, family background, manners, and social position.',
+        bookId,
+        'Class and social status'
+      );
+
+    }
 
   }
 

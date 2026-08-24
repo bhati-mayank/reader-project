@@ -10,9 +10,60 @@ CREATE TABLE IF NOT EXISTS genres (
   name TEXT UNIQUE NOT NULL
 );
 
-CREATE TABLE IF NOT EXISTS authors (
+CREATE TABLE IF NOT EXISTS regions (
+
   id INTEGER PRIMARY KEY AUTOINCREMENT,
-  name TEXT UNIQUE NOT NULL
+
+  name TEXT UNIQUE NOT NULL,
+
+  description TEXT
+
+);
+
+
+CREATE TABLE IF NOT EXISTS countries (
+
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+
+  name TEXT UNIQUE NOT NULL,
+
+  region_id INTEGER NOT NULL,
+
+  description TEXT,
+
+  FOREIGN KEY (region_id)
+    REFERENCES regions(id)
+
+);
+
+
+CREATE TABLE IF NOT EXISTS authors (
+
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+
+  name TEXT UNIQUE NOT NULL,
+
+  country_id INTEGER,
+
+  biography TEXT,
+
+  literary_period TEXT,
+
+  literary_style TEXT,
+
+  influences TEXT,
+
+  major_themes TEXT,
+
+  historical_context TEXT,
+
+  why_they_matter TEXT,
+
+  where_to_start TEXT,
+
+  FOREIGN KEY (country_id)
+    REFERENCES countries(id)
+
 );
 
 CREATE TABLE IF NOT EXISTS moods (
