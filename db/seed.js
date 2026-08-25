@@ -299,12 +299,58 @@ const authorProfiles = {
   },
 };
 
-const regions = [...new Set(catalog.map((book) => book.author.region))];
+const geography = [
+  {
+    name: "Europe",
+    description:
+      "A diverse literary region shaped by centuries of poetry, fiction, drama, philosophy, and intellectual movements.",
+    countries: [
+      {
+        name: "United Kingdom",
+        description:
+          "A major literary tradition shaped by English-language fiction, poetry, drama, and centuries of social and political change.",
+      },
+      {
+        name: "France",
+        description:
+          "A rich literary tradition known for influential fiction, philosophy, poetry, essays, and movements such as realism and existentialism.",
+      },
+      {
+        name: "Russia",
+        description:
+          "A powerful literary tradition known for psychologically complex novels, philosophical questions, and explorations of society and morality.",
+      },
+    ],
+  },
 
-const countries = new Map(
-  catalog.map((book) => [book.author.country, book.author.region]),
+  {
+    name: "North America",
+    description:
+      "A broad literary region shaped by diverse cultures, histories, identities, and modern literary movements.",
+    countries: [
+      {
+        name: "United States",
+        description:
+          "A diverse literary tradition shaped by regional voices, social change, experimentation, and a wide range of cultural experiences.",
+      },
+    ],
+  },
+];
+
+const regions = geography.map(
+  region => region.name
 );
 
+const countries = new Map();
+
+for (const region of geography) {
+  for (const country of region.countries) {
+    countries.set(
+      country.name,
+      region.name
+    );
+  }
+}
 // =========================
 // INSERT BASIC DATA
 // =========================
@@ -329,9 +375,10 @@ const insertAuthor = db.prepare(`
 
 const insertRegion = db.prepare(`
   INSERT OR IGNORE INTO regions (
-    name
+    name,
+    description
   )
-  VALUES (?)
+  VALUES (?, ?)
 `);
 
 const insertCountry = db.prepare(`
@@ -376,15 +423,47 @@ moods.forEach((mood) => {
   insertMood.run(mood);
 });
 
-regions.forEach((region) => {
-  insertRegion.run(region);
-});
+for (const region of geography) {
+  insertRegion.run(
+    region.name,
+    region.description
+  );
+}
 
-countries.forEach((region, country) => {
-  const regionId = getId("regions", region);
+for (const region of geography) {
+  const regionId =
+    getId("regions", region.name);
 
-  insertCountry.run(country, regionId);
-});
+  for (const country of region.countries) {
+    insertCountry.run(
+      country.name,
+      regionId
+    );
+  }
+}
+
+for (const region of geography) {
+  db.prepare(`
+    UPDATE regions
+    SET description = ?
+    WHERE name = ?
+  `).run(
+    region.description,
+    region.name
+  );
+
+  for (const country of region.countries) {
+    db.prepare(`
+      UPDATE countries
+      SET description = ?
+      WHERE name = ?
+    `).run(
+      country.description,
+      country.name
+    );
+  }
+}
+
 
 authors.forEach((author) => {
   insertAuthor.run(author);
