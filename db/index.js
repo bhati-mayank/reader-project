@@ -1,67 +1,82 @@
-const path = require('path');
-const fs = require('fs');
-const { DatabaseSync } = require('node:sqlite');
+const path = require("path");
+const fs = require("fs");
+const { DatabaseSync } = require("node:sqlite");
 
-const dbPath = path.join(__dirname, 'reader.db');
+const dbPath = path.join(__dirname, "reader.db");
 const db = new DatabaseSync(dbPath);
 
-db.exec('PRAGMA foreign_keys = ON');
+db.exec("PRAGMA foreign_keys = ON");
 
-const schema = fs.readFileSync(path.join(__dirname, 'schema.sql'), 'utf8');
+const schema = fs.readFileSync(path.join(__dirname, "schema.sql"), "utf8");
+
 db.exec(schema);
 
+/*
+  Genre migrations
+*/
+
+const genreColumns = [["parent_id", "INTEGER"]];
+
+const existingGenreColumns = db
+  .prepare(`PRAGMA table_info(genres)`)
+  .all()
+  .map((column) => column.name);
+
+for (const [name, type] of genreColumns) {
+  if (!existingGenreColumns.includes(name)) {
+    db.exec(`
+      ALTER TABLE genres
+      ADD COLUMN ${name} ${type}
+    `);
+  }
+}
+
+/*
+  Author migrations
+*/
 
 const authorColumns = [
-  ['country_id', 'INTEGER'],
-  ['biography', 'TEXT'],
-  ['literary_period', 'TEXT'],
-  ['literary_style', 'TEXT'],
-  ['influences', 'TEXT'],
-  ['major_themes', 'TEXT'],
-  ['historical_context', 'TEXT'],
-  ['why_they_matter', 'TEXT'],
-  ['where_to_start', 'TEXT']
+  ["country_id", "INTEGER"],
+  ["biography", "TEXT"],
+  ["literary_period", "TEXT"],
+  ["literary_style", "TEXT"],
+  ["influences", "TEXT"],
+  ["major_themes", "TEXT"],
+  ["historical_context", "TEXT"],
+  ["why_they_matter", "TEXT"],
+  ["where_to_start", "TEXT"],
 ];
 
 const existingAuthorColumns = db
   .prepare(`PRAGMA table_info(authors)`)
   .all()
-  .map(column => column.name);
+  .map((column) => column.name);
 
 for (const [name, type] of authorColumns) {
-
   if (!existingAuthorColumns.includes(name)) {
-
     db.exec(`
       ALTER TABLE authors
       ADD COLUMN ${name} ${type}
     `);
-
   }
-
 }
 
 db.transaction = function transaction(callback) {
-
-  db.exec('BEGIN');
+  db.exec("BEGIN");
 
   try {
-
     const result = callback();
 
-    db.exec('COMMIT');
+    db.exec("COMMIT");
 
     return result;
-
   } catch (error) {
-
     try {
-      db.exec('ROLLBACK');
-    } catch (_) { }
+      db.exec("ROLLBACK");
+    } catch (_) {}
 
     throw error;
   }
-
 };
 
 module.exports = db;

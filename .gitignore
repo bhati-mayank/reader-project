@@ -1,27 +1,46 @@
+# Dependencies
 node_modules/
 
+# Environment / secrets
 .env
 .env.*
 !.env.example
 
+# Logs
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-cookies.txt
-
-# SQLite database
+# Local database
 db/reader.db
 db/*.db
 db/*.db-shm
 db/*.db-wal
 
+# Cookies / local browser data
+cookies.txt
+
 # OS files
 .DS_Store
 Thumbs.db
+Desktop.ini
 
-# Editor files
+# Editor / IDE
 .vscode/
 .idea/
 
 # Temporary files
 *.tmp
 *.temp
+*.swp
+*.swo
+
+# Build / coverage output
+dist/
+build/
+coverage/
+
+# Node tooling
+.npm/

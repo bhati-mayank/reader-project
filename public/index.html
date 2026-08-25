@@ -1,2508 +1,2123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reader — Discover your next book</title>
 
-  <title>Reader — Discover your next book</title>
+    <style>
+      :root {
+        --bg: #0d0f0e;
+        --bg-soft: #151816;
+        --card: #191d1a;
+        --card-hover: #202520;
+        --ink: #f3efe6;
+        --muted: #9c9a91;
+        --line: #2b302c;
+        --green: #9bb89b;
+        --green-dark: #26382d;
+        --cream: #e8dfcf;
+        --red: #b87970;
+        --shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+      }
 
-  <style>
-    :root {
-      --bg: #0d0f0e;
-      --bg-soft: #151816;
-      --card: #191d1a;
-      --card-hover: #202520;
-      --ink: #f3efe6;
-      --muted: #9c9a91;
-      --line: #2b302c;
-      --green: #9bb89b;
-      --green-dark: #26382d;
-      --cream: #e8dfcf;
-      --red: #b87970;
-      --shadow: 0 25px 70px rgba(0, 0, 0, .35);
-    }
+      * {
+        box-sizing: border-box;
+      }
 
-    * {
-      box-sizing: border-box;
-    }
+      html {
+        scroll-behavior: smooth;
+      }
 
-    html {
-      scroll-behavior: smooth;
-    }
+      body {
+        margin: 0;
+        background:
+          radial-gradient(
+            circle at 80% 0%,
+            rgba(83, 108, 87, 0.2),
+            transparent 30%
+          ),
+          radial-gradient(
+            circle at 10% 30%,
+            rgba(111, 82, 61, 0.12),
+            transparent 25%
+          ),
+          var(--bg);
 
-    body {
-      margin: 0;
-      background:
-        radial-gradient(circle at 80% 0%,
-          rgba(83, 108, 87, .20),
-          transparent 30%),
-        radial-gradient(circle at 10% 30%,
-          rgba(111, 82, 61, .12),
-          transparent 25%),
-        var(--bg);
+        color: var(--ink);
 
-      color: var(--ink);
+        font-family:
+          Inter,
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
 
-      font-family:
-        Inter,
-        ui-sans-serif,
-        system-ui,
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        sans-serif;
+        min-height: 100vh;
+      }
 
-      min-height: 100vh;
-    }
+      button,
+      input {
+        font: inherit;
+      }
 
-    button,
-    input {
-      font: inherit;
-    }
+      button {
+        cursor: pointer;
+      }
 
-    button {
-      cursor: pointer;
-    }
+      .hidden {
+        display: none !important;
+      }
 
-    .hidden {
-      display: none !important;
-    }
+      .shell {
+        width: min(1180px, 92%);
+        margin: auto;
+      }
 
-    .shell {
-      width: min(1180px, 92%);
-      margin: auto;
-    }
-
-
-    /* =========================
+      /* =========================
    NAVIGATION
 ========================= */
 
-    .nav {
-      height: 82px;
+      .nav {
+        height: 82px;
 
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
 
-      border-bottom: 1px solid rgba(255, 255, 255, .05);
-    }
-
-    .brand {
-      font-family: Georgia, serif;
-      font-size: 30px;
-      letter-spacing: -1px;
-    }
-
-    .brand span {
-      color: var(--green);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .nav-links a:hover {
-      color: var(--ink);
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-
-    /* =========================
-   BUTTONS
-========================= */
-
-    button {
-      border: 0;
-      border-radius: 10px;
-      padding: 12px 18px;
-
-      font-weight: 700;
-
-      transition:
-        transform .18s ease,
-        background .18s ease,
-        border-color .18s ease;
-    }
-
-    button:hover {
-      transform: translateY(-2px);
-    }
-
-    .primary {
-      background: var(--cream);
-      color: #151714;
-    }
-
-    .primary:hover {
-      background: white;
-    }
-
-    .secondary {
-      background: transparent;
-      color: var(--ink);
-      border: 1px solid var(--line);
-    }
-
-    .secondary:hover {
-      background: var(--card);
-    }
-
-    .green {
-      background: var(--green-dark);
-      color: #dce9dc;
-    }
-
-
-    /* =========================
-   PUBLIC HOMEPAGE
-========================= */
-
-    .home {
-      padding-bottom: 80px;
-    }
-
-    .hero {
-      min-height: 590px;
-
-      display: flex;
-      align-items: center;
-
-      padding: 80px 0 70px;
-    }
-
-    .hero-content {
-      max-width: 850px;
-    }
-
-    .eyebrow {
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: 11px;
-      font-weight: 800;
-      color: var(--green);
-    }
-
-    .hero h1 {
-      font-family: Georgia, serif;
-
-      font-size: clamp(54px, 8vw, 96px);
-      line-height: .94;
-      letter-spacing: -4px;
-
-      max-width: 900px;
-
-      margin: 18px 0 25px;
-    }
-
-    .hero h1 em {
-      color: var(--green);
-      font-weight: normal;
-    }
-
-    .hero p {
-      max-width: 680px;
-
-      color: var(--muted);
-
-      font-size: 19px;
-      line-height: 1.7;
-
-      margin-bottom: 32px;
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .hero-note {
-      margin-top: 22px;
-
-      color: #676b65;
-
-      font-size: 12px;
-    }
-
-
-    /* =========================
-   SECTION
-========================= */
-
-    .section {
-      padding: 55px 0;
-    }
-
-    .section-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-
-      margin-bottom: 25px;
-    }
-
-    .section-header h2 {
-      font-family: Georgia, serif;
-
-      font-size: 40px;
-      letter-spacing: -1px;
-
-      margin: 7px 0 0;
-    }
-
-    .section-header p {
-      color: var(--muted);
-      margin: 0;
-    }
-
-
-    /* =========================
-   BOOKS
-========================= */
-
-    .book-grid {
-      display: grid;
-
-      grid-template-columns:
-        repeat(4, minmax(0, 1fr));
-
-      gap: 16px;
-    }
-
-    .book-card {
-      background: var(--card);
-
-      border: 1px solid var(--line);
-
-      border-radius: 16px;
-
-      padding: 18px;
-
-      min-height: 300px;
-
-      display: flex;
-      flex-direction: column;
-
-      transition:
-        transform .2s ease,
-        background .2s ease,
-        border-color .2s ease;
-    }
-
-    .book-card:hover {
-      transform: translateY(-5px);
-      background: var(--card-hover);
-      border-color: #3b443d;
-    }
-
-    .book-cover {
-      height: 170px;
-
-      border-radius: 11px;
-
-      display: flex;
-      align-items: flex-end;
-
-      padding: 16px;
-
-      margin-bottom: 17px;
-
-      background:
-        linear-gradient(145deg,
-          #344e41,
-          #765642);
-
-      color: white;
-
-      font-family: Georgia, serif;
-
-      font-size: 22px;
-
-      line-height: 1.05;
-    }
-
-    .book-card:nth-child(2n) .book-cover {
-      background:
-        linear-gradient(145deg,
-          #3b4149,
-          #72534a);
-    }
-
-    .book-card:nth-child(3n) .book-cover {
-      background:
-        linear-gradient(145deg,
-          #3d493c,
-          #665e42);
-    }
-
-    .book-card h3 {
-      font-family: Georgia, serif;
-
-      font-size: 21px;
-      line-height: 1.15;
-
-      margin: 0 0 7px;
-    }
-
-    .book-author {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .book-description {
-      color: #777b75;
-
-      font-size: 13px;
-      line-height: 1.55;
-
-      margin-top: 12px;
-
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-
-      overflow: hidden;
-    }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-
-      margin-top: auto;
-      padding-top: 15px;
-    }
-
-    .chip {
-      background: #252a26;
-
-      color: #aeb8ad;
-
-      border-radius: 999px;
-
-      padding: 5px 9px;
-
-      font-size: 10px;
-      font-weight: 700;
-    }
-
-    .book-details {
-      margin-top: 35px;
-    }
-
-    .book-details-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 25px;
-    }
-
-    .book-details-layout {
-      display: grid;
-      grid-template-columns: 240px 1fr;
-      gap: 40px;
-    }
-
-    .book-details-cover {
-      min-height: 340px;
-      border-radius: 18px;
-
-      background:
-        linear-gradient(145deg,
-          #344e41,
-          #8a5a44);
-
-      display: flex;
-      align-items: flex-end;
-      padding: 25px;
-
-      color: white;
-      font-family: Georgia, serif;
-      font-size: 30px;
-
-      box-shadow: var(--shadow);
-    }
-
-    .book-details-content {
-      padding-top: 5px;
-    }
-
-    .book-details-content h1 {
-      font-family: Georgia, serif;
-      font-size: clamp(42px, 6vw, 70px);
-      line-height: 1;
-      margin: 8px 0;
-    }
-
-    .book-details-author {
-      color: var(--muted);
-      font-size: 18px;
-      margin-bottom: 25px;
-    }
-
-    .book-details-description {
-      color: #aaa9a2;
-      line-height: 1.8;
-      max-width: 700px;
-      font-size: 16px;
-    }
-
-    .book-details-section {
-      margin-top: 45px;
-      padding-top: 30px;
-      border-top: 1px solid var(--line);
-    }
-
-    .book-details-section h2 {
-      font-family: Georgia, serif;
-      font-size: 30px;
-      margin-bottom: 12px;
-    }
-
-    .book-details-section p {
-      color: var(--muted);
-      line-height: 1.8;
-      max-width: 750px;
-    }
-
-    .book-page-top {
-      margin-bottom: 30px;
-    }
-
-    .book-back-button {
-      background: none;
-      border: none;
-      padding: 0;
-      margin-bottom: 30px;
-
-      color: var(--muted);
-
-      font: inherit;
-      cursor: pointer;
-
-      transition: color .2s ease;
-    }
-
-    .book-back-button:hover {
-      color: var(--ink);
-    }
-
-
-    .book-hero {
-      display: grid;
-      grid-template-columns: 280px 1fr;
-      gap: 55px;
-
-      padding-bottom: 70px;
-
-      border-bottom: 1px solid var(--line);
-    }
-
-
-    .book-page-cover {
-      min-height: 410px;
-
-      border-radius: 18px;
-
-      background:
-        linear-gradient(145deg,
-          #344e41,
-          #765642);
-
-      display: flex;
-      align-items: flex-end;
-
-      padding: 28px;
-
-      box-shadow: var(--shadow);
-
-      font-family: Georgia, serif;
-
-      font-size: 34px;
-      line-height: 1.05;
-
-      color: white;
-    }
-
-
-    .book-page-intro {
-      align-self: center;
-    }
-
-
-    .book-page-intro h1 {
-      font-family: Georgia, serif;
-
-      font-size: clamp(48px,
-          7vw,
-          86px);
-
-      line-height: .95;
-
-      letter-spacing: -2px;
-
-      margin: 8px 0 12px;
-    }
-
-
-    .book-page-author {
-      color: var(--muted);
-
-      font-size: 19px;
-
-      margin-bottom: 24px;
-    }
-
-
-    .book-page-description {
-      max-width: 720px;
-
-      color: #aaa9a2;
-
-      font-size: 17px;
-
-      line-height: 1.8;
-
-      margin-top: 28px;
-    }
-
-
-    .book-page-actions {
-      display: flex;
-
-      gap: 12px;
-
-      margin-top: 30px;
-
-      flex-wrap: wrap;
-    }
-
-
-    .book-page-section {
-      padding: 70px 0;
-
-      border-bottom: 1px solid var(--line);
-    }
-
-
-    .book-section-label {
-      text-transform: uppercase;
-
-      letter-spacing: 3px;
-
-      font-size: 10px;
-
-      font-weight: 800;
-
-      color: #9aaa9c;
-
-      margin-bottom: 12px;
-    }
-
-
-    .book-page-section h2 {
-      font-family: Georgia, serif;
-
-      font-size: clamp(32px,
-          4vw,
-          48px);
-
-      letter-spacing: -1px;
-
-      margin: 0 0 18px;
-    }
-
-
-    .book-page-section>p {
-      max-width: 760px;
-
-      color: var(--muted);
-
-      line-height: 1.85;
-
-      font-size: 16px;
-    }
-
-
-    /* =========================
-   THEMES
-========================= */
-
-    .theme-grid {
-      display: grid;
-
-      grid-template-columns:
-        repeat(3, 1fr);
-
-      gap: 14px;
-
-      margin-top: 30px;
-    }
-
-
-    .theme-card {
-      display: flex;
-
-      flex-direction: column;
-
-      gap: 10px;
-
-      padding: 22px;
-
-      border: 1px solid var(--line);
-
-      border-radius: 14px;
-
-      background: var(--card);
-    }
-
-
-    .theme-card strong {
-      font-family: Georgia, serif;
-
-      font-size: 19px;
-    }
-
-
-    .theme-card span {
-      color: var(--muted);
-
-      font-size: 13px;
-
-      line-height: 1.6;
-    }
-
-
-    /* =========================
-   WHAT TO EXPECT
-========================= */
-
-    .expect-grid {
-      display: grid;
-
-      grid-template-columns:
-        repeat(4, 1fr);
-
-      gap: 12px;
-
-      margin-top: 30px;
-    }
-
-
-    .expect-grid>div {
-      padding: 20px;
-
-      border-radius: 14px;
-
-      background: var(--card);
-
-      border: 1px solid var(--line);
-    }
-
-
-    .expect-grid span {
-      display: block;
-
-      color: var(--muted);
-
-      font-size: 12px;
-
-      margin-bottom: 9px;
-    }
-
-
-    .expect-grid strong {
-      font-size: 15px;
-    }
-
-
-    /* =========================
-   PLACEHOLDER FEATURE
-========================= */
-
-    .placeholder-feature {
-      display: flex;
-
-      align-items: flex-start;
-
-      gap: 18px;
-
-      margin-top: 30px;
-
-      max-width: 760px;
-
-      padding: 25px;
-
-      border-radius: 16px;
-
-      background: var(--card);
-
-      border: 1px solid var(--line);
-    }
-
-
-    .placeholder-icon {
-      font-size: 25px;
-    }
-
-
-    .placeholder-feature p {
-      margin: 8px 0 0;
-
-      color: var(--muted);
-
-      line-height: 1.6;
-    }
-
-
-    /* =========================
-   AUTHOR
-========================= */
-
-    .author-preview {
-      display: flex;
-
-      gap: 24px;
-
-      align-items: center;
-
-      max-width: 760px;
-
-      padding: 25px;
-
-      border-radius: 16px;
-
-      background: var(--card);
-
-      border: 1px solid var(--line);
-    }
-
-
-    .author-avatar {
-      width: 72px;
-      height: 72px;
-
-      flex: 0 0 72px;
-
-      border-radius: 50%;
-
-      display: flex;
-
-      align-items: center;
-      justify-content: center;
-
-      background: #344e41;
-
-      color: white;
-
-      font-family: Georgia, serif;
-
-      font-size: 30px;
-    }
-
-
-    .author-preview h3 {
-      font-family: Georgia, serif;
-
-      font-size: 24px;
-
-      margin: 0 0 8px;
-    }
-
-
-    .author-preview p {
-      margin: 0 0 12px;
-
-      color: var(--muted);
-
-      line-height: 1.6;
-    }
-
-
-    /* =========================
-   QUOTES
-========================= */
-
-    .quote-card {
-      max-width: 820px;
-
-      margin-top: 30px;
-
-      padding: 40px;
-
-      border-radius: 18px;
-
-      background: var(--card);
-
-      border: 1px solid var(--line);
-    }
-
-
-    .quote-mark {
-      font-family: Georgia, serif;
-
-      font-size: 70px;
-
-      line-height: .5;
-
-      color: #91a394;
-    }
-
-
-    .quote-card blockquote {
-      margin: 25px 0;
-
-      font-family: Georgia, serif;
-
-      font-size: 27px;
-
-      line-height: 1.5;
-    }
-
-
-    .quote-note {
-      color: var(--muted);
-
-      font-size: 12px;
-
-      line-height: 1.6;
-    }
-
-
-    /* =========================
-   CONTEXT
-========================= */
-
-    .context-links {
-      display: flex;
-
-      gap: 10px;
-
-      flex-wrap: wrap;
-
-      margin-top: 28px;
-    }
-
-
-    .context-link {
-      padding: 12px 16px;
-
-      border-radius: 999px;
-
-      border: 1px solid var(--line);
-
-      background: var(--card);
-
-      color: var(--ink);
-
-      cursor: pointer;
-
-      font: inherit;
-    }
-
-
-    .context-link:hover {
-      background: var(--card-hover);
-    }
-
-
-    /* =========================
-   ASK READER
-========================= */
-
-    .ask-reader-panel {
-      border: none;
-
-      margin: 35px 0;
-
-      padding: 55px;
-
-      border-radius: 20px;
-
-      background:
-        linear-gradient(135deg,
-          #18231d,
-          #20241f);
-
-      border: 1px solid #354339;
-    }
-
-
-    .ask-reader-content p {
-      max-width: 650px;
-
-      margin-bottom: 25px;
-    }
-
-
-    /* =========================
-   RELATED BOOKS
-========================= */
-
-    .related-placeholder {
-      display: grid;
-
-      grid-template-columns:
-        repeat(3, 1fr);
-
-      gap: 15px;
-
-      margin-top: 30px;
-    }
-
-
-    .related-book-placeholder {
-      min-height: 180px;
-
-      display: flex;
-
-      align-items: flex-end;
-
-      padding: 20px;
-
-      border-radius: 15px;
-
-      background:
-        linear-gradient(145deg,
-          #344e41,
-          #765642);
-
-      font-family: Georgia, serif;
-
-      font-size: 18px;
-
-      color: white;
-    }
-
-    /* =========================
-   FINAL BOOK CTA
-========================= */
-
-    .final-book-cta {
-      text-align: center;
-      padding: 100px 0;
-    }
-
-    .final-book-cta .book-section-label {
-      margin-bottom: 15px;
-    }
-
-    .final-book-cta h2 {
-      max-width: 700px;
-      margin: 0 auto 18px;
-    }
-
-    .final-book-cta p {
-      max-width: 560px;
-      margin: 0 auto 30px;
-    }
-
-    @media(max-width: 650px) {
-
-      .book-details-layout {
-        grid-template-columns: 1fr;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
       }
 
-      .book-details-cover {
-        min-height: 240px;
+      .brand {
+        font-family: Georgia, serif;
+        font-size: 30px;
+        letter-spacing: -1px;
       }
 
-      .book-hero {
-        grid-template-columns: 1fr;
-        gap: 30px;
-      }
-
-      .book-page-cover {
-        min-height: 300px;
-      }
-
-      .book-page-intro h1 {
-        font-size: 52px;
-      }
-
-      .theme-grid,
-      .expect-grid,
-      .related-placeholder {
-        grid-template-columns: 1fr;
-      }
-
-      .author-preview {
-        align-items: flex-start;
-      }
-
-    }
-
-
-    /* =========================
-   EXPLORE
-========================= */
-
-    .explore-grid {
-      display: grid;
-
-      grid-template-columns: 1fr 1fr;
-
-      gap: 18px;
-    }
-
-    .explore-card {
-      background: var(--card);
-
-      border: 1px solid var(--line);
-
-      border-radius: 18px;
-
-      padding: 28px;
-    }
-
-    .explore-card h3 {
-      font-family: Georgia, serif;
-      font-size: 28px;
-      margin: 0 0 7px;
-    }
-
-    .explore-card p {
-      color: var(--muted);
-
-      font-size: 13px;
-
-      margin: 0 0 20px;
-    }
-
-    .choice-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .filter-button {
-      background: #202420;
-
-      border: 1px solid var(--line);
-
-      color: #c9cdc7;
-
-      padding: 9px 13px;
-
-      border-radius: 999px;
-
-      font-size: 12px;
-    }
-
-    .filter-button:hover {
-      background: var(--green-dark);
-      border-color: #526957;
-    }
-
-    .filter-button.active {
-      background: var(--green-dark);
-      border-color: #9bb7ae;
-      color: #eee;
-    }
-
-
-
-    .clear-filters {
-      display: block;
-      margin-top: 14px;
-
-      background: transparent;
-      border: none;
-
-      color: var(--muted);
-
-      font-family: inherit;
-      font-size: 12px;
-
-      cursor: pointer;
-      padding: 4px 0;
-    }
-
-    .clear-filters:hover {
-      color: #eee;
-      text-decoration: underline;
-    }
-
-
-    /* =========================
-   HOW IT WORKS
-========================= */
-
-    .steps {
-      display: grid;
-
-      grid-template-columns:
-        repeat(3, 1fr);
-
-      gap: 18px;
-    }
-
-    .step-card {
-      border-top: 1px solid var(--line);
-
-      padding-top: 20px;
-    }
-
-    .step-number {
-      color: var(--green);
-
-      font-family: Georgia, serif;
-
-      font-size: 22px;
-    }
-
-    .step-card h3 {
-      font-family: Georgia, serif;
-
-      font-size: 25px;
-
-      margin: 12px 0 8px;
-    }
-
-    .step-card p {
-      color: var(--muted);
-
-      font-size: 14px;
-
-      line-height: 1.65;
-    }
-
-
-    /* =========================
-   AUTH
-========================= */
-
-    .auth-section {
-      padding: 70px 0;
-    }
-
-    .auth-grid {
-      display: grid;
-
-      grid-template-columns: 1fr 1fr;
-
-      gap: 18px;
-    }
-
-    .card {
-      background: var(--card);
-
-      border: 1px solid var(--line);
-
-      border-radius: 20px;
-
-      padding: 28px;
-
-      box-shadow: var(--shadow);
-    }
-
-    .card h2 {
-      font-family: Georgia, serif;
-
-      font-size: 30px;
-
-      margin: 0 0 8px;
-    }
-
-    .card-description {
-      color: var(--muted);
-
-      font-size: 13px;
-
-      margin-bottom: 22px;
-    }
-
-    label {
-      display: block;
-
-      font-size: 12px;
-      font-weight: 700;
-
-      margin: 15px 0 7px;
-    }
-
-    input[type=email],
-    input[type=password] {
-      width: 100%;
-
-      padding: 13px 14px;
-
-      border: 1px solid var(--line);
-
-      border-radius: 9px;
-
-      background: #101310;
-
-      color: var(--ink);
-
-      outline: none;
-    }
-
-    input:focus {
-      border-color: #607263;
-    }
-
-    form button {
-      width: 100%;
-      margin-top: 17px;
-    }
-
-    .message {
-      min-height: 22px;
-
-      margin: 14px 0;
-
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    .error {
-      color: #d7867c;
-    }
-
-    .success {
-      color: #9fbd9f;
-    }
-
-
-    /* =========================
-   APP / ONBOARDING
-========================= */
-
-    .app {
-      padding-bottom: 80px;
-    }
-
-    .app-header {
-      display: flex;
-
-      justify-content: space-between;
-      align-items: flex-end;
-
-      padding: 45px 0 25px;
-    }
-
-    .app-header h1 {
-      font-family: Georgia, serif;
-
-      font-size: 48px;
-
-      margin: 7px 0 0;
-    }
-
-    .progress {
-      color: var(--muted);
-
-      font-size: 12px;
-    }
-
-    .step {
-      display: none;
-    }
-
-    .step.active {
-      display: block;
-    }
-
-    .choice-grid {
-      display: grid;
-
-      grid-template-columns:
-        repeat(auto-fit, minmax(170px, 1fr));
-
-      gap: 10px;
-
-      margin: 22px 0;
-    }
-
-    .choice {
-      background: #151916;
-
-      color: var(--ink);
-
-      border: 1px solid var(--line);
-
-      padding: 17px;
-
-      border-radius: 12px;
-
-      text-align: left;
-    }
-
-    .choice:hover {
-      background: var(--card-hover);
-    }
-
-    .choice.selected {
-      background: var(--green-dark);
-
-      border-color: #617763;
-
-      box-shadow:
-        inset 0 0 0 1px rgba(155, 184, 155, .25);
-    }
-
-    .actions {
-      display: flex;
-
-      justify-content: space-between;
-
-      gap: 12px;
-
-      margin-top: 25px;
-    }
-
-
-    /* =========================
-   RECOMMENDATION
-========================= */
-
-    .recommendation {
-      display: grid;
-
-      grid-template-columns: 190px 1fr;
-
-      gap: 30px;
-
-      align-items: stretch;
-    }
-
-    .cover {
-      min-height: 280px;
-
-      border-radius: 18px;
-
-      background:
-        linear-gradient(145deg,
-          #344e41,
-          #8a5a44);
-
-      display: flex;
-
-      align-items: center;
-      justify-content: center;
-
-      padding: 25px;
-
-      color: white;
-
-      text-align: center;
-
-      font-family: Georgia, serif;
-
-      font-size: 28px;
-
-      box-shadow: var(--shadow);
-    }
-
-    .rec-body {
-      padding: 8px 0;
-    }
-
-    .rec-body h2 {
-      font-family: Georgia, serif;
-
-      font-size: clamp(34px, 5vw, 58px);
-
-      line-height: 1.05;
-
-      margin: 8px 0;
-    }
-
-    .author {
-      font-size: 17px;
-
-      color: var(--muted);
-    }
-
-    .description {
-      line-height: 1.75;
-
-      color: #aaa9a2;
-
-      max-width: 680px;
-    }
-
-    .why {
-      background: #20251f;
-
-      border: 1px solid #2c352d;
-
-      border-radius: 14px;
-
-      padding: 15px;
-
-      margin: 18px 0;
-    }
-
-    .feedback-row {
-      display: flex;
-      gap: 10px;
-    }
-
-    .feedback-row button {
-      font-size: 18px;
-    }
-
-    .danger {
-      background: #382522;
-      color: #d99a91;
-    }
-
-    .feedback-panel {
-      margin-top: 18px;
-
-      border-top: 1px solid var(--line);
-
-      padding-top: 18px;
-    }
-
-    .reason-grid {
-      display: flex;
-
-      flex-wrap: wrap;
-
-      gap: 8px;
-
-      margin: 12px 0;
-    }
-
-    .reason {
-      background: #151916;
-
-      color: #bbbeb9;
-
-      border: 1px solid var(--line);
-
-      border-radius: 9px;
-
-      padding: 9px 12px;
-    }
-
-    .reason.selected {
-      border-color: #617763;
-
-      background: var(--green-dark);
-
-      color: #dbe7db;
-    }
-
-
-    /* =========================
-   FOOTER
-========================= */
-
-    .footer {
-      padding: 70px 0 35px;
-
-      color: #626760;
-
-      font-size: 12px;
-
-      border-top: 1px solid rgba(255, 255, 255, .05);
-    }
-
-
-    /* =========================
-   TOAST
-========================= */
-
-    .toast {
-      position: fixed;
-
-      right: 22px;
-      bottom: 22px;
-
-      background: #e8dfcf;
-
-      color: #171916;
-
-      padding: 14px 18px;
-
-      border-radius: 11px;
-
-      box-shadow: var(--shadow);
-
-      z-index: 20;
-
-      font-size: 13px;
-
-      font-weight: 700;
-    }
-
-
-    /* =========================
-   RESPONSIVE
-========================= */
-
-    @media(max-width: 850px) {
-
-      .book-grid {
-        grid-template-columns:
-          repeat(2, minmax(0, 1fr));
-      }
-
-      .explore-grid,
-      .auth-grid,
-      .steps {
-        grid-template-columns: 1fr;
+      .brand span {
+        color: var(--green);
       }
 
       .nav-links {
-        display: none;
+        display: flex;
+        align-items: center;
+        gap: 28px;
       }
 
-    }
+      .nav-links a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 14px;
+      }
 
-    @media(max-width: 650px) {
+      .nav-links a:hover {
+        color: var(--ink);
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      /* =========================
+   BUTTONS
+========================= */
+
+      button {
+        border: 0;
+        border-radius: 10px;
+        padding: 12px 18px;
+
+        font-weight: 700;
+
+        transition:
+          transform 0.18s ease,
+          background 0.18s ease,
+          border-color 0.18s ease;
+      }
+
+      button:hover {
+        transform: translateY(-2px);
+      }
+
+      .primary {
+        background: var(--cream);
+        color: #151714;
+      }
+
+      .primary:hover {
+        background: white;
+      }
+
+      .secondary {
+        background: transparent;
+        color: var(--ink);
+        border: 1px solid var(--line);
+      }
+
+      .secondary:hover {
+        background: var(--card);
+      }
+
+      .green {
+        background: var(--green-dark);
+        color: #dce9dc;
+      }
+
+      /* =========================
+   PUBLIC HOMEPAGE
+========================= */
+
+      .home {
+        padding-bottom: 80px;
+      }
 
       .hero {
-        min-height: auto;
-        padding: 55px 0;
+        min-height: 590px;
+
+        display: flex;
+        align-items: center;
+
+        padding: 80px 0 70px;
+      }
+
+      .hero-content {
+        max-width: 850px;
+      }
+
+      .eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-size: 11px;
+        font-weight: 800;
+        color: var(--green);
       }
 
       .hero h1 {
-        font-size: 55px;
-        letter-spacing: -2px;
+        font-family: Georgia, serif;
+
+        font-size: clamp(54px, 8vw, 96px);
+        line-height: 0.94;
+        letter-spacing: -4px;
+
+        max-width: 900px;
+
+        margin: 18px 0 25px;
       }
+
+      .hero h1 em {
+        color: var(--green);
+        font-weight: normal;
+      }
+
+      .hero p {
+        max-width: 680px;
+
+        color: var(--muted);
+
+        font-size: 19px;
+        line-height: 1.7;
+
+        margin-bottom: 32px;
+      }
+
+      .hero-actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .hero-note {
+        margin-top: 22px;
+
+        color: #676b65;
+
+        font-size: 12px;
+      }
+
+      /* =========================
+   SECTION
+========================= */
+
+      .section {
+        padding: 55px 0;
+      }
+
+      .section-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+
+        margin-bottom: 25px;
+      }
+
+      .section-header h2 {
+        font-family: Georgia, serif;
+
+        font-size: 40px;
+        letter-spacing: -1px;
+
+        margin: 7px 0 0;
+      }
+
+      .section-header p {
+        color: var(--muted);
+        margin: 0;
+      }
+
+      /* =========================
+   BOOKS
+========================= */
 
       .book-grid {
-        grid-template-columns: 1fr;
+        display: grid;
+
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+
+        gap: 16px;
       }
 
-      .recommendation {
-        grid-template-columns: 1fr;
+      .book-card {
+        background: var(--card);
+
+        border: 1px solid var(--line);
+
+        border-radius: 16px;
+
+        padding: 18px;
+
+        min-height: 300px;
+
+        display: flex;
+        flex-direction: column;
+
+        transition:
+          transform 0.2s ease,
+          background 0.2s ease,
+          border-color 0.2s ease;
       }
 
-      .cover {
-        min-height: 200px;
+      .book-card:hover {
+        transform: translateY(-5px);
+        background: var(--card-hover);
+        border-color: #3b443d;
+      }
+
+      .book-cover {
+        height: 170px;
+
+        border-radius: 11px;
+
+        display: flex;
+        align-items: flex-end;
+
+        padding: 16px;
+
+        margin-bottom: 17px;
+
+        background: linear-gradient(145deg, #344e41, #765642);
+
+        color: white;
+
+        font-family: Georgia, serif;
+
+        font-size: 22px;
+
+        line-height: 1.05;
+      }
+
+      .book-card:nth-child(2n) .book-cover {
+        background: linear-gradient(145deg, #3b4149, #72534a);
+      }
+
+      .book-card:nth-child(3n) .book-cover {
+        background: linear-gradient(145deg, #3d493c, #665e42);
+      }
+
+      .book-card h3 {
+        font-family: Georgia, serif;
+
+        font-size: 21px;
+        line-height: 1.15;
+
+        margin: 0 0 7px;
+      }
+
+      .book-author {
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .book-description {
+        color: #777b75;
+
+        font-size: 13px;
+        line-height: 1.55;
+
+        margin-top: 12px;
+
+        display: -webkit-box;
+        line-clamp: 3;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+
+        overflow: hidden;
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+
+        margin-top: auto;
+        padding-top: 15px;
+      }
+
+      .chip {
+        background: #252a26;
+
+        color: #aeb8ad;
+
+        border-radius: 999px;
+
+        padding: 5px 9px;
+
+        font-size: 10px;
+        font-weight: 700;
+      }
+
+      .book-details {
+        margin-top: 35px;
+      }
+
+      .book-details-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 25px;
+      }
+
+      .book-details-layout {
+        display: grid;
+        grid-template-columns: 240px 1fr;
+        gap: 40px;
+      }
+
+      .book-details-cover {
+        min-height: 340px;
+        border-radius: 18px;
+
+        background: linear-gradient(145deg, #344e41, #8a5a44);
+
+        display: flex;
+        align-items: flex-end;
+        padding: 25px;
+
+        color: white;
+        font-family: Georgia, serif;
+        font-size: 30px;
+
+        box-shadow: var(--shadow);
+      }
+
+      .book-details-content {
+        padding-top: 5px;
+      }
+
+      .book-details-content h1 {
+        font-family: Georgia, serif;
+        font-size: clamp(42px, 6vw, 70px);
+        line-height: 1;
+        margin: 8px 0;
+      }
+
+      .book-details-author {
+        color: var(--muted);
+        font-size: 18px;
+        margin-bottom: 25px;
+      }
+
+      .book-details-description {
+        color: #aaa9a2;
+        line-height: 1.8;
+        max-width: 700px;
+        font-size: 16px;
+      }
+
+      .book-details-section {
+        margin-top: 45px;
+        padding-top: 30px;
+        border-top: 1px solid var(--line);
+      }
+
+      .book-details-section h2 {
+        font-family: Georgia, serif;
+        font-size: 30px;
+        margin-bottom: 12px;
+      }
+
+      .book-details-section p {
+        color: var(--muted);
+        line-height: 1.8;
+        max-width: 750px;
+      }
+
+      .book-page-top {
+        margin-bottom: 30px;
+      }
+
+      .book-back-button {
+        background: none;
+        border: none;
+        padding: 0;
+        margin-bottom: 30px;
+
+        color: var(--muted);
+
+        font: inherit;
+        cursor: pointer;
+
+        transition: color 0.2s ease;
+      }
+
+      .book-back-button:hover {
+        color: var(--ink);
+      }
+
+      .book-hero {
+        display: grid;
+        grid-template-columns: 280px 1fr;
+        gap: 55px;
+
+        padding-bottom: 70px;
+
+        border-bottom: 1px solid var(--line);
+      }
+
+      .book-page-cover {
+        min-height: 410px;
+
+        border-radius: 18px;
+
+        background: linear-gradient(145deg, #344e41, #765642);
+
+        display: flex;
+        align-items: flex-end;
+
+        padding: 28px;
+
+        box-shadow: var(--shadow);
+
+        font-family: Georgia, serif;
+
+        font-size: 34px;
+        line-height: 1.05;
+
+        color: white;
+      }
+
+      .book-page-intro {
+        align-self: center;
+      }
+
+      .book-page-intro h1 {
+        font-family: Georgia, serif;
+
+        font-size: clamp(48px, 7vw, 86px);
+
+        line-height: 0.95;
+
+        letter-spacing: -2px;
+
+        margin: 8px 0 12px;
+      }
+
+      .book-page-author {
+        color: var(--muted);
+
+        font-size: 19px;
+
+        margin-bottom: 24px;
+      }
+
+      .book-page-description {
+        max-width: 720px;
+
+        color: #aaa9a2;
+
+        font-size: 17px;
+
+        line-height: 1.8;
+
+        margin-top: 28px;
+      }
+
+      .book-page-actions {
+        display: flex;
+
+        gap: 12px;
+
+        margin-top: 30px;
+
+        flex-wrap: wrap;
+      }
+
+      .book-page-section {
+        padding: 70px 0;
+
+        border-bottom: 1px solid var(--line);
+      }
+
+      .book-section-label {
+        text-transform: uppercase;
+
+        letter-spacing: 3px;
+
+        font-size: 10px;
+
+        font-weight: 800;
+
+        color: #9aaa9c;
+
+        margin-bottom: 12px;
+      }
+
+      .book-page-section h2 {
+        font-family: Georgia, serif;
+
+        font-size: clamp(32px, 4vw, 48px);
+
+        letter-spacing: -1px;
+
+        margin: 0 0 18px;
+      }
+
+      .book-page-section > p {
+        max-width: 760px;
+
+        color: var(--muted);
+
+        line-height: 1.85;
+
+        font-size: 16px;
+      }
+
+      /* =========================
+   THEMES
+========================= */
+
+      .theme-grid {
+        display: grid;
+
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 14px;
+
+        margin-top: 30px;
+      }
+
+      .theme-card {
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 10px;
+
+        padding: 22px;
+
+        border: 1px solid var(--line);
+
+        border-radius: 14px;
+
+        background: var(--card);
+      }
+
+      .theme-card strong {
+        font-family: Georgia, serif;
+
+        font-size: 19px;
+      }
+
+      .theme-card span {
+        color: var(--muted);
+
+        font-size: 13px;
+
+        line-height: 1.6;
+      }
+
+      /* =========================
+   WHAT TO EXPECT
+========================= */
+
+      .expect-grid {
+        display: grid;
+
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 12px;
+
+        margin-top: 30px;
+      }
+
+      .expect-grid > div {
+        padding: 20px;
+
+        border-radius: 14px;
+
+        background: var(--card);
+
+        border: 1px solid var(--line);
+      }
+
+      .expect-grid span {
+        display: block;
+
+        color: var(--muted);
+
+        font-size: 12px;
+
+        margin-bottom: 9px;
+      }
+
+      .expect-grid strong {
+        font-size: 15px;
+      }
+
+      /* =========================
+   PLACEHOLDER FEATURE
+========================= */
+
+      .placeholder-feature {
+        display: flex;
+
+        align-items: flex-start;
+
+        gap: 18px;
+
+        margin-top: 30px;
+
+        max-width: 760px;
+
+        padding: 25px;
+
+        border-radius: 16px;
+
+        background: var(--card);
+
+        border: 1px solid var(--line);
+      }
+
+      .placeholder-icon {
+        font-size: 25px;
+      }
+
+      .placeholder-feature p {
+        margin: 8px 0 0;
+
+        color: var(--muted);
+
+        line-height: 1.6;
+      }
+
+      /* =========================
+   AUTHOR
+========================= */
+
+      .author-preview {
+        display: flex;
+
+        gap: 24px;
+
+        align-items: center;
+
+        max-width: 760px;
+
+        padding: 25px;
+
+        border-radius: 16px;
+
+        background: var(--card);
+
+        border: 1px solid var(--line);
+      }
+
+      .author-avatar {
+        width: 72px;
+        height: 72px;
+
+        flex: 0 0 72px;
+
+        border-radius: 50%;
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        background: #344e41;
+
+        color: white;
+
+        font-family: Georgia, serif;
+
+        font-size: 30px;
+      }
+
+      .author-preview h3 {
+        font-family: Georgia, serif;
+
+        font-size: 24px;
+
+        margin: 0 0 8px;
+      }
+
+      .author-preview p {
+        margin: 0 0 12px;
+
+        color: var(--muted);
+
+        line-height: 1.6;
+      }
+
+      /* =========================
+   QUOTES
+========================= */
+
+      .quote-card {
+        max-width: 820px;
+
+        margin-top: 30px;
+
+        padding: 40px;
+
+        border-radius: 18px;
+
+        background: var(--card);
+
+        border: 1px solid var(--line);
+      }
+
+      .quote-mark {
+        font-family: Georgia, serif;
+
+        font-size: 70px;
+
+        line-height: 0.5;
+
+        color: #91a394;
+      }
+
+      .quote-card blockquote {
+        margin: 25px 0;
+
+        font-family: Georgia, serif;
+
+        font-size: 27px;
+
+        line-height: 1.5;
+      }
+
+      .quote-note {
+        color: var(--muted);
+
+        font-size: 12px;
+
+        line-height: 1.6;
+      }
+
+      /* =========================
+   CONTEXT
+========================= */
+
+      .context-links {
+        display: flex;
+
+        gap: 10px;
+
+        flex-wrap: wrap;
+
+        margin-top: 28px;
+      }
+
+      .context-link {
+        padding: 12px 16px;
+
+        border-radius: 999px;
+
+        border: 1px solid var(--line);
+
+        background: var(--card);
+
+        color: var(--ink);
+
+        cursor: pointer;
+
+        font: inherit;
+      }
+
+      .context-link:hover {
+        background: var(--card-hover);
+      }
+
+      /* =========================
+   ASK READER
+========================= */
+
+      .ask-reader-panel {
+        border: none;
+
+        margin: 35px 0;
+
+        padding: 55px;
+
+        border-radius: 20px;
+
+        background: linear-gradient(135deg, #18231d, #20241f);
+
+        border: 1px solid #354339;
+      }
+
+      .ask-reader-content p {
+        max-width: 650px;
+
+        margin-bottom: 25px;
+      }
+
+      /* =========================
+   RELATED BOOKS
+========================= */
+
+      .related-placeholder {
+        display: grid;
+
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 15px;
+
+        margin-top: 30px;
+      }
+
+      .related-book-placeholder {
+        min-height: 180px;
+
+        display: flex;
+
+        align-items: flex-end;
+
+        padding: 20px;
+
+        border-radius: 15px;
+
+        background: linear-gradient(145deg, #344e41, #765642);
+
+        font-family: Georgia, serif;
+
+        font-size: 18px;
+
+        color: white;
+      }
+
+      /* =========================
+   FINAL BOOK CTA
+========================= */
+
+      .final-book-cta {
+        text-align: center;
+        padding: 100px 0;
+      }
+
+      .final-book-cta .book-section-label {
+        margin-bottom: 15px;
+      }
+
+      .final-book-cta h2 {
+        max-width: 700px;
+        margin: 0 auto 18px;
+      }
+
+      .final-book-cta p {
+        max-width: 560px;
+        margin: 0 auto 30px;
+      }
+
+      @media (max-width: 650px) {
+        .book-details-layout {
+          grid-template-columns: 1fr;
+        }
+
+        .book-details-cover {
+          min-height: 240px;
+        }
+
+        .book-hero {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .book-page-cover {
+          min-height: 300px;
+        }
+
+        .book-page-intro h1 {
+          font-size: 52px;
+        }
+
+        .theme-grid,
+        .expect-grid,
+        .related-placeholder {
+          grid-template-columns: 1fr;
+        }
+
+        .author-preview {
+          align-items: flex-start;
+        }
+      }
+
+      /* =========================
+   EXPLORE
+========================= */
+
+      .explore-grid {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 18px;
+      }
+
+      .explore-card {
+        background: var(--card);
+
+        border: 1px solid var(--line);
+
+        border-radius: 18px;
+
+        padding: 28px;
+      }
+
+      .explore-card h3 {
+        font-family: Georgia, serif;
+        font-size: 28px;
+        margin: 0 0 7px;
+      }
+
+      .explore-card p {
+        color: var(--muted);
+
+        font-size: 13px;
+
+        margin: 0 0 20px;
+      }
+
+      .choice-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .filter-button {
+        background: #202420;
+
+        border: 1px solid var(--line);
+
+        color: #c9cdc7;
+
+        padding: 9px 13px;
+
+        border-radius: 999px;
+
+        font-size: 12px;
+      }
+
+      .filter-button:hover {
+        background: var(--green-dark);
+        border-color: #526957;
+      }
+
+      .filter-button.active {
+        background: var(--green-dark);
+        border-color: #9bb7ae;
+        color: #eee;
+      }
+
+      .clear-filters {
+        display: block;
+        margin-top: 14px;
+
+        background: transparent;
+        border: none;
+
+        color: var(--muted);
+
+        font-family: inherit;
+        font-size: 12px;
+
+        cursor: pointer;
+        padding: 4px 0;
+      }
+
+      .clear-filters:hover {
+        color: #eee;
+        text-decoration: underline;
+      }
+
+      /* =========================
+   HOW IT WORKS
+========================= */
+
+      .steps {
+        display: grid;
+
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 18px;
+      }
+
+      .step-card {
+        border-top: 1px solid var(--line);
+
+        padding-top: 20px;
+      }
+
+      .step-number {
+        color: var(--green);
+
+        font-family: Georgia, serif;
+
+        font-size: 22px;
+      }
+
+      .step-card h3 {
+        font-family: Georgia, serif;
+
+        font-size: 25px;
+
+        margin: 12px 0 8px;
+      }
+
+      .step-card p {
+        color: var(--muted);
+
+        font-size: 14px;
+
+        line-height: 1.65;
+      }
+
+      /* =========================
+   AUTH
+========================= */
+
+      .auth-section {
+        padding: 70px 0;
+      }
+
+      .auth-grid {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 18px;
+      }
+
+      .card {
+        background: var(--card);
+
+        border: 1px solid var(--line);
+
+        border-radius: 20px;
+
+        padding: 28px;
+
+        box-shadow: var(--shadow);
+      }
+
+      .card h2 {
+        font-family: Georgia, serif;
+
+        font-size: 30px;
+
+        margin: 0 0 8px;
+      }
+
+      .card-description {
+        color: var(--muted);
+
+        font-size: 13px;
+
+        margin-bottom: 22px;
+      }
+
+      label {
+        display: block;
+
+        font-size: 12px;
+        font-weight: 700;
+
+        margin: 15px 0 7px;
+      }
+
+      input[type="email"],
+      input[type="password"] {
+        width: 100%;
+
+        padding: 13px 14px;
+
+        border: 1px solid var(--line);
+
+        border-radius: 9px;
+
+        background: #101310;
+
+        color: var(--ink);
+
+        outline: none;
+      }
+
+      input:focus {
+        border-color: #607263;
+      }
+
+      form button {
+        width: 100%;
+        margin-top: 17px;
+      }
+
+      .message {
+        min-height: 22px;
+
+        margin: 14px 0;
+
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .error {
+        color: #d7867c;
+      }
+
+      .success {
+        color: #9fbd9f;
+      }
+
+      /* =========================
+   APP / ONBOARDING
+========================= */
+
+      .app {
+        padding-bottom: 80px;
       }
 
       .app-header {
-        align-items: flex-start;
+        display: flex;
+
+        justify-content: space-between;
+        align-items: flex-end;
+
+        padding: 45px 0 25px;
       }
 
       .app-header h1 {
-        font-size: 36px;
+        font-family: Georgia, serif;
+
+        font-size: 48px;
+
+        margin: 7px 0 0;
       }
 
-      .nav {
-        height: 70px;
+      .progress {
+        color: var(--muted);
+
+        font-size: 12px;
       }
 
-    }
+      .step {
+        display: none;
+      }
 
-    .reader-features {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 90px 40px 110px;
-    }
+      .step.active {
+        display: block;
+      }
 
-    .reader-features-heading {
-      max-width: 650px;
-      margin-bottom: 45px;
-    }
+      .choice-grid {
+        display: grid;
 
-    .reader-features-heading h2 {
-      margin: 10px 0 18px;
-    }
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
 
-    .reader-features-heading p {
-      max-width: 560px;
-      line-height: 1.7;
-    }
+        gap: 10px;
 
-    .reader-feature-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
+        margin: 22px 0;
+      }
 
-    .reader-feature-card {
-      padding: 32px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 18px;
-      background: rgba(255, 255, 255, 0.025);
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
+      .choice {
+        background: #151916;
 
-    .reader-feature-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(255, 255, 255, 0.18);
-    }
+        color: var(--ink);
 
-    .reader-feature-icon {
-      font-size: 30px;
-      margin-bottom: 22px;
-    }
+        border: 1px solid var(--line);
 
-    .reader-feature-card h3 {
-      margin-bottom: 12px;
-    }
+        padding: 17px;
 
-    .reader-feature-card p {
-      line-height: 1.7;
-      margin-bottom: 24px;
-    }
+        border-radius: 12px;
 
-    .reader-feature-link {
-      background: none;
-      border: none;
-      padding: 0;
-      font: inherit;
-      cursor: pointer;
-    }
+        text-align: left;
+      }
 
-    .author-page-link {
-      color: inherit;
-      text-decoration: none;
-    }
+      .choice:hover {
+        background: var(--card-hover);
+      }
 
-    .author-page-link:hover {
-      text-decoration: underline;
-    }
-  </style>
-</head>
+      .choice.selected {
+        background: var(--green-dark);
 
+        border-color: #617763;
 
-<body>
+        box-shadow: inset 0 0 0 1px rgba(155, 184, 155, 0.25);
+      }
 
-  <div class="shell">
+      .actions {
+        display: flex;
 
-    <!-- =========================
+        justify-content: space-between;
+
+        gap: 12px;
+
+        margin-top: 25px;
+      }
+
+      /* =========================
+   RECOMMENDATION
+========================= */
+
+      .recommendation {
+        display: grid;
+
+        grid-template-columns: 190px 1fr;
+
+        gap: 30px;
+
+        align-items: stretch;
+      }
+
+      .cover {
+        min-height: 280px;
+
+        border-radius: 18px;
+
+        background: linear-gradient(145deg, #344e41, #8a5a44);
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        padding: 25px;
+
+        color: white;
+
+        text-align: center;
+
+        font-family: Georgia, serif;
+
+        font-size: 28px;
+
+        box-shadow: var(--shadow);
+      }
+
+      .rec-body {
+        padding: 8px 0;
+      }
+
+      .rec-body h2 {
+        font-family: Georgia, serif;
+
+        font-size: clamp(34px, 5vw, 58px);
+
+        line-height: 1.05;
+
+        margin: 8px 0;
+      }
+
+      .author {
+        font-size: 17px;
+
+        color: var(--muted);
+      }
+
+      .description {
+        line-height: 1.75;
+
+        color: #aaa9a2;
+
+        max-width: 680px;
+      }
+
+      .why {
+        background: #20251f;
+
+        border: 1px solid #2c352d;
+
+        border-radius: 14px;
+
+        padding: 15px;
+
+        margin: 18px 0;
+      }
+
+      .feedback-row {
+        display: flex;
+        gap: 10px;
+      }
+
+      .feedback-row button {
+        font-size: 18px;
+      }
+
+      .danger {
+        background: #382522;
+        color: #d99a91;
+      }
+
+      .feedback-panel {
+        margin-top: 18px;
+
+        border-top: 1px solid var(--line);
+
+        padding-top: 18px;
+      }
+
+      .reason-grid {
+        display: flex;
+
+        flex-wrap: wrap;
+
+        gap: 8px;
+
+        margin: 12px 0;
+      }
+
+      .reason {
+        background: #151916;
+
+        color: #bbbeb9;
+
+        border: 1px solid var(--line);
+
+        border-radius: 9px;
+
+        padding: 9px 12px;
+      }
+
+      .reason.selected {
+        border-color: #617763;
+
+        background: var(--green-dark);
+
+        color: #dbe7db;
+      }
+
+      /* =========================
+   FOOTER
+========================= */
+
+      .footer {
+        padding: 70px 0 35px;
+
+        color: #626760;
+
+        font-size: 12px;
+
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      /* =========================
+   TOAST
+========================= */
+
+      .toast {
+        position: fixed;
+
+        right: 22px;
+        bottom: 22px;
+
+        background: #e8dfcf;
+
+        color: #171916;
+
+        padding: 14px 18px;
+
+        border-radius: 11px;
+
+        box-shadow: var(--shadow);
+
+        z-index: 20;
+
+        font-size: 13px;
+
+        font-weight: 700;
+      }
+
+      /* =========================
+   RESPONSIVE
+========================= */
+
+      @media (max-width: 850px) {
+        .book-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .explore-grid,
+        .auth-grid,
+        .steps {
+          grid-template-columns: 1fr;
+        }
+
+        .nav-links {
+          display: none;
+        }
+      }
+
+      @media (max-width: 650px) {
+        .hero {
+          min-height: auto;
+          padding: 55px 0;
+        }
+
+        .hero h1 {
+          font-size: 55px;
+          letter-spacing: -2px;
+        }
+
+        .book-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .recommendation {
+          grid-template-columns: 1fr;
+        }
+
+        .cover {
+          min-height: 200px;
+        }
+
+        .app-header {
+          align-items: flex-start;
+        }
+
+        .app-header h1 {
+          font-size: 36px;
+        }
+
+        .nav {
+          height: 70px;
+        }
+      }
+
+      .reader-features {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 90px 40px 110px;
+      }
+
+      .reader-features-heading {
+        max-width: 650px;
+        margin-bottom: 45px;
+      }
+
+      .reader-features-heading h2 {
+        margin: 10px 0 18px;
+      }
+
+      .reader-features-heading p {
+        max-width: 560px;
+        line-height: 1.7;
+      }
+
+      .reader-feature-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+
+      .reader-feature-card {
+        padding: 32px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.025);
+        transition:
+          transform 0.2s ease,
+          border-color 0.2s ease;
+      }
+
+      .reader-feature-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(255, 255, 255, 0.18);
+      }
+
+      .reader-feature-icon {
+        font-size: 30px;
+        margin-bottom: 22px;
+      }
+
+      .reader-feature-card h3 {
+        margin-bottom: 12px;
+      }
+
+      .reader-feature-card p {
+        line-height: 1.7;
+        margin-bottom: 24px;
+      }
+
+      .reader-feature-link {
+        background: none;
+        border: none;
+        padding: 0;
+        font: inherit;
+        cursor: pointer;
+      }
+
+      .author-page-link {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .author-page-link:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="shell">
+      <!-- =========================
      NAVIGATION
 ========================= -->
 
-    <nav class="nav">
+      <nav class="nav">
+        <div class="brand">reader<span>.</span></div>
 
-      <div class="brand">
-        reader<span>.</span>
-      </div>
+        <div class="nav-links">
+          <a href="#discover"> Discover </a>
 
-      <div class="nav-links">
+          <a href="#how"> How it works </a>
+        </div>
 
-        <a href="#discover">
-          Discover
-        </a>
+        <div class="nav-actions">
+          <button id="nav-login" class="secondary">Log in</button>
 
-        <a href="#how">
-          How it works
-        </a>
+          <button id="nav-start" class="primary">Start discovering</button>
 
-      </div>
+          <button id="logout" class="secondary hidden">Log out</button>
+        </div>
+      </nav>
 
-      <div class="nav-actions">
-
-        <button id="nav-login" class="secondary">
-          Log in
-        </button>
-
-        <button id="nav-start" class="primary">
-          Start discovering
-        </button>
-
-        <button id="logout" class="secondary hidden">
-          Log out
-        </button>
-
-      </div>
-
-    </nav>
-
-
-    <!-- =========================
+      <!-- =========================
      PUBLIC HOMEPAGE
 ========================= -->
 
-    <section id="home" class="home">
+      <section id="home" class="home">
+        <div class="hero">
+          <div class="hero-content">
+            <div class="eyebrow">A companion for readers</div>
 
-      <div class="hero">
-
-        <div class="hero-content">
-
-          <div class="eyebrow">
-            A companion for readers
-          </div>
-
-          <h1>
-            Read better.
-            <em>Understand more.</em>
-          </h1>
-
-          <p>
-            Discover books you'll want to read, understand the
-            stories you're already reading, explore the lives
-            behind them, and ask Reader anything when you get stuck.
-          </p>
-
-          <div class="hero-actions">
-
-            <button id="hero-start" class="primary">
-              Find a book
-            </button>
-
-            <button id="hero-explore" class="secondary">
-              Ask Reader
-            </button>
-
-          </div>
-
-          <div class="hero-note">
-            Discover books. Explore stories. Ask anything.
-          </div>
-
-        </div>
-
-      </div>
-
-      <section class="reader-features">
-
-        <div class="reader-features-heading">
-          <div class="eyebrow">
-            More than recommendations
-          </div>
-
-          <h2>
-            Everything you need
-            <em>around a book.</em>
-          </h2>
-
-          <p>
-            Discover something new, understand what you're reading,
-            and explore the stories behind the people who wrote it.
-          </p>
-        </div>
-
-        <div class="reader-feature-grid">
-
-          <div class="reader-feature-card">
-
-            <div class="reader-feature-icon">
-              📚
-            </div>
-
-            <h3>Discover</h3>
+            <h1>
+              Read better.
+              <em>Understand more.</em>
+            </h1>
 
             <p>
-              Find books based on your tastes, moods,
-              favorite authors and the things you already love.
+              Discover books you'll want to read, understand the stories you're
+              already reading, explore the lives behind them, and ask Reader
+              anything when you get stuck.
             </p>
 
-            <button type="button" class="reader-feature-link" id="feature-discover">
-              Find a book →
-            </button>
+            <div class="hero-actions">
+              <button id="hero-start" class="primary">Find a book</button>
 
-          </div>
-
-
-          <div class="reader-feature-card">
-
-            <div class="reader-feature-icon">
-              🧠
+              <button id="hero-explore" class="secondary">Ask Reader</button>
             </div>
 
-            <h3>Ask Reader</h3>
-
-            <p>
-              Stuck on a character, chapter, theme or idea?
-              Ask anything about what you're reading.
-            </p>
-
-            <button type="button" class="reader-feature-link" id="feature-ask">
-              Ask Reader →
-            </button>
-
-          </div>
-
-
-          <div class="reader-feature-card">
-
-            <div class="reader-feature-icon">
-              ✍️
+            <div class="hero-note">
+              Discover books. Explore stories. Ask anything.
             </div>
-
-            <h3>Behind the Book</h3>
-
-            <p>
-              Explore authors, their lives, their influences,
-              and the stories behind the books they wrote.
-            </p>
-
-            <a href="/authors.html" class="reader-feature-link">
-              Explore authors →
-            </a>
-
           </div>
-
         </div>
 
-      </section>
+        <section class="reader-features">
+          <div class="reader-features-heading">
+            <div class="eyebrow">More than recommendations</div>
 
+            <h2>
+              Everything you need
+              <em>around a book.</em>
+            </h2>
 
-      <!-- =========================
+            <p>
+              Discover something new, understand what you're reading, and
+              explore the stories behind the people who wrote it.
+            </p>
+          </div>
+
+          <div class="reader-feature-grid">
+            <div class="reader-feature-card">
+              <div class="reader-feature-icon">📚</div>
+
+              <h3>Discover</h3>
+
+              <p>
+                Find books based on your tastes, moods, favorite authors and the
+                things you already love.
+              </p>
+
+              <button
+                type="button"
+                class="reader-feature-link"
+                id="feature-discover"
+              >
+                Find a book →
+              </button>
+            </div>
+
+            <div class="reader-feature-card">
+              <div class="reader-feature-icon">🧠</div>
+
+              <h3>Ask Reader</h3>
+
+              <p>
+                Stuck on a character, chapter, theme or idea? Ask anything about
+                what you're reading.
+              </p>
+
+              <button
+                type="button"
+                class="reader-feature-link"
+                id="feature-ask"
+              >
+                Ask Reader →
+              </button>
+            </div>
+
+            <div class="reader-feature-card">
+              <div class="reader-feature-icon">✍️</div>
+
+              <h3>Behind the Book</h3>
+
+              <p>
+                Explore authors, their lives, their influences, and the stories
+                behind the books they wrote.
+              </p>
+
+              <a href="/authors.html" class="reader-feature-link">
+                Explore authors →
+              </a>
+
+              <a href="/regions.html" class="reader-feature-link">
+                Explore by region →
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================
        FEATURED BOOKS
   ========================= -->
 
-      <section id="discover" class="section">
+        <section id="discover" class="section">
+          <div class="section-header">
+            <div>
+              <div class="eyebrow">From the Reader library</div>
 
-        <div class="section-header">
-
-          <div>
-
-            <div class="eyebrow">
-              From the Reader library
+              <h2>Start exploring.</h2>
             </div>
 
-            <h2>
-              Start exploring.
-            </h2>
-
+            <p>A small collection, chosen carefully.</p>
           </div>
 
-          <p>
-            A small collection, chosen carefully.
-          </p>
+          <div id="book-grid" class="book-grid"></div>
 
-        </div>
+          <section id="book-details" class="book-details hidden"></section>
+        </section>
 
-        <div id="book-grid" class="book-grid">
-        </div>
-
-        <section id="book-details" class="book-details hidden"></section>
-
-      </section>
-
-
-      <!-- =========================
+        <!-- =========================
        EXPLORE
   ========================= -->
 
-      <section class="section">
+        <section class="section">
+          <div class="section-header">
+            <div>
+              <div class="eyebrow">Explore by feeling</div>
 
-        <div class="section-header">
-
-          <div>
-
-            <div class="eyebrow">
-              Explore by feeling
+              <h2>What are you in the mood for?</h2>
             </div>
-
-            <h2>
-              What are you in the mood for?
-            </h2>
-
           </div>
 
-        </div>
+          <div class="explore-grid">
+            <div class="explore-card">
+              <h3>Mood</h3>
 
+              <p>Choose the feeling you want from your next book.</p>
 
-        <div class="explore-grid">
-
-
-          <div class="explore-card">
-
-            <h3>
-              Mood
-            </h3>
-
-            <p>
-              Choose the feeling you want from your next book.
-            </p>
-
-            <div id="mood-filters" class="choice-list">
+              <div id="mood-filters" class="choice-list"></div>
             </div>
 
-          </div>
+            <div class="explore-card">
+              <h3>Genre</h3>
 
+              <p>Explore different corners of literature.</p>
 
-          <div class="explore-card">
+              <div id="genre-filters" class="choice-list"></div>
 
-            <h3>
-              Genre
-            </h3>
-
-            <p>
-              Explore different corners of literature.
-            </p>
-
-            <div id="genre-filters" class="choice-list">
+              <button type="button" id="clear-filters" class="clear-filters">
+                Clear filters
+              </button>
             </div>
-
-
-
-            <button type="button" id="clear-filters" class="clear-filters">
-              Clear filters
-            </button>
-
           </div>
+        </section>
 
-
-        </div>
-
-      </section>
-
-
-      <!-- =========================
+        <!-- =========================
        HOW IT WORKS
   ========================= -->
 
-      <section id="how" class="section">
+        <section id="how" class="section">
+          <div class="section-header">
+            <div>
+              <div class="eyebrow">How Reader works</div>
 
-        <div class="section-header">
-
-          <div>
-
-            <div class="eyebrow">
-              How Reader works
+              <h2>Discovery, made personal.</h2>
             </div>
-
-            <h2>
-              Discovery, made personal.
-            </h2>
-
           </div>
 
-        </div>
+          <div class="steps">
+            <div class="step-card">
+              <div class="step-number">01</div>
 
+              <h3>Tell us what you like.</h3>
 
-        <div class="steps">
-
-          <div class="step-card">
-
-            <div class="step-number">
-              01
+              <p>Choose genres, authors and moods that already speak to you.</p>
             </div>
 
-            <h3>
-              Tell us what you like.
-            </h3>
+            <div class="step-card">
+              <div class="step-number">02</div>
 
-            <p>
-              Choose genres, authors and moods
-              that already speak to you.
-            </p>
+              <h3>Read and react.</h3>
 
-          </div>
-
-
-          <div class="step-card">
-
-            <div class="step-number">
-              02
+              <p>
+                Like, dislike or skip recommendations. Reader learns from those
+                choices.
+              </p>
             </div>
 
-            <h3>
-              Read and react.
-            </h3>
+            <div class="step-card">
+              <div class="step-number">03</div>
 
-            <p>
-              Like, dislike or skip recommendations.
-              Reader learns from those choices.
-            </p>
+              <h3>Discover something better.</h3>
 
-          </div>
-
-
-          <div class="step-card">
-
-            <div class="step-number">
-              03
+              <p>
+                Your recommendation profile evolves as you interact with books.
+              </p>
             </div>
-
-            <h3>
-              Discover something better.
-            </h3>
-
-            <p>
-              Your recommendation profile evolves
-              as you interact with books.
-            </p>
-
           </div>
+        </section>
 
-        </div>
-
-      </section>
-
-
-      <!-- =========================
+        <!-- =========================
        AUTHENTICATION
   ========================= -->
 
-      <section id="auth" class="auth-section hidden">
+        <section id="auth" class="auth-section hidden">
+          <div class="section-header">
+            <div>
+              <div class="eyebrow">Begin your reading profile</div>
 
-        <div class="section-header">
-
-          <div>
-
-            <div class="eyebrow">
-              Begin your reading profile
+              <h2>Let's find your next book.</h2>
             </div>
-
-            <h2>
-              Let's find your next book.
-            </h2>
-
           </div>
 
-        </div>
+          <div class="auth-grid">
+            <div class="card">
+              <h2>Create an account</h2>
 
+              <div class="card-description">
+                Start with a few preferences. Reader will learn from there.
+              </div>
 
-        <div class="auth-grid">
+              <form id="signup">
+                <label> Email </label>
 
+                <input id="signup-email" type="email" required />
 
-          <div class="card">
+                <label> Password </label>
 
-            <h2>
-              Create an account
-            </h2>
+                <input
+                  id="signup-password"
+                  type="password"
+                  minlength="8"
+                  required
+                />
 
-            <div class="card-description">
-              Start with a few preferences.
-              Reader will learn from there.
+                <button class="primary">Start reading</button>
+              </form>
             </div>
 
-            <form id="signup">
+            <div class="card">
+              <h2>Welcome back</h2>
 
-              <label>
-                Email
-              </label>
+              <div class="card-description">Pick up where you left off.</div>
 
-              <input id="signup-email" type="email" required>
+              <form id="login">
+                <label> Email </label>
 
-              <label>
-                Password
-              </label>
+                <input id="login-email" type="email" required />
 
-              <input id="signup-password" type="password" minlength="8" required>
+                <label> Password </label>
 
-              <button class="primary">
-                Start reading
-              </button>
+                <input id="login-password" type="password" required />
 
-            </form>
-
-          </div>
-
-
-          <div class="card">
-
-            <h2>
-              Welcome back
-            </h2>
-
-            <div class="card-description">
-              Pick up where you left off.
+                <button class="secondary">Log in</button>
+              </form>
             </div>
-
-            <form id="login">
-
-              <label>
-                Email
-              </label>
-
-              <input id="login-email" type="email" required>
-
-              <label>
-                Password
-              </label>
-
-              <input id="login-password" type="password" required>
-
-              <button class="secondary">
-                Log in
-              </button>
-
-            </form>
-
           </div>
 
-
-        </div>
-
-        <div id="auth-message" class="message">
-        </div>
-
+          <div id="auth-message" class="message"></div>
+        </section>
       </section>
 
-    </section>
-
-
-    <!-- =========================
+      <!-- =========================
      LOGGED-IN APP
 ========================= -->
 
-    <section id="app" class="app hidden">
+      <section id="app" class="app hidden">
+        <div class="app-header">
+          <div>
+            <div class="eyebrow">Your reading profile</div>
 
-      <div class="app-header">
-
-        <div>
-
-          <div class="eyebrow">
-            Your reading profile
+            <h1 id="page-title">Let's get to know you.</h1>
           </div>
 
-          <h1 id="page-title">
-            Let's get to know you.
-          </h1>
-
+          <div class="progress" id="progress"></div>
         </div>
 
-        <div class="progress" id="progress">
+        <!-- ONBOARDING -->
+
+        <div id="onboarding">
+          <div class="card step active" data-step="1">
+            <h2>What do you like to read?</h2>
+
+            <p class="progress">Pick as many genres as you want.</p>
+
+            <div id="genres" class="choice-grid"></div>
+
+            <div class="actions">
+              <span></span>
+
+              <button id="next1" class="primary">Next</button>
+            </div>
+          </div>
+
+          <div class="card step" data-step="2">
+            <h2>Any favorite authors?</h2>
+
+            <p class="progress">Optional — choose writers you already trust.</p>
+
+            <div id="authors" class="choice-grid"></div>
+
+            <div class="actions">
+              <button class="secondary back">Back</button>
+
+              <button id="next2" class="primary">Next</button>
+            </div>
+          </div>
+
+          <div class="card step" data-step="3">
+            <h2>What mood are you after?</h2>
+
+            <p class="progress">
+              This is where Reader gets a little more personal.
+            </p>
+
+            <div id="moods" class="choice-grid"></div>
+
+            <div class="actions">
+              <button class="secondary back">Back</button>
+
+              <button id="finish" class="primary">
+                Show my recommendation
+              </button>
+            </div>
+          </div>
         </div>
 
+        <!-- RECOMMENDATION -->
+
+        <div id="recommendation" class="card hidden"></div>
+      </section>
+
+      <!-- TOAST -->
+
+      <div id="toast" class="toast hidden"></div>
+
+      <!-- FOOTER -->
+      <div class="footer">
+        Reader V2 · recommendations are generated from your saved interests and
+        feedback.
       </div>
-
-
-      <!-- ONBOARDING -->
-
-      <div id="onboarding">
-
-
-        <div class="card step active" data-step="1">
-
-          <h2>
-            What do you like to read?
-          </h2>
-
-          <p class="progress">
-            Pick as many genres as you want.
-          </p>
-
-          <div id="genres" class="choice-grid">
-          </div>
-
-          <div class="actions">
-
-            <span></span>
-
-            <button id="next1" class="primary">
-              Next
-            </button>
-
-          </div>
-
-        </div>
-
-
-        <div class="card step" data-step="2">
-
-          <h2>
-            Any favorite authors?
-          </h2>
-
-          <p class="progress">
-            Optional — choose writers you already trust.
-          </p>
-
-          <div id="authors" class="choice-grid">
-          </div>
-
-          <div class="actions">
-
-            <button class="secondary back">
-              Back
-            </button>
-
-            <button id="next2" class="primary">
-              Next
-            </button>
-
-          </div>
-
-        </div>
-
-
-        <div class="card step" data-step="3">
-
-          <h2>
-            What mood are you after?
-          </h2>
-
-          <p class="progress">
-            This is where Reader gets a little more personal.
-          </p>
-
-          <div id="moods" class="choice-grid">
-          </div>
-
-          <div class="actions">
-
-            <button class="secondary back">
-              Back
-            </button>
-
-            <button id="finish" class="primary">
-              Show my recommendation
-            </button>
-
-          </div>
-
-        </div>
-
-
-      </div>
-
-
-      <!-- RECOMMENDATION -->
-
-      <div id="recommendation" class="card hidden">
-      </div>
-
-    </section>
-
-
-    <!-- TOAST -->
-
-    <div id="toast" class="toast hidden">
     </div>
 
+    <script>
+      const $ = (selector) => document.querySelector(selector);
 
-    <!-- FOOTER -->
-    <div class="footer">Reader V2 · recommendations are generated from your saved interests and feedback.</div>
+      const $$ = (selector) => [...document.querySelectorAll(selector)];
 
+      let options = {
+        genres: [],
+        authors: [],
+        moods: [],
+      };
 
-  </div>
+      let selections = {
+        genreIds: [],
+        authorIds: [],
+        moodIds: [],
+      };
 
+      let currentBook = null;
 
-  <script>
-
-    const $ = selector =>
-      document.querySelector(selector);
-
-    const $$ = selector =>
-      [...document.querySelectorAll(selector)];
-
-
-    let options = {
-      genres: [],
-      authors: [],
-      moods: []
-    };
-
-
-    let selections = {
-      genreIds: [],
-      authorIds: [],
-      moodIds: []
-    };
-
-
-    let currentBook = null;
-
-
-    /* =========================
+      /* =========================
        API
     ========================= */
 
-    async function api(url, opts = {}) {
-
-      const response = await fetch(
-        url,
-        {
+      async function api(url, opts = {}) {
+        const response = await fetch(url, {
           headers: {
-            'Content-Type': 'application/json',
-            ...(opts.headers || {})
+            "Content-Type": "application/json",
+            ...(opts.headers || {}),
           },
-          ...opts
+          ...opts,
+        });
+
+        let data = {};
+
+        try {
+          data = await response.json();
+        } catch {}
+
+        if (!response.ok) {
+          throw new Error(data.error || "Something went wrong.");
         }
-      );
 
-
-      let data = {};
-
-      try {
-        data = await response.json();
+        return data;
       }
 
-      catch { }
-
-
-      if (!response.ok) {
-
-        throw new Error(
-          data.error || 'Something went wrong.'
-        );
-
-      }
-
-
-      return data;
-    }
-
-
-    /* =========================
+      /* =========================
        HELPERS
     ========================= */
 
-    function escapeHtml(value) {
-
-      return String(value ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#039;');
-
-    }
-
-
-    function message(text, error = false) {
-
-      const element = $('#auth-message');
-
-      element.textContent = text;
-
-      element.className =
-        'message ' +
-        (error ? 'error' : 'success');
-
-    }
-
-
-    function toast(text) {
-
-      const element = $('#toast');
-
-      element.textContent = text;
-
-      element.classList.remove('hidden');
-
-      setTimeout(() => {
-
-        element.classList.add('hidden');
-
-      }, 2400);
-
-    }
-
-
-    /* =========================
-       PUBLIC HOMEPAGE
-    ========================= */
-    let activeFilters = {
-      genres: [],
-      moods: []
-    };
-
-
-    async function loadPublicBooks() {
-
-      const genre = activeFilters.genre;
-      const mood = activeFilters.mood;
-
-      try {
-
-        let url = '/api/books';
-
-        const params = new URLSearchParams();
-
-
-        if (activeFilters.genres.length > 0) {
-
-          params.set(
-            'genres',
-            activeFilters.genres.join(',')
-          );
-
-        }
-
-
-        if (activeFilters.moods.length > 0) {
-
-          params.set(
-            'moods',
-            activeFilters.moods.join(',')
-          );
-
-        }
-
-
-        if (params.toString()) {
-          url += '?' + params.toString();
-        }
-
-
-        const books = await api(url);
-
-        renderPublicBooks(books);
-
+      function escapeHtml(value) {
+        return String(value ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
       }
 
-      catch (error) {
+      function message(text, error = false) {
+        const element = $("#auth-message");
 
-        console.error('Could not load public books:', error);
+        element.textContent = text;
 
-        const grid = $('#book-grid');
+        element.className = "message " + (error ? "error" : "success");
+      }
 
-        if (grid) {
-          grid.innerHTML = `
+      function toast(text) {
+        const element = $("#toast");
+
+        element.textContent = text;
+
+        element.classList.remove("hidden");
+
+        setTimeout(() => {
+          element.classList.add("hidden");
+        }, 2400);
+      }
+
+      /* =========================
+       PUBLIC HOMEPAGE
+    ========================= */
+      let activeFilters = {
+        genres: [],
+        moods: [],
+      };
+
+      async function loadPublicBooks() {
+        const genre = activeFilters.genre;
+        const mood = activeFilters.mood;
+
+        try {
+          let url = "/api/books";
+
+          const params = new URLSearchParams();
+
+          if (activeFilters.genres.length > 0) {
+            params.set("genres", activeFilters.genres.join(","));
+          }
+
+          if (activeFilters.moods.length > 0) {
+            params.set("moods", activeFilters.moods.join(","));
+          }
+
+          if (params.toString()) {
+            url += "?" + params.toString();
+          }
+
+          const books = await api(url);
+
+          renderPublicBooks(books);
+        } catch (error) {
+          console.error("Could not load public books:", error);
+
+          const grid = $("#book-grid");
+
+          if (grid) {
+            grid.innerHTML = `
         <div class="empty">
           Unable to load the books right now. Please refresh and try again.
         </div>
       `;
+          }
         }
-
       }
 
-    }
+      function renderPublicBooks(books) {
+        const grid = $("#book-grid");
 
-
-    function renderPublicBooks(books) {
-
-      const grid = $('#book-grid');
-
-      if (!books.length) {
-
-        grid.innerHTML = `
+        if (!books.length) {
+          grid.innerHTML = `
       <div class="empty">
         No books found for this combination.
       </div>
     `;
 
-        return;
+          return;
+        }
 
-      }
-
-
-      grid.innerHTML = books
-        .slice(0, 8)
-        .map(book => {
-
-          const genres =
-            (book.genres || [])
+        grid.innerHTML = books
+          .slice(0, 8)
+          .map((book) => {
+            const genres = (book.genres || [])
               .slice(0, 2)
-              .map(g =>
-                `<span class="chip">${escapeHtml(g.name)}</span>`
-              )
-              .join('');
+              .map((g) => `<span class="chip">${escapeHtml(g.name)}</span>`)
+              .join("");
 
-
-          const moods =
-            (book.moods || [])
+            const moods = (book.moods || [])
               .slice(0, 2)
-              .map(m =>
-                `<span class="chip">${escapeHtml(m.name)}</span>`
-              )
-              .join('');
+              .map((m) => `<span class="chip">${escapeHtml(m.name)}</span>`)
+              .join("");
 
-
-          return `
+            return `
 
         <article 
         class="book-card"
@@ -2539,56 +2154,38 @@
         </article>
 
       `;
+          })
+          .join("");
 
-        })
-        .join('');
-
-      $$('#book-grid .book-card')
-        .forEach(card => {
-
+        $$("#book-grid .book-card").forEach((card) => {
           card.onclick = () => {
-
-            const bookId =
-              Number(card.dataset.bookId);
+            const bookId = Number(card.dataset.bookId);
 
             openBookDetails(bookId);
-
           };
 
-          const authorLink =
-            card.querySelector('.author-page-link');
+          const authorLink = card.querySelector(".author-page-link");
 
           if (authorLink) {
-
-            authorLink.onclick = event => {
+            authorLink.onclick = (event) => {
               event.stopPropagation();
             };
-
           }
-
         });
+      }
 
-    }
-
-
-
-    /* =========================
+      /* =========================
        BOOK DETAILS
     ========================= */
-    async function openBookDetails(bookId) {
+      async function openBookDetails(bookId) {
+        try {
+          const book = await api("/api/book/" + bookId);
 
-      try {
+          console.log("BOOK DATA:", book);
 
-        const book =
-          await api('/api/book/' + bookId);
+          const details = $("#book-details");
 
-        console.log('BOOK DATA:', book);
-
-        const details =
-          $('#book-details');
-
-
-        details.innerHTML = `
+          details.innerHTML = `
 
       <!-- =========================
            BOOK HEADER
@@ -2644,22 +2241,24 @@
           <div class="chips">
 
             ${book.genres
-            .map(genre => `
+              .map(
+                (genre) => `
                 <span class="chip">
                   ${escapeHtml(genre.name)}
                 </span>
-              `)
-            .join('')
-          }
+              `,
+              )
+              .join("")}
 
             ${book.moods
-            .map(mood => `
+              .map(
+                (mood) => `
                 <span class="chip">
                   ${escapeHtml(mood.name)}
                 </span>
-              `)
-            .join('')
-          }
+              `,
+              )
+              .join("")}
 
           </div>
 
@@ -2708,8 +2307,7 @@
 
         <p>
           ${escapeHtml(
-            book.content?.about ||
-            'More about this book will appear here.'
+            book.content?.about || "More about this book will appear here.",
           )}
         </p>
 
@@ -2739,7 +2337,8 @@
         <div class="theme-grid">
 
           ${book.themes
-            .map(theme => `
+            .map(
+              (theme) => `
               <div class="theme-card">
 
                 <strong>
@@ -2751,9 +2350,9 @@
                 </span>
 
               </div>
-            `)
-            .join('')
-          }
+            `,
+            )
+            .join("")}
 
         </div>
 
@@ -2779,36 +2378,28 @@
           <div>
             <span>Atmosphere</span>
             <strong>
-              ${escapeHtml(
-            book.content?.atmosphere || 'To be added'
-          )}
+              ${escapeHtml(book.content?.atmosphere || "To be added")}
             </strong>
           </div>
 
           <div>
             <span>Pacing</span>
             <strong>
-              ${escapeHtml(
-            book.content?.pacing || 'To be added'
-          )}
+              ${escapeHtml(book.content?.pacing || "To be added")}
             </strong>
           </div>
 
           <div>
             <span>Difficulty</span>
           <strong>
-            ${escapeHtml(
-            book.content?.difficulty || 'To be added'
-          )}
+            ${escapeHtml(book.content?.difficulty || "To be added")}
           </strong>
           </div>
 
           <div>
             <span>Length</span>
             <strong>
-              ${escapeHtml(
-            book.content?.length || 'To be added'
-          )}
+              ${escapeHtml(book.content?.length || "To be added")}
             </strong>
           </div>
 
@@ -2851,9 +2442,8 @@
 
             <p>
               ${escapeHtml(
-            book.content?.story_behind ||
-            'More context will appear here.'
-          )}
+                book.content?.story_behind || "More context will appear here.",
+              )}
             </p>
 
           </div>
@@ -2885,9 +2475,7 @@
         >
 
           <div class="author-avatar">
-            ${escapeHtml(
-            book.author.name.charAt(0)
-          )}
+            ${escapeHtml(book.author.name.charAt(0))}
           </div>
 
           <div>
@@ -2901,22 +2489,24 @@
             </h3>
 
               <div class="book-author-location">
-                ${book.author.country
-            ? escapeHtml(book.author.country.name)
-            : ''
-          }
+                ${
+                  book.author.country
+                    ? escapeHtml(book.author.country.name)
+                    : ""
+                }
 
-                ${book.author.region
-            ? ' · ' + escapeHtml(book.author.region.name)
-            : ''
-          }
+                ${
+                  book.author.region
+                    ? " · " + escapeHtml(book.author.region.name)
+                    : ""
+                }
               </div>
 
             <p>
               ${escapeHtml(
-            book.content?.author_bio ||
-            'Author information will appear here.'
-          )}
+                book.content?.author_bio ||
+                  "Author information will appear here.",
+              )}
             </p>
 
             <a
@@ -2986,7 +2576,7 @@
         <p>
           ${escapeHtml(
             book.content?.historical_context ||
-            'Historical and cultural context will appear here.'
+              "Historical and cultural context will appear here.",
           )}
         </p>
 
@@ -3107,256 +2697,158 @@
       </section>
     `;
 
+          $("#book-grid").classList.add("hidden");
 
-        $('#book-grid')
-          .classList
-          .add('hidden');
+          details.classList.remove("hidden");
 
-
-        details
-          .classList
-          .remove('hidden');
-
-
-        /* =========================
+          /* =========================
            BACK BUTTON
         ========================= */
 
-        $('#close-book-details').onclick =
-          () => {
+          $("#close-book-details").onclick = () => {
+            details.classList.add("hidden");
 
-            details.classList.add('hidden');
+            $("#book-grid").classList.remove("hidden");
 
-            $('#book-grid')
-              .classList
-              .remove('hidden');
-
-            document
-              .querySelector('#discover')
-              .scrollIntoView({
-                behavior: 'smooth'
-              });
-
+            document.querySelector("#discover").scrollIntoView({
+              behavior: "smooth",
+            });
           };
 
-
-        /* =========================
+          /* =========================
            ASK READER BUTTONS
         ========================= */
 
-        $('#ask-reader-top').onclick = () => {
+          $("#ask-reader-top").onclick = () => {
+            toast("Reader will help you understand this book soon.");
+          };
 
-          toast(
-            'Reader will help you understand this book soon.'
-          );
+          $("#ask-reader-main").onclick = () => {
+            toast("Reader will help you understand this book soon.");
+          };
 
-        };
-
-
-        $('#ask-reader-main').onclick = () => {
-
-          toast(
-            'Reader will help you understand this book soon.'
-          );
-
-        };
-
-
-        /* =========================
+          /* =========================
            OTHER PLACEHOLDER ACTIONS
         ========================= */
 
-
-        const savedBooks =
-          JSON.parse(
-            localStorage.getItem('reader_saved_books') || '[]'
+          const savedBooks = JSON.parse(
+            localStorage.getItem("reader_saved_books") || "[]",
           );
 
-        if (savedBooks.includes(book.id)) {
-
-          $('#save-book').textContent =
-            'Saved ✓';
-
-        }
-
-        $('#save-book').onclick = () => {
-
-          const savedBooks =
-            JSON.parse(
-              localStorage.getItem('reader_saved_books') || '[]'
-            );
-
-          const bookId = book.id;
-
-          const index =
-            savedBooks.indexOf(bookId);
-
-          if (index === -1) {
-
-            savedBooks.push(bookId);
-
-            localStorage.setItem(
-              'reader_saved_books',
-              JSON.stringify(savedBooks)
-            );
-
-            $('#save-book').textContent =
-              'Saved ✓';
-
-            toast('Book saved for later.');
-
-          } else {
-
-            savedBooks.splice(index, 1);
-
-            localStorage.setItem(
-              'reader_saved_books',
-              JSON.stringify(savedBooks)
-            );
-
-            $('#save-book').textContent =
-              'Save for later';
-
-            toast('Book removed from saved books.');
-
+          if (savedBooks.includes(book.id)) {
+            $("#save-book").textContent = "Saved ✓";
           }
 
-        };
-
-
-        $('#context-history').onclick =
-          () => {
-
-            toast(
-              'Historical context will be added later.'
+          $("#save-book").onclick = () => {
+            const savedBooks = JSON.parse(
+              localStorage.getItem("reader_saved_books") || "[]",
             );
 
+            const bookId = book.id;
+
+            const index = savedBooks.indexOf(bookId);
+
+            if (index === -1) {
+              savedBooks.push(bookId);
+
+              localStorage.setItem(
+                "reader_saved_books",
+                JSON.stringify(savedBooks),
+              );
+
+              $("#save-book").textContent = "Saved ✓";
+
+              toast("Book saved for later.");
+            } else {
+              savedBooks.splice(index, 1);
+
+              localStorage.setItem(
+                "reader_saved_books",
+                JSON.stringify(savedBooks),
+              );
+
+              $("#save-book").textContent = "Save for later";
+
+              toast("Book removed from saved books.");
+            }
           };
 
-
-        $('#context-ideas').onclick =
-          () => {
-
-            toast(
-              'Book influences will be added later.'
-            );
-
+          $("#context-history").onclick = () => {
+            toast("Historical context will be added later.");
           };
 
-
-        $('#context-author').onclick =
-          () => {
-
-            toast(
-              'Author stories will be added later.'
-            );
-
+          $("#context-ideas").onclick = () => {
+            toast("Book influences will be added later.");
           };
 
-        $('#explore-more-books').onclick =
-          () => {
-
-            details.classList.add('hidden');
-
-            $('#book-grid')
-              .classList
-              .remove('hidden');
-
-            document
-              .querySelector('#discover')
-              .scrollIntoView({
-                behavior: 'smooth'
-              });
-
+          $("#context-author").onclick = () => {
+            toast("Author stories will be added later.");
           };
 
+          $("#explore-more-books").onclick = () => {
+            details.classList.add("hidden");
 
+            $("#book-grid").classList.remove("hidden");
 
-        const relatedContainer =
-          $('#related-books');
+            document.querySelector("#discover").scrollIntoView({
+              behavior: "smooth",
+            });
+          };
 
-        if (relatedContainer) {
+          const relatedContainer = $("#related-books");
 
-          try {
+          if (relatedContainer) {
+            try {
+              const allBooks = await api("/api/books");
 
-            const allBooks =
-              await api('/api/books');
-
-            const relatedBooks =
-              allBooks
-                .filter(otherBook =>
-                  otherBook.id !== book.id
-                )
-                .map(otherBook => {
-
+              const relatedBooks = allBooks
+                .filter((otherBook) => otherBook.id !== book.id)
+                .map((otherBook) => {
                   let score = 0;
 
-                  const currentGenres =
-                    (book.genres || [])
-                      .map(g => g.id);
+                  const currentGenres = (book.genres || []).map((g) => g.id);
 
-                  const currentMoods =
-                    (book.moods || [])
-                      .map(m => m.id);
+                  const currentMoods = (book.moods || []).map((m) => m.id);
 
-                  const otherGenres =
-                    (otherBook.genres || [])
-                      .map(g => g.id);
+                  const otherGenres = (otherBook.genres || []).map((g) => g.id);
 
-                  const otherMoods =
-                    (otherBook.moods || [])
-                      .map(m => m.id);
-
+                  const otherMoods = (otherBook.moods || []).map((m) => m.id);
 
                   if (
                     otherBook.author &&
                     book.author &&
                     otherBook.author.id === book.author.id
                   ) {
-
                     score += 5;
-
                   }
 
+                  score +=
+                    otherGenres.filter((id) => currentGenres.includes(id))
+                      .length * 3;
 
                   score +=
-                    otherGenres.filter(id =>
-                      currentGenres.includes(id)
-                    ).length * 3;
-
-
-                  score +=
-                    otherMoods.filter(id =>
-                      currentMoods.includes(id)
-                    ).length * 2;
-
+                    otherMoods.filter((id) => currentMoods.includes(id))
+                      .length * 2;
 
                   return {
                     book: otherBook,
-                    score
+                    score,
                   };
-
                 })
-                .sort((a, b) =>
-                  b.score - a.score
-                )
+                .sort((a, b) => b.score - a.score)
                 .slice(0, 3)
-                .map(item => item.book);
+                .map((item) => item.book);
 
-
-            if (!relatedBooks.length) {
-
-              relatedContainer.innerHTML = `
+              if (!relatedBooks.length) {
+                relatedContainer.innerHTML = `
         <div class="related-book-placeholder">
           More books will appear as the library grows.
         </div>
       `;
-
-            } else {
-
-              relatedContainer.innerHTML =
-                relatedBooks
-                  .map(relatedBook => `
+              } else {
+                relatedContainer.innerHTML = relatedBooks
+                  .map(
+                    (relatedBook) => `
 
             <article
               class="related-book-placeholder"
@@ -3364,77 +2856,49 @@
               style="cursor: pointer;"
             >
 
-              ${escapeHtml(
-                    relatedBook.title
-                  )}
+              ${escapeHtml(relatedBook.title)}
 
             </article>
 
-          `)
-                  .join('');
+          `,
+                  )
+                  .join("");
 
+                relatedContainer
+                  .querySelectorAll("[data-related-book-id]")
+                  .forEach((card) => {
+                    card.onclick = () => {
+                      openBookDetails(Number(card.dataset.relatedBookId));
+                    };
+                  });
+              }
+            } catch (error) {
+              console.error("Could not load related books:", error);
 
-              relatedContainer
-                .querySelectorAll(
-                  '[data-related-book-id]'
-                )
-                .forEach(card => {
-
-                  card.onclick = () => {
-
-                    openBookDetails(
-                      Number(
-                        card.dataset.relatedBookId
-                      )
-                    );
-
-                  };
-
-                });
-
-            }
-
-          } catch (error) {
-
-            console.error(
-              'Could not load related books:',
-              error
-            );
-
-            relatedContainer.innerHTML = `
+              relatedContainer.innerHTML = `
       <div class="related-book-placeholder">
         Explore the library for more books.
       </div>
     `;
-
+            }
           }
 
+          details.scrollIntoView({
+            behavior: "smooth",
+          });
+        } catch (error) {
+          toast(error.message);
         }
-
-
-        details.scrollIntoView({
-          behavior: 'smooth'
-        });
-
       }
 
-      catch (error) {
-
-        toast(error.message);
-
-      }
-
-    }
-
-    /* =========================
+      /* =========================
        FILTER BUTTONS
     ========================= */
 
-    function renderFilters() {
-
-      $('#mood-filters').innerHTML =
-        options.moods
-          .map(mood => `
+      function renderFilters() {
+        $("#mood-filters").innerHTML = options.moods
+          .map(
+            (mood) => `
 
         <button
           class="filter-button"
@@ -3443,13 +2907,13 @@
           ${escapeHtml(mood.name)}
         </button>
 
-      `)
-          .join('');
+      `,
+          )
+          .join("");
 
-
-      $('#genre-filters').innerHTML =
-        options.genres
-          .map(genre => `
+        $("#genre-filters").innerHTML = options.genres
+          .map(
+            (genre) => `
 
         <button
           class="filter-button"
@@ -3458,55 +2922,40 @@
           ${escapeHtml(genre.name)}
         </button>
 
-      `)
-          .join('');
+      `,
+          )
+          .join("");
 
-
-      $$('#mood-filters .filter-button')
-        .forEach(button => {
-
+        $$("#mood-filters .filter-button").forEach((button) => {
           button.onclick = () => {
-
             const mood = button.dataset.mood;
 
-            const index =
-              activeFilters.moods.indexOf(mood);
+            const index = activeFilters.moods.indexOf(mood);
 
             if (index >= 0) {
               activeFilters.moods.splice(index, 1);
-            }
-            else {
+            } else {
               activeFilters.moods.push(mood);
             }
 
             updateFilterButtons();
             loadPublicBooks();
 
-            document
-              .querySelector('#discover')
-              .scrollIntoView({
-                behavior: 'smooth'
-              });
-
+            document.querySelector("#discover").scrollIntoView({
+              behavior: "smooth",
+            });
           };
-
         });
 
-      $$('#genre-filters .filter-button')
-        .forEach(button => {
-
+        $$("#genre-filters .filter-button").forEach((button) => {
           button.onclick = () => {
+            const genre = button.dataset.genre;
 
-            const genre =
-              button.dataset.genre;
-
-            const index =
-              activeFilters.genres.indexOf(genre);
+            const index = activeFilters.genres.indexOf(genre);
 
             if (index >= 0) {
               activeFilters.genres.splice(index, 1);
-            }
-            else {
+            } else {
               activeFilters.genres.push(genre);
             }
 
@@ -3514,176 +2963,122 @@
 
             loadPublicBooks();
 
-            document
-              .querySelector('#discover')
-              .scrollIntoView({
-                behavior: 'smooth'
-              });
-
+            document.querySelector("#discover").scrollIntoView({
+              behavior: "smooth",
+            });
           };
-
         });
 
-
-      function updateFilterButtons() {
-
-        $$('#mood-filters .filter-button')
-          .forEach(button => {
-
+        function updateFilterButtons() {
+          $$("#mood-filters .filter-button").forEach((button) => {
             button.classList.toggle(
-              'active',
-              activeFilters.moods.includes(
-                button.dataset.mood
-              )
+              "active",
+              activeFilters.moods.includes(button.dataset.mood),
             );
-
           });
 
-
-        $$('#genre-filters .filter-button')
-          .forEach(button => {
-
+          $$("#genre-filters .filter-button").forEach((button) => {
             button.classList.toggle(
-              'active',
-              activeFilters.genres.includes(
-                button.dataset.genre
-              )
+              "active",
+              activeFilters.genres.includes(button.dataset.genre),
             );
-
           });
 
+          const clearButton = $("#clear-filters");
 
-
-        const clearButton =
-          $('#clear-filters');
-
-        if (clearButton) {
-
-          clearButton.classList.toggle(
-            'hidden',
-            activeFilters.genres.length === 0 &&
-            activeFilters.moods.length === 0
-          );
-
+          if (clearButton) {
+            clearButton.classList.toggle(
+              "hidden",
+              activeFilters.genres.length === 0 &&
+                activeFilters.moods.length === 0,
+            );
+          }
         }
 
+        $("#clear-filters").onclick = () => {
+          activeFilters.genres = [];
+          activeFilters.moods = [];
+
+          updateFilterButtons();
+
+          loadPublicBooks();
+
+          document.querySelector("#discover").scrollIntoView({
+            behavior: "smooth",
+          });
+        };
       }
 
-
-
-      $('#clear-filters').onclick = () => {
-
-        activeFilters.genres = [];
-        activeFilters.moods = [];
-
-        updateFilterButtons();
-
-        loadPublicBooks();
-
-        document
-          .querySelector('#discover')
-          .scrollIntoView({
-            behavior: 'smooth'
-          });
-
-      };
-
-    }
-
-    /* =========================
+      /* =========================
        HOMEPAGE FEATURE BUTTONS
     ========================= */
 
-    $('#feature-discover').onclick =
-      () => {
-        $('#discover').scrollIntoView({
-          behavior: 'smooth'
+      $("#feature-discover").onclick = () => {
+        $("#discover").scrollIntoView({
+          behavior: "smooth",
         });
       };
 
-
-    $('#feature-ask').onclick =
-      () => {
-        toast(
-          'Ask Reader will be built next.'
-        );
+      $("#feature-ask").onclick = () => {
+        toast("Ask Reader will be built next.");
       };
 
-
-
-    /* =========================
+      /* =========================
        AUTH UI
     ========================= */
 
-    function showAuth() {
+      function showAuth() {
+        $("#auth").classList.remove("hidden");
 
-      $('#auth').classList.remove('hidden');
+        $("#auth").scrollIntoView({
+          behavior: "smooth",
+        });
+      }
 
-      $('#auth').scrollIntoView({
-        behavior: 'smooth'
-      });
+      function hidePublicHome() {
+        $("#home").classList.add("hidden");
 
-    }
+        $("#logout").classList.remove("hidden");
 
+        $("#nav-login").classList.add("hidden");
 
-    function hidePublicHome() {
+        $("#nav-start").classList.add("hidden");
+      }
 
-      $('#home').classList.add('hidden');
+      function showLoggedInApp() {
+        $("#home").classList.add("hidden");
 
-      $('#logout').classList.remove('hidden');
+        $("#app").classList.remove("hidden");
 
-      $('#nav-login').classList.add('hidden');
+        $("#logout").classList.remove("hidden");
 
-      $('#nav-start').classList.add('hidden');
+        $("#nav-login").classList.add("hidden");
 
-    }
+        $("#nav-start").classList.add("hidden");
+      }
 
+      function showPublicHome() {
+        $("#home").classList.remove("hidden");
 
-    function showLoggedInApp() {
+        $("#app").classList.add("hidden");
 
-      $('#home').classList.add('hidden');
+        $("#logout").classList.add("hidden");
 
-      $('#app').classList.remove('hidden');
+        $("#nav-login").classList.remove("hidden");
 
-      $('#logout').classList.remove('hidden');
+        $("#nav-start").classList.remove("hidden");
+      }
 
-      $('#nav-login').classList.add('hidden');
-
-      $('#nav-start').classList.add('hidden');
-
-    }
-
-
-    function showPublicHome() {
-
-      $('#home').classList.remove('hidden');
-
-      $('#app').classList.add('hidden');
-
-      $('#logout').classList.add('hidden');
-
-      $('#nav-login').classList.remove('hidden');
-
-      $('#nav-start').classList.remove('hidden');
-
-    }
-
-
-    /* =========================
+      /* =========================
        ONBOARDING
     ========================= */
 
-    function renderChoices(
-      target,
-      items,
-      key
-    ) {
+      function renderChoices(target, items, key) {
+        const box = $(target);
 
-      const box = $(target);
-
-
-      box.innerHTML = items
-        .map(item => `
+        box.innerHTML = items
+          .map(
+            (item) => `
 
       <button
         type="button"
@@ -3698,191 +3093,105 @@
 
       </button>
 
-    `)
-        .join('');
+    `,
+          )
+          .join("");
 
-
-      box
-        .querySelectorAll('.choice')
-        .forEach(button => {
-
+        box.querySelectorAll(".choice").forEach((button) => {
           button.onclick = () => {
+            button.classList.toggle("selected");
 
-            button.classList.toggle('selected');
+            const array = selections[key];
 
+            const id = Number(button.dataset.id);
 
-            const array =
-              selections[key];
-
-            const id =
-              Number(button.dataset.id);
-
-            const index =
-              array.indexOf(id);
-
+            const index = array.indexOf(id);
 
             if (index >= 0) {
-
               array.splice(index, 1);
-
-            }
-
-            else {
-
+            } else {
               array.push(id);
-
             }
-
           };
-
         });
+      }
 
-    }
-
-
-    function step(number) {
-
-      $$('.step')
-        .forEach(element => {
-
+      function step(number) {
+        $$(".step").forEach((element) => {
           element.classList.toggle(
-            'active',
-            Number(element.dataset.step) === number
+            "active",
+            Number(element.dataset.step) === number,
           );
-
         });
 
+        $("#progress").textContent = `Step ${number} of 3`;
+      }
 
-      $('#progress').textContent =
-        `Step ${number} of 3`;
+      function showOnboarding() {
+        showLoggedInApp();
 
-    }
+        $("#onboarding").classList.remove("hidden");
 
+        $("#recommendation").classList.add("hidden");
 
-    function showOnboarding() {
+        step(1);
+      }
 
-      showLoggedInApp();
-
-      $('#onboarding')
-        .classList
-        .remove('hidden');
-
-      $('#recommendation')
-        .classList
-        .add('hidden');
-
-      step(1);
-
-    }
-
-
-    /* =========================
+      /* =========================
        OPTIONS
     ========================= */
 
-    async function loadOptions() {
+      async function loadOptions() {
+        options = await api("/api/options");
 
-      options =
-        await api('/api/options');
+        renderChoices("#genres", options.genres, "genreIds");
 
+        renderChoices("#authors", options.authors, "authorIds");
 
-      renderChoices(
-        '#genres',
-        options.genres,
-        'genreIds'
-      );
+        renderChoices("#moods", options.moods, "moodIds");
 
+        renderFilters();
+      }
 
-      renderChoices(
-        '#authors',
-        options.authors,
-        'authorIds'
-      );
-
-
-      renderChoices(
-        '#moods',
-        options.moods,
-        'moodIds'
-      );
-
-
-      renderFilters();
-
-    }
-
-
-    /* =========================
+      /* =========================
        PREFERENCES
     ========================= */
 
-    async function savePrefs() {
+      async function savePrefs() {
+        await api("/api/preferences", {
+          method: "POST",
 
-      await api(
-        '/api/preferences',
-        {
-          method: 'POST',
+          body: JSON.stringify(selections),
+        });
+      }
 
-          body: JSON.stringify(
-            selections
-          )
-        }
-      );
-
-    }
-
-
-    /* =========================
+      /* =========================
        RECOMMENDATION
     ========================= */
 
-    function bookReasons(book) {
+      function bookReasons(book) {
+        const match = (array, ids) =>
+          array
+            .filter((item) => ids.includes(item.id))
+            .map((item) => item.name);
 
-      const match = (
-        array,
-        ids
-      ) =>
-        array
-          .filter(item => ids.includes(item.id))
-          .map(item => item.name);
+        const genres = match(options.genres, selections.genreIds);
 
+        const moods = match(options.moods, selections.moodIds);
 
-      const genres =
-        match(
-          options.genres,
-          selections.genreIds
+        const author = selections.authorIds.includes(
+          options.authors.find((author) => author.name === book.author)?.id,
         );
 
-
-      const moods =
-        match(
-          options.moods,
-          selections.moodIds
+        return [...genres, ...moods, ...(author ? [book.author] : [])].slice(
+          0,
+          4,
         );
+      }
 
-
-      const author =
-        selections.authorIds.includes(
-          options.authors.find(
-            author =>
-              author.name === book.author
-          )?.id
-        );
-
-
-      return [
-        ...genres,
-        ...moods,
-        ...(author ? [book.author] : [])
-      ].slice(0, 4);
-
-    }
-
-
-    async function renderBook(book) {
-
-      currentBook = book;
-      const details = `
+      async function renderBook(book) {
+        currentBook = book;
+        const details = `
 
     <div class="recommendation">
 
@@ -3968,123 +3277,76 @@
 
   `;
 
+        $("#recommendation").innerHTML = details;
 
-      $('#recommendation').innerHTML =
-        details;
+        const reasons = bookReasons(book);
 
+        $("#chips").innerHTML = reasons
+          .map((reason) => `<span class="chip">${escapeHtml(reason)}</span>`)
+          .join("");
 
-      const reasons =
-        bookReasons(book);
+        $("#why-text").textContent = reasons.length
+          ? `It matches ${reasons.join(", ")} in your reading profile.`
+          : "It is the strongest match available from your current profile.";
 
+        $("#like").onclick = () => feedback(1);
 
-      $('#chips').innerHTML =
-        reasons
-          .map(reason =>
-            `<span class="chip">${escapeHtml(reason)}</span>`
-          )
-          .join('');
+        $("#dislike").onclick = () => feedback(-1);
 
-
-      $('#why-text').textContent =
-        reasons.length
-          ? `It matches ${reasons.join(', ')} in your reading profile.`
-          : 'It is the strongest match available from your current profile.';
-
-
-      $('#like').onclick =
-        () => feedback(1);
-
-
-      $('#dislike').onclick =
-        () => feedback(-1);
-
-
-      $('#skip').onclick =
-        async () => {
-
+        $("#skip").onclick = async () => {
           try {
+            await api("/api/skip", {
+              method: "POST",
 
-            await api(
-              '/api/skip',
-              {
-                method: 'POST',
-
-                body: JSON.stringify({
-                  bookId: currentBook.id
-                })
-              }
-            );
-
+              body: JSON.stringify({
+                bookId: currentBook.id,
+              }),
+            });
 
             await loadRecommendation();
-
-          }
-
-          catch (error) {
-
+          } catch (error) {
             toast(error.message);
-
           }
-
         };
-
-    }
-
-
-    async function feedback(rating) {
-
-      const panel =
-        $('#feedback-panel');
-
-
-      panel.classList.remove('hidden');
-
-
-      let detail = {
-        genres: [],
-        moods: [],
-        author: {
-          id: null,
-          name: currentBook.author
-        }
-      };
-
-
-      try {
-
-        detail =
-          await api(
-            '/api/book/' + currentBook.id
-          );
-
       }
 
-      catch { }
+      async function feedback(rating) {
+        const panel = $("#feedback-panel");
 
+        panel.classList.remove("hidden");
 
-      const genreReasons =
-        detail.genres
+        let detail = {
+          genres: [],
+          moods: [],
+          author: {
+            id: null,
+            name: currentBook.author,
+          },
+        };
+
+        try {
+          detail = await api("/api/book/" + currentBook.id);
+        } catch {}
+
+        const genreReasons = detail.genres
           .map(
-            genre =>
+            (genre) =>
               `<button class="reason" data-type="genre" data-id="${genre.id}">
             Genre: ${escapeHtml(genre.name)}
-          </button>`
+          </button>`,
           )
-          .join('');
+          .join("");
 
-
-      const moodReasons =
-        detail.moods
+        const moodReasons = detail.moods
           .map(
-            mood =>
+            (mood) =>
               `<button class="reason" data-type="mood" data-id="${mood.id}">
             Mood: ${escapeHtml(mood.name)}
-          </button>`
+          </button>`,
           )
-          .join('');
+          .join("");
 
-
-      const authorReason = `
+        const authorReason = `
 
     <button
       class="reason"
@@ -4096,13 +3358,10 @@
 
   `;
 
-
-      panel.innerHTML = `
+        panel.innerHTML = `
 
     <strong>
-      ${rating === 1
-          ? 'What did you like?'
-          : 'What was not for you?'}
+      ${rating === 1 ? "What did you like?" : "What was not for you?"}
     </strong>
 
 
@@ -4133,470 +3392,257 @@
 
   `;
 
-
-      panel
-        .querySelectorAll('.reason')
-        .forEach(button => {
-
+        panel.querySelectorAll(".reason").forEach((button) => {
           button.onclick = () => {
-
             panel
-              .querySelectorAll('.reason')
-              .forEach(
-                element =>
-                  element.classList.remove('selected')
-              );
+              .querySelectorAll(".reason")
+              .forEach((element) => element.classList.remove("selected"));
 
-
-            button.classList.add('selected');
-
+            button.classList.add("selected");
           };
-
         });
 
-
-      $('#send-feedback').onclick =
-        async () => {
-
-          const selected =
-            panel.querySelector(
-              '.reason.selected'
-            );
-
+        $("#send-feedback").onclick = async () => {
+          const selected = panel.querySelector(".reason.selected");
 
           try {
+            await api("/api/feedback", {
+              method: "POST",
 
-            await api(
-              '/api/feedback',
-              {
-                method: 'POST',
+              body: JSON.stringify({
+                bookId: currentBook.id,
 
-                body: JSON.stringify({
+                rating,
 
-                  bookId: currentBook.id,
+                reasonType: selected.dataset.type,
 
-                  rating,
+                reasonValueId: selected.dataset.id
+                  ? Number(selected.dataset.id)
+                  : null,
+              }),
+            });
 
-                  reasonType:
-                    selected.dataset.type,
-
-                  reasonValueId:
-                    selected.dataset.id
-                      ? Number(selected.dataset.id)
-                      : null
-
-                })
-
-              }
-            );
-
-
-            toast(
-              'Feedback saved — updating your recommendations.'
-            );
-
+            toast("Feedback saved — updating your recommendations.");
 
             await loadRecommendation();
-
-          }
-
-          catch (error) {
-
+          } catch (error) {
             toast(error.message);
-
           }
-
         };
-
-    }
-
-
-    async function loadRecommendation() {
-
-      try {
-
-        const book =
-          await api(
-            '/api/recommendation'
-          );
-
-
-        $('#onboarding')
-          .classList
-          .add('hidden');
-
-
-        $('#recommendation')
-          .classList
-          .remove('hidden');
-
-
-        $('#page-title').textContent =
-          'A book picked for you.';
-
-
-        $('#progress').textContent =
-          'Personalized recommendation';
-
-
-        await renderBook(book);
-
       }
 
-      catch (error) {
+      async function loadRecommendation() {
+        try {
+          const book = await api("/api/recommendation");
 
-        toast(error.message);
+          $("#onboarding").classList.add("hidden");
 
+          $("#recommendation").classList.remove("hidden");
+
+          $("#page-title").textContent = "A book picked for you.";
+
+          $("#progress").textContent = "Personalized recommendation";
+
+          await renderBook(book);
+        } catch (error) {
+          toast(error.message);
+        }
       }
 
-    }
-
-
-    /* =========================
+      /* =========================
        SIGNUP
     ========================= */
 
-    $('#signup').onsubmit =
-      async event => {
-
+      $("#signup").onsubmit = async (event) => {
         event.preventDefault();
 
-
         try {
+          await api("/api/signup", {
+            method: "POST",
 
-          await api(
-            '/api/signup',
-            {
-              method: 'POST',
+            body: JSON.stringify({
+              email: $("#signup-email").value,
 
-              body: JSON.stringify({
+              password: $("#signup-password").value,
+            }),
+          });
 
-                email:
-                  $('#signup-email').value,
-
-                password:
-                  $('#signup-password').value
-
-              })
-
-            }
-          );
-
-
-          message(
-            'Account created. Let’s build your reading profile.'
-          );
-
+          message("Account created. Let’s build your reading profile.");
 
           await loadOptions();
 
           showOnboarding();
-
+        } catch (error) {
+          message(error.message, true);
         }
-
-        catch (error) {
-
-          message(
-            error.message,
-            true
-          );
-
-        }
-
       };
 
-
-    /* =========================
+      /* =========================
        LOGIN
     ========================= */
 
-    $('#login').onsubmit =
-      async event => {
-
+      $("#login").onsubmit = async (event) => {
         event.preventDefault();
 
-
         try {
+          await api("/api/login", {
+            method: "POST",
 
-          await api(
-            '/api/login',
-            {
-              method: 'POST',
+            body: JSON.stringify({
+              email: $("#login-email").value,
 
-              body: JSON.stringify({
+              password: $("#login-password").value,
+            }),
+          });
 
-                email:
-                  $('#login-email').value,
-
-                password:
-                  $('#login-password').value
-
-              })
-
-            }
-          );
-
-
-          const me =
-            await api('/api/me');
-
+          const me = await api("/api/me");
 
           await loadOptions();
 
           showOnboarding();
 
-
           if (me.hasPreferences) {
-
-            const preferences =
-              await api(
-                '/api/preferences'
-              );
-
+            const preferences = await api("/api/preferences");
 
             selections = {
+              genreIds: preferences.genreIds,
 
-              genreIds:
-                preferences.genreIds,
+              authorIds: preferences.authorIds,
 
-              authorIds:
-                preferences.authorIds,
-
-              moodIds:
-                preferences.moodIds
-
+              moodIds: preferences.moodIds,
             };
 
-
             await loadRecommendation();
-
           }
-
+        } catch (error) {
+          message(error.message, true);
         }
-
-        catch (error) {
-
-          message(
-            error.message,
-            true
-          );
-
-        }
-
       };
 
-
-    /* =========================
+      /* =========================
        NAVIGATION
     ========================= */
 
-    $('#nav-start').onclick =
-      showAuth;
+      $("#nav-start").onclick = showAuth;
 
+      $("#hero-start").onclick = showAuth;
 
-    $('#hero-start').onclick =
-      showAuth;
+      $("#nav-login").onclick = showAuth;
 
-
-    $('#nav-login').onclick =
-      showAuth;
-
-
-    $('#hero-explore').onclick =
-      () => {
-
-        $('#discover').scrollIntoView({
-          behavior: 'smooth'
+      $("#hero-explore").onclick = () => {
+        $("#discover").scrollIntoView({
+          behavior: "smooth",
         });
-
       };
 
-
-    /* =========================
+      /* =========================
        ONBOARDING BUTTONS
     ========================= */
 
-    $('#next1').onclick =
-      () => step(2);
+      $("#next1").onclick = () => step(2);
 
+      $("#next2").onclick = () => step(3);
 
-    $('#next2').onclick =
-      () => step(3);
-
-
-    $$('.back')
-      .forEach(button => {
-
+      $$(".back").forEach((button) => {
         button.onclick = () =>
-          step(
-            Number(
-              button
-                .closest('.step')
-                .dataset.step
-            ) - 1
-          );
-
+          step(Number(button.closest(".step").dataset.step) - 1);
       });
 
-
-    $('#finish').onclick =
-      async () => {
-
+      $("#finish").onclick = async () => {
         if (
           !selections.genreIds.length &&
           !selections.authorIds.length &&
           !selections.moodIds.length
         ) {
-
-          toast(
-            'Pick at least one preference.'
-          );
+          toast("Pick at least one preference.");
 
           return;
-
         }
 
-
         try {
-
           await savePrefs();
 
           await loadRecommendation();
-
-        }
-
-        catch (error) {
-
+        } catch (error) {
           toast(error.message);
-
         }
-
       };
 
-
-    /* =========================
+      /* =========================
        LOGOUT
     ========================= */
 
-    $('#logout').onclick =
-      async () => {
-
-        await api(
-          '/api/logout',
-          {
-            method: 'POST'
-          }
-        );
-
+      $("#logout").onclick = async () => {
+        await api("/api/logout", {
+          method: "POST",
+        });
 
         location.reload();
-
       };
 
-
-    /* =========================
+      /* =========================
        INITIAL LOAD
     ========================= */
 
-    (async () => {
+      (async () => {
+        try {
+          const me = await api("/api/me");
 
-      try {
+          if (me.loggedIn) {
+            await loadOptions();
 
-        const me =
-          await api('/api/me');
+            showOnboarding();
 
+            if (me.hasPreferences) {
+              const preferences = await api("/api/preferences");
 
-        if (me.loggedIn) {
+              selections = {
+                genreIds: preferences.genreIds,
 
-          await loadOptions();
+                authorIds: preferences.authorIds,
 
-          showOnboarding();
+                moodIds: preferences.moodIds,
+              };
 
+              await loadRecommendation();
+            }
+          } else {
+            showPublicHome();
 
-          if (me.hasPreferences) {
+            // Load filters independently so a problem with /api/options
+            // cannot prevent the public book library from rendering.
+            try {
+              const data = await api("/api/options");
 
-            const preferences =
-              await api(
-                '/api/preferences'
-              );
+              options = {
+                genres: Array.isArray(data.genres) ? data.genres : [],
+                authors: Array.isArray(data.authors) ? data.authors : [],
+                moods: Array.isArray(data.moods) ? data.moods : [],
+              };
 
+              renderFilters();
+            } catch (error) {
+              console.error("Could not load filters:", error);
+            }
 
-            selections = {
+            // Always load the books independently.
+            await loadPublicBooks();
 
-              genreIds:
-                preferences.genreIds,
+            // Open a book directly when the URL contains ?book=ID
+            const params = new URLSearchParams(window.location.search);
 
-              authorIds:
-                preferences.authorIds,
+            const bookId = Number(params.get("book"));
 
-              moodIds:
-                preferences.moodIds
-
-            };
-
-
-            await loadRecommendation();
-
+            if (Number.isInteger(bookId) && bookId > 0) {
+              await openBookDetails(bookId);
+            }
           }
+        } catch (error) {
+          console.error(error);
 
-        }
-
-        else {
           showPublicHome();
-
-          // Load filters independently so a problem with /api/options
-          // cannot prevent the public book library from rendering.
-          try {
-            const data = await api('/api/options');
-
-            options = {
-              genres: Array.isArray(data.genres) ? data.genres : [],
-              authors: Array.isArray(data.authors) ? data.authors : [],
-              moods: Array.isArray(data.moods) ? data.moods : []
-            };
-
-            renderFilters();
-          }
-          catch (error) {
-            console.error('Could not load filters:', error);
-          }
-
-          // Always load the books independently.
-          await loadPublicBooks();
-
-
-          // Open a book directly when the URL contains ?book=ID
-          const params =
-            new URLSearchParams(
-              window.location.search
-            );
-
-          const bookId =
-            Number(params.get('book'));
-
-
-          if (
-            Number.isInteger(bookId) &&
-            bookId > 0
-          ) {
-            await openBookDetails(bookId);
-          }
         }
-
-      }
-
-      catch (error) {
-
-        console.error(error);
-
-        showPublicHome();
-
-      }
-
-    })();
-
-  </script>
-
-</body>
-
+      })();
+    </script>
+  </body>
 </html>

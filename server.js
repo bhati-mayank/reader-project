@@ -1,36 +1,34 @@
-const path = require('path');
-const express = require('express');
-const rateLimit = require('express-rate-limit');
-const session = require('express-session');
-const crypto = require('crypto');
-const { promisify } = require('util');
+const path = require("path");
+const express = require("express");
+const rateLimit = require("express-rate-limit");
+const session = require("express-session");
+const crypto = require("crypto");
+const { promisify } = require("util");
 const scrypt = promisify(crypto.scrypt);
 
-const db = require('./db/index.js');
-const recordFeedback = require('./db/feedback.js');
-const getRecommendation = require('./db/recommend.js');
+const db = require("./db/index.js");
+const recordFeedback = require("./db/feedback.js");
+const getRecommendation = require("./db/recommend.js");
 
 const app = express();
 
-require('./db/seed.js');
+require("./db/seed.js");
 
 const PORT = process.env.PORT || 3000;
-const IS_PRODUCTION = process.env.NODE_ENV === 'production';
+const IS_PRODUCTION = process.env.NODE_ENV === "production";
 
 if (IS_PRODUCTION && !process.env.SESSION_SECRET) {
-  throw new Error('SESSION_SECRET must be set in production.');
+  throw new Error("SESSION_SECRET must be set in production.");
 }
 
 const SESSION_SECRET =
-  process.env.SESSION_SECRET ||
-  crypto.randomBytes(32).toString('hex');
+  process.env.SESSION_SECRET || crypto.randomBytes(32).toString("hex");
 
-app.use(express.json({ limit: '16kb' }));
+app.use(express.json({ limit: "16kb" }));
 app.use((req, res, next) => {
   if (req.body === undefined) req.body = {};
   next();
 });
-
 
 // =========================
 // RATE LIMITING
@@ -39,44 +37,43 @@ app.use((req, res, next) => {
 const authLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: 10,
-  standardHeaders: 'draft-8',
+  standardHeaders: "draft-8",
   legacyHeaders: false,
   message: {
-    error: 'Too many authentication attempts. Please try again later.'
-  }
+    error: "Too many authentication attempts. Please try again later.",
+  },
 });
 
 const writeLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: 120,
-  standardHeaders: 'draft-8',
+  standardHeaders: "draft-8",
   legacyHeaders: false,
   message: {
-    error: 'Too many requests. Please try again later.'
-  }
+    error: "Too many requests. Please try again later.",
+  },
 });
-
 
 // =========================
 // SESSION
 // =========================
 
-app.use(session({
-  secret: SESSION_SECRET,
-  resave: false,
-  saveUninitialized: false,
+app.use(
+  session({
+    secret: SESSION_SECRET,
+    resave: false,
+    saveUninitialized: false,
 
-  cookie: {
-    maxAge: 1000 * 60 * 60 * 24,
-    httpOnly: true,
-    sameSite: 'lax',
-    secure: IS_PRODUCTION
-  }
-}));
+    cookie: {
+      maxAge: 1000 * 60 * 60 * 24,
+      httpOnly: true,
+      sameSite: "lax",
+      secure: IS_PRODUCTION,
+    },
+  }),
+);
 
-
-app.use(express.static(path.join(__dirname, 'public')));
-
+app.use(express.static(path.join(__dirname, "public")));
 
 // =========================
 // HELPERS
@@ -85,44 +82,39 @@ app.use(express.static(path.join(__dirname, 'public')));
 function requireAuth(req, res, next) {
   if (!req.session.userId) {
     return res.status(401).json({
-      error: 'You must be logged in.'
+      error: "You must be logged in.",
     });
   }
 
   next();
 }
 
-
 function requireSameOrigin(req, res, next) {
-  const origin = req.get('origin');
+  const origin = req.get("origin");
 
   if (!origin) {
     return next();
   }
 
-  const expectedOrigin =
-    `${req.protocol}://${req.get('host')}`;
+  const expectedOrigin = `${req.protocol}://${req.get("host")}`;
 
   if (origin !== expectedOrigin) {
     return res.status(403).json({
-      error: 'Cross-origin request blocked.'
+      error: "Cross-origin request blocked.",
     });
   }
 
   next();
 }
 
-
 function normalizeEmail(email) {
-  return String(email || '')
+  return String(email || "")
     .trim()
     .toLowerCase();
 }
 
-
 function regenerateSession(req, userId, callback) {
-  req.session.regenerate(error => {
-
+  req.session.regenerate((error) => {
     if (error) {
       return callback(error);
     }
@@ -134,261 +126,202 @@ function regenerateSession(req, userId, callback) {
   });
 }
 
-
 // =========================
 // SIGN UP
 // =========================
 
-app.post(
-  '/api/signup',
-  authLimiter,
-  requireSameOrigin,
-  async (req, res) => {
+app.post("/api/signup", authLimiter, requireSameOrigin, async (req, res) => {
+  try {
+    const email = normalizeEmail(req.body.email);
+    const password = String(req.body.password || "");
 
-    try {
-
-      const email = normalizeEmail(req.body.email);
-      const password = String(req.body.password || '');
-
-      if (!email || !password) {
-        return res.status(400).json({
-          error: 'Email and password are required.'
-        });
-      }
-
-      if (!/^\S+@\S+\.\S+$/.test(email)) {
-        return res.status(400).json({
-          error: 'Please enter a valid email address.'
-        });
-      }
-
-      if (password.length < 8) {
-        return res.status(400).json({
-          error: 'Password must be at least 8 characters.'
-        });
-      }
-
-      if (password.length > 256) {
-        return res.status(400).json({
-          error: 'Password must be 256 characters or fewer.'
-        });
-      }
-
-      const existingUser = db.prepare(
-        'SELECT id FROM users WHERE email = ?'
-      ).get(email);
-
-      if (existingUser) {
-        return res.status(409).json({
-          error: 'An account with this email already exists.'
-        });
-      }
-
-      const salt =
-        crypto.randomBytes(16).toString('hex');
-
-      const derivedKey =
-        await scrypt(password, salt, 64);
-
-      const passwordHash =
-        `scrypt$${salt}$${derivedKey.toString('hex')}`;
-
-      const result = db.prepare(
-        'INSERT INTO users (email, password_hash) VALUES (?, ?)'
-      ).run(
-        email,
-        passwordHash
-      );
-
-      regenerateSession(
-        req,
-        Number(result.lastInsertRowid),
-        error => {
-
-          if (error) {
-            console.error(error);
-
-            return res.status(500).json({
-              error: 'Could not create the session.'
-            });
-          }
-
-          res.status(201).json({
-            message: 'Account created.'
-          });
-        }
-      );
-
-    } catch (error) {
-
-      console.error(error);
-
-      res.status(500).json({
-        error: 'Could not create the account.'
+    if (!email || !password) {
+      return res.status(400).json({
+        error: "Email and password are required.",
       });
     }
-  }
-);
 
+    if (!/^\S+@\S+\.\S+$/.test(email)) {
+      return res.status(400).json({
+        error: "Please enter a valid email address.",
+      });
+    }
+
+    if (password.length < 8) {
+      return res.status(400).json({
+        error: "Password must be at least 8 characters.",
+      });
+    }
+
+    if (password.length > 256) {
+      return res.status(400).json({
+        error: "Password must be 256 characters or fewer.",
+      });
+    }
+
+    const existingUser = db
+      .prepare("SELECT id FROM users WHERE email = ?")
+      .get(email);
+
+    if (existingUser) {
+      return res.status(409).json({
+        error: "An account with this email already exists.",
+      });
+    }
+
+    const salt = crypto.randomBytes(16).toString("hex");
+
+    const derivedKey = await scrypt(password, salt, 64);
+
+    const passwordHash = `scrypt$${salt}$${derivedKey.toString("hex")}`;
+
+    const result = db
+      .prepare("INSERT INTO users (email, password_hash) VALUES (?, ?)")
+      .run(email, passwordHash);
+
+    regenerateSession(req, Number(result.lastInsertRowid), (error) => {
+      if (error) {
+        console.error(error);
+
+        return res.status(500).json({
+          error: "Could not create the session.",
+        });
+      }
+
+      res.status(201).json({
+        message: "Account created.",
+      });
+    });
+  } catch (error) {
+    console.error(error);
+
+    res.status(500).json({
+      error: "Could not create the account.",
+    });
+  }
+});
 
 // =========================
 // LOGIN
 // =========================
 
-app.post(
-  '/api/login',
-  authLimiter,
-  requireSameOrigin,
-  async (req, res) => {
+app.post("/api/login", authLimiter, requireSameOrigin, async (req, res) => {
+  try {
+    const email = normalizeEmail(req.body.email);
+    const password = String(req.body.password || "");
 
-    try {
-
-      const email = normalizeEmail(req.body.email);
-      const password = String(req.body.password || '');
-
-      if (!email || !password) {
-        return res.status(400).json({
-          error: 'Email and password are required.'
-        });
-      }
-
-      if (password.length > 256) {
-        return res.status(400).json({
-          error: 'Password must be 256 characters or fewer.'
-        });
-      }
-
-      const user = db.prepare(
-        'SELECT id, password_hash FROM users WHERE email = ?'
-      ).get(email);
-
-      let passwordValid = false;
-
-      if (user) {
-
-        const parts =
-          String(user.password_hash).split('$');
-
-        if (
-          parts.length === 3 &&
-          parts[0] === 'scrypt'
-        ) {
-
-          const stored =
-            Buffer.from(parts[2], 'hex');
-
-          if (stored.length > 0) {
-
-            const derived =
-              await scrypt(
-                password,
-                parts[1],
-                stored.length
-              );
-
-            passwordValid =
-              stored.length === derived.length &&
-              crypto.timingSafeEqual(
-                stored,
-                derived
-              );
-          }
-        }
-      }
-
-      if (!user || !passwordValid) {
-        return res.status(401).json({
-          error: 'Invalid email or password.'
-        });
-      }
-
-      regenerateSession(
-        req,
-        user.id,
-        error => {
-
-          if (error) {
-            console.error(error);
-
-            return res.status(500).json({
-              error: 'Could not create the session.'
-            });
-          }
-
-          res.json({
-            message: 'Logged in.'
-          });
-        }
-      );
-
-    } catch (error) {
-
-      console.error(error);
-
-      res.status(500).json({
-        error: 'Could not log in.'
+    if (!email || !password) {
+      return res.status(400).json({
+        error: "Email and password are required.",
       });
     }
-  }
-);
 
+    if (password.length > 256) {
+      return res.status(400).json({
+        error: "Password must be 256 characters or fewer.",
+      });
+    }
+
+    const user = db
+      .prepare("SELECT id, password_hash FROM users WHERE email = ?")
+      .get(email);
+
+    let passwordValid = false;
+
+    if (user) {
+      const parts = String(user.password_hash).split("$");
+
+      if (parts.length === 3 && parts[0] === "scrypt") {
+        const stored = Buffer.from(parts[2], "hex");
+
+        if (stored.length > 0) {
+          const derived = await scrypt(password, parts[1], stored.length);
+
+          passwordValid =
+            stored.length === derived.length &&
+            crypto.timingSafeEqual(stored, derived);
+        }
+      }
+    }
+
+    if (!user || !passwordValid) {
+      return res.status(401).json({
+        error: "Invalid email or password.",
+      });
+    }
+
+    regenerateSession(req, user.id, (error) => {
+      if (error) {
+        console.error(error);
+
+        return res.status(500).json({
+          error: "Could not create the session.",
+        });
+      }
+
+      res.json({
+        message: "Logged in.",
+      });
+    });
+  } catch (error) {
+    console.error(error);
+
+    res.status(500).json({
+      error: "Could not log in.",
+    });
+  }
+});
 
 // =========================
 // LOGOUT
 // =========================
 
-app.post(
-  '/api/logout',
-  requireSameOrigin,
-  (req, res) => {
+app.post("/api/logout", requireSameOrigin, (req, res) => {
+  req.session.destroy((error) => {
+    if (error) {
+      console.error(error);
 
-    req.session.destroy(error => {
-
-      if (error) {
-        console.error(error);
-
-        return res.status(500).json({
-          error: 'Could not log out.'
-        });
-      }
-
-      res.clearCookie('connect.sid', {
-        httpOnly: true,
-        sameSite: 'lax',
-        secure: IS_PRODUCTION
+      return res.status(500).json({
+        error: "Could not log out.",
       });
+    }
 
-      res.json({
-        message: 'Logged out.'
-      });
+    res.clearCookie("connect.sid", {
+      httpOnly: true,
+      sameSite: "lax",
+      secure: IS_PRODUCTION,
     });
-  }
-);
 
+    res.json({
+      message: "Logged out.",
+    });
+  });
+});
 
 // =========================
 // CURRENT USER
 // =========================
 
-app.get('/api/me', (req, res) => {
-
+app.get("/api/me", (req, res) => {
   if (!req.session.userId) {
     return res.json({
-      loggedIn: false
+      loggedIn: false,
     });
   }
 
-  const user = db.prepare(
-    'SELECT id, email FROM users WHERE id = ?'
-  ).get(req.session.userId);
+  const user = db
+    .prepare("SELECT id, email FROM users WHERE id = ?")
+    .get(req.session.userId);
 
   if (!user) {
     return res.json({
-      loggedIn: false
+      loggedIn: false,
     });
   }
 
-  const preferenceCount = db.prepare(`
+  const preferenceCount = db
+    .prepare(
+      `
     SELECT (
       (SELECT COUNT(*)
        FROM user_genre_interest
@@ -402,129 +335,142 @@ app.get('/api/me', (req, res) => {
        FROM user_mood_interest
        WHERE user_id = ?)
     ) AS count
-  `).get(
-    user.id,
-    user.id,
-    user.id
-  ).count;
+  `,
+    )
+    .get(user.id, user.id, user.id).count;
 
   res.json({
     loggedIn: true,
     user,
-    hasPreferences: preferenceCount > 0
+    hasPreferences: preferenceCount > 0,
   });
 });
-
 
 // =========================
 // OPTIONS
 // =========================
 
-app.get('/api/options', (req, res) => {
-
+app.get("/api/options", (req, res) => {
   res.json({
+    genres: db
+      .prepare(
+        "SELECT id, name, parent_id AS parentId FROM genres ORDER BY name",
+      )
+      .all(),
 
-    genres: db.prepare(
-      'SELECT id, name FROM genres ORDER BY name'
-    ).all(),
+    authors: db.prepare("SELECT id, name FROM authors ORDER BY name").all(),
 
-    authors: db.prepare(
-      'SELECT id, name FROM authors ORDER BY name'
-    ).all(),
-
-    moods: db.prepare(
-      'SELECT id, name FROM moods ORDER BY name'
-    ).all()
-
+    moods: db.prepare("SELECT id, name FROM moods ORDER BY name").all(),
   });
 });
-
 
 // =========================
 // GET PREFERENCES
 // =========================
 
-app.get(
-  '/api/preferences',
-  requireAuth,
-  (req, res) => {
+app.get("/api/preferences", requireAuth, (req, res) => {
+  const userId = req.session.userId;
 
-    const userId = req.session.userId;
-
-    res.json({
-
-      genreIds: db.prepare(`
+  res.json({
+    genreIds: db
+      .prepare(
+        `
         SELECT genre_id AS id
         FROM user_genre_interest
         WHERE user_id = ?
         AND score > 0
-      `)
-        .all(userId)
-        .map(x => x.id),
+      `,
+      )
+      .all(userId)
+      .map((x) => x.id),
 
-      authorIds: db.prepare(`
+    authorIds: db
+      .prepare(
+        `
         SELECT author_id AS id
         FROM user_author_interest
         WHERE user_id = ?
         AND score > 0
-      `)
-        .all(userId)
-        .map(x => x.id),
+      `,
+      )
+      .all(userId)
+      .map((x) => x.id),
 
-      moodIds: db.prepare(`
+    moodIds: db
+      .prepare(
+        `
         SELECT mood_id AS id
         FROM user_mood_interest
         WHERE user_id = ?
         AND score > 0
-      `)
-        .all(userId)
-        .map(x => x.id)
-
-    });
-
-  }
-);
-
+      `,
+      )
+      .all(userId)
+      .map((x) => x.id),
+  });
+});
 
 // NEW PROFILE ENDPOINT
-app.get('/api/profile', requireAuth, (req, res) => {
+app.get("/api/profile", requireAuth, (req, res) => {
   const userId = req.session.userId;
 
-  const user = db.prepare(`
+  const user = db
+    .prepare(
+      `
     SELECT id, email, created_at
     FROM users
     WHERE id = ?
-  `).get(userId);
+  `,
+    )
+    .get(userId);
 
   if (!user) {
-    return res.status(404).json({ error: 'User not found.' });
+    return res.status(404).json({ error: "User not found." });
   }
 
-  const genres = db.prepare(`
-    SELECT g.id, g.name, ugi.score
-    FROM user_genre_interest ugi
-    JOIN genres g ON g.id = ugi.genre_id
-    WHERE ugi.user_id = ?
-    ORDER BY ugi.score DESC, g.name ASC
-  `).all(userId);
+  const genres = db
+    .prepare(
+      `
+  SELECT
+    g.id,
+    g.name,
+    g.parent_id AS parentId,
+    ugi.score
+  FROM user_genre_interest ugi
+  JOIN genres g ON g.id = ugi.genre_id
+  WHERE ugi.user_id = ?
+  ORDER BY ugi.score DESC, g.name ASC
+`,
+    )
+    .all(userId);
 
-  const authors = db.prepare(`
+  const authors = db
+    .prepare(
+      `
     SELECT a.id, a.name, uai.score
     FROM user_author_interest uai
     JOIN authors a ON a.id = uai.author_id
     WHERE uai.user_id = ?
     ORDER BY uai.score DESC, a.name ASC
-  `).all(userId);
+  `,
+    )
+    .all(userId);
 
-  const moods = db.prepare(`
+  const moods = db
+    .prepare(
+      `
     SELECT m.id, m.name, umi.score
     FROM user_mood_interest umi
     JOIN moods m ON m.id = umi.mood_id
     WHERE umi.user_id = ?
     ORDER BY umi.score DESC, m.name ASC
-  `).all(userId);
+  `,
+    )
+    .all(userId);
 
-  const feedback = db.prepare(`
+  const feedback = db
+    .prepare(
+      `
     SELECT
       f.id,
       f.book_id,
@@ -539,16 +485,18 @@ app.get('/api/profile', requireAuth, (req, res) => {
     JOIN books b ON b.id = f.book_id
     WHERE f.user_id = ?
     ORDER BY f.created_at DESC, f.id DESC
-  `).all(userId);
+  `,
+    )
+    .all(userId);
 
   res.json({
     user,
     preferences: {
       genres,
       authors,
-      moods
+      moods,
     },
-    feedback
+    feedback,
   });
 });
 
@@ -557,95 +505,71 @@ app.get('/api/profile', requireAuth, (req, res) => {
 // =========================
 
 app.post(
-  '/api/preferences',
+  "/api/preferences",
   requireAuth,
   writeLimiter,
   requireSameOrigin,
   (req, res) => {
-
     try {
-
       const userId = req.session.userId;
 
       const genreIds = Array.isArray(req.body.genreIds)
-        ? [
-          ...new Set(
-            req.body.genreIds
-              .map(Number)
-              .filter(Number.isInteger)
-          )
-        ]
+        ? [...new Set(req.body.genreIds.map(Number).filter(Number.isInteger))]
         : [];
 
       const authorIds = Array.isArray(req.body.authorIds)
-        ? [
-          ...new Set(
-            req.body.authorIds
-              .map(Number)
-              .filter(Number.isInteger)
-          )
-        ]
+        ? [...new Set(req.body.authorIds.map(Number).filter(Number.isInteger))]
         : [];
 
       const moodIds = Array.isArray(req.body.moodIds)
-        ? [
-          ...new Set(
-            req.body.moodIds
-              .map(Number)
-              .filter(Number.isInteger)
-          )
-        ]
+        ? [...new Set(req.body.moodIds.map(Number).filter(Number.isInteger))]
         : [];
 
-
       function validIds(table, ids) {
-
         if (!ids.length) {
           return true;
         }
 
-        const placeholders =
-          ids.map(() => '?').join(',');
+        const placeholders = ids.map(() => "?").join(",");
 
-        const count = db.prepare(`
+        const count = db
+          .prepare(
+            `
           SELECT COUNT(*) AS count
           FROM ${table}
           WHERE id IN (${placeholders})
-        `).get(...ids).count;
+        `,
+          )
+          .get(...ids).count;
 
         return count === ids.length;
       }
 
-
       if (
-        !validIds('genres', genreIds) ||
-        !validIds('authors', authorIds) ||
-        !validIds('moods', moodIds)
+        !validIds("genres", genreIds) ||
+        !validIds("authors", authorIds) ||
+        !validIds("moods", moodIds)
       ) {
-
         return res.status(400).json({
-          error: 'One or more preferences are invalid.'
+          error: "One or more preferences are invalid.",
         });
       }
-
 
       // IMPORTANT:
       // db.transaction() already executes the callback.
       // Do NOT write "const save = ..." followed by "save()".
       db.transaction(() => {
+        db.prepare("DELETE FROM user_genre_interest WHERE user_id = ?").run(
+          userId,
+        );
 
-        db.prepare(
-          'DELETE FROM user_genre_interest WHERE user_id = ?'
-        ).run(userId);
+        db.prepare("DELETE FROM user_author_interest WHERE user_id = ?").run(
+          userId,
+        );
 
-        db.prepare(
-          'DELETE FROM user_author_interest WHERE user_id = ?'
-        ).run(userId);
-
-        db.prepare(
-          'DELETE FROM user_mood_interest WHERE user_id = ?'
-        ).run(userId);
-
+        db.prepare("DELETE FROM user_mood_interest WHERE user_id = ?").run(
+          userId,
+        );
 
         const ig = db.prepare(`
           INSERT INTO user_genre_interest
@@ -665,152 +589,128 @@ app.post(
           VALUES (?, ?, 1.0)
         `);
 
+        genreIds.forEach((id) => ig.run(userId, id));
 
-        genreIds.forEach(
-          id => ig.run(userId, id)
-        );
+        authorIds.forEach((id) => ia.run(userId, id));
 
-        authorIds.forEach(
-          id => ia.run(userId, id)
-        );
-
-        moodIds.forEach(
-          id => im.run(userId, id)
-        );
-
+        moodIds.forEach((id) => im.run(userId, id));
       });
-
 
       res.json({
-        message: 'Preferences saved.'
+        message: "Preferences saved.",
       });
-
     } catch (error) {
-
       console.error(error);
 
       res.status(500).json({
-        error: 'Could not save preferences.'
+        error: "Could not save preferences.",
       });
     }
-  }
+  },
 );
-
 
 // =========================
 // RECOMMENDATION
 // =========================
 
-app.get(
-  '/api/recommendation',
-  requireAuth,
-  (req, res) => {
+app.get("/api/recommendation", requireAuth, (req, res) => {
+  try {
+    const book = getRecommendation(
+      req.session.userId,
+      req.session.skippedBooks || [],
+    );
 
-    try {
-
-      const book =
-        getRecommendation(
-          req.session.userId,
-          req.session.skippedBooks || []
-        );
-
-      if (!book) {
-        return res.status(404).json({
-          error: 'No recommendation available yet.'
-        });
-      }
-
-      res.json(book);
-
-    } catch (error) {
-
-      console.error(error);
-
-      res.status(500).json({
-        error: 'Could not generate recommendation.'
+    if (!book) {
+      return res.status(404).json({
+        error: "No recommendation available yet.",
       });
     }
-  }
-);
 
+    res.json(book);
+  } catch (error) {
+    console.error(error);
+
+    res.status(500).json({
+      error: "Could not generate recommendation.",
+    });
+  }
+});
 
 // =========================
 // BOOK LIST
 // =========================
 
-app.get(
-  '/api/books',
-  (req, res) => {
+app.get("/api/books", (req, res) => {
+  try {
+    const genres = req.query.genres
+      ? String(req.query.genres)
+          .split(",")
+          .map((value) => value.trim())
+          .filter(Boolean)
+      : [];
 
-    try {
+    const moods = req.query.moods
+      ? String(req.query.moods)
+          .split(",")
+          .map((value) => value.trim())
+          .filter(Boolean)
+      : [];
 
-      const genres =
-        req.query.genres
-          ? String(req.query.genres)
-            .split(',')
-            .map(value => value.trim())
-            .filter(Boolean)
-          : [];
+    // Validate genres if provided
 
-      const moods =
-        req.query.moods
-          ? String(req.query.moods)
-            .split(',')
-            .map(value => value.trim())
-            .filter(Boolean)
-          : [];
-
-      // Validate genres if provided
-
-      for (const genre of genres) {
-
-        const validGenre =
-          db.prepare(`
+    for (const genre of genres) {
+      const validGenre = db
+        .prepare(
+          `
       SELECT id
       FROM genres
       WHERE name = ?
-    `).get(genre);
+    `,
+        )
+        .get(genre);
 
-        if (!validGenre) {
-
-          return res.status(400).json({
-            error: `Invalid genre: ${genre}.`
-          });
-
-        }
-
+      if (!validGenre) {
+        return res.status(400).json({
+          error: `Invalid genre: ${genre}.`,
+        });
       }
+    }
 
+    // Validate moods if provided
 
-      // Validate moods if provided
-
-      for (const mood of moods) {
-
-        const validMood =
-          db.prepare(`
+    for (const mood of moods) {
+      const validMood = db
+        .prepare(
+          `
       SELECT id
       FROM moods
       WHERE name = ?
-    `).get(mood);
+    `,
+        )
+        .get(mood);
 
-        if (!validMood) {
-
-          return res.status(400).json({
-            error: `Invalid mood: ${mood}.`
-          });
-
-        }
-
+      if (!validMood) {
+        return res.status(400).json({
+          error: `Invalid mood: ${mood}.`,
+        });
       }
+    }
 
-
-      let query = `
+    let query = `
         SELECT
         b.id,
         b.title,
         b.description,
         a.id AS authorId,
         a.name AS authorName,
+        a.biography AS authorBiography,
+        a.literary_period AS authorLiteraryPeriod,
+        a.literary_style AS authorLiteraryStyle,
+        a.influences AS authorInfluences,
+        a.major_themes AS authorMajorThemes,
+        a.historical_context AS authorHistoricalContext,
+        a.why_they_matter AS authorWhyTheyMatter,
+        a.where_to_start AS authorWhereToStart,
         c.id AS countryId,
         c.name AS countryName,
         r.id AS regionId,
@@ -828,19 +728,15 @@ app.get(
         ON c.region_id = r.id
       `;
 
+    const conditions = [];
+    const params = [];
 
-      const conditions = [];
-      const params = [];
+    // Filter by genres
 
+    if (genres.length > 0) {
+      const placeholders = genres.map(() => "?").join(",");
 
-      // Filter by genres
-
-      if (genres.length > 0) {
-
-        const placeholders =
-          genres.map(() => '?').join(',');
-
-        conditions.push(`
+      conditions.push(`
     EXISTS (
       SELECT 1
       FROM book_genres bg
@@ -851,19 +747,15 @@ app.get(
     )
   `);
 
-        params.push(...genres);
+      params.push(...genres);
+    }
 
-      }
+    // Filter by moods
 
+    if (moods.length > 0) {
+      const placeholders = moods.map(() => "?").join(",");
 
-      // Filter by moods
-
-      if (moods.length > 0) {
-
-        const placeholders =
-          moods.map(() => '?').join(',');
-
-        conditions.push(`
+      conditions.push(`
     EXISTS (
       SELECT 1
       FROM book_moods bm
@@ -874,47 +766,38 @@ app.get(
     )
   `);
 
-        params.push(...moods);
+      params.push(...moods);
+    }
 
-      }
-
-
-
-      if (conditions.length > 0) {
-
-        query += `
-          WHERE ${conditions.join(' AND ')}
-        `;
-
-      }
-
-
+    if (conditions.length > 0) {
       query += `
+          WHERE ${conditions.join(" AND ")}
+        `;
+    }
+
+    query += `
         ORDER BY b.title
       `;
 
+    const books = db.prepare(query).all(...params);
 
-      const books =
-        db.prepare(query).all(...params);
+    const getGenres = db.prepare(`
+  SELECT
+    g.id,
+    g.name,
+    g.parent_id AS parentId
 
+  FROM book_genres bg
 
-      const getGenres = db.prepare(`
-        SELECT
-          g.id,
-          g.name
+  JOIN genres g
+    ON g.id = bg.genre_id
 
-        FROM book_genres bg
+  WHERE bg.book_id = ?
 
-        JOIN genres g
-          ON g.id = bg.genre_id
+  ORDER BY g.name
+`);
 
-        WHERE bg.book_id = ?
-
-        ORDER BY g.name
-      `);
-
-
-      const getMoods = db.prepare(`
+    const getMoods = db.prepare(`
         SELECT
           m.id,
           m.name
@@ -929,86 +812,74 @@ app.get(
         ORDER BY m.name
       `);
 
+    const result = books.map((book) => ({
+      id: book.id,
 
-      const result = books.map(book => ({
+      title: book.title,
 
-        id: book.id,
+      description: book.description,
 
-        title: book.title,
+      author: {
+        id: book.authorId,
+        name: book.authorName,
 
-        description: book.description,
-
-        author: {
-          id: book.authorId,
-          name: book.authorName,
-
-          country: book.countryId
-            ? {
+        country: book.countryId
+          ? {
               id: book.countryId,
-              name: book.countryName
+              name: book.countryName,
             }
-            : null,
+          : null,
 
-          region: book.regionId
-            ? {
+        region: book.regionId
+          ? {
               id: book.regionId,
-              name: book.regionName
+              name: book.regionName,
             }
-            : null,
+          : null,
 
-          profile: {
-            biography: book.authorBiography,
-            literaryPeriod: book.authorLiteraryPeriod,
-            literaryStyle: book.authorLiteraryStyle,
-            influences: book.authorInfluences,
-            majorThemes: book.authorMajorThemes,
-            historicalContext: book.authorHistoricalContext,
-            whyTheyMatter: book.authorWhyTheyMatter,
-            whereToStart: book.authorWhereToStart
-          }
+        profile: {
+          biography: book.authorBiography,
+          literaryPeriod: book.authorLiteraryPeriod,
+          literaryStyle: book.authorLiteraryStyle,
+          influences: book.authorInfluences,
+          majorThemes: book.authorMajorThemes,
+          historicalContext: book.authorHistoricalContext,
+          whyTheyMatter: book.authorWhyTheyMatter,
+          whereToStart: book.authorWhereToStart,
         },
+      },
 
-        genres: getGenres.all(book.id),
+      genres: getGenres.all(book.id),
 
-        moods: getMoods.all(book.id)
+      moods: getMoods.all(book.id),
+    }));
 
-      }));
+    res.json(result);
+  } catch (error) {
+    console.error(error);
 
-
-      res.json(result);
-
-    } catch (error) {
-
-      console.error(error);
-
-      res.status(500).json({
-        error: 'Could not load books.'
-      });
-
-    }
+    res.status(500).json({
+      error: "Could not load books.",
+    });
   }
-);
+});
 
 // =========================
 // BOOK DETAILS
 // =========================
 
-app.get(
-  '/api/book/:id',
-  (req, res) => {
+app.get("/api/book/:id", (req, res) => {
+  const bookId = Number(req.params.id);
 
-    const bookId = Number(req.params.id);
+  if (!Number.isInteger(bookId) || bookId <= 0) {
+    return res.status(400).json({
+      error: "Invalid book ID.",
+    });
+  }
 
-    if (
-      !Number.isInteger(bookId) ||
-      bookId <= 0
-    ) {
-      return res.status(400).json({
-        error: 'Invalid book ID.'
-      });
-    }
-
-    const book = db.prepare(`
+  const book = db
+    .prepare(
+      `
     SELECT
       b.id,
       b.title,
@@ -1044,15 +915,19 @@ app.get(
       ON c.region_id = r.id
 
     WHERE b.id = ?
-  `).get(bookId);
+  `,
+    )
+    .get(bookId);
 
-    if (!book) {
-      return res.status(404).json({
-        error: 'Book not found.'
-      });
-    }
+  if (!book) {
+    return res.status(404).json({
+      error: "Book not found.",
+    });
+  }
 
-    const content = db.prepare(`
+  const content = db
+    .prepare(
+      `
       SELECT
         about,
         story_behind,
@@ -1064,34 +939,46 @@ app.get(
         length
       FROM book_content
       WHERE book_id = ?
-    `).get(bookId);
+    `,
+    )
+    .get(bookId);
 
-    const themes = db.prepare(`
+  const themes = db
+    .prepare(
+      `
       SELECT
         theme,
         description
       FROM book_themes
       WHERE book_id = ?
       ORDER BY id
-    `).all(bookId);
+    `,
+    )
+    .all(bookId);
 
-    const genres = db.prepare(`
-      SELECT
-        g.id,
-        g.name
+  const genres = db
+    .prepare(
+      `
+  SELECT
+    g.id,
+    g.name,
+    g.parent_id AS parentId
 
-      FROM genres g
+  FROM genres g
 
-      JOIN book_genres bg
-        ON bg.genre_id = g.id
+  JOIN book_genres bg
+    ON bg.genre_id = g.id
 
-      WHERE bg.book_id = ?
+  WHERE bg.book_id = ?
 
-      ORDER BY g.name
-    `).all(bookId);
+  ORDER BY g.name
+`,
+    )
+    .all(bookId);
 
-
-    const moods = db.prepare(`
+  const moods = db
+    .prepare(
+      `
       SELECT
         m.id,
         m.name
@@ -1104,79 +991,71 @@ app.get(
       WHERE bm.book_id = ?
 
       ORDER BY m.name
-    `).all(bookId);
+    `,
+    )
+    .all(bookId);
 
+  res.json({
+    id: book.id,
 
-    res.json({
+    title: book.title,
 
-      id: book.id,
+    description: book.description,
 
-      title: book.title,
+    author: {
+      id: book.authorId,
+      name: book.authorName,
 
-      description: book.description,
-
-      author: {
-        id: book.authorId,
-        name: book.authorName,
-
-        country: book.countryId
-          ? {
+      country: book.countryId
+        ? {
             id: book.countryId,
-            name: book.countryName
+            name: book.countryName,
           }
-          : null,
+        : null,
 
-        region: book.regionId
-          ? {
+      region: book.regionId
+        ? {
             id: book.regionId,
-            name: book.regionName
+            name: book.regionName,
           }
-          : null,
+        : null,
 
-        profile: {
-          biography: book.authorBiography,
-          literaryPeriod: book.authorLiteraryPeriod,
-          literaryStyle: book.authorLiteraryStyle,
-          influences: book.authorInfluences,
-          majorThemes: book.authorMajorThemes,
-          historicalContext: book.authorHistoricalContext,
-          whyTheyMatter: book.authorWhyTheyMatter,
-          whereToStart: book.authorWhereToStart
-        }
+      profile: {
+        biography: book.authorBiography,
+        literaryPeriod: book.authorLiteraryPeriod,
+        literaryStyle: book.authorLiteraryStyle,
+        influences: book.authorInfluences,
+        majorThemes: book.authorMajorThemes,
+        historicalContext: book.authorHistoricalContext,
+        whyTheyMatter: book.authorWhyTheyMatter,
+        whereToStart: book.authorWhereToStart,
       },
+    },
 
-      genres,
+    genres,
 
-      moods,
+    moods,
 
-      content,
+    content,
 
-      themes
-
-    });
-  }
-);
-
+    themes,
+  });
+});
 
 // NEW AUTHOR API ROUTE
 
-app.get(
-  '/api/author/:id',
-  (req, res) => {
+app.get("/api/author/:id", (req, res) => {
+  const authorId = Number(req.params.id);
 
-    const authorId =
-      Number(req.params.id);
+  if (!Number.isInteger(authorId) || authorId <= 0) {
+    return res.status(400).json({
+      error: "Invalid author ID.",
+    });
+  }
 
-    if (
-      !Number.isInteger(authorId) ||
-      authorId <= 0
-    ) {
-      return res.status(400).json({
-        error: 'Invalid author ID.'
-      });
-    }
-
-    const author = db.prepare(`
+  const author = db
+    .prepare(
+      `
       SELECT
         a.id,
         a.name,
@@ -1205,15 +1084,19 @@ app.get(
         ON c.region_id = r.id
 
       WHERE a.id = ?
-    `).get(authorId);
+    `,
+    )
+    .get(authorId);
 
-    if (!author) {
-      return res.status(404).json({
-        error: 'Author not found.'
-      });
-    }
+  if (!author) {
+    return res.status(404).json({
+      error: "Author not found.",
+    });
+  }
 
-    const books = db.prepare(`
+  const books = db
+    .prepare(
+      `
       SELECT
         b.id,
         b.title,
@@ -1224,365 +1107,303 @@ app.get(
       WHERE b.author_id = ?
 
       ORDER BY b.title
-    `).all(authorId);
+    `,
+    )
+    .all(authorId);
 
+  for (const book of books) {
+    book.genres = db
+      .prepare(
+        `
+  SELECT
+    g.id,
+    g.name,
+    g.parent_id AS parentId
+  FROM genres g
+  JOIN book_genres bg
+    ON bg.genre_id = g.id
+  WHERE bg.book_id = ?
+  ORDER BY g.name
+`,
+      )
+      .all(book.id);
 
-
-    for (const book of books) {
-
-      book.genres = db.prepare(`
-      SELECT g.id, g.name
-      FROM genres g
-      JOIN book_genres bg
-        ON bg.genre_id = g.id
-      WHERE bg.book_id = ?
-      ORDER BY g.name
-    `).all(book.id);
-
-      book.moods = db.prepare(`
+    book.moods = db
+      .prepare(
+        `
       SELECT m.id, m.name
       FROM moods m
       JOIN book_moods bm
         ON bm.mood_id = m.id
       WHERE bm.book_id = ?
       ORDER BY m.name
-    `).all(book.id);
-
-    }
-
-    res.json({
-
-      id: author.id,
-
-      name: author.name,
-
-      country: author.countryId
-        ? {
-          id: author.countryId,
-          name: author.countryName
-        }
-        : null,
-
-      region: author.regionId
-        ? {
-          id: author.regionId,
-          name: author.regionName
-        }
-        : null,
-
-      profile: {
-
-        biography:
-          author.biography,
-
-        literaryPeriod:
-          author.literary_period,
-
-        literaryStyle:
-          author.literary_style,
-
-        influences:
-          author.influences,
-
-        majorThemes:
-          author.major_themes,
-
-        historicalContext:
-          author.historical_context,
-
-        whyTheyMatter:
-          author.why_they_matter,
-
-        whereToStart:
-          author.where_to_start
-
-      },
-
-      books
-
-    });
-
+    `,
+      )
+      .all(book.id);
   }
-);
 
+  res.json({
+    id: author.id,
+
+    name: author.name,
+
+    country: author.countryId
+      ? {
+          id: author.countryId,
+          name: author.countryName,
+        }
+      : null,
+
+    region: author.regionId
+      ? {
+          id: author.regionId,
+          name: author.regionName,
+        }
+      : null,
+
+    profile: {
+      biography: author.biography,
+
+      literaryPeriod: author.literary_period,
+
+      literaryStyle: author.literary_style,
+
+      influences: author.influences,
+
+      majorThemes: author.major_themes,
+
+      historicalContext: author.historical_context,
+
+      whyTheyMatter: author.why_they_matter,
+
+      whereToStart: author.where_to_start,
+    },
+
+    books,
+  });
+});
 
 // =========================
 // SKIP
 // =========================
 
 app.post(
-  '/api/skip',
+  "/api/skip",
   requireAuth,
   writeLimiter,
   requireSameOrigin,
   (req, res) => {
-
     const bookId = Number(req.body.bookId);
 
-    if (
-      !Number.isInteger(bookId) ||
-      bookId <= 0
-    ) {
+    if (!Number.isInteger(bookId) || bookId <= 0) {
       return res.status(400).json({
-        error: 'Invalid book ID.'
+        error: "Invalid book ID.",
       });
     }
 
-
-    const book = db.prepare(
-      'SELECT id FROM books WHERE id = ?'
-    ).get(bookId);
-
+    const book = db.prepare("SELECT id FROM books WHERE id = ?").get(bookId);
 
     if (!book) {
       return res.status(404).json({
-        error: 'Book not found.'
+        error: "Book not found.",
       });
     }
 
-
     req.session.skippedBooks = [
-      ...new Set([
-        ...(req.session.skippedBooks || []),
-        bookId
-      ])
+      ...new Set([...(req.session.skippedBooks || []), bookId]),
     ];
 
-
-    req.session.save(error => {
-
+    req.session.save((error) => {
       if (error) {
         console.error(error);
 
         return res.status(500).json({
-          error: 'Could not save skipped book.'
+          error: "Could not save skipped book.",
         });
       }
 
       res.json({
-        message: 'Book skipped.'
+        message: "Book skipped.",
       });
     });
-  }
+  },
 );
-
 
 // =========================
 // FEEDBACK
 // =========================
 
 app.post(
-  '/api/feedback',
+  "/api/feedback",
   requireAuth,
   writeLimiter,
   requireSameOrigin,
   (req, res) => {
-
     try {
+      const bookId = Number(req.body.bookId);
 
-      const bookId =
-        Number(req.body.bookId);
+      const rating = Number(req.body.rating);
 
-      const rating =
-        Number(req.body.rating);
-
-      const reasonType =
-        req.body.reasonType || 'overall';
+      const reasonType = req.body.reasonType || "overall";
 
       const reasonValueId =
-        req.body.reasonValueId == null
-          ? null
-          : Number(req.body.reasonValueId);
+        req.body.reasonValueId == null ? null : Number(req.body.reasonValueId);
 
-
-      if (
-        !Number.isInteger(bookId) ||
-        bookId <= 0
-      ) {
+      if (!Number.isInteger(bookId) || bookId <= 0) {
         return res.status(400).json({
-          error: 'Invalid book ID.'
+          error: "Invalid book ID.",
         });
       }
-
 
       if (![1, -1].includes(rating)) {
         return res.status(400).json({
-          error: 'Rating must be 1 or -1.'
+          error: "Rating must be 1 or -1.",
         });
       }
 
-
-      if (
-        ![
-          'overall',
-          'genre',
-          'mood',
-          'author'
-        ].includes(reasonType)
-      ) {
+      if (!["overall", "genre", "mood", "author"].includes(reasonType)) {
         return res.status(400).json({
-          error: 'Invalid feedback reason.'
+          error: "Invalid feedback reason.",
         });
       }
 
-
-      const book = db.prepare(`
+      const book = db
+        .prepare(
+          `
         SELECT id, author_id
         FROM books
         WHERE id = ?
-      `).get(bookId);
-
+      `,
+        )
+        .get(bookId);
 
       if (!book) {
         return res.status(404).json({
-          error: 'Book not found.'
+          error: "Book not found.",
         });
       }
 
-
       // Prevent the same user from rating
       // the same book multiple times.
-      const existingFeedback = db.prepare(`
+      const existingFeedback = db
+        .prepare(
+          `
         SELECT id
         FROM feedback
         WHERE user_id = ?
         AND book_id = ?
         LIMIT 1
-      `).get(
-        req.session.userId,
-        bookId
-      );
-
+      `,
+        )
+        .get(req.session.userId, bookId);
 
       if (existingFeedback) {
         return res.status(409).json({
-          error: 'You have already rated this book.'
+          error: "You have already rated this book.",
         });
       }
 
-
-      if (reasonType !== 'overall') {
-
-        if (
-          !Number.isInteger(reasonValueId) ||
-          reasonValueId <= 0
-        ) {
+      if (reasonType !== "overall") {
+        if (!Number.isInteger(reasonValueId) || reasonValueId <= 0) {
           return res.status(400).json({
-            error: 'Choose a specific reason.'
+            error: "Choose a specific reason.",
           });
         }
 
-
         let valid = false;
 
-
-        if (reasonType === 'genre') {
-
-          valid = !!db.prepare(`
+        if (reasonType === "genre") {
+          valid = !!db
+            .prepare(
+              `
             SELECT 1
             FROM book_genres
             WHERE book_id = ?
             AND genre_id = ?
-          `).get(
-            bookId,
-            reasonValueId
-          );
+          `,
+            )
+            .get(bookId, reasonValueId);
         }
 
-
-        if (reasonType === 'mood') {
-
-          valid = !!db.prepare(`
+        if (reasonType === "mood") {
+          valid = !!db
+            .prepare(
+              `
             SELECT 1
             FROM book_moods
             WHERE book_id = ?
             AND mood_id = ?
-          `).get(
-            bookId,
-            reasonValueId
-          );
+          `,
+            )
+            .get(bookId, reasonValueId);
         }
 
-
-        if (reasonType === 'author') {
-
-          valid =
-            book.author_id === reasonValueId;
+        if (reasonType === "author") {
+          valid = book.author_id === reasonValueId;
         }
-
 
         if (!valid) {
-
           return res.status(400).json({
-            error:
-              `That ${reasonType} does not apply to this book.`
+            error: `That ${reasonType} does not apply to this book.`,
           });
         }
       }
-
 
       recordFeedback(
         req.session.userId,
         bookId,
         rating,
         reasonType,
-        reasonValueId
+        reasonValueId,
       );
 
-
       res.json({
-        message: 'Feedback recorded.'
+        message: "Feedback recorded.",
       });
-
     } catch (error) {
-
       console.error(error);
 
       res.status(500).json({
-        error: 'Could not save feedback.'
+        error: "Could not save feedback.",
       });
     }
-  }
+  },
 );
-
 
 // =========================
 // REGION / COUNTRY API
 // =========================
 
-app.get('/api/regions', (req, res) => {
-
+app.get("/api/regions", (req, res) => {
   try {
-
-    const regions = db.prepare(`
+    const regions = db
+      .prepare(
+        `
       SELECT
         id,
         name,
         description
       FROM regions
       ORDER BY name
-    `).all();
+    `,
+      )
+      .all();
 
     res.json(regions);
-
   } catch (error) {
-
     console.error(error);
 
     res.status(500).json({
-      error: 'Could not load regions.'
+      error: "Could not load regions.",
     });
-
   }
-
 });
 
-
-app.get('/api/countries', (req, res) => {
-
+app.get("/api/countries", (req, res) => {
   try {
-
-    const countries = db.prepare(`
+    const countries = db
+      .prepare(
+        `
       SELECT
         c.id,
         c.name,
@@ -1593,91 +1414,82 @@ app.get('/api/countries', (req, res) => {
       JOIN regions r
         ON c.region_id = r.id
       ORDER BY r.name, c.name
-    `).all();
+    `,
+      )
+      .all();
 
     res.json(countries);
-
   } catch (error) {
-
     console.error(error);
 
     res.status(500).json({
-      error: 'Could not load countries.'
+      error: "Could not load countries.",
     });
-
   }
-
 });
-
 
 // =========================
 // GENRE / MOOD API
 // =========================
 
-app.get('/api/genres', (req, res) => {
-
+app.get("/api/genres", (req, res) => {
   try {
-
-    const genres = db.prepare(`
-      SELECT
-        id,
-        name
-      FROM genres
-      ORDER BY name
-    `).all();
+    const genres = db
+      .prepare(
+        `
+  SELECT
+    id,
+    name,
+    parent_id AS parentId
+  FROM genres
+  ORDER BY name
+`,
+      )
+      .all();
 
     res.json(genres);
-
   } catch (error) {
-
     console.error(error);
 
     res.status(500).json({
-      error: 'Could not load genres.'
+      error: "Could not load genres.",
     });
-
   }
-
 });
 
-
-app.get('/api/moods', (req, res) => {
-
+app.get("/api/moods", (req, res) => {
   try {
-
-    const moods = db.prepare(`
+    const moods = db
+      .prepare(
+        `
       SELECT
         id,
         name
       FROM moods
       ORDER BY name
-    `).all();
+    `,
+      )
+      .all();
 
     res.json(moods);
-
   } catch (error) {
-
     console.error(error);
 
     res.status(500).json({
-      error: 'Could not load moods.'
+      error: "Could not load moods.",
     });
-
   }
-
 });
-
-
 
 // =========================
 // AUTHORS API
 // =========================
 
-app.get('/api/authors', (req, res) => {
-
+app.get("/api/authors", (req, res) => {
   try {
-
-    const authors = db.prepare(`
+    const authors = db
+      .prepare(
+        `
       SELECT
         a.id,
         a.name,
@@ -1705,25 +1517,27 @@ app.get('/api/authors', (req, res) => {
         ON c.region_id = r.id
 
       ORDER BY a.name
-    `).all();
+    `,
+      )
+      .all();
 
     res.json(
-      authors.map(author => ({
+      authors.map((author) => ({
         id: author.id,
         name: author.name,
 
         country: author.countryId
           ? {
-            id: author.countryId,
-            name: author.countryName
-          }
+              id: author.countryId,
+              name: author.countryName,
+            }
           : null,
 
         region: author.regionId
           ? {
-            id: author.regionId,
-            name: author.regionName
-          }
+              id: author.regionId,
+              name: author.regionName,
+            }
           : null,
 
         profile: {
@@ -1734,136 +1548,18 @@ app.get('/api/authors', (req, res) => {
           majorThemes: author.major_themes,
           historicalContext: author.historical_context,
           whyTheyMatter: author.why_they_matter,
-          whereToStart: author.where_to_start
-        }
-      }))
+          whereToStart: author.where_to_start,
+        },
+      })),
     );
-
   } catch (error) {
-
     console.error(error);
 
     res.status(500).json({
-      error: 'Could not load authors.'
+      error: "Could not load authors.",
     });
-
   }
-
 });
-
-
-// =========================
-// BOOKS API
-// =========================
-
-app.get('/api/books', (req, res) => {
-
-  try {
-
-    const books = db.prepare(`
-      SELECT
-        b.id,
-        b.title,
-        b.description,
-
-        a.id AS authorId,
-        a.name AS authorName,
-
-        c.id AS countryId,
-        c.name AS countryName,
-
-        r.id AS regionId,
-        r.name AS regionName
-
-      FROM books b
-
-      JOIN authors a
-        ON b.author_id = a.id
-
-      LEFT JOIN countries c
-        ON a.country_id = c.id
-
-      LEFT JOIN regions r
-        ON c.region_id = r.id
-
-      ORDER BY b.title
-    `).all();
-
-    const getGenres = db.prepare(`
-      SELECT
-        g.id,
-        g.name
-      FROM genres g
-
-      JOIN book_genres bg
-        ON bg.genre_id = g.id
-
-      WHERE bg.book_id = ?
-
-      ORDER BY g.name
-    `);
-
-    const getMoods = db.prepare(`
-      SELECT
-        m.id,
-        m.name
-      FROM moods m
-
-      JOIN book_moods bm
-        ON bm.mood_id = m.id
-
-      WHERE bm.book_id = ?
-
-      ORDER BY m.name
-    `);
-
-    const result = books.map(book => ({
-
-      id: book.id,
-
-      title: book.title,
-
-      description: book.description,
-
-      author: {
-        id: book.authorId,
-        name: book.authorName,
-
-        country: book.countryId
-          ? {
-            id: book.countryId,
-            name: book.countryName
-          }
-          : null,
-
-        region: book.regionId
-          ? {
-            id: book.regionId,
-            name: book.regionName
-          }
-          : null
-      },
-
-      genres: getGenres.all(book.id),
-
-      moods: getMoods.all(book.id)
-
-    }));
-
-    res.json(result);
-
-  } catch (error) {
-
-    console.error(error);
-
-    res.status(500).json({
-      error: 'Could not load books.'
-    });
-
-  }
-
-});
-
 
 // =========================
 // START SERVER
@@ -1871,7 +1567,9 @@ app.get('/api/books', (req, res) => {
 
 app.use((err, req, res, next) => {
   console.error(err);
-  res.status(500).json({ error: 'Something went wrong.' });
+  res.status(500).json({ error: "Something went wrong." });
 });
 
-app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+app.listen(PORT, () =>
+  console.log(`Server running on http://localhost:${PORT}`),
+);

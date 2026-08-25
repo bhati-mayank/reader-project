@@ -6,8 +6,16 @@ CREATE TABLE IF NOT EXISTS users (
 );
 
 CREATE TABLE IF NOT EXISTS genres (
+
   id INTEGER PRIMARY KEY AUTOINCREMENT,
-  name TEXT UNIQUE NOT NULL
+
+  name TEXT UNIQUE NOT NULL,
+
+  parent_id INTEGER,
+
+  FOREIGN KEY (parent_id)
+    REFERENCES genres(id)
+
 );
 
 CREATE TABLE IF NOT EXISTS regions (

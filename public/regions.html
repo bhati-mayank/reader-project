@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Explore by Region — Reader</title>
+
+    <style>
+      body {
+        margin: 0;
+        background: #111;
+        color: #eee;
+        font-family: Georgia, serif;
+      }
+
+      main {
+        max-width: 1100px;
+        margin: auto;
+        padding: 80px 40px;
+      }
+
+      .back {
+        display: inline-block;
+        margin-bottom: 70px;
+        color: #aaa;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+      }
+
+      .back:hover {
+        color: #eee;
+      }
+
+      .label {
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: #9bb7ae;
+        font-size: 12px;
+        margin-bottom: 20px;
+      }
+
+      h1 {
+        font-size: 72px;
+        line-height: 1.05;
+        margin: 0 0 20px;
+      }
+
+      .intro {
+        max-width: 720px;
+        color: #aaa;
+        font-family: Arial, sans-serif;
+        font-size: 18px;
+        line-height: 1.7;
+        margin-bottom: 70px;
+      }
+
+      .regions {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+        gap: 20px;
+      }
+
+      .region-card {
+        border: 1px solid #333;
+        border-radius: 14px;
+        padding: 30px;
+        background: #181a19;
+        cursor: pointer;
+
+        transition:
+          border-color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .region-card:hover {
+        border-color: #555;
+        transform: translateY(-3px);
+      }
+
+      .region-card h2 {
+        margin: 0 0 15px;
+        font-size: 32px;
+      }
+
+      .region-card p {
+        margin: 0;
+        color: #aaa;
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+      }
+
+      .region-card .explore {
+        display: inline-block;
+        margin-top: 25px;
+        color: #9bb7ae;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+      }
+
+      .region-stats {
+        display: flex;
+        gap: 18px;
+        margin-top: 22px;
+        padding-top: 18px;
+        border-top: 1px solid #292b2a;
+        color: #777;
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        flex-wrap: wrap;
+      }
+
+      .region-stats span {
+        display: flex;
+        gap: 5px;
+      }
+
+      .region-stats strong {
+        color: #aaa;
+        font-weight: 600;
+      }
+
+      .region-path {
+        margin-top: 50px;
+        color: #777;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+      }
+
+      .region-back {
+        display: inline-block;
+        margin-top: 15px;
+        color: #888;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+      }
+
+      .region-back:hover {
+        color: #eee;
+      }
+
+      .region-back:focus-visible {
+        outline: 2px solid #9bb7ae;
+        outline-offset: 4px;
+      }
+
+      .region-path strong {
+        color: #aaa;
+        font-weight: normal;
+      }
+
+      .country-section,
+      .author-section {
+        margin-top: 70px;
+      }
+
+      .country-section h2,
+      .author-section h2 {
+        font-size: 42px;
+        margin-bottom: 30px;
+      }
+
+      .country-card,
+      .author-card {
+        border-top: 1px solid #333;
+        padding: 25px 0;
+      }
+
+      .author-location {
+        margin-top: 8px;
+        color: #777;
+        font-family: Arial, sans-serif;
+        font-size: 13px;
+      }
+
+      .author-book-count {
+        margin-top: 12px;
+        color: #666;
+        font-family: Arial, sans-serif;
+        font-size: 13px;
+      }
+
+      .country-button,
+      .author-button {
+        background: none;
+        border: none;
+        padding: 0;
+        color: #eee;
+        font-family: Georgia, serif;
+        font-size: 27px;
+        cursor: pointer;
+        text-align: left;
+      }
+
+      .country-button:hover,
+      .author-button:hover {
+        color: #9bb7ae;
+      }
+
+      .country-description {
+        color: #888;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 10px 0 0;
+      }
+
+      .country-stats {
+        margin-top: 12px;
+        color: #666;
+        font-family: Arial, sans-serif;
+        font-size: 13px;
+      }
+
+      .author-books {
+        margin-top: 20px;
+        padding-left: 25px;
+        border-left: 1px solid #333;
+      }
+
+      .book-link {
+        display: block;
+        color: #aaa;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-size: 15px;
+        padding: 8px 0;
+      }
+
+      .book-link:hover {
+        color: #eee;
+      }
+
+      .empty {
+        color: #888;
+        font-family: Arial, sans-serif;
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      @media (max-width: 700px) {
+        main {
+          padding: 60px 25px;
+        }
+
+        h1 {
+          font-size: 48px;
+        }
+
+        .intro {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <a href="/" class="back"> ← Back to Reader </a>
+
+      <div class="label">Explore literature by place</div>
+
+      <h1>Regions</h1>
+
+      <p class="intro">
+        Travel through the world's literary traditions — from regions, to
+        countries, to the writers and books that shaped them.
+      </p>
+
+      <div id="regions" class="regions">
+        <p class="empty">Loading regions...</p>
+      </div>
+
+      <div id="region-path" class="region-path hidden">
+        <span>Regions</span>
+
+        <span> / </span>
+
+        <strong id="current-region"></strong>
+      </div>
+
+      <a href="/regions.html" class="region-back"> ← All regions </a>
+
+      <section id="countries-section" class="country-section hidden">
+        <h2 id="countries-title">Countries</h2>
+
+        <div id="countries"></div>
+      </section>
+
+      <a
+        href="#countries-section"
+        id="back-to-countries"
+        class="region-back hidden"
+      >
+        ← Back to countries
+      </a>
+
+      <section id="authors-section" class="author-section hidden">
+        <h2 id="authors-title">Authors</h2>
+
+        <div id="authors"></div>
+      </section>
+    </main>
+
+    <script>
+      const regionsContainer = document.getElementById("regions");
+
+      const countriesSection = document.getElementById("countries-section");
+
+      const countriesContainer = document.getElementById("countries");
+
+      const authorsSection = document.getElementById("authors-section");
+
+      const authorsContainer = document.getElementById("authors");
+
+      let regions = [];
+      let countries = [];
+      let authors = [];
+      let books = [];
+
+      function escapeHtml(value) {
+        const div = document.createElement("div");
+
+        div.textContent = value ?? "";
+
+        return div.innerHTML;
+      }
+
+      async function loadData() {
+        const [
+          regionsResponse,
+          countriesResponse,
+          authorsResponse,
+          booksResponse,
+        ] = await Promise.all([
+          fetch("/api/regions"),
+
+          fetch("/api/countries"),
+
+          fetch("/api/authors"),
+
+          fetch("/api/books"),
+        ]);
+
+        if (
+          !regionsResponse.ok ||
+          !countriesResponse.ok ||
+          !authorsResponse.ok ||
+          !booksResponse.ok
+        ) {
+          throw new Error("Could not load regional data.");
+        }
+
+        regions = await regionsResponse.json();
+
+        countries = await countriesResponse.json();
+
+        authors = await authorsResponse.json();
+
+        books = await booksResponse.json();
+
+        renderRegions();
+      }
+
+      function renderRegions() {
+        regionsContainer.innerHTML = regions
+          .map((region) => {
+            const regionCountries = countries.filter(
+              (country) => country.regionId === region.id,
+            );
+
+            const countryIds = new Set(
+              regionCountries.map((country) => country.id),
+            );
+
+            const regionAuthors = authors.filter(
+              (author) => author.country && countryIds.has(author.country.id),
+            );
+
+            const authorIds = new Set(regionAuthors.map((author) => author.id));
+
+            const regionBooks = books.filter(
+              (book) => book.author && authorIds.has(book.author.id),
+            );
+
+            return `
+
+        <article
+            class="region-card"
+            data-region-id="${region.id}"
+        >
+
+            <h2>
+                ${escapeHtml(region.name)}
+            </h2>
+
+            <p>
+                ${escapeHtml(
+                  region.description ||
+                    "Explore the literature of this region.",
+                )}
+            </p>
+
+            <div class="region-stats">
+
+                <span>
+                    <strong>${regionCountries.length}</strong>
+                    ${regionCountries.length === 1 ? "country" : "countries"}
+                </span>
+
+                <span>
+                    <strong>${regionAuthors.length}</strong>
+                    ${regionAuthors.length === 1 ? "author" : "authors"}
+                </span>
+
+                <span>
+                    <strong>${regionBooks.length}</strong>
+                    ${regionBooks.length === 1 ? "book" : "books"}
+                </span>
+
+            </div>
+
+            <span class="explore">
+                Explore region →
+            </span>
+
+        </article>
+
+        `;
+          })
+          .join("");
+
+        document.querySelectorAll(".region-card").forEach((card) => {
+          card.onclick = () => {
+            showCountries(Number(card.dataset.regionId));
+          };
+        });
+      }
+      function showCountries(regionId) {
+        const region = regions.find((item) => item.id === regionId);
+
+        if (!region) {
+          return;
+        }
+
+        document.getElementById("current-region").textContent = region.name;
+
+        document.getElementById("region-path").classList.remove("hidden");
+
+        const regionCountries = countries.filter(
+          (country) => country.regionId === regionId,
+        );
+
+        const countryCount = regionCountries.length;
+
+        document.getElementById("countries-title").textContent =
+          `${region.name} · ${countryCount} ${
+            countryCount === 1 ? "country" : "countries"
+          }`;
+
+        countriesContainer.innerHTML = regionCountries.length
+          ? regionCountries
+              .map((country) => {
+                const countryAuthors = authors.filter(
+                  (author) =>
+                    author.country && author.country.id === country.id,
+                );
+
+                const countryAuthorCount = countryAuthors.length;
+
+                const countryAuthorIds = new Set(
+                  countryAuthors.map((author) => author.id),
+                );
+
+                const countryBookCount = books.filter(
+                  (book) => book.author && countryAuthorIds.has(book.author.id),
+                ).length;
+
+                return `
+
+
+
+
+
+
+
+                    <div class="country-card">
+
+    <button
+        class="country-button"
+        data-country-id="${country.id}"
+    >
+        ${escapeHtml(country.name)}
+    </button>
+
+    ${
+      country.description
+        ? `
+            <p class="country-description">
+                ${escapeHtml(country.description)}
+            </p>
+        `
+        : ""
+    }
+
+    <div class="country-stats">
+        ${countryAuthorCount}
+        ${countryAuthorCount === 1 ? "author" : "authors"}
+        ·
+        ${countryBookCount}
+        ${countryBookCount === 1 ? "book" : "books"}
+    </div>
+
+</div>
+
+`;
+              })
+              .join("")
+          : `
+        <p class="empty">
+          No countries have been added yet.
+        </p>
+      `;
+
+        countriesSection.classList.remove("hidden");
+
+        authorsSection.classList.add("hidden");
+
+        document.getElementById("back-to-countries").classList.add("hidden");
+
+        document.querySelectorAll(".country-button").forEach((button) => {
+          button.onclick = () => {
+            const countryId = Number(button.dataset.countryId);
+
+            const params = new URLSearchParams(window.location.search);
+
+            params.set("region", regionId);
+
+            params.set("country", countryId);
+
+            history.replaceState(
+              null,
+              "",
+              `/regions.html?${params.toString()}`,
+            );
+
+            showAuthors(countryId);
+          };
+        });
+
+        countriesSection.scrollIntoView({
+          behavior: "smooth",
+        });
+      }
+
+      function showAuthors(countryId) {
+        const country = countries.find((item) => item.id === countryId);
+
+        if (!country) {
+          return;
+        }
+
+        const countryAuthors = authors.filter(
+          (author) => author.country && author.country.id === countryId,
+        );
+
+        const authorCount = countryAuthors.length;
+
+        document.getElementById("authors-title").textContent =
+          `${country.name} · ${authorCount} ${
+            authorCount === 1 ? "author" : "authors"
+          }`;
+
+        authorsContainer.innerHTML = countryAuthors.length
+          ? countryAuthors
+              .map((author) => {
+                const authorBooks = books.filter(
+                  (book) => book.author && book.author.id === author.id,
+                );
+
+                const bookCount = authorBooks.length;
+
+                return `
+
+  <div class="author-card">
+
+    <a
+      class="author-button"
+      href="/author.html?id=${author.id}"
+    >
+      ${escapeHtml(author.name)}
+    </a>
+
+
+    <div class="author-book-count">
+  ${bookCount === 1 ? "1 book" : `${bookCount} books`}
+</div>
+
+    ${
+      author.country
+        ? `
+      <div class="author-location">
+        ${escapeHtml(author.country.name)}
+      </div>
+    `
+        : ""
+    }
+
+
+    <div
+      class="author-books"
+      id="books-${author.id}"
+    >
+
+      ${
+        authorBooks.length
+          ? authorBooks
+              .map(
+                (book) => `
+
+              <a
+                class="book-link"
+                href="/?book=${book.id}"
+              >
+                ${escapeHtml(book.title)}
+              </a>
+
+            `,
+              )
+              .join("")
+          : `
+              <p class="empty">
+                No books have been added yet.
+              </p>
+            `
+      }
+
+    </div>
+
+  </div>
+
+`;
+              })
+              .join("")
+          : `
+        <p class="empty">
+          No authors have been added yet.
+        </p>
+      `;
+
+        authorsSection.classList.remove("hidden");
+
+        document.getElementById("back-to-countries").classList.remove("hidden");
+
+        authorsSection.scrollIntoView({
+          behavior: "smooth",
+        });
+      }
+
+      const regionParams = new URLSearchParams(window.location.search);
+
+      const requestedRegion = regionParams.get("region");
+
+      loadData()
+        .then(() => {
+          if (requestedRegion) {
+            const regionId = Number(requestedRegion);
+
+            showCountries(regionId);
+
+            const requestedCountry = regionParams.get("country");
+
+            if (requestedCountry) {
+              showAuthors(Number(requestedCountry));
+            }
+          }
+        })
+        .catch((error) => {
+          console.error(error);
+
+          regionsContainer.innerHTML = `
+      <p class="empty">
+        Could not load the literary regions.
+        Please try again.
+      </p>
+    `;
+        });
+    </script>
+  </body>
+</html>

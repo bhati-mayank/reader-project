@@ -1,341 +1,305 @@
-<!DOCTYPE html>
+<!doctype html>
 
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
 
-<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <meta charset="UTF-8">
+    <title>Author — Reader</title>
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Author — Reader</title>
-
-  <style>
-    body {
-      margin: 0;
-      background: #111;
-      color: #eee;
-      font-family: Georgia, serif;
-    }
-
-    main {
-      max-width: 1100px;
-      margin: auto;
-      padding: 100px 40px;
-    }
-
-    .label {
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      color: #9bb7ae;
-      font-size: 12px;
-      margin-bottom: 20px;
-    }
-
-    h1 {
-      font-size: 72px;
-      margin: 0 0 15px;
-      line-height: 1.05;
-    }
-
-    .location {
-      color: #aaa;
-      font-size: 18px;
-      margin-bottom: 70px;
-    }
-
-    section {
-      border-top: 1px solid #333;
-      padding: 60px 0;
-    }
-
-    h2 {
-      font-size: 42px;
-      margin-bottom: 25px;
-    }
-
-    p {
-      max-width: 800px;
-      line-height: 1.8;
-      color: #aaa;
-      font-family: Arial, sans-serif;
-      font-size: 17px;
-    }
-
-    .books {
-      display: grid;
-      grid-template-columns:
-        repeat(auto-fit, minmax(250px, 1fr));
-
-      gap: 20px;
-    }
-
-    .book {
-      border: 1px solid #333;
-      padding: 25px;
-      border-radius: 12px;
-      background: #181a19;
-    }
-
-    .book h3 {
-      margin-top: 0;
-      font-size: 24px;
-    }
-
-    .book a {
-      color: #eee;
-      text-decoration: none;
-    }
-
-    .book a:hover {
-      text-decoration: underline;
-    }
-
-    .book {
-      transition:
-        border-color .2s ease,
-        transform .2s ease;
-    }
-
-    .book:hover {
-      border-color: #555;
-      transform: translateY(-2px);
-    }
-
-    .book a:focus-visible,
-    .back:focus-visible {
-      outline: 2px solid #9bb7ae;
-      outline-offset: 4px;
-    }
-
-    .book-count {
-      margin-top: -10px;
-      margin-bottom: 30px;
-      color: #777;
-      font-size: 14px;
-    }
-
-    .book-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 20px;
-    }
-
-    .book-tag {
-      border: 1px solid #444;
-      border-radius: 20px;
-      padding: 6px 10px;
-      font-family: Arial, sans-serif;
-      font-size: 12px;
-      color: #aaa;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 50px;
-      color: #aaa;
-      text-decoration: none;
-      font-family: Arial, sans-serif;
-    }
-
-    .author-nav {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 50px;
-      font-family: Arial, sans-serif;
-      color: #666;
-    }
-
-    .author-nav .back {
-      margin-bottom: 0;
-    }
-
-    .profile-grid {
-      display: grid;
-      grid-template-columns:
-        repeat(auto-fit, minmax(280px, 1fr));
-
-      gap: 20px;
-      margin-top: 35px;
-    }
-
-    .profile-card {
-      border: 1px solid #333;
-      border-radius: 12px;
-      padding: 25px;
-      background: #181a19;
-    }
-
-    .profile-card h3 {
-      margin-top: 0;
-      font-size: 22px;
-    }
-
-    .profile-card p {
-      margin-bottom: 0;
-      font-size: 15px;
-    }
-
-    .start-box {
-      border: 1px solid #333;
-      border-radius: 14px;
-      padding: 30px;
-      background: #181a19;
-      margin-top: 30px;
-    }
-
-    .start-box h3 {
-      font-size: 26px;
-      margin-top: 0;
-    }
-
-    .start-box a {
-      color: #eee;
-      text-decoration: none;
-    }
-
-    .start-box a:hover {
-      text-decoration: underline;
-    }
-
-    @media (max-width: 700px) {
+    <style>
+      body {
+        margin: 0;
+        background: #111;
+        color: #eee;
+        font-family: Georgia, serif;
+      }
 
       main {
-        padding: 60px 25px;
+        max-width: 1100px;
+        margin: auto;
+        padding: 100px 40px;
+      }
+
+      .label {
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: #9bb7ae;
+        font-size: 12px;
+        margin-bottom: 20px;
       }
 
       h1 {
-        font-size: 48px;
-      }
-
-      h2 {
-        font-size: 34px;
-      }
-
-      .author-nav {
-        margin-bottom: 35px;
-      }
-
-      .profile-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .books {
-        grid-template-columns: 1fr;
-      }
-
-      .book {
-        padding: 22px;
+        font-size: 72px;
+        margin: 0 0 15px;
+        line-height: 1.05;
       }
 
       .location {
+        color: #aaa;
+        font-size: 18px;
+        margin-bottom: 70px;
+      }
+
+      section {
+        border-top: 1px solid #333;
+        padding: 60px 0;
+      }
+
+      h2 {
+        font-size: 42px;
+        margin-bottom: 25px;
+      }
+
+      p {
+        max-width: 800px;
+        line-height: 1.8;
+        color: #aaa;
+        font-family: Arial, sans-serif;
+        font-size: 17px;
+      }
+
+      .books {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+        gap: 20px;
+      }
+
+      .book {
+        border: 1px solid #333;
+        padding: 25px;
+        border-radius: 12px;
+        background: #181a19;
+      }
+
+      .book h3 {
+        margin-top: 0;
+        font-size: 24px;
+      }
+
+      .book a {
+        color: #eee;
+        text-decoration: none;
+      }
+
+      .book a:hover {
+        text-decoration: underline;
+      }
+
+      .book {
+        transition:
+          border-color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .book:hover {
+        border-color: #555;
+        transform: translateY(-2px);
+      }
+
+      .book a:focus-visible,
+      .back:focus-visible {
+        outline: 2px solid #9bb7ae;
+        outline-offset: 4px;
+      }
+
+      .book-count {
+        margin-top: -10px;
+        margin-bottom: 30px;
+        color: #777;
+        font-size: 14px;
+      }
+
+      .book-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 20px;
+      }
+
+      .book-tag {
+        border: 1px solid #444;
+        border-radius: 20px;
+        padding: 6px 10px;
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        color: #aaa;
+      }
+
+      .back {
+        display: inline-block;
         margin-bottom: 50px;
+        color: #aaa;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
       }
 
-    }
-  </style>
-
-</head>
-
-
-<body>
-
-  <main>
-
-    <div class="author-nav">
-
-      <a href="/" class="back">
-        ← Back to Reader
-      </a>
-
-      <span> / </span>
-
-      <span>Author</span>
-
-    </div>
-
-    <div id="author-page">
-
-      Loading author...
-
-    </div>
-
-  </main>
-
-
-  <script>
-
-    async function loadAuthor() {
-
-      const authorPage =
-        document.getElementById('author-page');
-
-      const params =
-        new URLSearchParams(
-          window.location.search
-        );
-
-      const authorId =
-        params.get('id');
-
-
-      if (!authorId) {
-
-        authorPage.innerHTML =
-          '<p>Author not found.</p>';
-
-        return;
+      .author-nav {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 50px;
+        font-family: Arial, sans-serif;
+        color: #666;
       }
 
+      .author-nav .back {
+        margin-bottom: 0;
+      }
 
-      try {
+      .profile-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 
-        const response =
-          await fetch(
-            `/api/author/${authorId}`
-          );
+        gap: 20px;
+        margin-top: 35px;
+      }
 
+      .profile-card {
+        border: 1px solid #333;
+        border-radius: 12px;
+        padding: 25px;
+        background: #181a19;
+      }
 
-        if (!response.ok) {
-          throw new Error(
-            'Author not found.'
-          );
+      .profile-card h3 {
+        margin-top: 0;
+        font-size: 22px;
+      }
+
+      .profile-card p {
+        margin-bottom: 0;
+        font-size: 15px;
+      }
+
+      .start-box {
+        border: 1px solid #333;
+        border-radius: 14px;
+        padding: 30px;
+        background: #181a19;
+        margin-top: 30px;
+      }
+
+      .start-box h3 {
+        font-size: 26px;
+        margin-top: 0;
+      }
+
+      .start-box a {
+        color: #eee;
+        text-decoration: none;
+      }
+
+      .start-box a:hover {
+        text-decoration: underline;
+      }
+
+      @media (max-width: 700px) {
+        main {
+          padding: 60px 25px;
         }
 
-
-        const author =
-          await response.json();
-
-
-        if (!author || !author.name) {
-          throw new Error(
-            'Author not found.'
-          );
+        h1 {
+          font-size: 48px;
         }
 
+        h2 {
+          font-size: 34px;
+        }
 
-        const books =
-          Array.isArray(author.books)
-            ? author.books
-            : [];
+        .author-nav {
+          margin-bottom: 35px;
+        }
 
+        .profile-grid {
+          grid-template-columns: 1fr;
+        }
 
-        document.title =
-          `${author.name} — Reader`;
+        .books {
+          grid-template-columns: 1fr;
+        }
 
+        .book {
+          padding: 22px;
+        }
 
-        const location = [
+        .location {
+          margin-bottom: 50px;
+        }
 
-          author.country?.name,
+        .location-link {
+          color: #aaa;
+          text-decoration: none;
+        }
 
-          author.region?.name
+        .location-link:hover {
+          color: #9bb7ae;
+          text-decoration: underline;
+        }
 
-        ].filter(Boolean);
+        .location-link:focus-visible {
+          outline: 2px solid #9bb7ae;
+          outline-offset: 4px;
+        }
+      }
+    </style>
+  </head>
 
+  <body>
+    <main>
+      <div class="author-nav">
+        <a href="/" class="back"> ← Back to Reader </a>
 
-        authorPage.innerHTML = `
+        <span> / </span>
+
+        <a href="/regions.html" class="back"> Regions </a>
+
+        <span> / </span>
+
+        <span>Author</span>
+      </div>
+
+      <div id="author-page">Loading author...</div>
+    </main>
+
+    <script>
+      async function loadAuthor() {
+        const authorPage = document.getElementById("author-page");
+
+        const params = new URLSearchParams(window.location.search);
+
+        const authorId = params.get("id");
+
+        if (!authorId) {
+          authorPage.innerHTML = "<p>Author not found.</p>";
+
+          return;
+        }
+
+        try {
+          const response = await fetch(`/api/author/${authorId}`);
+
+          if (!response.ok) {
+            throw new Error("Author not found.");
+          }
+
+          const author = await response.json();
+
+          if (!author || !author.name) {
+            throw new Error("Author not found.");
+          }
+
+          const books = Array.isArray(author.books) ? author.books : [];
+
+          document.title = `${author.name} — Reader`;
+
+          const location = [author.country?.name, author.region?.name].filter(
+            Boolean,
+          );
+
+          authorPage.innerHTML = `
 
 
       <!-- =========================
@@ -354,16 +318,30 @@
 
       <div class="location">
 
-        ${location.length
+        ${
+          location.length
             ? location
-              .map(place => `
-                  <span>
-                    ${escapeHtml(place)}
-                  </span>
-                `)
-              .join(' · ')
-            : 'Location information unavailable.'
-          }
+                .map((place, index) => {
+                  if (index === 1 && author.region?.id) {
+                    return `
+      <a
+        href="/regions.html?region=${author.region.id}"
+        class="location-link"
+      >
+        ${escapeHtml(place)}
+      </a>
+    `;
+                  }
+
+                  return `
+    <span>
+      ${escapeHtml(place)}
+    </span>
+  `;
+                })
+                .join(" · ")
+            : "Location information unavailable."
+        }
 
       </div>
 
@@ -384,22 +362,20 @@
 
         <p>
           ${escapeHtml(
-            author.profile?.biography ||
-            'Author information will appear here.'
+            author.profile?.biography || "Author information will appear here.",
           )}
         </p>
 
 
-        ${author.profile?.historicalContext
+        ${
+          author.profile?.historicalContext
             ? `
               <p>
-                ${escapeHtml(
-              author.profile.historicalContext
-            )}
+                ${escapeHtml(author.profile.historicalContext)}
               </p>
             `
-            : ''
-          }
+            : ""
+        }
 
       </section>
 
@@ -430,9 +406,9 @@
 
             <p>
               ${escapeHtml(
-            author.profile?.literaryPeriod ||
-            'Information will appear here.'
-          )}
+                author.profile?.literaryPeriod ||
+                  "Information will appear here.",
+              )}
             </p>
 
           </div>
@@ -446,9 +422,9 @@
 
             <p>
               ${escapeHtml(
-            author.profile?.literaryStyle ||
-            'Information will appear here.'
-          )}
+                author.profile?.literaryStyle ||
+                  "Information will appear here.",
+              )}
             </p>
 
           </div>
@@ -462,9 +438,8 @@
 
             <p>
               ${escapeHtml(
-            author.profile?.influences ||
-            'Information will appear here.'
-          )}
+                author.profile?.influences || "Information will appear here.",
+              )}
             </p>
 
           </div>
@@ -490,8 +465,7 @@
 
         <p>
           ${escapeHtml(
-            author.profile?.majorThemes ||
-            'Major themes will appear here.'
+            author.profile?.majorThemes || "Major themes will appear here.",
           )}
         </p>
 
@@ -515,7 +489,7 @@
         <p>
           ${escapeHtml(
             author.profile?.whyTheyMatter ||
-            'Why this author remains important will appear here.'
+              "Why this author remains important will appear here.",
           )}
         </p>
 
@@ -541,9 +515,9 @@
 
           <p>
             ${escapeHtml(
-            author.profile?.whereToStart ||
-            'A starting guide will appear here.'
-          )}
+              author.profile?.whereToStart ||
+                "A starting guide will appear here.",
+            )}
           </p>
 
         </div>
@@ -567,16 +541,18 @@
 
         <p class="book-count">
           ${books.length}
-          ${books.length === 1 ? 'book' : 'books'}
+          ${books.length === 1 ? "book" : "books"}
           in the Reader library.
         </p>
 
 
         <div class="books">
 
-          ${books.length
-
-            ? books.map(book => `
+          ${
+            books.length
+              ? books
+                  .map(
+                    (book) => `
 
                   <div class="book">
 
@@ -592,44 +568,49 @@
 
 
                     <p>
-                      ${escapeHtml(
-              book.description || ''
-            )}
+                      ${escapeHtml(book.description || "")}
                     </p>
 
 
                     <div class="book-meta">
 
-                      ${book.genres?.length
-                ? book.genres
-                  .map(genre => `
+                      ${
+                        book.genres?.length
+                          ? book.genres
+                              .map(
+                                (genre) => `
                                 <span class="book-tag">
                                   ${escapeHtml(genre.name)}
                                 </span>
-                              `)
-                  .join('')
-                : ''
-              }
+                              `,
+                              )
+                              .join("")
+                          : ""
+                      }
 
 
-                      ${book.moods?.length
-                ? book.moods
-                  .map(mood => `
+                      ${
+                        book.moods?.length
+                          ? book.moods
+                              .map(
+                                (mood) => `
                                 <span class="book-tag">
                                   ${escapeHtml(mood.name)}
                                 </span>
-                              `)
-                  .join('')
-                : ''
-              }
+                              `,
+                              )
+                              .join("")
+                          : ""
+                      }
 
                     </div>
 
                   </div>
 
-                `).join('')
-
-            : '<p>No books found.</p>'
+                `,
+                  )
+                  .join("")
+              : "<p>No books found.</p>"
           }
 
         </div>
@@ -638,38 +619,22 @@
 
 
     `;
+        } catch (error) {
+          console.error(error);
 
+          authorPage.innerHTML = "<p>Could not load this author.</p>";
+        }
       }
 
-      catch (error) {
+      function escapeHtml(value) {
+        const div = document.createElement("div");
 
-        console.error(error);
+        div.textContent = value ?? "";
 
-        authorPage.innerHTML =
-          '<p>Could not load this author.</p>';
-
+        return div.innerHTML;
       }
 
-    }
-
-
-    function escapeHtml(value) {
-
-      const div =
-        document.createElement('div');
-
-      div.textContent =
-        value ?? '';
-
-      return div.innerHTML;
-
-    }
-
-
-    loadAuthor();
-
-  </script>
-
-</body>
-
+      loadAuthor();
+    </script>
+  </body>
 </html>

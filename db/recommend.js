@@ -1,8 +1,10 @@
-const db = require('./index.js');
+const db = require("./index.js");
 
 function getRecommendation(userId, skippedIds = []) {
   const skipped = [...new Set(skippedIds.map(Number).filter(Number.isInteger))];
-  const skipClause = skipped.length ? `AND b.id NOT IN (${skipped.map(() => '?').join(',')})` : '';
+  const skipClause = skipped.length
+    ? `AND b.id NOT IN (${skipped.map(() => "?").join(",")})`
+    : "";
   const query = db.prepare(`
     SELECT b.id, b.title, b.description, a.name AS author,
     (

@@ -2,7 +2,7 @@
 node_modules/
 
 # Local database
-db/reader.db
+db/*.db
 db/*.db-shm
 db/*.db-wal
 
