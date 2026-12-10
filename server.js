@@ -13,7 +13,7 @@ const recordFeedback = require("./db/feedback.js");
 const getRecommendation = require("./db/recommend.js");
 
 const GENERIC_BOOK_COPY = /^(?:a widely read work by\b|a defining play by\b|a landmark poetry collection by\b|a major work by\b|a classic work by\b)/i;
-const GENERIC_AUTHOR_COPY = /(?:writer represented in this canon through selected works from|^a distinctive voice shaped by language, place, and history\.?$|^these works offer a route into the literary history and cultural life of)/i;
+const GENERIC_AUTHOR_COPY = /(?:writer represented in this canon through selected works from|^a distinctive voice shaped by language, place, and history\.?$|^these works offer a route into the literary history and cultural life of|literary voice represented here by works spanning|belongs in a global reading map because these works show how literature from .+ has shaped its language, memory, and public imagination\.?$)/i;
 
 function selectBookDescription(...candidates) {
   return candidates
@@ -24,6 +24,40 @@ function selectBookDescription(...candidates) {
 function selectAuthorText(value) {
   const text = String(value || "").trim();
   return text && !GENERIC_AUTHOR_COPY.test(text) ? text : null;
+}
+
+function selectSupplementalAuthorText(profile, ...keys) {
+  for (const key of keys) {
+    const value = profile?.[key];
+    const text = selectAuthorText(Array.isArray(value) ? value.join(", ") : value);
+    if (text) return text;
+  }
+  return null;
+}
+
+function authorProfileFor(name, fields = {}, { biographyFallbackToLifeNote = false } = {}) {
+  const supplemental = authorNotes[name] || {};
+  const choose = (field, ...supplementalKeys) => {
+    const snakeField = field.replace(/[A-Z]/g, (letter) => `_${letter.toLowerCase()}`);
+    return selectSupplementalAuthorText(supplemental, ...supplementalKeys)
+      || selectAuthorText(fields[field])
+      || selectAuthorText(fields[snakeField]);
+  };
+  const biography = choose("biography", "biography")
+    || (biographyFallbackToLifeNote
+      ? selectAuthorText(supplemental.lifeNote)
+      : null);
+
+  return {
+    biography,
+    literaryPeriod: choose("literaryPeriod", "literaryPeriod", "period"),
+    literaryStyle: choose("literaryStyle", "literaryStyle", "style"),
+    influences: choose("influences", "influences"),
+    majorThemes: choose("majorThemes", "majorThemes", "signatureThemes"),
+    historicalContext: choose("historicalContext", "historicalContext"),
+    whyTheyMatter: choose("whyTheyMatter", "whyTheyMatter", "literarySignificance"),
+    whereToStart: choose("whereToStart", "whereToStart", "readingStart"),
+  };
 }
 
 function bookEditorial(title, authorName) {
@@ -876,16 +910,16 @@ app.get("/api/books", (req, res) => {
             }
           : null,
 
-        profile: {
-          biography: selectAuthorText(book.authorBiography),
-          literaryPeriod: selectAuthorText(book.authorLiteraryPeriod),
-          literaryStyle: selectAuthorText(book.authorLiteraryStyle),
-          influences: selectAuthorText(book.authorInfluences),
-          majorThemes: selectAuthorText(book.authorMajorThemes),
-          historicalContext: selectAuthorText(book.authorHistoricalContext),
-          whyTheyMatter: selectAuthorText(book.authorWhyTheyMatter),
-          whereToStart: selectAuthorText(book.authorWhereToStart),
-        },
+        profile: authorProfileFor(book.authorName, {
+          biography: book.authorBiography,
+          literaryPeriod: book.authorLiteraryPeriod,
+          literaryStyle: book.authorLiteraryStyle,
+          influences: book.authorInfluences,
+          majorThemes: book.authorMajorThemes,
+          historicalContext: book.authorHistoricalContext,
+          whyTheyMatter: book.authorWhyTheyMatter,
+          whereToStart: book.authorWhereToStart,
+        }, { biographyFallbackToLifeNote: true }),
       },
 
       genres: getGenres.all(book.id),
@@ -1062,16 +1096,16 @@ app.get("/api/book/:id", (req, res) => {
           }
         : null,
 
-      profile: {
-        biography: selectAuthorText(book.authorBiography),
-        literaryPeriod: selectAuthorText(book.authorLiteraryPeriod),
-        literaryStyle: selectAuthorText(book.authorLiteraryStyle),
-        influences: selectAuthorText(book.authorInfluences),
-        majorThemes: selectAuthorText(book.authorMajorThemes),
-        historicalContext: selectAuthorText(book.authorHistoricalContext),
-        whyTheyMatter: selectAuthorText(book.authorWhyTheyMatter),
-        whereToStart: selectAuthorText(book.authorWhereToStart),
-      },
+      profile: authorProfileFor(book.authorName, {
+        biography: book.authorBiography,
+        literaryPeriod: book.authorLiteraryPeriod,
+        literaryStyle: book.authorLiteraryStyle,
+        influences: book.authorInfluences,
+        majorThemes: book.authorMajorThemes,
+        historicalContext: book.authorHistoricalContext,
+        whyTheyMatter: book.authorWhyTheyMatter,
+        whereToStart: book.authorWhereToStart,
+      }, { biographyFallbackToLifeNote: true }),
     },
 
     genres,
@@ -1206,21 +1240,7 @@ app.get("/api/author/:id", (req, res) => {
       : null,
 
     profile: {
-      biography: selectAuthorText(author.biography),
-
-      literaryPeriod: selectAuthorText(author.literary_period),
-
-      literaryStyle: selectAuthorText(author.literary_style),
-
-      influences: selectAuthorText(author.influences),
-
-      majorThemes: selectAuthorText(author.major_themes),
-
-      historicalContext: selectAuthorText(author.historical_context),
-
-      whyTheyMatter: selectAuthorText(author.why_they_matter),
-
-      whereToStart: selectAuthorText(author.where_to_start),
+      ...authorProfileFor(author.name, author),
       born: authorNotes[author.name]?.born || null,
       lifeNote: authorNotes[author.name]?.lifeNote || null,
       funFacts: authorNotes[author.name]?.funFacts || [],
@@ -1590,16 +1610,7 @@ app.get("/api/authors", (req, res) => {
             }
           : null,
 
-        profile: {
-          biography: selectAuthorText(author.biography),
-          literaryPeriod: selectAuthorText(author.literary_period),
-          literaryStyle: selectAuthorText(author.literary_style),
-          influences: selectAuthorText(author.influences),
-          majorThemes: selectAuthorText(author.major_themes),
-          historicalContext: selectAuthorText(author.historical_context),
-          whyTheyMatter: selectAuthorText(author.why_they_matter),
-          whereToStart: selectAuthorText(author.where_to_start),
-        },
+        profile: authorProfileFor(author.name, author, { biographyFallbackToLifeNote: true }),
       })),
     );
   } catch (error) {

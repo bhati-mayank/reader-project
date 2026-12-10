@@ -4,16 +4,16 @@ This tracker counts the catalog loaded from `catalog-phase-one.json` through `ca
 
 ## Current coverage
 
-Updated after batch 37, 10 December 2026:
+Updated after batch 112 and the catalog audit, 10 December 2026:
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 373 / 640 catalog entries | 267 generic |
-| Book synopsis records | 640 / 640 catalog entries | 0 missing |
-| Sourced book quotations | 200 / 640 catalog entries | 440 missing |
-| Supplemental author profiles | 212 / 427 catalog authors | 215 missing |
+| Specific seed descriptions | 640 / 640 phase entries | 0 generic |
+| Book synopsis records | 658 / 658 live database entries | 0 missing |
+| Sourced book quotations | 218 / 658 live database entries | 440 missing |
+| Supplemental author profiles | 439 / 439 live database authors | 0 missing |
 
-There are 619 distinct book titles across 640 catalog entries. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
+The eight phase files contain 640 entries, 619 distinct titles, and 427 authors. The live database contains 658 books, 637 distinct titles, and 439 authors; it also has 18 legacy starter titles absent from the phase files. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
 
 ## Completed batches
 
@@ -291,6 +291,573 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 - Kept quotations pending because the catalog does not specify the English edition or translation; noted translators for the cited publisher editions.
 - Sources include the National Library of Norway, Penguin Random House, Store norske leksikon, the Nobel Prize, the National Book Foundation, NORLA, and Bjerkebæk.
 
+### Batch 38 — August Strindberg, Selma Lagerlöf, Pär Lagerkvist, and Astrid Lindgren
+
+- Replaced generic descriptions for *Miss Julie*, *The Red Room*, *Gösta Berling’s Saga*, *The Dwarf*, and *Pippi Longstocking*.
+- Added sourced context on Strindberg’s naturalist tragedy and breakthrough novel, Lagerlöf’s regional legends and debut, Lagerkvist’s Renaissance diary novel, and Lindgren’s naming and publication history for Pippi.
+- Added profiles covering Strindberg’s work across journalism, fiction, and theatre; Lagerlöf’s teaching career and literary firsts; Lagerkvist’s modernist ideas and Nobel recognition; and Lindgren’s editorial career and advocacy.
+- Kept quotations pending because the catalog does not identify the relevant translation, and noted translation variation for these Swedish works.
+- Sources include The Fifth Desk, Norvik Press, Svenska Akademien, Store norske leksikon, Bonnierförlagen, the Pär Lagerkvist Estate, and Astrid Lindgren’s official site.
+
+### Batch 39 — Tomas Tranströmer, Hans Christian Andersen, Søren Kierkegaard, and Henrik Pontoppidan
+
+- Replaced generic descriptions for *Selected Poems*, *Fairy Tales*, *Either/Or*, and *Lucky Per*.
+- Marked anthology and translation ambiguity directly for the two “Selected Poems/Fairy Tales” entries, whose titles do not identify a fixed table of contents or translator.
+- Added profiles covering Tranströmer’s psychology work and poetry after his stroke, Andersen’s early theatre ambitions and literary tales, Kierkegaard’s pseudonymous form and the limits of claims about his broken engagement, and Pontoppidan’s abandoned engineering studies and social realism.
+- Kept quotations pending where a named edition, anthology, or translator could not be matched to the catalog entry.
+- Sources include New Directions, Poetry Foundation, the Royal Danish Library, Penguin Random House, Princeton University Press, Stanford Encyclopedia of Philosophy, Technical University of Denmark, and the Henrik Pontoppidan Society.
+
+### Batch 40 — Homer, Sophocles, Euripides, and Plato
+
+- Replaced generic descriptions for *The Iliad*, *The Odyssey*, *Oedipus Rex*, *Antigone*, *Medea*, *The Bacchae*, and *The Republic*.
+- Added title and literary context, including the oral-epic tradition, the distinct focus of each Homeric epic, the limits of treating the Theban plays as a trilogy, Dionysus’ central role in *The Bacchae*, and the meaning of Plato’s original title *Politeia*.
+- Added profiles that state the uncertainty around Homer’s identity and Euripides’ early biography, and cover the surviving bodies of work and literary significance of the three tragedians and Plato.
+- Preserved the sourced Emily Wilson opening line for *The Odyssey*; left quotations pending for the other works because their English editions or translators are not identified.
+- Sources include Oxford Academic, Harvard’s Center for Hellenic Studies, Cambridge University Press, Oxford Bibliographies, University College London, Stanford Encyclopedia of Philosophy, and Princeton University.
+
+### Batch 41 — Nikos Kazantzakis and C. P. Cavafy
+
+- Replaced generic descriptions for *Zorba the Greek*, *The Last Temptation of Christ*, and Cavafy’s edition-dependent *Collected Poems*.
+- Added the distinction between the historical acquaintance Giorgis Zorbas and the fictional Alexis, the novel’s title and translation history, and Cavafy’s self-managed archive of canonical, repudiated, hidden, and unfinished poems.
+- Added profiles for Kazantzakis and Cavafy, including Cretan history and Kazantzakis’s controversial spiritual fiction, and Cavafy’s Alexandrian life, government service, editorial practice, and posthumous international reception.
+- Left quotations pending because no English edition or selection was identified for these catalog entries.
+- Sources include the Historical Museum of Crete, Kazantzakis Publications, the Simon & Schuster edition of *Zorba the Greek*, the Onassis Cavafy Archive, the Onassis Foundation, and the Academy of American Poets.
+
+### Batch 42 — Hungarian writers
+
+- Replaced generic descriptions for *Fatelessness*, *Embers*, *Satantango*, *The Melancholy of Resistance*, and *The Door*.
+- Added sourced context on Kertész’s novel and its variant English titles, Márai’s exile and the late rediscovery of *Embers*, Krasznahorkai’s circular tango structure and film collaborations, and the Hungarian publication and Len Rix translation of Szabó’s *The Door*.
+- Added profiles for Imre Kertész, Sándor Márai, László Krasznahorkai, and Magda Szabó, including Kertész’s Holocaust survival and Nobel recognition, Márai’s exile, Krasznahorkai’s 2025 Nobel Prize, and Szabó’s politically interrupted career.
+- Left quotations pending where the catalog lacks an identified edition; all existing quote records were preserved.
+- Sources include the Nobel Prize, Buchenwald Memorial, Hungarian Digital Literature Academy, the Poetry Foundation, Petőfi Literary Museum, New York Review Books, and PEN America.
+
+### Batch 43 — Romanian and Balkan writers
+
+- Replaced generic descriptions for *The Forbidden Forest*, *Rhinoceros*, *The Hunger Angel*, *The Bridge on the Drina*, *A Tomb for Boris Davidovich*, and *Death and the Dervish*.
+- Added title and publication context, including Eliade’s French and Romanian titles, the contested English title history, the postwar deportations behind Müller’s novel, Andrić’s bridge-centered historical form, Kiš’s linked stories and documented publication controversy, and the English translation of Selimović’s novel.
+- Added researched profiles for Mircea Eliade, Eugène Ionesco, Herta Müller, Ivo Andrić, Danilo Kiš, and Meša Selimović. Eliade’s support for Romanian far-right nationalism and the continuing debate around his legacy are stated alongside his scholarly influence.
+- Left quotations pending until edition and translator are confirmed; no quote was supplied from memory.
+- Sources include University of Chicago Library, American National Biography, Académie française, American Repertory Theater, Nobel Prize, Macmillan, Ivo Andrić Foundation, Jewish Museum of Serbia, Northwestern University Press, and Hrvatska enciklopedija.
+
+### Batch 44 — Classical and early modern Japanese writers
+
+- Replaced generic descriptions for *The Pillow Book*, *The Narrow Road to the Deep North*, Sōseki’s *Kokoro*, *I Am a Cat*, and *Sanshirō*, and Akutagawa’s *Rashōmon and Other Stories* and *Kappa*.
+- Added edition and title context for the Heian collection and its variable section arrangements, Bashō’s revised literary travelogue and variant English titles, Sōseki’s layered title *Kokoro*, the edition-dependent Akutagawa collection, and *Kappa*’s folklore and satire.
+- Added profiles for Sei Shōnagon, Matsuo Bashō, Natsume Sōseki, and Ryūnosuke Akutagawa, covering literary form, court or historical contexts, life events, and influence.
+- Left translation-dependent quotations pending until the catalog identifies an edition; retained any existing sourced quotation records.
+- Sources include Cambridge University Press, Japan Search and National Diet Library, Academy of American Poets, Natsume Sōseki Memorial Museum, W. W. Norton, Tuttle, and New Directions.
+
+### Batch 45 — Modern Japanese writers: Tanizaki, Kawabata, and Mishima
+
+- Replaced generic descriptions for *The Makioka Sisters*, *In Praise of Shadows*, Kawabata’s *Snow Country*, *The Sound of the Mountain*, and *The Old Capital*, and Mishima’s *The Sea of Fertility*, *Confessions of a Mask*, and *The Temple of the Golden Pavilion*.
+- Added publication and title context, including the stopped wartime serialization of *The Makioka Sisters*, the edition-specific translation history for Kawabata and Mishima, the linked tetralogy structure of *The Sea of Fertility*, and the real event behind *The Temple of the Golden Pavilion*.
+- Added profiles for Jun’ichirō Tanizaki, Yasunari Kawabata, and Yukio Mishima. Mishima’s nationalist activism and failed 1970 coup appeal are documented directly alongside his literary legacy.
+- Left translated quotations pending until a catalog edition can be identified; existing sourced quotation records were retained.
+- Sources include National Diet Library of Japan, Penguin Random House, Tuttle, New Directions, the Nobel Prize, Ibaraki City, and the Japan Foundation.
+
+### Batch 46 — Postwar Japanese writers: Dazai, Abe, Ōe, and Endō
+
+- Replaced generic descriptions for *No Longer Human*, *The Setting Sun*, *The Woman in the Dunes*, *The Face of Another*, *A Personal Matter*, *The Silent Cry*, *Silence*, and *The Samurai*.
+- Added title and publication context, distinguishing Dazai’s fictional narrators from autobiography, Abe’s speculative plots from documentary cases, Ōe’s fictional transformation of family experience, and Endō’s historical fiction from a single missionary’s biography.
+- Added profiles for Osamu Dazai, Kōbō Abe, Kenzaburō Ōe, and Shūsaku Endō, covering their literary careers, formative life events, cultural and political contexts, and influence.
+- Left quotations pending until edition and translator are established; existing quote records were preserved.
+- Sources include New Directions, Penguin Random House, Grove Atlantic, Serpent’s Tail, Pushkin Press, the Japan Tourism Agency, the Nobel Prize, and the Associated Press.
+
+### Batch 47 — Contemporary Japanese writers: Murakami and Ogawa
+
+- Replaced generic descriptions for Murakami’s *The Wind-Up Bird Chronicle* and *Kafka on the Shore*, and Ogawa’s *The Memory Police* and *The Housekeeper and the Professor*.
+- Added original-title and publication context, translation information, and award details. The English title of Ogawa’s professor novel is distinguished from a more literal rendering of its Japanese title.
+- Added researched profiles for Murakami and Ogawa, including early careers, literary features, and documented international recognition.
+- Added a short quotation from Macmillan’s Stephen Snyder translation excerpt; left other quotations pending until a catalog edition can be verified.
+- Sources include Penguin Random House, Wake County Public Libraries, the International Booker Prize, the National Book Foundation, Macmillan, PEN America, the Japan Foundation, and the Princess of Asturias Foundation.
+
+### Batch 48 — Classical Chinese fiction and Lu Xun
+
+- Replaced generic descriptions for *Dream of the Red Chamber*, *Romance of the Three Kingdoms*, *Journey to the West*, *Water Margin*, and *The True Story of Ah Q*.
+- Added context on the Stone/Red Chamber title history, fiction versus history in the Three Kingdoms and Xuanzang narratives, the layered authorship and title history of *Water Margin*, and the newspaper serialization and satire of Ah Q.
+- Added profiles for Cao Xueqin, Luo Guanzhong, Wu Cheng’en, Shi Nai’an, and Lu Xun. Sparse or disputed classical author biographies are explicitly described as uncertain rather than filled with folklore.
+- Left quotations pending where editions, recensions, or translators could not be identified.
+- Sources include the National Palace Museum, National Library Board Singapore, University of California Press, Columbia University, Library of Congress, Brandeis University, and Raven Press.
+
+### Batch 49 — Modern Chinese novels: Lao She, Ba Jin, and Shen Congwen
+
+- Replaced generic descriptions for *Rickshaw Boy*, *Family*, and *Border Town*.
+- Recorded the multiple English titles and versions of *Rickshaw Boy*, the serial and book publication history of *Family*, and the multiple English titles and translations of *Border Town*.
+- Added profiles for Lao She, Ba Jin, and Shen Congwen, covering regional voice, life and career milestones, literary influence, and documented work after 1949. Uncertain circumstances around Lao She’s death are not presented as settled.
+- Left translated quotations pending until the relevant catalog edition is known.
+- Sources include Chinese University of Hong Kong Press, Ohio State University’s MCLC Resource Center, Oxford Research Encyclopedia, Hong Kong Baptist University, English Heritage, and comparative translation scholarship.
+
+### Batch 50 — Modern Chinese fiction: Mo Yan, Yu Hua, and Eileen Chang
+
+- Replaced generic descriptions for Mo Yan’s *Red Sorghum* and *Life and Death Are Wearing Me Out*, Yu Hua’s *To Live* and *Brothers*, and Eileen Chang’s *Love in a Fallen City* and *Lust, Caution*.
+- Added context on the story collections and historical settings, identified English translators where verified, and distinguished Chang’s novella from its later film adaptation and edition-level packaging.
+- Added author profiles for Mo Yan, Yu Hua, and Eileen Chang, including documented life events, careers, literary features, and international significance.
+- Added a verified quotation from Michael Berry’s translation of *To Live* via the NEA guide; other translated quotations remain edition-specific.
+- Sources include Penguin Random House, the Nobel Prize, the National Endowment for the Arts, Skyhorse Publishing, University of Notre Dame, Publishers Weekly, NYRB Classics, and the universities of Hong Kong and Zhejiang.
+
+### Batch 51 — Contemporary Chinese experimental fiction: Can Xue
+
+- Replaced the generic description for *Five Spice Street* with a spoiler-free account of the rumor-driven narrative and its unstable portraits of identity.
+- Added original-title and translator information and documented the novel’s first English-language publication as a full-length novel.
+- Added a profile that records Can Xue’s family’s political persecution, interrupted schooling, self-education, experimental literary form, and international recognition without turning difficult circumstances into a simple origin story.
+- Left a translated quotation pending because the catalog edition is not identified.
+- Sources include MIT Contemporary Chinese Writers, Yale University Press, JSTOR Books, the International Booker Prize, Words Without Borders, and CUHK.
+
+### Batch 52 — Bengali fiction: Bankim Chandra, Sarat Chandra, and Bibhutibhushan
+
+- Replaced generic descriptions for *Anandamath*, *Kapalkundala*, *Devdas*, *Srikanta*, and *Aparajito* with spoiler-free, work-specific synopses.
+- Added sourced title, publication, translation, and historical context. The framing of *Anandamath*'s religious nationalism is kept nuanced, and *Aparajito* is described without revealing its ending.
+- Added a short opening quotation from SA Robbestad's English translation of *Devdas*; the translator and sample source are identified. Other translated quotations remain pending for edition verification.
+- Added profiles for Bankim Chandra Chatterjee, Sarat Chandra Chattopadhyay, and Bibhutibhushan Bandyopadhyay, covering their careers, life events, literary context, and influence.
+- Sources include Penguin India, Penguin Random House, Banglapedia, the 1911 *Encyclopaedia Britannica*, Encyclopedia.com, Google Books, and the Bibhutibhushan memorial site.
+
+### Batch 53 — Bengali and Hindi–Urdu writing: Tarashankar, Jibanananda Das, and Premchand
+
+- Replaced generic descriptions for *Ganadevata*, *Banalata Sen*, *Selected Poems*, *Godaan*, *Nirmala*, and *Sevasadan* with specific, spoiler-free accounts.
+- Added title and publication context, distinguishing the title poem from Das’s variable collection contents and the Urdu and Hindi forms of Premchand’s *Sevasadan*.
+- Added a brief quotation from Clinton B. Seely’s translation of “Banalata Sen.” Other quotation fields remain pending until the exact edition and translator can be checked.
+- Added profiles for Tarashankar Bandyopadhyay, Jibanananda Das, and Munshi Premchand, with documented life events and their distinct contributions to Bengali and Hindi–Urdu literature.
+- Sources include Banglapedia, Oxford University Press India, Penguin Random House India, Cambridge University Press, and translator Clinton B. Seely’s Parabaas publication.
+
+### Batch 54 — Hindi modernism and regional fiction: Agyeya, Renu, and Nirmal Verma
+
+- Replaced generic descriptions for *Shekhar: Ek Jeevani*, *Maila Anchal*, *Ve Din*, and *The Last Wilderness*.
+- Added translation, publication, narrative, and literary-context notes, including the unfinished publication history of *Shekhar*, the regional form and village setting of *Maila Anchal*, and the distinction between Verma’s Prague experience and his fiction.
+- Added profiles for Agyeya, Phanishwar Nath Renu, and Nirmal Verma, covering their political lives, literary careers, translations, and influence.
+- Left translated quotations pending until the exact catalog edition and wording can be checked.
+- Sources include Penguin Random House India, University of Lucknow, translator Indira Junghare’s introduction, Literaturforum Indien, Sahapedia, and *The Book Review*.
+
+### Batch 55 — Urdu ghazal and fiction: Ghalib, Mir, Chughtai, and Hyder
+
+- Replaced generic descriptions for *Selected Ghazals*, *Selected Poetry*, *Lihaaf and Other Stories*, and *River of Fire*.
+- Added notes about variable anthology contents, the 1944 obscenity case around “Lihaaf,” and Hyder’s authorial English re-creation of *Aag Ka Darya*.
+- Added researched profiles for Mirza Ghalib, Mir Taqi Mir, Ismat Chughtai, and Qurratulain Hyder, covering their literary careers, life events, political settings, and lasting influence.
+- Left quotations pending until the collection, text, edition, and translator can be matched. No words are supplied from memory.
+- Sources include Rekhta, Sahapedia, Dawn, New Directions, and peer-reviewed literary and legal scholarship.
+
+### Batch 56 — Malayalam fiction: Basheer, Thakazhi, Vijayan, and M. T. Vasudevan Nair
+
+- Replaced generic descriptions for *Balyakalasakhi*, *Pathummayude Aadu*, *Chemmeen*, *The Legends of Khasak*, and *Naalukettu*.
+- Added title and translation context, including Basheer’s colloquial Malayalam, Vijayan’s self-translated English version, and Gita Krishnankutty’s English translation of *Naalukettu*.
+- Added profiles for Vaikom Muhammad Basheer, Thakazhi Sivasankara Pillai, O. V. Vijayan, and M. T. Vasudevan Nair, documenting their literary work, political or professional lives, and influence.
+- Left quotations pending until the catalog edition and translator can be confirmed.
+- Sources include Oxford University Press India, University of Chicago Press, Sahitya Akademi, Kerala Tourism, Penguin Random House India, and the O. V. Vijayan Memorial.
+
+### Batch 57 — Tamil classics and modern fiction: Tiruvalluvar, Kalki, Pudhumaipithan, and Perumal Murugan
+
+- Replaced generic descriptions for *Tirukkural*, *Silappatikaram*, *Ponniyin Selvan*, *Selected Short Stories*, *One Part Woman*, and *Pyre*.
+- Added specific, spoiler-free synopses and context about the *Tirukkural*’s structure, the uncertain traditional authorship of *Silappatikaram*, the serialized Chola story, and translation differences for Murugan’s novels.
+- Added profiles for Thiruvalluvar, Ilango Adigal, Kalki Krishnamurthy, Pudhumaipithan, and Perumal Murugan. Classical authorship and biography are explicitly qualified where evidence is uncertain; documented events around Murugan’s book and the court ruling are distinguished from community claims.
+- Left quotations pending where the exact edition and translator are not established.
+- Sources include the Central Institute of Classical Tamil, Sahapedia, Penguin Random House India, Pushkin Press, Madras High Court records, and literary scholarship.
+
+### Batch 58 — Kannada novels and plays: Kuvempu, Ananthamurthy, Karnad, and Karanth
+
+- Replaced generic descriptions for *Malegalalli Madumagalu*, *Samskara*, *Tughlaq*, *Hayavadana*, and *Mookajjiya Kanasugalu*.
+- Added translation and title context, including the variant English titles for *Malegalalli Madumagalu* and *Mookajjiya Kanasugalu*, A. K. Ramanujan’s translation of *Samskara*, and Karnad’s English self-translations.
+- Added profiles for Kuvempu, U. R. Ananthamurthy, Girish Karnad, and Shivarama Karanth, recording their literary careers and influence across Kannada literature, theatre, and public life.
+- Left translated quotations pending until the relevant catalog edition and translator can be confirmed.
+- Sources include Penguin Random House India, Oxford/NYRB materials, Cambridge University Press, Ashoka University Archives, and the Bangalore International Centre.
+
+### Batch 59 — Bengali and Punjabi: Mahasweta Devi, Amrita Pritam, Shiv Kumar Batalvi, and Gurdial Singh
+
+- Replaced generic descriptions for *Hajar Churashir Maa*, *Breast Stories*, *Pinjar*, *Selected Poems*, *Loona*, and *Marhi Da Deeva*.
+- Added Bengali title and English-translation context; distinguished the multiple editions and translators of *Selected Poems* and kept its contents edition-dependent.
+- Added profiles for Mahasweta Devi, Amrita Pritam, Shiv Kumar Batalvi, and Gurdial Singh, including Devi’s literary work and Adivasi activism, Pritam’s Partition-era migration and modernist poetry, Batalvi’s performance career and the gendered retelling in *Loona*, and Singh’s teaching career and Malwai fiction.
+- Left quotations pending where the catalog edition or English translator is not established; for *Breast Stories*, the translator is known but the passage still needs a text and page check.
+- Sources include University of Chicago Press/Seagull Books, Sahitya Akademi, the Ramon Magsaysay Award Foundation, Penguin Random House India, and Punjab Lalit Kala Akademi.
+
+### Batch 60 — Odia and Assamese literature: Senapati, Mohanty, Goswami, and Mahapatra
+
+- Replaced generic descriptions for *Six Acres and a Third*, *Paraja*, *The Moth-Eaten Howdah of the Tusker*, and *Selected Poems* by Sitakant Mahapatra.
+- Added title, regional-language, and translation context, including the multiple named translators of Senapati’s novel, Bikram K. Das’s *Paraja*, and Goswami’s self-translation; kept Mahapatra anthology contents edition-dependent.
+- Added profiles for Fakir Mohan Senapati, Gopinath Mohanty, Indira Goswami, and Sitakant Mahapatra, covering language advocacy, administrative and research careers, widowhood and mediation work, and poetry and oral-tradition scholarship.
+- Left quotations pending until the exact edition, translation, passage, and page can be verified.
+- Sources include University of California Press, the Government of Odisha, Gopinath Mohanty’s literary archive, the Library of Congress, Sahitya Akademi, and *The Guardian*.
+
+### Batch 61 — Major Hindi novels: Krishna Sobti and Dharamvir Bharati
+
+- Replaced generic descriptions for *Zindaginama* and *Gunahon Ka Devta* with specific, spoiler-free accounts of their village panorama and Allahabad love story.
+- Added title, language, and translation context, including the two translators of the 2016 English *Zindaginama* and Poonam Saxena’s *Chander & Sudha*.
+- Added profiles for Sobti and Bharati, covering Partition and Sobti’s work across dialects, and Bharati’s Allahabad education, major writing, and long editorship of *Dharmayug*.
+- Kept quotations pending until the intended Hindi or translated edition can be checked.
+- Sources include Rajkamal Prakashan, *The Indian Express*, Hindustan Times, Routledge Encyclopedia of Modernism, and the National Book Trust of India.
+
+### Batch 62 — Portuguese poetry and epic: Camões, Pessoa, and Sophia de Mello Breyner Andresen
+
+- Replaced generic descriptions for *The Lusiads* and the *Selected Poems* entries for Pessoa and Andresen.
+- Added context on the 1572 first edition and the epic’s ten-canto form, Pessoa’s differing heteronym voices and edition-specific anthologies, and the varying contents and translators of Andresen’s selected collections.
+- Added profiles for all three writers, qualifying uncertain details in Camões’s biography and covering Pessoa’s English-educated childhood and literary archive, and Andresen’s poetry, translations, and opposition to dictatorship.
+- Left quotations pending because the intended translations and anthology editions are not identified in the catalog.
+- Sources include the Library of Congress, Portugal’s National Pantheon, Casa Fernando Pessoa, Penguin Classics, Grove Atlantic, Porto Editora, and the National Library of New Zealand.
+
+### Batch 63 — Polish poetry and Danish writing: Szymborska and Karen Blixen
+
+- Replaced generic descriptions for *Poems, New and Collected*, *Out of Africa*, and *Seven Gothic Tales*.
+- Added the exact contents and translators of Szymborska’s collected English volume, Blixen’s two publishing names and the English-to-Danish rewrite of *Seven Gothic Tales*, and the memoir’s colonial settler context.
+- Added profiles for Szymborska and Blixen, covering Szymborska’s long editorial career and Nobel recognition, and Blixen’s Kenya years, return to Denmark, and bilingual literary career.
+- Kept quotations pending until the selected poem or passage and the exact translation are checked.
+- Sources include Faber Poetry/Hachette India, the Wisława Szymborska Foundation, Penguin Classics, and the Karen Blixen Museum.
+
+### Batch 64 — Chinese classics: Confucius and Laozi
+
+- Replaced the generic descriptions for the *Analects* and *Tao Te Ching* with source-checked accounts of each text’s form, ideas, and transmission.
+- Added context for the *Analects* as a text compiled and transmitted after Confucius, and for the *Daodejing* title, manuscript evidence, and debated attribution to Laozi.
+- Added researched profiles for Confucius and Laozi, clearly distinguishing Confucius’s traditionally reported biography from later literary traditions and Laozi’s uncertain historicity from the traditional archivist story.
+- Left quotations pending because the catalog does not identify a translation; both works have substantially varying English wordings.
+- Sources: Stanford Encyclopedia of Philosophy entries on Confucius and Laozi.
+
+### Batch 65 — Korean literature: Han Kang
+
+- Replaced generic descriptions for *Human Acts* and *The White Book* with spoiler-free synopses grounded in the 1980 Gwangju uprising and the latter book’s elegiac sequence of white objects.
+- Added context about the Korean titles, historical subjects, Deborah Smith’s English translations, and *The White Book*’s 2018 International Booker shortlist.
+- Added a sourced profile covering Han’s move from Gwangju to Seoul, poetry and prose debuts, literary background, recurring formal concerns, and 2024 Nobel Prize.
+- Left quotations pending because the catalog does not name a particular English edition.
+- Sources: Swedish Academy/Nobel Prize biobibliography, The Booker Prizes, and Penguin Random House.
+
+### Batch 66 — Korean literature: Hwang Sok-yong
+
+- Replaced generic descriptions for *The Guest* and *At Dusk* with specific synopses grounded in the Korean War massacre narrative and the architect’s reckoning with modernization.
+- Added the Hwanghae exorcism structure and confirmed Sora Kim-Russell’s translation and *At Dusk*’s prize history.
+- Added a researched profile covering Hwang’s childhood displacement, Vietnam War service, labor activism, exile after his 1989 North Korea visit, imprisonment, and literary significance.
+- Kept quotations pending because the catalog does not identify an English edition.
+- Sources include the Digital Library of Korean Literature, Scribe Publications, Seven Stories Press, and PEN America.
+
+### Batch 67 — Vietnamese classic: Nguyễn Du
+
+- Replaced the generic description for *The Tale of Kiều* with a spoiler-free synopsis of Kiều’s family sacrifice and the poem’s ethical tensions.
+- Added the poem’s alternate title, Chinese source, 3,254-line lục bát form, chữ Nôm script, and translation-specific caution.
+- Added a researched profile on Nguyễn Du’s life across dynastic change, court service, literary range, and the work’s cultural significance.
+- Left quotations pending because the catalog does not identify which English translation to quote.
+- Sources include the Library of Congress, Vietnamese Nôm Preservation Foundation, Yale University Press, and Vietnam News Agency.
+
+### Batch 68 — Philippine literature: José Rizal
+
+- Replaced generic descriptions for *Noli Me Tángere* and *El Filibusterismo* with specific, spoiler-free synopses of Ibarra/Simoun and their different approaches to colonial injustice.
+- Added publication history, Spanish-language context, title variants across English editions, and the sequel relationship.
+- Added a sourced profile covering Rizal’s education, reform advocacy, novels, Dapitan exile, execution, and literary significance. His opposition to armed revolt is distinguished from the later uses of his martyrdom.
+- Kept quotations pending because both novels have many English translations and variant titles.
+- Sources include the Library of Congress, University of Michigan Library, Penguin Random House, and National Museum of the Philippines.
+
+### Batch 69 — Indonesian literature: Pramoedya Ananta Toer
+
+- Replaced generic descriptions for *This Earth of Mankind* and *Child of All Nations* with specific accounts of Minke’s development in the Dutch East Indies.
+- Added the Buru Quartet sequence, the novels’ historical setting, Max Lane translation context, and how the series was first told orally to fellow prisoners.
+- Added a sourced profile on Pramoedya’s imprisonment, Buru Island writing process, censorship, and the quartet’s importance to Indonesian literary history.
+- Left quotations pending until the catalog identifies the intended Max Lane edition or another translation.
+- Sources include the Ramon Magsaysay Award Foundation, Penguin Random House, Google Books, and PEN America.
+
+### Batch 70 — Indonesian literature: Eka Kurniawan
+
+- Replaced the generic description for *Beauty Is a Wound* with a specific account of Dewi Ayu’s return and the multigenerational saga across Indonesian history.
+- Added the work’s Indonesian storytelling influences, its historical frame, and Annie Tucker’s English translation.
+- Added a sourced profile covering Kurniawan’s philosophy studies, literary beginnings, international readership, and blend of local narrative traditions with political history.
+- Left quotations pending until the catalog identifies the intended English edition.
+- Sources include New Directions Publishing, UNESCO Courier, the Booker Prizes, and Kyoto University’s Center for Southeast Asian Studies.
+
+### Batch 71 — Chinese drama: Lao She
+
+- Replaced the generic description for *Teahouse* with a spoiler-free account of its three-act, fifty-year panorama through one Beijing public space.
+- Added its 1957 date, ensemble scale, Beijing dialect, and a note that English translations differ.
+- Added a sourced profile of Lao She’s Manchu Beijing background, London teaching years, literary range, persecution, and the uncertainty around the reported circumstances of his death.
+- Left quotations pending because the catalog does not specify a translation.
+- Sources include Columbia University Press, the Academy of Chinese Studies, and English Heritage.
+
+### Batch 72 — South African fiction: J. M. Coetzee
+
+- Replaced generic descriptions for *Waiting for the Barbarians* and *Life & Times of Michael K* with work-specific, spoiler-free synopses.
+- Added context for the unnamed imperial setting, the civil-war setting, and the latter novel’s 1983 Booker Prize.
+- Added a sourced profile tracing Coetzee’s education, computer work, teaching, fiction, double Booker recognition, Nobel Prize, and debated political reception.
+- Kept quotations pending until the catalog’s intended edition is identified.
+- Sources include the South African Government, The Booker Prizes, Penguin Random House, and the Nobel Prize.
+
+### Batch 73 — European drama: Ibsen and García Lorca
+
+- Replaced generic descriptions for *A Doll’s House*, *Blood Wedding*, and *The House of Bernarda Alba* with work-specific accounts of their domestic conflicts and theatrical forms.
+- Added context on *Et dukkehjem*, Ibsen’s 1879 publication and Laura Kieler background, and Lorca’s 1936 final play and popular theater influences.
+- Added a sourced Lorca profile covering the Generation of ’27, La Barraca, duende, his arrest and execution, and the still-unknown burial place. The circumstances are stated without unsupported detail.
+- Left quotations pending because the catalog does not identify a specific English translation.
+- Sources include the Virtual Ibsen Centre, UNESCO, Bloomsbury, Editorial Edaf, the Poetry Foundation, and Spanish Archives.
+
+### Batch 74 — Egyptian literature: Naguib Mahfouz
+
+- Replaced generic descriptions for *The Cairo Trilogy* and *Children of Gebelawi* with specific synopses of the al-Jawad family saga and the alley novel’s layered allegory.
+- Added trilogy sequence, dates, span, translator details, and the variant English titles and complicated publication history of *Awlād ḥāratinā*.
+- Expanded Mahfouz’s profile to cover his Cairo-centered career, Arabic-language Nobel distinction, the nuanced controversy surrounding the novel’s serial and book publication, and the lasting effects of the 1994 attack.
+- Left quotations pending because the English editions and translations are not specified.
+- Sources include Penguin Random House, the American University in Cairo Press, and *Al-Ahram Weekly*.
+
+### Batch 75 — East African fiction: Abdulrazak Gurnah
+
+- Replaced generic descriptions for *Paradise*, *By the Sea*, and *Afterlives* with distinct, spoiler-aware accounts of Yusuf’s coming of age, two asylum seekers’ intertwined memories, and several generations under German colonial rule.
+- Added publication and historical context, including the relationship between *Paradise* and *Afterlives*, and clarified that the novels were originally written in English.
+- Added a sourced profile tracing Gurnah’s flight from Zanzibar, his writing in English while in exile, his academic career, literary influences, and Nobel recognition.
+- Left exact quotations pending until a publication text is selected.
+- Sources include the Nobel Prize, The Booker Prizes, Bloomsbury, and Penguin Random House.
+
+### Batch 76 — Turkish and Afghan fiction: Orhan Pamuk and Khaled Hosseini
+
+- Replaced generic descriptions for Pamuk’s *My Name Is Red*, *Snow*, and *The Black Book*, and Hosseini’s *A Thousand Splendid Suns*.
+- Added Ottoman miniature painting and translation context for *My Name Is Red*, Kars’s political setting for *Snow*, Istanbul’s role and the two English translations of *The Black Book*, and the title’s Persian poetic source for Hosseini’s novel.
+- Added sourced profiles for both authors, including Pamuk’s early art studies and Istanbul-centered career and Hosseini’s family’s move from Kabul to Paris and asylum in the United States, his medical career, and refugee advocacy.
+- Left quotations pending where the catalog does not specify the intended English edition; Pamuk’s translation variants are noted explicitly.
+- Sources include the Nobel Prize, Orhan Pamuk’s official website, Penguin Random House, and Khaled Hosseini’s official website.
+
+### Batch 77 — Nigerian literature: Wole Soyinka and Amos Tutuola
+
+- Replaced generic descriptions for *The Interpreters*, *Death and the King’s Horseman*, and *The Palm-Wine Drinkard* with work-specific accounts and historical framing.
+- Clarified that Soyinka’s play draws on a 1946 event in Oyo and cautioned against reducing its ethical conflict to a simple cultural clash; added the novel’s nonlinear structure and Tutuola’s Yoruba oral-storytelling context.
+- Added researched profiles for Soyinka and Tutuola, covering Soyinka’s education, civil-war imprisonment, theater, and Nobel recognition, and Tutuola’s Abeokuta background, early work, first novel, and Nigerian Broadcasting Corporation years.
+- Left quotations pending until the intended English edition is known.
+- Sources include Churchill College, Bloomsbury, W. W. Norton, Grove Atlantic, and the Harry Ransom Center.
+
+### Batch 78 — Senegalese and South African fiction: Ousmane Sembène and Nadine Gordimer
+
+- Replaced generic descriptions for *God’s Bits of Wood*, *Xala*, *July’s People*, and *Burger’s Daughter* with specific, spoiler-aware accounts.
+- Added the Dakar–Niger strike setting and Wolof title context for Sembène, and the speculative uprising, reversed dependence, and double-edged title of Gordimer’s *July’s People*.
+- Added researched profiles covering Sembène’s worker and filmmaker background, and Gordimer’s anti-apartheid writing, censorship, and Nobel Prize.
+- Kept quotes pending until the catalog’s intended translations/editions are confirmed.
+- Sources include Université Cheikh Anta Diop de Dakar, the Museum of Modern Art, the Bibliothèque nationale de France, Penguin Random House, and South African History Online.
+
+### Batch 79 — Palestinian literature: Ghassan Kanafani and Mahmoud Darwish
+
+- Replaced generic descriptions for *Men in the Sun*, *Returning to Haifa*, and *Memory for Forgetfulness* with specific, spoiler-aware accounts of refugee journeys, return to a former home, and Beirut under siege.
+- Added translation and publication context for the English versions, including Barbara Harlow and Karen Riley for *Returning to Haifa* and Ibrahim Muhawi for *Memory for Forgetfulness*.
+- Added two verified, short translated quotations with named translators and edition sources; other quotations remain pending until the translation can be fixed.
+- Added profiles for Kanafani and Darwish, with sourced accounts of displacement, exile, writing, political roles, and literary significance.
+- Sources include Verso, the Palestine-Israel Journal, the United Nations digital library, University of California Press, and the Academy of American Poets.
+
+### Batch 80 — Nigerian women’s fiction: Flora Nwapa, Buchi Emecheta, and Chimamanda Ngozi Adichie
+
+- Replaced generic descriptions for *Efuru*, *The Joys of Motherhood*, and *Americanah* with specific, spoiler-aware accounts.
+- Added Igbo community, Uhamiri, and Oguta context for *Efuru*; the colonial Lagos setting and motherhood’s social and material costs for Emecheta; and the migration, race, blog, and return-home structure of Adichie’s novel.
+- Added researched profiles for all three authors, including Nwapa’s pioneering publishing work, Emecheta’s London years as a single parent and student, and Adichie’s education and international literary career.
+- Left quotations pending until an intended edition is identified.
+- Sources include Oxford Academic, Bloomsbury, Penguin, and the authors’ official websites.
+
+### Batch 81 — Major modern Korean novels
+
+- Replaced generic descriptions and strengthened synopsis/context notes for Yi Kwang-su’s *The Heartless*, Hwang Sun-won’s *Trees on a Slope*, Park Kyung-ni’s *Land*, and Kim Young-ha’s *I Have the Right to Destroy Myself*.
+- Added researched profiles for all four authors. Yi’s record includes both early nationalist activism and later collaboration with Japanese colonial authorities; volume counts for *Land* are qualified because editions count them differently.
+- Left quotations pending until the English wording can be tied to an identified translation and edition.
+- Sources include the Digital Library of Korean Literature (LTI Korea), KLWAVE, Cambridge University Press, and University of Hawai‘i Press-related records.
+
+### Batch 82 — Major Urdu literature: Iqbal, Faiz, Husain, and Qudsia
+
+- Replaced generic descriptions for *Asrar-e-Khudi*, *Bang-e-Dra*, Faiz’s *Selected Poems*, *Basti*, *The Weary Generations*, and *Raja Gidh* with work-specific accounts and translation/edition qualifications.
+- Added researched profiles for Muhammad Iqbal, Faiz Ahmed Faiz, Intizar Husain, Abdullah Hussain, and Bano Qudsia.
+- Kept exact quotations pending; anthology contents and translated wording depend on edition.
+- Sources include Encyclopaedia Iranica, Project Gutenberg’s 1920 Nicholson translation, the Library of Congress, Oxford University Press Pakistan, New York Review Books, Peter Owen Publishers, and Dawn.
+
+### Batch 83 — Vietnamese and Filipino novels
+
+- Replaced generic descriptions for *Paradise of the Blind*, *The Woman Who Had Two Navels*, and *The Rosales Saga* with work-specific descriptions and contextual notes.
+- Added researched profiles for Dương Thu Hương, Nick Joaquín, and F. Sionil José.
+- Clarified that the Rosales Saga is a five-novel cycle and that internal story chronology differs from composition order; left quotations pending.
+- Sources include Kirkus Reviews, Publishers Weekly, Anvil Publishing, the Philippine National Commission for Culture and the Arts, De La Salle University, and the University of Santo Tomas.
+
+### Batch 84 — Major Thai novels
+
+- Replaced generic descriptions for *The Judgment* and *The White Shadow*, including the village gossip and social exclusion at the center of Korbjitti’s novel and the nonlinear coming-of-age form of Sangsuk’s.
+- Added researched profiles for Chart Korbjitti and Saneh Sangsuk, including Korbjitti’s two S.E.A. Write Awards and Sangsuk’s English translation history.
+- Kept quotations pending until wording can be checked against a named translation and edition.
+- Sources include Howling Books, Words Without Borders, Chulalongkorn University’s translation database, and Thaifiction’s English-edition record.
+
+### Batch 85 — Classical Persian poetry and epic
+
+- Replaced generic descriptions for Ferdowsi’s *Shahnameh*, Khayyam’s *Rubaiyat*, Hafez’s *Divan*, and Rumi’s *Masnavi* with specific accounts and translation-aware context.
+- Added researched profiles for all four poets, qualifying uncertain biographical dates and the disputed attribution of Khayyam quatrains.
+- Kept quotations pending because the works exist in many selections and translations; the note specifies that any future quote must identify its translator and edition.
+- Sources include Encyclopaedia Iranica and the Library of Congress.
+
+### Batch 86 — Modern Iranian fiction
+
+- Replaced generic descriptions for *The Colonel* and *Women Without Men* with specific, spoiler-aware summaries.
+- Added researched profiles for Mahmoud Dowlatabadi and Shahrnush Parsipur, including the rural and political contexts of their writing and Parsipur’s record of imprisonment and exile.
+- Named Tom Patterdale’s 2011 English translation for *The Colonel* and Faridoun Farrokh’s 2026 English translation for *Women Without Men*; exact quotations remain pending until an edition is selected.
+- Sources include Haus Publishing, English PEN, Penguin, and the Booker Prizes.
+
+### Batch 87 — Major modern Turkish literature
+
+- Replaced generic descriptions for *Memed, My Hawk*, *Madonna in a Fur Coat*, *A Mind at Peace*, and Nâzım Hikmet’s *Selected Poems*.
+- Added researched profiles for Yaşar Kemal, Sabahattin Ali, Ahmet Hamdi Tanpınar, and Nâzım Hikmet. Qualified Yaşar Kemal’s conflicting reported birth years and noted uncertainty around details of Ali’s death.
+- Named the English translators for publisher-supported editions of the novels; exact quotes remain pending where the selected edition is not fixed.
+- Sources include Penguin, Penguin Random House, Oxford Bibliographies, the Academy of American Poets, and Türkiye’s Ministry of Culture and Tourism.
+
+### Batch 88 — Major modern Egyptian novels
+
+- Replaced generic descriptions for *The Return of the Spirit*, *Zaat*, and *The Yacoubian Building* with specific accounts and relevant historical/formal context.
+- Added profiles for Tawfiq al-Hakim, Sonallah Ibrahim, and Alaa Al Aswany. Updated Ibrahim’s life dates through the 2025 obituary record and described the newspaper material in *Zaat* as embedded documentary fragments in a novel.
+- Named William Maynard Hutchins for the recent English translation of *The Return of the Spirit*, Anthony Calderbank for *Zaat*, and Humphrey Taman Davies for *The Yacoubian Building*; no exact quotes were added without an edition selection.
+- Sources include the American University in Cairo Press, Penguin, Ahram Online, Fourth Estate, and Penguin Random House.
+
+### Batch 89 — Major Palestinian and Iraqi novels
+
+- Replaced generic descriptions for Emile Habibi’s *The Secret Life of Saeed*, Sahar Khalifeh’s *Wild Thorns*, Abdul Rahman Munif’s *Cities of Salt*, Sinan Antoon’s *The Corpse Washer*, and Ahmed Saadawi’s *Frankenstein in Baghdad*.
+- Added researched profiles for all five authors, including Khalifeh’s work founding women’s affairs centers, Munif’s training in petroleum economics, Antoon’s self-translation, and Saadawi’s Arabic Prize win and Booker shortlist.
+- Named translators where confirmed: Trevor LeGassick and Elizabeth Fernea for *Wild Thorns*, Peter Theroux for *Cities of Salt*, Sinan Antoon for *The Corpse Washer*, and Jonathan Wright for *Frankenstein in Baghdad*. Quotes remain pending until exact wording is checked against the chosen edition.
+- Sources include Haus Publishing, Saqi Books, Penguin Random House, Yale University Press, and the University of Leeds.
+
+### Batch 90 — Major Palestinian and Lebanese writing
+
+- Replaced generic descriptions for Mahmoud Darwish’s *Selected Poems*, Badr Shakir al-Sayyab’s *Selected Poems*, Khalil Gibran’s *The Prophet*, and Amin Maalouf’s *Samarkand* and *Leo Africanus*.
+- Added profiles for Darwish, al-Sayyab, Gibran, and Maalouf, including Darwish’s displacement and exile, al-Sayyab’s role in modern Arabic free verse, Gibran’s bilingual writing and visual art, and Maalouf’s move from Lebanon to France during the civil war.
+- Marked poetry anthology contents and translated wording as edition-dependent; named Russell Harris for *Samarkand* and Peter Sluglett for *Leo Africanus*.
+- Sources include the Academy of American Poets, Poetry Foundation, Routledge, Banipal, the Gibran National Committee, Macmillan, Hachette UK, and Bibliotheca Alexandrina.
+
+### Batch 91 — Major European classics, Chinese science fiction, and Tagore
+
+- Replaced generic descriptions for Pirandello’s *Six Characters in Search of an Author* and Tagore’s *Gitanjali*.
+- Added profiles for Pirandello, Cervantes, Kafka, Liu Cixin, and Bảo Ninh, including Pirandello’s Nobel recognition, Cervantes’s captivity and publication of *Don Quixote* in two parts, Kafka’s posthumous publication history, Liu’s engineering career and Hugo win, and Bảo Ninh’s wartime service.
+- Clarified that the 1912 English *Song Offerings* is Tagore’s own selection and prose translation from several Bengali collections, and that the contents of English poetry anthologies vary by edition.
+- Sources include Penguin Random House, Cambridge University Press, Oxford University Press, the Franz Kafka Museum, Macmillan, and the Library of Congress.
+
+### Batch 92 — Major Lebanese and Israeli fiction
+
+- Replaced generic descriptions for Hanan al-Shaykh’s *The Story of Zahra*, Elias Khoury’s *Gate of the Sun*, Amos Oz’s *A Tale of Love and Darkness*, and David Grossman’s *To the End of the Land*.
+- Added researched profiles for all four authors. Correctly described Oz’s work as a memoir, and distinguished Khoury’s fictional reconstruction from documentary testimony.
+- Named Nicholas de Lange for the English edition of Oz’s memoir, Humphrey Davies for *Gate of the Sun*, and Jessica Cohen for *To the End of the Land*. Left *The Story of Zahra* translation attribution unset because the consulted publisher record did not identify the translator.
+- Sources include Penguin Random House, the American University of Beirut, the Amos Oz official site, the Israeli Institute for Hebrew Literature, and the National Library of Israel.
+
+### Batch 93 — Major Syrian, Omani, and Afghan writing
+
+- Replaced generic descriptions for Nizar Qabbani’s *Selected Poems*, Adonis’s *Selected Poems*, Jokha Alharthi’s *Celestial Bodies*, Atiq Rahimi’s *Earth and Ashes*, and Zakaria Tamer’s *Tigers on the Tenth Day*.
+- Added profiles for all five authors, including Qabbani’s diplomatic and publishing career, Adonis’s prison and exile followed by journal founding in Beirut, Rahimi’s move from Kabul to France, and Tamer’s forced resignation after publishing anti-tyranny writing.
+- Named Marilyn Booth for *Celestial Bodies*, Erdağ Göknar for *Earth and Ashes*, and Denys Johnson-Davies for the English Tamer collection. Marked the variable poetry collections as edition-dependent.
+- Sources include Oxford Bibliographies, the Library of Congress, the Academy of American Poets, Yale University Press, the International Booker Prize, Penguin Random House, and Banipal.
+
+### Batch 94 — Major African fiction and theatre
+
+- Replaced generic descriptions for *Cry, the Beloved Country*, *A Dry White Season*, *When Rain Clouds Gather*, *Master Harold...and the Boys*, *The Beautyful Ones Are Not Yet Born* (catalog spelling normalized), *Changes*, *Nervous Conditions*, and *Jagua Nana*.
+- Added profiles for Alan Paton, André Brink, Bessie Head, Athol Fugard, Ayi Kwei Armah, Ama Ata Aidoo, Tsitsi Dangarembga, and Cyprian Ekwensi.
+- Covered Paton’s prison-reform work, Brink’s censorship, Head’s refuge in Botswana, Fugard’s exposure to apartheid law as a court clerk, and the Ghanaian, Nigerian, and Zimbabwean literary contexts. Kept plot and context language specific to each work.
+- Sources include South African History Online, Simon & Schuster, Waveland Press, Hachette UK, the South African government, the University of Cape Coast, Oxford University, Faber, Graywolf Press, and the National Open University of Nigeria.
+
+### Batch 95 — Major Francophone African literature
+
+- Replaced generic descriptions for Léopold Sédar Senghor’s *Selected Poems*, Kateb Yacine’s *Nedjma*, Assia Djebar’s *Fantasia: An Algerian Cavalcade*, Mohamed Choukri’s *For Bread Alone*, and Ahmadou Kourouma’s *The Suns of Independence*.
+- Added researched profiles for all five authors. Identified the Dorothy S. Blair translation of *Fantasia* and Paul Bowles’s English translation of *For Bread Alone*; described Choukri’s work as autobiographical memoir and noted that its publication history varies by language and edition.
+- Recorded edition-dependent contents for *Selected Poems* and left all five quote fields pending rather than supply excerpts without exact, edition-specific verification.
+- Sources include the Poetry Foundation, Académie française, Yale University, University of Virginia Press, Encyclopedia.com, Saqi Books, Banipal, and Lynne Rienner Publishers.
+
+### Batch 96 — Major Egyptian, Hebrew, Persian, and Italian writers
+
+- Replaced the generic description for A. B. Yehoshua’s *The Lover*, highlighting its shifting narrators and the setting of the 1973 Yom Kippur War.
+- Added profiles for Taha Hussein, S. Y. Agnon, A. B. Yehoshua, Sadeq Hedayat, and Giuseppe Tomasi di Lampedusa, covering Hussein’s educational reforms, Agnon’s Nobel recognition, Yehoshua’s place in modern Hebrew fiction, Hedayat’s modernist and folklore work, and Lampedusa’s posthumously published *The Leopard*.
+- Kept quotations pending until exact wording can be checked in edition-specific texts.
+- Sources include the American University in Cairo Press, Al-Ahram Weekly, the National Library of Israel, the Israeli Institute for Hebrew Literature, Halban Publishers, Encyclopaedia Iranica, and Treccani.
+
+### Batch 97 — Major Kenyan, Zimbabwean, and Moroccan fiction
+
+- Replaced generic descriptions for Grace Ogot’s *The Promised Land*, Meja Mwangi’s *Going Down River Road*, Yvonne Adhiambo Owuor’s *Dust*, Dambudzo Marechera’s *The House of Hunger*, and Tahar Ben Jelloun’s *The Sand Child*.
+- Added author profiles for all five, including Ogot’s work across nursing, broadcasting, politics, and literature; Mwangi’s focus on urban working-class lives; Owuor’s Caine Prize recognition; Marechera’s exile and literary significance; and Ben Jelloun’s Goncourt-recognized sequel.
+- Named Alan Sheridan as the translator of *The Sand Child*. Left excerpts pending without reliable edition-specific wording.
+- Sources include Oxford University Press, African Books Collective, Bloomsbury, Encyclopedia.com, Penguin Random House, Granta, and Johns Hopkins University Press.
+
+### Batch 98 — Major Australian fiction
+
+- Replaced generic descriptions for Patrick White’s *Voss* and *The Tree of Man*, Miles Franklin’s *My Brilliant Career*, Christina Stead’s *The Man Who Loved Children*, and Peter Carey’s *Oscar and Lucinda* and *True History of the Kelly Gang*.
+- Added profiles for White, Franklin, Stead, and Carey. Included White’s 1973 Nobel Prize, Franklin’s role in establishing Australia’s major novel award, Stead’s transnational career, and Carey’s two Booker wins.
+- Kept the distinction between Carey’s fictional Ned Kelly narration and historical record; described Stead’s novel as fiction informed by family experience rather than autobiography.
+- Sources include the Australian Museum, National Museum of Australia, Australian Dictionary of Biography, Penguin, the Booker Prizes, and Carey’s official biography.
+
+### Batch 99 — Māori, Samoan, and New Zealand literature
+
+- Replaced generic descriptions for Katherine Mansfield’s *The Garden Party and Other Stories*, Janet Frame’s *Owls Do Cry*, Patricia Grace’s *Potiki*, and Albert Wendt’s *Leaves of the Banyan Tree*.
+- Added profiles for Mansfield, Frame, Grace, Wendt, Witi Ihimaera, and Eleanor Catton.
+- Verified one short quotation from the public-domain text of Mansfield’s “The Garden-Party.”
+- Sources include Te Ara, the Library of Congress, Project Gutenberg, Penguin Random House, University of Hawaiʻi Press, Read NZ, the Arts Foundation, and the Booker Prizes.
+
+### Batch 100 — Major Australian novels and authors
+
+- Replaced generic descriptions for Thomas Keneally’s *Schindler’s Ark*, Tim Winton’s *Cloudstreet*, Richard Flanagan’s *The Narrow Road to the Deep North*, and Alexis Wright’s *Carpentaria*.
+- Added profiles for Keneally, Winton, Flanagan, and Wright. Preserved the distinction between historical fiction and documentation in Keneally, and between Flanagan’s fictional characters and the family history that informed his novel.
+- Sources include the Booker Prizes, Australian Museum, Pan Macmillan, National Portrait Gallery, University of Tasmania, Giramondo Publishing, and the Australian National Portrait Gallery.
+
+### Batch 101 — Major Somali and Angolan literature
+
+- Replaced generic descriptions for Nuruddin Farah’s *Maps* and *From a Crooked Rib*, Nadifa Mohamed’s *The Orchard of Lost Souls*, and José Eduardo Agualusa’s *The Book of Chameleons*.
+- Added profiles for Farah, Mohamed, Agualusa, and Ben Okri. Recorded Farah’s exile in the context of his fiction, Mohamed’s Hargeisa-to-London background, Agualusa’s Portuguese-language literary context, and Okri’s experience of the Nigerian Civil War and Booker recognition.
+- Identified Daniel Hahn as the translator of *The Book of Chameleons* and noted the title’s adaptation from the Portuguese *O Vendedor de Passados*.
+- Sources include the Neustadt Prize, Oxford University Press, Penguin Random House, Macmillan, the Dublin Literary Award, Simon & Schuster, and the Booker Prizes.
+
+### Batch 102 — Vincent Eri and Papua New Guinean fiction
+
+- Replaced the generic description for Vincent Eri’s *The Crocodile* and added a researched author profile.
+- Described the novel through Hoiri’s perspective and the collision between local understandings of justice and wartime colonial authority; identified it as the first novel by a Papua New Guinean.
+- Kept the quotation pending because no edition-checked excerpt was available.
+- Sources include the Australian Dictionary of Biography and a contemporary review in *New Guinea Writing*.
+
+### Batch 103 — Chingiz Aitmatov
+
+- Replaced generic descriptions for *Jamila*, *The Day Lasts More Than a Hundred Years*, and *The White Ship*; added a researched profile for Aitmatov.
+- Connected the books to Kyrgyz oral traditions, landscape, memory, artistic awakening, and changing social conditions. Clarified that “mankurt” is a literary figure from a legend in Aitmatov’s novel, not a neutral historical label.
+- Left quotations pending until exact wording and translator can be checked against an edition.
+- Sources include the United Nations, Indiana University Press, JSTOR, Kirkus Reviews, and *El País*.
+
+### Batch 104 — Major Uzbek literature
+
+- Replaced generic descriptions for Alisher Navoi’s cataloged *The Treasury of Mysteries*, Abdulla Qodiriy’s *Bygone Days*, and Cho‘lpon’s *Night and Day*; added profiles for all three authors.
+- Flagged a likely title conflation: “The Treasury of Mysteries” is conventionally Nizami Ganjavi’s *Makhzan al-asrar*, while Navoi’s first *Khamsa* poem is *Hayrat al-abrar*. The underlying edition should be checked before treating the catalog title as settled.
+- Treated the missing “Day” half of Cho‘lpon’s planned diptych carefully; accounts of how the manuscript was lost are not presented as established fact.
+- Sources include the Government of Uzbekistan, Explore Uzbekistan, JSTOR, Shaxs.uz, and Uzbek literary scholarship.
+
+### Batch 105 — Major Kazakh literature
+
+- Replaced generic descriptions for Abai Qunanbaiuly’s *The Book of Words*, Mukhtar Auezov’s *The Path of Abai*, and Olzhas Suleimenov’s *AZ i IA*; added profiles for all three.
+- Explained that Abai’s *Qara Sozder* also appears in English as *Words of Edification* and that the collection consists of separate prose reflections. Described Auezov’s cycle as historical fiction rather than documentary biography.
+- Framed Suleimenov’s linguistic claims as influential but contested, and described *AZ i IA* as a hybrid literary and historical intervention rather than settled scholarly consensus.
+- Sources include Abai Institute, Auezov Institute, Government of Kazakhstan, and *Slavic Review*.
+
+### Batch 106 — Major Tajik and Persian literature
+
+- Replaced generic descriptions for Sadriddin Ayni’s *The Death of the Usurer*, Mirzo Tursunzoda’s *Selected Poems*, and Nizami Ganjavi’s *The Khamsa*; added profiles for all three.
+- Clarified title variants for Ayni’s novella and Tursunzoda’s edition-dependent anthology. Described Nizami’s *Khamsa* as five separate poems and identified its Persian-language literary context and influence.
+- Sources include *Encyclopaedia Iranica*, University of Central Asia, Tajik literary scholarship, and the Tajikistan Ministry of Foreign Affairs.
+
+### Batch 107 — Major Azerbaijani literature and attribution
+
+- Replaced generic descriptions for Mirza Fatali Akhundov’s *Selected Plays* and *Ali and Nino*, and added researched author profiles for Akhundov and the pseudonym Kurban Said.
+- Presented the attribution of *Ali and Nino* as disputed: Lev Nussimbaum is supported by some research, Elfriede von Ehrenfels held the pseudonym registration, and Yusif Vazir Chamanzaminli has also been proposed. No single attribution is stated as settled fact.
+- Corrected the Navoi title note: Nizami’s *Makhzan al-asrar* is commonly translated as *The Treasury of Secrets*, while Navoi’s corresponding *Khamsa* poem is *Hayrat al-abrar*.
+- Sources include *Encyclopaedia Iranica*, the Encyclopedia of Romantic Nationalism in Europe, Boydell & Brewer, Penguin, and the Georgian Encyclopedia.
+
+### Batch 108 — Indo-Fijian literature
+
+- Completed the final generic description and author profile for Subramani’s *The Fantasy Eaters*.
+- Kept this work in the Pacific section: it is an influential Indo-Fijian collection, not part of the Indian regional/niche section deferred for later. Connected its stories’ experimental form with indenture, memory, diaspora, and belonging in Fiji.
+- Identified the 1988 collection’s expanded reissue as *Wild Flowers* (2017); left an excerpt pending edition-level verification.
+- Sources include the University of Warwick, University of Fiji, and the 1988 edition record.
+
+### Batch 109 — Verified quotation pass
+
+- Added checked excerpts for Stendhal’s *The Red and the Black* (Horace B. Samuel translation) and *The Charterhouse of Parma* (C. K. Scott Moncrieff translation), each linked to the consulted Project Gutenberg edition.
+- Recalculated coverage: 209 of 640 entries now have sourced quotations; the remaining 431 stay explicitly pending until exact wording and edition details can be verified.
+
+### Batch 110 — Major French works
+
+- Added sourced quotations for Molière’s *The Misanthrope* and Voltaire’s *Candide* from French-language editions, clearly labeled as original French and tied to the speaker or chapter.
+- Added a *Zadig* excerpt from the 1749 English edition; its title page does not credit a translator, so the attribution says so explicitly.
+- Recalculated coverage: 212 of 640 entries have sourced quotations; 428 remain pending verification.
+
+### Batch 111 — Major Balzac novels
+
+- Added edition-checked quotations for *Father Goriot* (Ellen Marriage), *Lost Illusions* (Ellen Marriage), and *Cousin Bette* (James Waring).
+- Recorded each speaker or narrator and kept the translator tied to the consulted English edition.
+- Recalculated coverage: 215 of 640 entries have sourced quotations; 425 remain pending verification.
+
+### Batch 112 — Major Zola novels
+
+- Added French-original excerpts for *Germinal*, *Nana*, and *Thérèse Raquin*, with the speaker or narrative location labeled and each linked to the consulted text.
+- Recalculated coverage: 218 of 640 entries have sourced quotations; 422 remain pending.
+
+### Catalog audit and quotation handoff
+
+- A follow-up content audit found 16 stale generic synopsis records in the supplemental book notes even though their catalog descriptions were already specific. Replaced those stale summaries with the matching specific descriptions so the detailed book view no longer shows generic copy.
+- The author-page audit found generated placeholder prose leaking through fields the API did not recognize. Expanded the existing placeholder filter, mapped the 47 detailed supplemental profiles into the author page's existing fields, and used the sourced life note as the directory-card fallback.
+- A database-to-source reconciliation found 18 legacy starter titles present in the live catalog but absent from the eight phase files. All 18 are included in the quotation handoff; their synopsis and author life-note records were already present.
+- The user will add the remaining quotations. The PDF checklist now reflects the full live catalog: 440 of 658 database entries lack a sourced quotation; no quotation was invented or filled from memory.
+
 ## Editorial rules
 
 - Keep summaries spoiler-free and specific to the work.
@@ -301,4 +868,4 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 
 ## Next batch
 
-Continue through the remaining catalog sections, checking coverage and prioritizing specific descriptions, verified quotations, and researched author profiles. Resume with the next remaining Nordic entries, then move through the remaining language and region sections.
+The eight phase files contain 640 entries and 427 authors; the live database contains 658 books and 439 authors, including 18 legacy starter titles outside those phase files. Descriptions and profiles are complete for the phase catalog, and the legacy titles have existing specific synopses and life notes. Quotation sourcing is handed off for the user's own completion; 440 live catalog entries still lack a sourced excerpt. Do not invent text or infer a translator from the author. Keep unverified quote fields explicitly pending. The regional and niche Indian section remains deferred as requested.
