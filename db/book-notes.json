@@ -8903,5 +8903,101 @@
   },
   "The Dispossessed": {
     "synopsis": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States."
+  },
+  "Eugene Onegin (Alexander Pushkin)": {
+    "synopsis": "A witty verse novel follows the bored aristocrat Eugene Onegin, the earnest Tatyana, and the consequences of a rejection that comes too late to be simple. Its narrator keeps interrupting the romance with portraits of Russian social life and reflections on art, friendship, and time.",
+    "titleNote": {
+      "text": "The title gives the story to its aloof hero, but the book’s voice belongs just as much to its narrator, who keeps stepping beyond Onegin’s plot. Pushkin called it a novel in verse; its fourteen-line Onegin stanza lets social observation and romantic drama share the same form.",
+      "source": { "label": "Cambridge Companion to Pushkin", "url": "https://www.cambridge.org/core/books/cambridge-companion-to-pushkin/46DA1B7D41541FC713CBA51EC8378936/listing" }
+    },
+    "quote": {
+      "text": "My uncle’s goodness is extreme,",
+      "attribution": "Opening line · translated by Henry Spalding (1881)",
+      "source": { "label": "Project Gutenberg, Eugene Oneguine, trans. Henry Spalding", "url": "https://www.gutenberg.org/cache/epub/23997/pg23997-images.html" }
+    },
+    "notes": [
+      {
+        "label": "A novel readers received in installments",
+        "text": "Pushkin published the cantos separately over several years; the first complete one-volume edition appeared in 1833. Readers could follow the work as it grew, much as the narrator’s digressions make the act of composition part of the experience.",
+        "source": { "label": "Library of Congress, report on early editions", "url": "https://tile.loc.gov/storage-services/service/gdc/scd0002/0007/00072432551/00072432551.pdf#page=245" }
+      },
+      {
+        "label": "A stanza built for this novel",
+        "text": "Most of the poem uses a fourteen-line form now called the Onegin stanza, with a fixed rhyme pattern. It gives Pushkin room for a compact scene, a turn of thought, and a comic aside within a single unit.",
+        "source": { "label": "Cambridge Companion to Pushkin", "url": "https://www.cambridge.org/core/books/cambridge-companion-to-pushkin/46DA1B7D41541FC713CBA51EC8378936/listing" }
+      }
+    ]
+  },
+  "The Captain's Daughter (Alexander Pushkin)": {
+    "synopsis": "Young officer Pyotr Grinyov is posted to a remote fortress, where his attachment to the captain’s daughter Maria develops as the Pugachev uprising engulfs the region. His memoir-like account asks what honor requires when loyalty, survival, and compassion pull apart.",
+    "titleNote": {
+      "text": "The captain’s daughter is Maria Ivanovna Mironova, whose courage and judgment give the title its moral center. Pushkin places her alongside Grinyov’s account of the rebellion, so the private story of a young couple runs through a national crisis.",
+      "source": { "label": "Project Gutenberg, The Prose Tales of Alexander Pushkin, trans. T. Keane", "url": "https://www.gutenberg.org/cache/epub/55219/pg55219-images.html" }
+    },
+    "quote": {
+      "text": "Take care of your coat while it is new, and of your honour while it is young.",
+      "attribution": "Grinyov’s father quoting a proverb · translated by T. Keane (1916)",
+      "source": { "label": "Project Gutenberg, The Prose Tales of Alexander Pushkin, trans. T. Keane", "url": "https://www.gutenberg.org/cache/epub/55219/pg55219-images.html" }
+    },
+    "notes": [
+      {
+        "label": "Pushkin researched the rebellion on the road",
+        "text": "Before writing the novel, Pushkin travelled through the Volga and Ural regions and consulted archival records and eyewitness testimony about the Pugachev Rebellion. The fictional memoir sits beside his separate historical study of the uprising.",
+        "source": { "label": "RUDN Journal of Polylinguality and Transcultural Practices", "url": "https://journals.rudn.ru/polylinguality/article/view/24077/en_US" }
+      },
+      {
+        "label": "The epigraph sets the story’s test",
+        "text": "The proverb about guarding one’s honor in youth is not just a motto: the novel repeatedly puts Grinyov’s inherited principles under pressure, especially when the rebellion makes simple obedience impossible.",
+        "source": { "label": "RUDN Journal of Polylinguality and Transcultural Practices", "url": "https://journals.rudn.ru/polylinguality/article/view/24077/en_US" }
+      }
+    ]
+  },
+  "Dead Souls (Nikolai Gogol)": {
+    "synopsis": "A smooth-talking visitor named Chichikov travels from estate to estate proposing an odd transaction: buying the names of serfs who have died but remain on official rolls. The scheme opens into a comic, unsettling portrait of ambition and provincial society.",
+    "titleNote": {
+      "text": "“Souls” refers to the male serfs counted in imperial tax censuses. Because a dead man could remain on the rolls until the next revision, Chichikov sees a way to trade names that are legally present but no longer alive. The title turns a bureaucratic category into a moral question.",
+      "source": { "label": "Project Gutenberg, Dead Souls, trans. D. J. Hogarth", "url": "https://www.gutenberg.org/files/1081/1081-h/1081-h.htm" }
+    },
+    "quote": {
+      "text": "To the door of an inn in the provincial town of N. there drew up a smart britchka—",
+      "attribution": "Opening line · translated by D. J. Hogarth",
+      "source": { "label": "Project Gutenberg, Dead Souls, trans. D. J. Hogarth", "url": "https://www.gutenberg.org/files/1081/1081-h/1081-h.htm" }
+    },
+    "notes": [
+      {
+        "label": "A census loophole becomes a whole social map",
+        "text": "The dead serfs are valuable on paper because taxation and property records were updated periodically, not continuously. Chichikov’s plan sends him through a gallery of landowners whose reactions reveal more than the transaction itself.",
+        "source": { "label": "Project Gutenberg, Dead Souls, trans. D. J. Hogarth", "url": "https://www.gutenberg.org/files/1081/1081-h/1081-h.htm" }
+      },
+      {
+        "label": "The planned work was never completed",
+        "text": "Gogol completed and published the first part in 1842, intending a larger work. He burned a manuscript of the second part shortly before his death; surviving fragments do not make the novel a completed trilogy.",
+        "source": { "label": "Encyclopedia of Ukraine, Nikolai Gogol", "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm" }
+      }
+    ]
+  },
+  "The Overcoat (Nikolai Gogol)": {
+    "synopsis": "Akaky Akakievich, a low-ranking clerk in St Petersburg, lives for the quiet routine of copying documents. When his worn coat can no longer be mended, saving for a replacement becomes a fragile source of hope—and a test of how little his society values him.",
+    "titleNote": {
+      "text": "The original Russian title, Shinel, names the garment that gives Akaky warmth, status, and a brief chance to belong. English editions have also called the story The Cloak or The Mantle; each title points to an ordinary object that becomes the center of an extraordinary life.",
+      "source": { "label": "Project Gutenberg, The Mantle and Other Stories, trans. Claud Field", "url": "https://www.gutenberg.org/cache/epub/36238/pg36238-images.html" }
+    },
+    "quote": {
+      "text": "Do leave me alone! Why do you always want to disturb me at work?",
+      "attribution": "Akaky Akakievich · translated by Claud Field",
+      "source": { "label": "Project Gutenberg, The Mantle and Other Stories, trans. Claud Field", "url": "https://www.gutenberg.org/cache/epub/36238/pg36238-images.html" }
+    },
+    "notes": [
+      {
+        "label": "The narrator makes bureaucracy the joke",
+        "text": "Gogol’s narrator says it is safer not to name Akaky’s department because officials are so easily offended. The mock caution puts institutional vanity onstage before the clerk himself appears.",
+        "source": { "label": "Project Gutenberg, The Mantle and Other Stories, trans. Claud Field", "url": "https://www.gutenberg.org/cache/epub/36238/pg36238-images.html" }
+      },
+      {
+        "label": "The famous Dostoevsky line is unverified",
+        "text": "The saying “We all came out from under Gogol’s Overcoat” is often credited to Dostoevsky, but no reliable primary source establishes that he said it. It is best treated as a later legend about Gogol’s influence, not a confirmed quotation.",
+        "source": { "label": "Cambridge University Press excerpt on the attribution", "url": "https://assets.cambridge.org/97811070/01947/excerpt/9781107001947_excerpt.pdf" }
+      }
+    ]
   }
 }

@@ -1637,19 +1637,19 @@
         "name": "Alexander Pushkin",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Alexander Pushkin is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Alexander Pushkin belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Alexander Pushkin belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "where_to_start": "Eugene Onegin offers a starting point for encountering Alexander Pushkin."
+        "biography": "Alexander Pushkin (1799–1837) was a Russian poet, playwright, and prose writer whose work helped shape modern Russian literary language. His writing moves between lyric intimacy, social comedy, historical fiction, and political unease.",
+        "literary_period": "Russian Romanticism and the early nineteenth-century literary transition toward realism",
+        "literary_style": "Musical, economical language; sharply observed social detail; irony; and an unusually flexible range of poetic and prose forms.",
+        "influences": "French literature and Russian neoclassical poetry informed his early reading; Russian oral traditions, historical research, and the society around him shaped his later work.",
+        "major_themes": "Honor and freedom, love and social convention, power, history, personal responsibility, and the distance between public reputation and private feeling.",
+        "historical_context": "Pushkin wrote under imperial censorship in a society structured by autocracy and serfdom. Political poems brought surveillance and periods of exile; his fiction often tests individual choices against those hierarchies.",
+        "why_they_matter": "Pushkin became a central maker of modern Russian literature. Eugene Onegin joined a love story to a lively, self-aware portrait of its society, while his prose helped establish new possibilities for Russian fiction.",
+        "where_to_start": "Eugene Onegin for the witty verse novel and its social world; The Captain's Daughter for a compact historical story about honor during the Pugachev Rebellion."
       },
       "books": [
         {
           "title": "Eugene Onegin",
-          "description": "A widely read work by Alexander Pushkin, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "A witty verse novel follows the bored aristocrat Eugene Onegin, the earnest Tatyana, and the consequences of a rejection that comes too late to be simple. Its narrator keeps interrupting the romance with portraits of Russian social life and reflections on art, friendship, and time.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1657,13 +1657,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Alexander Pushkin, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Alexander Pushkin wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Alexander Pushkin is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A novel in verse that makes the story of Onegin and Tatyana part of a wider, witty conversation about Russian society, friendship, and the passage of time.",
+            "story_behind": "Pushkin began the work during his southern exile and published its chapters over several years before the complete edition appeared. The chapter-by-chapter form lets the narrator change direction, address readers, and linger over details beyond the central plot.",
+            "historical_context": "Written in the 1820s and completed in 1831, the verse novel observes the manners and literary culture of the Russian gentry while also exposing their narrow conventions.",
+            "author_bio": "Alexander Pushkin (1799–1837) was a Russian poet and prose writer whose work helped shape modern Russian literary language.",
+            "atmosphere": "Elegant, playful, socially alert, and increasingly poignant.",
+            "pacing": "Episodic and digressive by design; the narrator’s asides are part of the pleasure.",
+            "difficulty": "Moderate; verse translations differ greatly in rhythm, rhyme, and fidelity to Pushkin’s original.",
+            "length": "Long; eight cantos, with length varying by translation."
           },
           "themes": [
             {
@@ -1678,7 +1679,7 @@
         },
         {
           "title": "The Captain's Daughter",
-          "description": "A widely read work by Alexander Pushkin, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Young officer Pyotr Grinyov is posted to a remote fortress, where his attachment to the captain’s daughter Maria develops as the Pugachev uprising engulfs the region. His memoir-like account asks what honor requires when loyalty, survival, and compassion pull apart.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1686,13 +1687,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Alexander Pushkin, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Alexander Pushkin wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Alexander Pushkin is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A compact historical novel told as the recollections of an officer whose coming of age unfolds during the Pugachev Rebellion.",
+            "story_behind": "Pushkin researched the rebellion before writing the novel, travelling through the Volga and Ural regions and consulting archival material as well as eyewitness accounts.",
+            "historical_context": "The novel sets a fictional family story amid Yemelyan Pugachev’s 1773–75 revolt, drawing a distinction between the historical insurgency and the imagined people caught within it.",
+            "author_bio": "Alexander Pushkin (1799–1837) was a Russian poet and prose writer whose historical fiction joined archival curiosity to intimate moral choices.",
+            "atmosphere": "Direct, warm, and suspenseful, with sudden shifts between domestic life and political danger.",
+            "pacing": "Brisk and episodic, framed as a retrospective first-person account.",
+            "difficulty": "Approachable; notes can help distinguish historical figures and events from the fictional narrative.",
+            "length": "Short to medium; varies by edition."
           },
           "themes": [
             {
@@ -1712,19 +1714,19 @@
         "name": "Nikolai Gogol",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Nikolai Gogol is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Nikolai Gogol belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Nikolai Gogol belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "where_to_start": "Dead Souls offers a starting point for encountering Nikolai Gogol."
+        "biography": "Nikolai Gogol (1809–1852) was born in what is now Ukraine and wrote chiefly in Russian. His fiction draws on Ukrainian folklore and language as well as the absurdities of imperial bureaucracy and provincial life.",
+        "literary_period": "Nineteenth-century Ukrainian-born, Russian-language literature; Romanticism, satire, and the fantastic",
+        "literary_style": "Grotesque comedy, digressive narrators, precise social observation, linguistic play, and abrupt turns from the ordinary into the uncanny.",
+        "influences": "Ukrainian folklore and speech, Russian provincial and bureaucratic life, European Romanticism, and comic storytelling traditions.",
+        "major_themes": "Social rank, bureaucratic power, greed, self-deception, dignity, spiritual anxiety, and the instability of ordinary reality.",
+        "historical_context": "Gogol grew up in the Ukrainian lands of the Russian Empire and made his career in Russian. His work moves between regional culture and the institutions of imperial St Petersburg, a history that is best described without erasing either context.",
+        "why_they_matter": "Gogol made satire strange: official routines and petty ambitions tip into the grotesque, while comedy leaves room for pity. His formal experiments helped open paths for later Russian-language fiction and remain influential well beyond it.",
+        "where_to_start": "The Overcoat for a short, comic-sad story about an overlooked clerk; Dead Souls for a wider satirical journey through provincial Russia."
       },
       "books": [
         {
           "title": "Dead Souls",
-          "description": "A widely read work by Nikolai Gogol, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "A smooth-talking visitor named Chichikov travels from estate to estate proposing an odd transaction: buying the names of serfs who have died but remain on official rolls. The scheme opens into a comic, unsettling portrait of ambition and provincial society.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1732,13 +1734,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Nikolai Gogol, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Nikolai Gogol wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Nikolai Gogol is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A comic picaresque about a stranger whose plan to buy the paper titles to deceased serfs exposes the vanity and self-interest of the living.",
+            "story_behind": "Gogol imagined a larger, multi-part work and published the first part in 1842. He later burned a manuscript of the second part; some fragments survived, but the planned whole remained unfinished.",
+            "historical_context": "The plot depends on the Russian Empire’s census and tax system, under which deceased male serfs could remain listed as property until a new revision census. Chichikov tries to turn that bureaucratic lag into credit and status.",
+            "author_bio": "Nikolai Gogol (1809–1852) was born in present-day Ukraine and became a major Russian-language writer, blending regional culture, social satire, and the fantastic.",
+            "atmosphere": "Comic, observant, grotesque, and shadowed by an unfinished moral ambition.",
+            "pacing": "A wandering road narrative punctuated by estate visits and the narrator’s digressions.",
+            "difficulty": "Moderate; older translations and unfamiliar ranks or institutions may benefit from brief notes.",
+            "length": "Long; published as an unfinished first part."
           },
           "themes": [
             {
@@ -1753,7 +1756,7 @@
         },
         {
           "title": "The Overcoat",
-          "description": "A widely read work by Nikolai Gogol, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Akaky Akakievich, a low-ranking clerk in St Petersburg, lives for the quiet routine of copying documents. When his worn coat can no longer be mended, saving for a replacement becomes a fragile source of hope—and a test of how little his society values him.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1761,13 +1764,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Nikolai Gogol, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Nikolai Gogol wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Nikolai Gogol is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A comic and compassionate Petersburg story about a copying clerk whose new overcoat briefly changes how the world sees him.",
+            "story_behind": "Gogol makes the narrator part of the comedy: he digresses, revises himself, and pointedly refuses at first to name the government department where Akaky works.",
+            "historical_context": "The story appeared in 1842 among Gogol’s Petersburg tales, where official rank and urban bureaucracy shape even the smallest details of daily life.",
+            "author_bio": "Nikolai Gogol (1809–1852) was a Ukrainian-born writer who wrote chiefly in Russian and became known for comic, satirical, and fantastic fiction.",
+            "atmosphere": "Tender toward its overlooked clerk, yet comic, cold, and increasingly uncanny.",
+            "pacing": "A slow build from routine and saving to sudden loss, then a brief fantastic coda.",
+            "difficulty": "Approachable; English translations vary in title, spelling, and comic tone.",
+            "length": "Short story; length varies by collection."
           },
           "themes": [
             {

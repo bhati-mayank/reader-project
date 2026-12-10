@@ -3185,5 +3185,68 @@
       "summary": "Psychologically intense, morally conflicted, and driven by competing ideas.",
       "text": "The adjective usually describes characters pushed toward extremes by guilt, belief, obsession, or a crisis of conscience. It points to a style of moral and psychological pressure rather than a literary movement."
     }
+  },
+  "Alexander Pushkin": {
+    "born": "Born 6 June 1799 (New Style) in Moscow · died 10 February 1837 (New Style) in St Petersburg.",
+    "lifeNote": "Pushkin studied at the Tsarskoye Selo Lyceum and began publishing poetry while young. Poems that criticized autocracy brought surveillance and exile; he continued to write under censorship and died after a pistol duel in 1837. His short career ranged across lyric poetry, drama, verse narrative, prose fiction, and history.",
+    "funFacts": [
+      {
+        "kind": "A school poet with a long afterlife",
+        "text": "At the Lyceum for noble youths, Pushkin wrote poetry and absorbed French literature and Russian neoclassical verse. He later became an unusually wide-ranging writer, from lyrics and plays to the verse novel and historical prose.",
+        "source": { "label": "Poetry Foundation, Alexander Pushkin", "url": "https://www.poetryfoundation.org/poets/alexander-pushkin" }
+      },
+      {
+        "kind": "Political poems followed him",
+        "text": "Some of Pushkin’s early poems criticizing autocracy circulated without publication. Their later discovery among Decembrist belongings contributed to the scrutiny and exile that shaped his writing life.",
+        "source": { "label": "Poetry Foundation, Alexander Pushkin", "url": "https://www.poetryfoundation.org/poets/alexander-pushkin" }
+      },
+      {
+        "kind": "A duel, and disputed motives",
+        "text": "Pushkin was fatally wounded in a pistol duel with Georges d’Anthès in 1837. The affair became entangled in rumors about his wife; the surviving record and later accounts do not make every motive certain, so the rumor should not be repeated as settled fact.",
+        "source": { "label": "University of Pennsylvania, Russian and East European Studies", "url": "https://rees.sas.upenn.edu/node/511" }
+      }
+    ],
+    "factSources": [
+      { "label": "Poetry Foundation, Alexander Pushkin", "url": "https://www.poetryfoundation.org/poets/alexander-pushkin" },
+      { "label": "University of Pennsylvania, Russian and East European Studies", "url": "https://rees.sas.upenn.edu/node/511" },
+      { "label": "Cambridge Companion to Pushkin", "url": "https://www.cambridge.org/core/books/cambridge-companion-to-pushkin/46DA1B7D41541FC713CBA51EC8378936/listing" }
+    ],
+    "influenceNote": "Pushkin helped shape modern Russian literary language and became a point of return for generations of Russian writers. His work joins formal invention to irony, social observation, and an openness that resists easy moral conclusions.",
+    "signatureTerm": {
+      "term": "Onegin stanza",
+      "summary": "A fourteen-line verse form devised for Eugene Onegin.",
+      "text": "Pushkin adapted the sonnet tradition into a distinctive fourteen-line stanza with a set rhyme pattern. It is named for the verse novel where he made it central, not a general label for all of his poetry."
+    }
+  },
+  "Nikolai Gogol": {
+    "born": "Born 1 April 1809 in Velyki Sorochyntsi, present-day Ukraine · died 4 March 1852 in Moscow.",
+    "lifeNote": "Gogol came from a Ukrainian landowning family and wrote chiefly in Russian, drawing on Ukrainian folklore and language as well as St Petersburg’s civil-service world. He worked as a clerk and teacher before devoting himself to literature, then spent much of his later life abroad, especially in Rome. His biography and literary identity cross national histories and should not be flattened into a single label.",
+    "funFacts": [
+      {
+        "kind": "He destroyed his first book himself",
+        "text": "After his narrative poem Hans Kuechelgarten received harsh reviews, Gogol bought back and burned the remaining copies. He moved on to stories rooted in Ukrainian folklore, which brought him early recognition.",
+        "source": { "label": "Encyclopedia of Ukraine, Nikolai Gogol", "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm" }
+      },
+      {
+        "kind": "A clerk’s eye for office life",
+        "text": "Gogol worked as a minor civil servant in St Petersburg. His Petersburg stories turn the routines of official rank and copying into comic, sometimes uncanny encounters with people treated as almost invisible.",
+        "source": { "label": "Encyclopedia of Ukraine, Nikolai Gogol", "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm" }
+      },
+      {
+        "kind": "The second part survives only in fragments",
+        "text": "Gogol burned a manuscript of the second part of Dead Souls during his final illness. A small portion was found after his death and published, but the larger work he planned was never completed; accounts of why he burned it vary.",
+        "source": { "label": "Encyclopedia.com, Nikolai Vasilyevich Gogol", "url": "https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/nikolai-vasilyevich-gogol" }
+      }
+    ],
+    "factSources": [
+      { "label": "Encyclopedia of Ukraine, Nikolai Gogol", "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm" },
+      { "label": "Encyclopedia.com, Nikolai Vasilyevich Gogol", "url": "https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/nikolai-vasilyevich-gogol" }
+    ],
+    "influenceNote": "Gogol joined comic precision to the fantastic and grotesque, making ordinary institutions feel unstable and strange. His formal experiments shaped later Russian-language fiction, while his Ukrainian origins and the Ukrainian elements in his writing remain central to how his work is read.",
+    "signatureTerm": {
+      "term": "Gogolian grotesque",
+      "summary": "A comic distortion that makes ordinary social life uncanny.",
+      "text": "The label is an informal description of Gogol’s mixture of precise everyday detail, absurdity, and the fantastic. It names a recurring effect in his writing, not a movement he founded."
+    }
   }
 }
