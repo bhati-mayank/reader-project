@@ -6787,31 +6787,110 @@
     "quotePending": "No quotation added: this is a multi-volume sequence with several translation and edition choices."
   },
   "The Mandarins (Simone de Beauvoir)": {
-    "synopsis": "A widely read work by Simone de Beauvoir, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "In the years immediately after the Liberation of Paris, a circle of writers, journalists, and political thinkers tries to decide what responsibility intellectuals have in a changing world. Beauvoir interweaves public argument with the private relationships of Anne Dubreuilh and her companions, rendering postwar choices without an easy verdict.",
+    "titleNote": {
+      "text": "The title “mandarins” is used for influential intellectuals: people whose cultural authority can resemble a closed elite. Beauvoir’s novel tests their claims to guide politics against their personal compromises.",
+      "source": {
+        "label": "JSTOR, The Mandarins and postwar intellectual life",
+        "url": "https://www.jstor.org/stable/jj.18254251"
+      }
+    },
+    "quotePending": "No quotation added: translation and edition are unspecified; verify a passage in a named translation."
   },
   "The Second Sex (Simone de Beauvoir)": {
-    "synopsis": "A widely read work by Simone de Beauvoir, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Beauvoir examines how biology, history, myth, literature, and social institutions have shaped women’s lives and the idea of femininity. The work asks how a person becomes positioned as “the other” and what freedom can mean under those conditions; it is a wide-ranging philosophical argument, not a single prescription.",
+    "titleNote": {
+      "text": "Le Deuxième Sexe appeared in two volumes in 1949 and provoked controversy in France. English readers should note that the 1953 translation by Howard Parshley was abridged and mistranslated in places; the 2009 translation by Constance Borde and Sheila Malovany-Chevallier offers a different text.",
+      "source": {
+        "label": "Library of Congress, Simone de Beauvoir",
+        "url": "https://guides.loc.gov/feminism-french-women-history/famous/simone-de-beauvoir"
+      }
+    },
+    "notes": [
+      {
+        "label": "A landmark across disciplines",
+        "text": "Beauvoir draws on philosophical argument and a wide range of historical and cultural sources to analyze the social construction of women’s position.",
+        "source": {
+          "label": "Stanford Encyclopedia of Philosophy, Simone de Beauvoir",
+          "url": "https://plato.stanford.edu/archives/spr2024/entries/beauvoir/"
+        }
+      }
+    ],
+    "quotePending": "No quotation added: translations differ substantially; use a named English edition or the original French."
   },
   "The Immoralist (André Gide)": {
-    "synopsis": "A widely read work by André Gide, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "After a serious illness during a journey in North Africa, Michel returns to health with a changed sense of his body and his desires. He tells a small group of friends how his pursuit of vitality unsettled his marriage and inherited moral ideas. Gide’s short novel leaves readers to judge the freedom Michel claims and its cost to others.",
+    "titleNote": {
+      "text": "The French title L’Immoraliste places the story’s moral question in the foreground, but the novel’s frame makes Michel’s self-account something readers must assess rather than simply accept.",
+      "source": {
+        "label": "New York Review Books, André Gide",
+        "url": "https://www.nyrb.com/collections/andre-gide"
+      }
+    }
   },
   "The Counterfeiters (André Gide)": {
-    "synopsis": "A widely read work by André Gide, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "A group of adolescents and adults move through Parisian households, schools, and literary circles as their ideas about authenticity, desire, and responsibility collide. Gide’s novel includes a writer planning a work also called The Counterfeiters, turning the making of fiction into part of the story itself.",
+    "titleNote": {
+      "text": "The French title Les Faux-monnayeurs means “The Counterfeiters” and refers both to a forgery plot and to questions about false identities and artistic authenticity. Gide’s character Édouard keeps a journal while attempting a novel with the same title.",
+      "source": {
+        "label": "New York Review Books, André Gide",
+        "url": "https://www.nyrb.com/collections/andre-gide"
+      }
+    },
+    "notes": [
+      {
+        "label": "A novel about its own composition",
+        "text": "The writer-character Édouard’s project parallels Gide’s novel, creating a self-reflective structure often described with the critical term mise en abyme.",
+        "source": {
+          "label": "New York Review Books, André Gide",
+          "url": "https://www.nyrb.com/collections/andre-gide"
+        }
+      }
+    ],
+    "quotePending": "No quotation added: English translations vary and the catalog does not identify an edition."
   },
   "Memoirs of Hadrian (Marguerite Yourcenar)": {
-    "synopsis": "A personal account by Marguerite Yourcenar that turns memory and lived experience into a portrait of a changing world."
+    "synopsis": "In an imagined letter to his successor Marcus Aurelius, the aging emperor Hadrian looks back on political rule, travel, art, illness, and his love for Antinous. Yourcenar builds a researched historical portrait in a reflective first-person voice, asking how power and self-knowledge change across a life.",
+    "titleNote": {
+      "text": "The French title Mémoires d’Hadrien uses the form of memoir, but the book is a historical novel: Yourcenar imaginatively reconstructs Hadrian’s voice from historical research.",
+      "source": {
+        "label": "JSTOR, Marguerite Yourcenar’s Hadrian",
+        "url": "https://www.jstor.org/stable/10.3138/jj.11589048"
+      }
+    }
   },
   "The Lover (Marguerite Duras)": {
-    "synopsis": "A widely read work by Marguerite Duras, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "A woman narrator recalls adolescence in colonial Indochina: a strained family, travel across the Mekong, and a relationship with a wealthy Chinese man. Duras returns to the same memories through shifting ages and perspectives, making desire, poverty, race, and the act of remembering inseparable.",
+    "titleNote": {
+      "text": "L’Amant, translated as The Lover, revisits material from Duras’s youth but is a shaped literary narrative rather than a documentary account. The colonial setting and the difference in age, wealth, and power between the lovers matter to its meaning.",
+      "source": {
+        "label": "Statens Museum for Kunst, Duras chronology",
+        "url": "https://www.smk.dk/wp-content/uploads/2022/02/Chronology_Duras_Yun_EN.pdf"
+      }
+    }
   },
   "The Ravishing of Lol Stein (Marguerite Duras)": {
-    "synopsis": "A widely read work by Marguerite Duras, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Years after an evening when her fiancé left with another woman, Lol Stein returns to her childhood town and becomes absorbed in watching a couple whose movements recall that night. Told through the uncertain perspective of a friend, Duras’s novel probes memory, desire, and the distance between seeing and knowing.",
+    "titleNote": {
+      "text": "The English title translates Le Ravissement de Lol V. Stein. “Ravissement” can carry senses of rapture, transport, or abduction, so “The Ravishing” preserves an ambiguity that a single paraphrase would flatten.",
+      "source": {
+        "label": "Le Monde, review of Le Ravissement de Lol V. Stein",
+        "url": "https://www.lemonde.fr/archives/article/1964/04/25/le-ravissement-de-lol-v-stein-marguerite-duras-a-l-heure-de-marienbad_2136262_1819218.html"
+      }
+    }
   },
   "Life: A User's Manual (Georges Perec)": {
     "synopsis": "A widely read work by Georges Perec, bringing characters into contact with the history, social pressures, and imagination of France."
   },
   "W or the Memory of Childhood (Georges Perec)": {
-    "synopsis": "A widely read work by Georges Perec, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Perec alternates fragmentary recollections of his childhood with a fictional account of an island society organized around athletic competition and rigid rules. The two strands gradually illuminate one another, approaching the Holocaust and the loss of his parents obliquely rather than as a continuous memoir.",
+    "titleNote": {
+      "text": "The French title W ou le souvenir d’enfance holds together two narrative strands—“W” and “the memory of childhood.” The book alternates fictional chapters with autobiographical ones; its gaps are part of how Perec writes about a childhood fractured by war and deportation.",
+      "source": {
+        "label": "BnF, Georges Perec bibliography",
+        "url": "https://www.bnf.fr/fr/georges-perec-1936-1982-bibliographie"
+      }
+    }
   },
   "Missing Person (Patrick Modiano)": {
     "synopsis": "A widely read work by Patrick Modiano, bringing characters into contact with the history, social pressures, and imagination of France."

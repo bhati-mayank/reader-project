@@ -4,14 +4,14 @@ This tracker counts the catalog loaded from `catalog-phase-one.json` through `ca
 
 ## Current coverage
 
-Updated after batch 8, 10 December 2026:
+Updated after batch 9, 10 December 2026:
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 227 / 640 catalog entries | 413 generic |
+| Specific seed descriptions | 234 / 640 catalog entries | 406 generic |
 | Book synopsis records | 640 / 640 catalog entries | 0 missing |
 | Sourced book quotations | 144 / 640 catalog entries | 496 missing |
-| Supplemental author profiles | 128 / 427 catalog authors | 299 missing |
+| Supplemental author profiles | 133 / 427 catalog authors | 294 missing |
 
 There are 619 distinct book titles across 640 catalog entries. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
 
@@ -80,6 +80,14 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 - Treated *The Plague*’s allegory alongside its Algerian colonial setting, marked the symbolism of *The Red and the Black* as debated, and distinguished factual biographical context from simplified author-as-narrator readings.
 - Sources include Britannica, Yale Modernism Lab, Cambridge and Oxford University Press scholarship, the Émile Zola Society, the University of Illinois, BnF, the Internet and Stanford Encyclopedias of Philosophy, Larousse, Nobel Prize, Penguin Random House, and Project Gutenberg.
 
+### Batch 9 — Beauvoir, Gide, Yourcenar, Duras, and Perec
+
+- Replaced generic descriptions and themes for nine works: *The Mandarins*, *The Second Sex*, *The Immoralist*, *The Counterfeiters*, *Memoirs of Hadrian*, *The Lover*, *The Ravishing of Lol Stein*, *Life: A User’s Manual*, and *W or the Memory of Childhood*.
+- Added five author profiles covering feminist and existentialist thought, Gide’s literary editing and modernism, Yourcenar’s historical reconstruction, Duras’s colonial Indochina and cross-media practice, and Perec’s Oulipo structures and family history in the Holocaust.
+- No new quotations were added: English versions are translation-sensitive, and this batch had no selected editions in the catalog that could be reliably matched to brief quotations. Existing verified quotes elsewhere remain unchanged.
+- Clarified that *Memoirs of Hadrian* is a historical novel rather than a recovered memoir; treated *The Lover* as shaped autobiographical fiction; and described Perec’s alternating memoir and fiction without collapsing the two strands into a linear account.
+- Sources include the Library of Congress, Stanford Encyclopedia of Philosophy, Académie française, JSTOR, New York Review Books, BnF, Statens Museum for Kunst, Penguin, and specialist Perec scholarship.
+
 ## Editorial rules
 
 - Keep summaries spoiler-free and specific to the work.
@@ -90,4 +98,4 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 
 ## Next batch
 
-Continue through the remaining underwritten European author sections, checking catalog coverage and prioritizing specific descriptions, verified quotations, and researched author profiles. Review Simone de Beauvoir, André Gide, Marguerite Yourcenar, Marguerite Duras, and Georges Perec next.
+Continue through the remaining catalog sections, checking coverage and prioritizing specific descriptions, verified quotations, and researched author profiles. Review Patrick Modiano, Annie Ernaux, Geoffrey Chaucer, William Shakespeare, and John Milton next.

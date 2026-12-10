@@ -3540,19 +3540,19 @@
         "name": "Simone de Beauvoir",
         "country": "France",
         "region": "Europe",
-        "biography": "Simone de Beauvoir is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Simone de Beauvoir belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Simone de Beauvoir belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "The Mandarins offers a starting point for encountering Simone de Beauvoir."
+        "biography": "Born 9 January 1908 in Paris · died 14 April 1986 in Paris. Beauvoir studied philosophy in Paris and became a novelist, essayist, teacher, and public intellectual. She wrote alongside Jean-Paul Sartre but developed an independent body of work. The Second Sex (1949) combined philosophy with history and accounts of women’s lives, becoming foundational to later feminist movements. Her novel The Mandarins (1954), awarded the Prix Goncourt, depicts postwar French intellectuals confronting political commitments and private relationships. Beauvoir was also a committed opponent of colonial violence and supported Algerian independence.",
+        "literary_period": "Twentieth-century French existentialism and feminist thought",
+        "literary_style": "Philosophical analysis combined with social history, memoir, and psychologically attentive fiction",
+        "influences": "Existentialism, phenomenology, literature, women’s testimony, and political debate",
+        "major_themes": "Freedom, gender, embodiment, social power, responsibility, and intellectual commitment",
+        "historical_context": "Beauvoir wrote in postwar France and engaged directly with women’s unequal legal and social status and with colonial conflicts.",
+        "why_they_matter": "She established feminist philosophy as a major intellectual field and shaped later feminist movements worldwide.",
+        "where_to_start": "Read The Second Sex for the philosophical and historical argument; The Mandarins offers a long novel of postwar intellectual life."
       },
       "books": [
         {
           "title": "The Mandarins",
-          "description": "A widely read work by Simone de Beauvoir, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "In the years immediately after the Liberation of Paris, a circle of writers, journalists, and political thinkers tries to decide what responsibility intellectuals have in a changing world. Beauvoir interweaves public argument with the private relationships of Anne Dubreuilh and her companions, rendering postwar choices without an easy verdict.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3560,28 +3560,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Simone de Beauvoir, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Simone de Beauvoir wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Simone de Beauvoir is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "In the years immediately after the Liberation of Paris, a circle of writers, journalists, and political thinkers tries to decide what responsibility intellectuals have in a changing world. Beauvoir interweaves public argument with the private relationships of Anne Dubreuilh and her companions, rendering postwar choices without an easy verdict.",
+            "historical_context": "The title “mandarins” is used for influential intellectuals: people whose cultural authority can resemble a closed elite. Beauvoir’s novel tests their claims to guide politics against their personal compromises.",
+            "author_bio": "Born 9 January 1908 in Paris · died 14 April 1986 in Paris. Beauvoir studied philosophy in Paris and became a novelist, essayist, teacher, and public intellectual. She wrote alongside Jean-Paul Sartre but developed an independent body of work. The Second Sex (1949) combined philosophy with history and accounts of women’s lives, becoming foundational to later feminist movements. Her novel The Mandarins (1954), awarded the Prix Goncourt, depicts postwar French intellectuals confronting political commitments and private relationships. Beauvoir was also a committed opponent of colonial violence and supported Algerian independence.",
+            "atmosphere": "Reflective, politically engaged, and attentive to the emotional lives behind public commitments.",
+            "pacing": "Long and multi-stranded, balancing intimate lives with postwar debate.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory and self-understanding",
+              "description": "The title “mandarins” is used for influential intellectuals: people whose cultural authority can resemble a closed elite. Beauvoir’s novel tests their claims to guide politics against their personal compromises."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Freedom, social power, and form",
+              "description": "Simone de Beauvoir uses the work’s structure and point of view to examine how people live within historical and social pressures."
             }
           ]
         },
         {
           "title": "The Second Sex",
-          "description": "A widely read work by Simone de Beauvoir, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Beauvoir examines how biology, history, myth, literature, and social institutions have shaped women’s lives and the idea of femininity. The work asks how a person becomes positioned as “the other” and what freedom can mean under those conditions; it is a wide-ranging philosophical argument, not a single prescription.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3589,22 +3589,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Simone de Beauvoir, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Simone de Beauvoir wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Simone de Beauvoir is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Beauvoir examines how biology, history, myth, literature, and social institutions have shaped women’s lives and the idea of femininity. The work asks how a person becomes positioned as “the other” and what freedom can mean under those conditions; it is a wide-ranging philosophical argument, not a single prescription.",
+            "historical_context": "Le Deuxième Sexe appeared in two volumes in 1949 and provoked controversy in France. English readers should note that the 1953 translation by Howard Parshley was abridged and mistranslated in places; the 2009 translation by Constance Borde and Sheila Malovany-Chevallier offers a different text.",
+            "author_bio": "Born 9 January 1908 in Paris · died 14 April 1986 in Paris. Beauvoir studied philosophy in Paris and became a novelist, essayist, teacher, and public intellectual. She wrote alongside Jean-Paul Sartre but developed an independent body of work. The Second Sex (1949) combined philosophy with history and accounts of women’s lives, becoming foundational to later feminist movements. Her novel The Mandarins (1954), awarded the Prix Goncourt, depicts postwar French intellectuals confronting political commitments and private relationships. Beauvoir was also a committed opponent of colonial violence and supported Algerian independence.",
+            "atmosphere": "Analytical and expansive, moving between philosophy, historical material, and social observation.",
+            "pacing": "A substantial, essayistic argument best read in sections.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory and self-understanding",
+              "description": "Beauvoir draws on philosophical argument and a wide range of historical and cultural sources to analyze the social construction of women’s position."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Freedom, social power, and form",
+              "description": "Simone de Beauvoir uses the work’s structure and point of view to examine how people live within historical and social pressures."
             }
           ]
         }
@@ -3615,19 +3615,19 @@
         "name": "André Gide",
         "country": "France",
         "region": "Europe",
-        "biography": "André Gide is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "André Gide belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "André Gide belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "The Immoralist offers a starting point for encountering André Gide."
+        "biography": "Born 22 November 1869 in Paris · died 19 February 1951 in Paris. Gide was raised in a Protestant family and began publishing fiction as a young man. His work repeatedly tested the conflict between inherited morality, religious belief, desire, and individual freedom. He became a major editor and literary organizer as a founder of La Nouvelle Revue Française, and his formally experimental fiction influenced modernist writing. Gide received the 1947 Nobel Prize in Literature for writings noted for their psychological insight and engagement with human problems.",
+        "literary_period": "French modernism from the late nineteenth to mid-twentieth century",
+        "literary_style": "Psychological, self-questioning fiction; formal experiment; shifting moral perspectives",
+        "influences": "French symbolism, Protestant ethics, travel, and the modernist literary movement",
+        "major_themes": "Desire, sincerity, freedom, moral convention, artistic creation, and self-deception",
+        "historical_context": "Gide wrote as French religious and social conventions were changing and became an influential editor in the modernist literary world.",
+        "why_they_matter": "He made ethical uncertainty and formal self-reflection central to modern fiction, while also shaping literary publishing.",
+        "where_to_start": "Start with The Immoralist for the tension between freedom and responsibility, or The Counterfeiters for more overt formal experiment."
       },
       "books": [
         {
           "title": "The Immoralist",
-          "description": "A widely read work by André Gide, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "After a serious illness during a journey in North Africa, Michel returns to health with a changed sense of his body and his desires. He tells a small group of friends how his pursuit of vitality unsettled his marriage and inherited moral ideas. Gide’s short novel leaves readers to judge the freedom Michel claims and its cost to others.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3635,28 +3635,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by André Gide, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which André Gide wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "André Gide is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "After a serious illness during a journey in North Africa, Michel returns to health with a changed sense of his body and his desires. He tells a small group of friends how his pursuit of vitality unsettled his marriage and inherited moral ideas. Gide’s short novel leaves readers to judge the freedom Michel claims and its cost to others.",
+            "historical_context": "The French title L’Immoraliste places the story’s moral question in the foreground, but the novel’s frame makes Michel’s self-account something readers must assess rather than simply accept.",
+            "author_bio": "Born 22 November 1869 in Paris · died 19 February 1951 in Paris. Gide was raised in a Protestant family and began publishing fiction as a young man. His work repeatedly tested the conflict between inherited morality, religious belief, desire, and individual freedom. He became a major editor and literary organizer as a founder of La Nouvelle Revue Française, and his formally experimental fiction influenced modernist writing. Gide received the 1947 Nobel Prize in Literature for writings noted for their psychological insight and engagement with human problems.",
+            "atmosphere": "Restrained and confessional, with an unsettling gap between the narrator’s self-account and its effects.",
+            "pacing": "Compact, framed as a retrospective confession.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory and self-understanding",
+              "description": "The French title L’Immoraliste places the story’s moral question in the foreground, but the novel’s frame makes Michel’s self-account something readers must assess rather than simply accept."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Freedom, social power, and form",
+              "description": "André Gide uses the work’s structure and point of view to examine how people live within historical and social pressures."
             }
           ]
         },
         {
           "title": "The Counterfeiters",
-          "description": "A widely read work by André Gide, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "A group of adolescents and adults move through Parisian households, schools, and literary circles as their ideas about authenticity, desire, and responsibility collide. Gide’s novel includes a writer planning a work also called The Counterfeiters, turning the making of fiction into part of the story itself.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3664,22 +3664,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by André Gide, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which André Gide wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "André Gide is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "A group of adolescents and adults move through Parisian households, schools, and literary circles as their ideas about authenticity, desire, and responsibility collide. Gide’s novel includes a writer planning a work also called The Counterfeiters, turning the making of fiction into part of the story itself.",
+            "historical_context": "The French title Les Faux-monnayeurs means “The Counterfeiters” and refers both to a forgery plot and to questions about false identities and artistic authenticity. Gide’s character Édouard keeps a journal while attempting a novel with the same title.",
+            "author_bio": "Born 22 November 1869 in Paris · died 19 February 1951 in Paris. Gide was raised in a Protestant family and began publishing fiction as a young man. His work repeatedly tested the conflict between inherited morality, religious belief, desire, and individual freedom. He became a major editor and literary organizer as a founder of La Nouvelle Revue Française, and his formally experimental fiction influenced modernist writing. Gide received the 1947 Nobel Prize in Literature for writings noted for their psychological insight and engagement with human problems.",
+            "atmosphere": "Formally playful and self-aware, with several interwoven points of view.",
+            "pacing": "Multi-voiced and structurally self-conscious; its strands gradually interlock.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory and self-understanding",
+              "description": "The writer-character Édouard’s project parallels Gide’s novel, creating a self-reflective structure often described with the critical term mise en abyme."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Freedom, social power, and form",
+              "description": "André Gide uses the work’s structure and point of view to examine how people live within historical and social pressures."
             }
           ]
         }
@@ -3690,19 +3690,19 @@
         "name": "Marguerite Yourcenar",
         "country": "France",
         "region": "Europe",
-        "biography": "Marguerite Yourcenar is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Marguerite Yourcenar belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Marguerite Yourcenar belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "Memoirs of Hadrian offers a starting point for encountering Marguerite Yourcenar."
+        "biography": "Born Marguerite de Crayencour on 8 June 1903 in Brussels · died 17 December 1987 on Mount Desert Island, Maine. Yourcenar was privately educated and traveled widely before settling in the United States in 1950. Her novels and essays draw on close historical research and a cosmopolitan interest in classical and European cultures. Memoirs of Hadrian (1951) reconstructs the Roman emperor’s life as a first-person literary meditation, rather than presenting an archival memoir. In 1980 she became the first woman elected to the Académie française, a distinction she accepted after a long career outside France.",
+        "literary_period": "Twentieth-century French-language historical fiction and essay",
+        "literary_style": "Classical clarity, researched historical settings, reflective first-person narration",
+        "influences": "Greco-Roman history, classical literature, European humanism, and travel",
+        "major_themes": "Power, mortality, love, self-knowledge, memory, and civic responsibility",
+        "historical_context": "Memoirs of Hadrian appeared in 1951; Yourcenar later became the first woman elected to the Académie française in 1980.",
+        "why_they_matter": "She renewed historical fiction as a form of philosophical and imaginative reconstruction.",
+        "where_to_start": "Start with Memoirs of Hadrian for a measured, first-person portrait of an emperor looking back on a life."
       },
       "books": [
         {
           "title": "Memoirs of Hadrian",
-          "description": "A personal account by Marguerite Yourcenar that turns memory and lived experience into a portrait of a changing world.",
+          "description": "In an imagined letter to his successor Marcus Aurelius, the aging emperor Hadrian looks back on political rule, travel, art, illness, and his love for Antinous. Yourcenar builds a researched historical portrait in a reflective first-person voice, asking how power and self-knowledge change across a life.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3710,22 +3710,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A personal account by Marguerite Yourcenar that turns memory and lived experience into a portrait of a changing world.",
-            "historical_context": "The work reflects the literary and historical world in which Marguerite Yourcenar wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Marguerite Yourcenar is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "In an imagined letter to his successor Marcus Aurelius, the aging emperor Hadrian looks back on political rule, travel, art, illness, and his love for Antinous. Yourcenar builds a researched historical portrait in a reflective first-person voice, asking how power and self-knowledge change across a life.",
+            "historical_context": "The French title Mémoires d’Hadrien uses the form of memoir, but the book is a historical novel: Yourcenar imaginatively reconstructs Hadrian’s voice from historical research.",
+            "author_bio": "Born Marguerite de Crayencour on 8 June 1903 in Brussels · died 17 December 1987 on Mount Desert Island, Maine. Yourcenar was privately educated and traveled widely before settling in the United States in 1950. Her novels and essays draw on close historical research and a cosmopolitan interest in classical and European cultures. Memoirs of Hadrian (1951) reconstructs the Roman emperor’s life as a first-person literary meditation, rather than presenting an archival memoir. In 1980 she became the first woman elected to the Académie française, a distinction she accepted after a long career outside France.",
+            "atmosphere": "Measured, lucid, and meditative, voiced as an emperor’s retrospective letter.",
+            "pacing": "Deliberate and reflective, following memory rather than action alone.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory and self-understanding",
+              "description": "The French title Mémoires d’Hadrien uses the form of memoir, but the book is a historical novel: Yourcenar imaginatively reconstructs Hadrian’s voice from historical research."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Freedom, social power, and form",
+              "description": "Marguerite Yourcenar uses the work’s structure and point of view to examine how people live within historical and social pressures."
             }
           ]
         }
@@ -3736,19 +3736,19 @@
         "name": "Marguerite Duras",
         "country": "France",
         "region": "Europe",
-        "biography": "Marguerite Duras is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Marguerite Duras belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Marguerite Duras belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "The Lover offers a starting point for encountering Marguerite Duras."
+        "biography": "Born Marguerite Donnadieu on 4 April 1914 in Gia Định, French Indochina (now Vietnam) · died 3 March 1996 in Paris. Duras spent her childhood in colonial Indochina before moving to France in 1932. The poverty of her family and the unequal colonial society around them became recurring material in her writing. She joined the French Resistance during the Second World War; her husband Robert Antelme was deported to a Nazi concentration camp and survived. Duras worked across novels, plays, and cinema, developing a spare, elliptical style. The Lover (1984) revisits adolescence through an autobiographical yet deliberately reshaped narrative and won the Prix Goncourt.",
+        "literary_period": "Postwar French literature, theater, and cinema",
+        "literary_style": "Elliptical prose, repetition, shifting memory, dialogue, and deliberate gaps",
+        "influences": "Colonial Indochina, French modernism, cinema, theater, and personal memory",
+        "major_themes": "Desire, family, colonial power, class, memory, silence, and loss",
+        "historical_context": "Her childhood in French Indochina and the unequal colonial order recur throughout her writing; she later participated in the Resistance.",
+        "why_they_matter": "She reshaped the novel and film through fragmented narrative and a distinctive economy of language.",
+        "where_to_start": "Start with The Lover for a compact return to adolescence, then The Ravishing of Lol Stein for a more formally elusive novel."
       },
       "books": [
         {
           "title": "The Lover",
-          "description": "A widely read work by Marguerite Duras, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "A woman narrator recalls adolescence in colonial Indochina: a strained family, travel across the Mekong, and a relationship with a wealthy Chinese man. Duras returns to the same memories through shifting ages and perspectives, making desire, poverty, race, and the act of remembering inseparable.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3756,28 +3756,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Marguerite Duras, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Marguerite Duras wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Marguerite Duras is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "A woman narrator recalls adolescence in colonial Indochina: a strained family, travel across the Mekong, and a relationship with a wealthy Chinese man. Duras returns to the same memories through shifting ages and perspectives, making desire, poverty, race, and the act of remembering inseparable.",
+            "historical_context": "L’Amant, translated as The Lover, revisits material from Duras’s youth but is a shaped literary narrative rather than a documentary account. The colonial setting and the difference in age, wealth, and power between the lovers matter to its meaning.",
+            "author_bio": "Born Marguerite Donnadieu on 4 April 1914 in Gia Định, French Indochina (now Vietnam) · died 3 March 1996 in Paris. Duras spent her childhood in colonial Indochina before moving to France in 1932. The poverty of her family and the unequal colonial society around them became recurring material in her writing. She joined the French Resistance during the Second World War; her husband Robert Antelme was deported to a Nazi concentration camp and survived. Duras worked across novels, plays, and cinema, developing a spare, elliptical style. The Lover (1984) revisits adolescence through an autobiographical yet deliberately reshaped narrative and won the Prix Goncourt.",
+            "atmosphere": "Sensuous and fragmented, returning to memory through changes in age and perspective.",
+            "pacing": "Brief and nonlinear, built from returns and repetitions.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory and self-understanding",
+              "description": "L’Amant, translated as The Lover, revisits material from Duras’s youth but is a shaped literary narrative rather than a documentary account. The colonial setting and the difference in age, wealth, and power between the lovers matter to its meaning."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Freedom, social power, and form",
+              "description": "Marguerite Duras uses the work’s structure and point of view to examine how people live within historical and social pressures."
             }
           ]
         },
         {
           "title": "The Ravishing of Lol Stein",
-          "description": "A widely read work by Marguerite Duras, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Years after an evening when her fiancé left with another woman, Lol Stein returns to her childhood town and becomes absorbed in watching a couple whose movements recall that night. Told through the uncertain perspective of a friend, Duras’s novel probes memory, desire, and the distance between seeing and knowing.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3785,22 +3785,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Marguerite Duras, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Marguerite Duras wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Marguerite Duras is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Years after an evening when her fiancé left with another woman, Lol Stein returns to her childhood town and becomes absorbed in watching a couple whose movements recall that night. Told through the uncertain perspective of a friend, Duras’s novel probes memory, desire, and the distance between seeing and knowing.",
+            "historical_context": "The English title translates Le Ravissement de Lol V. Stein. “Ravissement” can carry senses of rapture, transport, or abduction, so “The Ravishing” preserves an ambiguity that a single paraphrase would flatten.",
+            "author_bio": "Born Marguerite Donnadieu on 4 April 1914 in Gia Định, French Indochina (now Vietnam) · died 3 March 1996 in Paris. Duras spent her childhood in colonial Indochina before moving to France in 1932. The poverty of her family and the unequal colonial society around them became recurring material in her writing. She joined the French Resistance during the Second World War; her husband Robert Antelme was deported to a Nazi concentration camp and survived. Duras worked across novels, plays, and cinema, developing a spare, elliptical style. The Lover (1984) revisits adolescence through an autobiographical yet deliberately reshaped narrative and won the Prix Goncourt.",
+            "atmosphere": "Cool and hypnotic, with uncertainty built into the observing voice.",
+            "pacing": "Slow and suggestive, with much of its movement carried by observation and inference.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory and self-understanding",
+              "description": "The English title translates Le Ravissement de Lol V. Stein. “Ravissement” can carry senses of rapture, transport, or abduction, so “The Ravishing” preserves an ambiguity that a single paraphrase would flatten."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Freedom, social power, and form",
+              "description": "Marguerite Duras uses the work’s structure and point of view to examine how people live within historical and social pressures."
             }
           ]
         }
@@ -3811,14 +3811,14 @@
         "name": "Georges Perec",
         "country": "France",
         "region": "Europe",
-        "biography": "Georges Perec is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Georges Perec belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Georges Perec belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "Life: A User's Manual offers a starting point for encountering Georges Perec."
+        "biography": "Born 7 March 1936 in Paris · died 3 March 1982 in Ivry-sur-Seine. Perec was the son of Polish Jewish immigrants. His father died serving in the French army in 1940; his mother was deported to Auschwitz in 1943 and did not return. Perec was raised by relatives and later became a member of Oulipo, the Workshop for Potential Literature, whose writers used formal constraints as engines for invention. He combined playful structures with a sustained attention to absence, memory, and the ordinary. Life: A User’s Manual won the Prix Médicis in 1978; W or the Memory of Childhood joins fictional and autobiographical strands shaped by loss.",
+        "literary_period": "French experimental literature and the Oulipo movement",
+        "literary_style": "Formal constraints, puzzles, inventories, interlocking stories, and attentive description of ordinary life",
+        "influences": "Oulipo, chess and combinatorics, urban observation, autobiography, and the history of the Holocaust",
+        "major_themes": "Memory, absence, identity, everyday objects, structure, and the limits of testimony",
+        "historical_context": "Perec’s Jewish parents were lost to the Second World War and Holocaust; his later writing returns to these losses through both formal play and autobiographical fragments.",
+        "why_they_matter": "He showed how rigorous literary constraints could produce imaginative range while addressing historical trauma and ordinary life.",
+        "where_to_start": "Start with Life: A User’s Manual for the architectural puzzle, or W for its interwoven fictional and autobiographical strands."
       },
       "books": [
         {
@@ -3852,7 +3852,7 @@
         },
         {
           "title": "W or the Memory of Childhood",
-          "description": "A widely read work by Georges Perec, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Perec alternates fragmentary recollections of his childhood with a fictional account of an island society organized around athletic competition and rigid rules. The two strands gradually illuminate one another, approaching the Holocaust and the loss of his parents obliquely rather than as a continuous memoir.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3860,22 +3860,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Georges Perec, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Georges Perec wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Georges Perec is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Perec alternates fragmentary recollections of his childhood with a fictional account of an island society organized around athletic competition and rigid rules. The two strands gradually illuminate one another, approaching the Holocaust and the loss of his parents obliquely rather than as a continuous memoir.",
+            "historical_context": "The French title W ou le souvenir d’enfance holds together two narrative strands—“W” and “the memory of childhood.” The book alternates fictional chapters with autobiographical ones; its gaps are part of how Perec writes about a childhood fractured by war and deportation.",
+            "author_bio": "Born 7 March 1936 in Paris · died 3 March 1982 in Ivry-sur-Seine. Perec was the son of Polish Jewish immigrants. His father died serving in the French army in 1940; his mother was deported to Auschwitz in 1943 and did not return. Perec was raised by relatives and later became a member of Oulipo, the Workshop for Potential Literature, whose writers used formal constraints as engines for invention. He combined playful structures with a sustained attention to absence, memory, and the ordinary. Life: A User’s Manual won the Prix Médicis in 1978; W or the Memory of Childhood joins fictional and autobiographical strands shaped by loss.",
+            "atmosphere": "Fragmentary and formally divided, holding fictional sport and traumatic memory in uneasy relation.",
+            "pacing": "Alternates two strands in short sections; rereading helps reveal their relation.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory and self-understanding",
+              "description": "The French title W ou le souvenir d’enfance holds together two narrative strands—“W” and “the memory of childhood.” The book alternates fictional chapters with autobiographical ones; its gaps are part of how Perec writes about a childhood fractured by war and deportation."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Freedom, social power, and form",
+              "description": "Georges Perec uses the work’s structure and point of view to examine how people live within historical and social pressures."
             }
           ]
         }

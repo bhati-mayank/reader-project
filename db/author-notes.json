@@ -4273,5 +4273,219 @@
       "summary": "Self-deception through which people deny their freedom or responsibility by treating a role or circumstance as destiny.",
       "text": "A central Sartrean concept in Being and Nothingness, useful for reading characters who evade their own choices."
     }
+  },
+  "Simone de Beauvoir": {
+    "born": "Born 9 January 1908 in Paris · died 14 April 1986 in Paris.",
+    "lifeNote": "Beauvoir studied philosophy in Paris and became a novelist, essayist, teacher, and public intellectual. She wrote alongside Jean-Paul Sartre but developed an independent body of work. The Second Sex (1949) combined philosophy with history and accounts of women’s lives, becoming foundational to later feminist movements. Her novel The Mandarins (1954), awarded the Prix Goncourt, depicts postwar French intellectuals confronting political commitments and private relationships. Beauvoir was also a committed opponent of colonial violence and supported Algerian independence.",
+    "funFacts": [
+      {
+        "kind": "Philosophy built from many kinds of evidence",
+        "text": "For The Second Sex, Beauvoir drew on history, biology, literature, mythology, and interviews with women, connecting philosophical argument with lived experience.",
+        "source": {
+          "label": "Library of Congress, Simone de Beauvoir",
+          "url": "https://guides.loc.gov/feminism-french-women-history/famous/simone-de-beauvoir"
+        }
+      },
+      {
+        "kind": "English versions have different histories",
+        "text": "The 1953 English translation by Howard M. Parshley omitted and mistranslated material; Constance Borde and Sheila Malovany-Chevallier produced a new translation in 2009. Readers should identify which English text they are using.",
+        "source": {
+          "label": "Library of Congress, Simone de Beauvoir",
+          "url": "https://guides.loc.gov/feminism-french-women-history/famous/simone-de-beauvoir"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Library of Congress, Simone de Beauvoir",
+        "url": "https://guides.loc.gov/feminism-french-women-history/famous/simone-de-beauvoir"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy, Simone de Beauvoir",
+        "url": "https://plato.stanford.edu/archives/spr2024/entries/beauvoir/"
+      },
+      {
+        "label": "JSTOR, The Mandarins and postwar intellectual life",
+        "url": "https://www.jstor.org/stable/jj.18254251"
+      }
+    ],
+    "influenceNote": "Beauvoir reshaped feminist philosophy by connecting women’s lived situations to history, social institutions, and existential freedom. Her fiction, memoirs, and political writing show an intellectual life extending far beyond a single book or a partnership with Sartre.",
+    "signatureTerm": {
+      "term": "Woman as Other",
+      "summary": "A description of how a male-centered social order casts men as the default subject and women as the relative or secondary other.",
+      "text": "A key analytic concept in The Second Sex, developed through Beauvoir’s philosophical account of gender and social life."
+    }
+  },
+  "André Gide": {
+    "born": "Born 22 November 1869 in Paris · died 19 February 1951 in Paris.",
+    "lifeNote": "Gide was raised in a Protestant family and began publishing fiction as a young man. His work repeatedly tested the conflict between inherited morality, religious belief, desire, and individual freedom. He became a major editor and literary organizer as a founder of La Nouvelle Revue Française, and his formally experimental fiction influenced modernist writing. Gide received the 1947 Nobel Prize in Literature for writings noted for their psychological insight and engagement with human problems.",
+    "funFacts": [
+      {
+        "kind": "A novelist who made the novel question itself",
+        "text": "The Counterfeiters includes a character who is writing a novel also called The Counterfeiters, turning the process of composition into part of the story.",
+        "source": {
+          "label": "New York Review Books, André Gide",
+          "url": "https://www.nyrb.com/collections/andre-gide"
+        }
+      },
+      {
+        "kind": "A working editor and literary organizer",
+        "text": "Gide helped found La Nouvelle Revue Française and joined Gallimard’s editorial circle, shaping literary publishing as well as writing fiction.",
+        "source": {
+          "label": "New York Review Books, André Gide",
+          "url": "https://www.nyrb.com/collections/andre-gide"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Penguin Random House, André Gide",
+        "url": "https://www.penguinrandomhouse.com/authors/10010/andre-gide/"
+      },
+      {
+        "label": "New York Review Books, André Gide",
+        "url": "https://www.nyrb.com/collections/andre-gide"
+      },
+      {
+        "label": "Nobel Prize, André Gide facts",
+        "url": "https://www.nobelprize.org/prizes/literature/1947/gide/facts/"
+      }
+    ],
+    "influenceNote": "Gide’s fiction made moral uncertainty and formal experiment central to modern French literature. He influenced later writers through both his novels and his work as editor and advocate for new literary forms.",
+    "signatureTerm": {
+      "term": "Mise en abyme",
+      "summary": "A work-within-a-work structure that reflects or comments on the larger work containing it.",
+      "text": "The Counterfeiters uses this device through a novelist character whose project shares the title of Gide’s own novel."
+    }
+  },
+  "Marguerite Yourcenar": {
+    "born": "Born Marguerite de Crayencour on 8 June 1903 in Brussels · died 17 December 1987 on Mount Desert Island, Maine.",
+    "lifeNote": "Yourcenar was privately educated and traveled widely before settling in the United States in 1950. Her novels and essays draw on close historical research and a cosmopolitan interest in classical and European cultures. Memoirs of Hadrian (1951) reconstructs the Roman emperor’s life as a first-person literary meditation, rather than presenting an archival memoir. In 1980 she became the first woman elected to the Académie française, a distinction she accepted after a long career outside France.",
+    "funFacts": [
+      {
+        "kind": "A long composition interrupted and resumed",
+        "text": "Yourcenar developed Memoirs of Hadrian over many years, setting it aside before returning to it after research in classical collections, including at Yale.",
+        "source": {
+          "label": "World History Foundation, Marguerite Yourcenar and Hadrian",
+          "url": "https://etc.worldhistory.org/exhibitions/marguerite-yourcenar-and-hadrian-in-bavay-france"
+        }
+      },
+      {
+        "kind": "First woman elected to the Académie française",
+        "text": "Yourcenar was elected to the Académie française in 1980 and formally received in 1981, the first woman to hold a seat in the institution.",
+        "source": {
+          "label": "Académie française, Marguerite Yourcenar",
+          "url": "https://www.academie-francaise.fr/les-immortels/marguerite-yourcenar"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Académie française, Marguerite Yourcenar",
+        "url": "https://www.academie-francaise.fr/les-immortels/marguerite-yourcenar"
+      },
+      {
+        "label": "JSTOR, Marguerite Yourcenar’s Hadrian",
+        "url": "https://www.jstor.org/stable/10.3138/jj.11589048"
+      },
+      {
+        "label": "Bowdoin College, Marguerite Yourcenar",
+        "url": "https://library.bowdoin.edu/arch/college-history-and-archives/honors/Yourcenar68.pdf"
+      }
+    ],
+    "influenceNote": "Yourcenar renewed the historical novel through a combination of archival research, philosophical reflection, and imaginative reconstruction. Her election to the Académie française broke a long-standing institutional barrier for women.",
+    "signatureTerm": {
+      "term": "Historical reconstruction",
+      "summary": "Fiction that uses research to imagine the inner life and world of a historical figure.",
+      "text": "Memoirs of Hadrian is a major example; the narrator is a crafted literary voice, not a recovered historical document."
+    }
+  },
+  "Marguerite Duras": {
+    "born": "Born Marguerite Donnadieu on 4 April 1914 in Gia Định, French Indochina (now Vietnam) · died 3 March 1996 in Paris.",
+    "lifeNote": "Duras spent her childhood in colonial Indochina before moving to France in 1932. The poverty of her family and the unequal colonial society around them became recurring material in her writing. She joined the French Resistance during the Second World War; her husband Robert Antelme was deported to a Nazi concentration camp and survived. Duras worked across novels, plays, and cinema, developing a spare, elliptical style. The Lover (1984) revisits adolescence through an autobiographical yet deliberately reshaped narrative and won the Prix Goncourt.",
+    "funFacts": [
+      {
+        "kind": "A writer across forms",
+        "text": "Duras wrote novels, plays, screenplays, and directed films; her sparse, fragmented style moves across literature and cinema rather than belonging to one medium.",
+        "source": {
+          "label": "Bibliothèque nationale de France, Marguerite Duras bibliography",
+          "url": "https://www.bnf.fr/sites/default/files/2018-11/biblio%20duras%20mars14.pdf"
+        }
+      },
+      {
+        "kind": "The Lover is autobiographical fiction",
+        "text": "Duras drew on her adolescence in Indochina for The Lover, but the novel reshapes memory and should not be read as a transparent record. The identity of the historical Chinese man has not been securely established in the same way as the literary character.",
+        "source": {
+          "label": "Statens Museum for Kunst, Duras chronology",
+          "url": "https://www.smk.dk/wp-content/uploads/2022/02/Chronology_Duras_Yun_EN.pdf"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Bibliothèque nationale de France, Marguerite Duras bibliography",
+        "url": "https://www.bnf.fr/sites/default/files/2018-11/biblio%20duras%20mars14.pdf"
+      },
+      {
+        "label": "Statens Museum for Kunst, Duras chronology",
+        "url": "https://www.smk.dk/wp-content/uploads/2022/02/Chronology_Duras_Yun_EN.pdf"
+      },
+      {
+        "label": "EBSCO, Marguerite Duras",
+        "url": "https://www.ebsco.com/research-starters/history/marguerite-duras/"
+      }
+    ],
+    "influenceNote": "Duras helped transform postwar French fiction and cinema through ellipsis, repetition, silence, and fractured memory. Her writing from colonial Indochina brings desire and family life into a world structured by colonial inequality.",
+    "signatureTerm": {
+      "term": "Durasian ellipsis",
+      "summary": "A narrative style that withholds information and uses repetition, gaps, and silence to shape meaning.",
+      "text": "A critical description of effects across Duras’s fiction and films, not a formula she prescribed."
+    }
+  },
+  "Georges Perec": {
+    "born": "Born 7 March 1936 in Paris · died 3 March 1982 in Ivry-sur-Seine.",
+    "lifeNote": "Perec was the son of Polish Jewish immigrants. His father died serving in the French army in 1940; his mother was deported to Auschwitz in 1943 and did not return. Perec was raised by relatives and later became a member of Oulipo, the Workshop for Potential Literature, whose writers used formal constraints as engines for invention. He combined playful structures with a sustained attention to absence, memory, and the ordinary. Life: A User’s Manual won the Prix Médicis in 1978; W or the Memory of Childhood joins fictional and autobiographical strands shaped by loss.",
+    "funFacts": [
+      {
+        "kind": "A novel built like a puzzle",
+        "text": "Life: A User’s Manual organizes rooms in an apartment building through a knight’s tour across a ten-by-ten grid; the formal game helps structure the novel’s many stories.",
+        "source": {
+          "label": "The Fifth Desk, Life: A User’s Manual",
+          "url": "https://www.thefifthdesk.org/work/life-a-users-manual/"
+        }
+      },
+      {
+        "kind": "A lipogram without the letter e",
+        "text": "Perec’s novel La Disparition was written without the letter “e,” an Oulipo constraint that also becomes a source of interpretive meaning.",
+        "source": {
+          "label": "BnF, Georges Perec bibliography",
+          "url": "https://www.bnf.fr/fr/georges-perec-1936-1982-bibliographie"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "BnF, Georges Perec bibliography",
+        "url": "https://www.bnf.fr/fr/georges-perec-1936-1982-bibliographie"
+      },
+      {
+        "label": "Éditions P.O.L, Georges Perec",
+        "url": "https://www.pol-editeur.com/index.php?numauteur=156&spec=auteur"
+      },
+      {
+        "label": "Penguin, W or The Memory of Childhood",
+        "url": "https://www.penguin.co.nz/books/w-or-the-memory-of-childhood-9780099552352"
+      },
+      {
+        "label": "The Fifth Desk, Life: A User’s Manual",
+        "url": "https://www.thefifthdesk.org/work/life-a-users-manual/"
+      }
+    ],
+    "influenceNote": "Perec showed how formal constraints can generate imaginative abundance while carrying the pressure of historical loss. His work connects Oulipo’s structural play to autobiography, urban observation, and the fragile traces of everyday life.",
+    "signatureTerm": {
+      "term": "Oulipian constraint",
+      "summary": "A deliberately chosen formal rule used to generate literary possibilities.",
+      "text": "Perec’s lipograms and patterned novels show how constraint can produce invention rather than merely limit it."
+    }
   }
 }
