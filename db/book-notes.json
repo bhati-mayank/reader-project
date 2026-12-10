@@ -6434,31 +6434,130 @@
     "quotePending": "No quotation added: translation wording differs; verify a page-specific quotation in a named edition."
   },
   "Tartuffe (Molière)": {
-    "synopsis": "A widely read work by Molière, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "When Orgon brings the pious-seeming Tartuffe into his household, he trusts the newcomer’s show of virtue over the warnings of his family. The comedy turns on who can see through performance—and how far a false moral authority can reach.",
+    "titleNote": {
+      "text": "The play’s subtitle, “The Impostor,” names its central theatrical trick: Tartuffe performs piety to gain trust and power. Its satire provoked controversy; public performance was prohibited after the 1664 court presentation, and a revised version appeared in 1669.",
+      "source": {
+        "label": "Théâtre Molière Sorbonne, Le Tartuffe ou l’hypocrite",
+        "url": "https://moliere.sorbonne-universite.fr/node/511"
+      }
+    },
+    "quote": {
+      "text": "Come, come, Flipotte, and let me get away.",
+      "attribution": "Madame Pernelle, Act I, Scene I; translated by Curtis Hidden Page.",
+      "source": {
+        "label": "Project Gutenberg, Tartuffe; Or, The Hypocrite, Curtis Hidden Page translation",
+        "url": "https://www.gutenberg.org/cache/epub/2027/pg2027.html"
+      }
+    },
+    "notes": [
+      {
+        "label": "Comedy and censorship",
+        "text": "The play’s target is hypocritical performance, but contemporary authorities worried that its satire could be read as an attack on sincere religious devotion. The performance ban is part of the play’s history, not proof of a single uncontested motive.",
+        "source": {
+          "label": "Théâtre Molière Sorbonne, Le Tartuffe ou l’hypocrite",
+          "url": "https://moliere.sorbonne-universite.fr/node/511"
+        }
+      }
+    ]
   },
   "The Misanthrope (Molière)": {
-    "synopsis": "A defining play by Molière, using conflict and performance to explore the pressures of its world."
+    "synopsis": "Alceste despises flattery and demands blunt honesty, yet he is in love with Célimène, whose wit and social ease thrive in the very world he condemns. Molière’s comedy tests whether principled candor can survive the compromises of friendship, love, and courtly life.",
+    "titleNote": {
+      "text": "The French subtitle Le Misanthrope ou l’Atrabilaire amoureux (“The Misanthrope, or the Melancholy Lover”) keeps Alceste’s romantic attachment in view alongside his contempt for society.",
+      "source": {
+        "label": "Project Gutenberg, The Misanthrope, Curtis Hidden Page translation",
+        "url": "https://en.wikisource.org/wiki/The_Misanthrope_(Moli%C3%A8re,_Page)"
+      }
+    },
+    "quotePending": "No quotation added: the catalog edition is unspecified; verify an exact line in a named translation."
   },
   "Candide (Voltaire)": {
-    "synopsis": "A widely read work by Voltaire, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Tutored to believe that all is for the best, the ingenuous Candide is driven from his sheltered home and swept through war, disaster, exploitation, and improbable reversals. Voltaire’s brisk, comic tale puts abstract optimism under pressure from lived experience.",
+    "titleNote": {
+      "text": "The full French title, Candide, ou l’Optimisme, announces a target: the optimistic philosophy debated in the eighteenth century. The tale appeared in 1759, after the Lisbon earthquake had sharpened Voltaire’s questions about suffering and providence.",
+      "source": {
+        "label": "Stanford Encyclopedia of Philosophy, Voltaire",
+        "url": "https://plato.stanford.edu/entries/voltaire/"
+      }
+    },
+    "notes": [
+      {
+        "label": "A fictional debate in motion",
+        "text": "Rather than present an abstract treatise, Voltaire tests philosophical positions through a wandering protagonist’s comic misadventures.",
+        "source": {
+          "label": "Stanford Encyclopedia of Philosophy, Voltaire",
+          "url": "https://plato.stanford.edu/entries/voltaire/"
+        }
+      }
+    ],
+    "quotePending": "No quotation added: English wording varies widely by translation; verify against a named edition."
   },
   "Zadig (Voltaire)": {
-    "synopsis": "A widely read work by Voltaire, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Zadig, a thoughtful young Babylonian, moves through fortune, love, injustice, and political danger while trying to understand a world that rarely rewards simple virtue. Voltaire’s episodic tale combines adventure with satire of institutions and the limits of human certainty.",
+    "titleNote": {
+      "text": "The subtitle “or, Destiny” foregrounds the tale’s recurring question: how much of human life is governed by reason and choice, and how much by forces that remain opaque?",
+      "source": {
+        "label": "Stanford Encyclopedia of Philosophy, Voltaire",
+        "url": "https://plato.stanford.edu/entries/voltaire/"
+      }
+    },
+    "quotePending": "No quotation added: multiple English translations circulate and the catalog does not name one."
   },
   "The Red and the Black (Stendhal)": {
-    "synopsis": "A widely read work by Stendhal, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Julien Sorel, the ambitious son of a provincial carpenter, tries to rise through education, religious respectability, and relationships in Restoration France. His private desires and public calculations expose a society where birth still matters and talent must learn to perform.",
+    "titleNote": {
+      "text": "The French title Le Rouge et le Noir is often read as invoking the competing routes of military ambition and clerical advancement available to a young man after Napoleon. The title’s symbolism is debated; it should not be reduced to one settled explanation.",
+      "source": {
+        "label": "Cambridge Companion to European Novelists, Stendhal",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-european-novelists/stendhal-17831842-romantic-irony/82209EA5343EA087092BF0D93BBBD7A8"
+      }
+    },
+    "quotePending": "No quotation added: English renderings differ; verify wording in a named translation."
   },
   "The Charterhouse of Parma (Stendhal)": {
-    "synopsis": "A widely read work by Stendhal, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "The young Italian nobleman Fabrice del Dongo dreams of military glory and finds himself entangled in the court politics and romantic intrigues of Parma. Stendhal pairs comic speed with psychological acuity as personal feeling collides with dynastic power.",
+    "titleNote": {
+      "text": "La Chartreuse de Parme takes its title from a monastery that becomes important late in Fabrice’s story; the novel’s wider world is the small Italian court of Parma, not a chronicle of monastic life.",
+      "source": {
+        "label": "Chambers Biographical Dictionary, Stendhal",
+        "url": "https://chambers.co.uk/search/?title=biog&xref=PN21367"
+      }
+    },
+    "quotePending": "No quotation added: English translation not specified; verify a passage in a named edition."
   },
   "Père Goriot (Honoré de Balzac)": {
-    "synopsis": "A widely read work by Honoré de Balzac, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "In a Paris boardinghouse, the aging Goriot’s devotion to his socially ambitious daughters crosses paths with student Eugène de Rastignac, who is learning how the city rewards wealth and influence. The novel turns one household into a portrait of family obligation and social climbing.",
+    "titleNote": {
+      "text": "Père Goriot is part of La Comédie humaine, Balzac’s linked fictional panorama; characters and settings connect it to a wider Parisian world across other novels.",
+      "source": {
+        "label": "Éditions Larousse, Honoré de Balzac",
+        "url": "https://www.editions-larousse.fr/auteur/honore-de-balzac/"
+      }
+    },
+    "quotePending": "No quotation added: English translations differ and the catalog does not identify an edition."
   },
   "Lost Illusions (Honoré de Balzac)": {
-    "synopsis": "A widely read work by Honoré de Balzac, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Poet Lucien de Rubempré leaves provincial Angoulême for Paris, hoping talent will open a path to literary success. He encounters a world where journalism, publishing, money, patronage, and reputation are tightly entangled, while his friend David Séchard faces a different struggle over invention and livelihood.",
+    "titleNote": {
+      "text": "Illusions perdues (“Lost Illusions”) belongs to La Comédie humaine and follows the movement from provincial hopes to the commercial literary world of Paris.",
+      "source": {
+        "label": "Éditions Larousse, Honoré de Balzac",
+        "url": "https://www.editions-larousse.fr/auteur/honore-de-balzac/"
+      }
+    },
+    "quotePending": "No quotation added: English wording and volume/page references vary by translation."
   },
   "Cousin Bette (Honoré de Balzac)": {
-    "synopsis": "A widely read work by Honoré de Balzac, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Bette Fischer, a poor relation long overshadowed by wealthier family members, becomes entangled in a network of desire, jealousy, and financial dependence in Paris. Balzac traces how private resentments can exploit the weaknesses of a household and the social order around it.",
+    "titleNote": {
+      "text": "La Cousine Bette is one of Balzac’s late works in La Comédie humaine. Its title centers a character often treated as marginal by her prosperous relatives, while the novel gives her grievances real narrative force.",
+      "source": {
+        "label": "Éditions Larousse, Honoré de Balzac",
+        "url": "https://www.editions-larousse.fr/auteur/honore-de-balzac/"
+      }
+    },
+    "quotePending": "No quotation added: translation and edition unspecified; verify before quoting."
   },
   "Les Misérables (Victor Hugo)": {
     "synopsis": "Jean Valjean tries to build a life after prison in a France shaped by poverty, policing, revolt, and unequal power. His choices draw together a broad cast whose lives test what mercy and justice can ask of one another.",
@@ -6475,14 +6574,46 @@
         "label": "The story begins with the bishop, not Valjean",
         "text": "Hugo opens on Bishop Myriel and devotes a full section to his character before Jean Valjean enters. That choice makes the novel’s concern with mercy concrete before it turns to the man whose life it will transform.",
         "source": {
-          "label": "Project Gutenberg text",
+          "label": "Project Gutenberg, Les Misérables, Charles Wilbour translation",
           "url": "https://www.gutenberg.org/files/135/135-h/135-h.htm"
         }
       }
-    ]
+    ],
+    "titleNote": {
+      "text": "Hugo worked on the novel over many years and published it in 1862 while in exile. Its scale allows personal stories to intersect with questions about poverty, punishment, education, and political upheaval.",
+      "source": {
+        "label": "State Library Victoria, Les Misérables research guide",
+        "url": "https://guides.slv.vic.gov.au/lesmiserables"
+      }
+    }
   },
   "The Hunchback of Notre-Dame (Victor Hugo)": {
-    "synopsis": "A widely read work by Victor Hugo, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "In fifteenth-century Paris, the lives of Esmeralda, Quasimodo, and the archdeacon Claude Frollo converge around Notre-Dame Cathedral. Hugo’s historical novel explores desire, authority, exclusion, and the city itself, while giving the cathedral a presence as powerful as any character.",
+    "titleNote": {
+      "text": "Hugo’s original title is Notre-Dame de Paris (“Our Lady of Paris”): the English title shifts emphasis toward Quasimodo, while the cathedral remains the novel’s architectural and historical center.",
+      "source": {
+        "label": "Project Gutenberg, Notre-Dame de Paris, translated by Isabel F. Hapgood",
+        "url": "https://www.gutenberg.org/files/2610/2610-h/2610-h.htm"
+      }
+    },
+    "quote": {
+      "text": "These Greek capitals, black with age, and quite deeply graven in the stone, struck the author deeply.",
+      "attribution": "Narrator, Preface; translated from the French by Isabel F. Hapgood.",
+      "source": {
+        "label": "Project Gutenberg, Notre-Dame de Paris, translated by Isabel F. Hapgood",
+        "url": "https://www.gutenberg.org/files/2610/2610-h/2610-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "A novel for a threatened building",
+        "text": "The opening preface describes an inscription discovered in the cathedral and launches a meditation on how buildings preserve history. Hugo’s novel became closely associated with public interest in Notre-Dame and architectural heritage.",
+        "source": {
+          "label": "Académie française, Victor Hugo",
+          "url": "https://www.academie-francaise.fr/les-immortels/victor-hugo"
+        }
+      }
+    ]
   },
   "Madame Bovary (Gustave Flaubert)": {
     "synopsis": "A widely read work by Gustave Flaubert, bringing characters into contact with the history, social pressures, and imagination of France."

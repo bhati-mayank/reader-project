@@ -2761,19 +2761,19 @@
         "name": "Molière",
         "country": "France",
         "region": "Europe",
-        "biography": "Molière is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Molière belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Molière belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "Tartuffe offers a starting point for encountering Molière."
+        "biography": "Born Jean-Baptiste Poquelin on 15 January 1622 in Paris · died 17 February 1673 in Paris. Molière left a possible legal career to act, founding the Illustre-Théâtre in 1643. After years touring the provinces, his company gained royal patronage in Paris; he became a playwright, actor, and troupe leader. Tartuffe provoked a long controversy and was barred from public performance before a revised version was staged in 1669. He performed in The Imaginary Invalid shortly before his death. The troupe he led later became part of the Comédie-Française, but the familiar claim that he died onstage is a myth.",
+        "literary_period": "French classical theatre of the seventeenth century",
+        "literary_style": "Fast-paced verse comedy, sharply drawn types, and stage business that exposes self-deception",
+        "influences": "Classical comedy, commedia dell’arte, touring-company performance, and observation of court and bourgeois life",
+        "major_themes": "Hypocrisy, vanity, status, family authority, performance, and social credulity",
+        "historical_context": "Molière wrote as actor and troupe leader under Louis XIV; the controversy around Tartuffe shows the political and religious pressures around public theatre.",
+        "why_they_matter": "He made comedy a lasting vehicle for social observation and created plays that remain foundational to French theatre.",
+        "where_to_start": "Start with Tartuffe for the satire of performed piety, then The Misanthrope for a subtler clash between candor and sociability."
       },
       "books": [
         {
           "title": "Tartuffe",
-          "description": "A widely read work by Molière, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "When Orgon brings the pious-seeming Tartuffe into his household, he trusts the newcomer’s show of virtue over the warnings of his family. The comedy turns on who can see through performance—and how far a false moral authority can reach.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2781,28 +2781,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Molière, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Molière wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Molière is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "When Orgon brings the pious-seeming Tartuffe into his household, he trusts the newcomer’s show of virtue over the warnings of his family. The comedy turns on who can see through performance—and how far a false moral authority can reach.",
+            "historical_context": "The play’s subtitle, “The Impostor,” names its central theatrical trick: Tartuffe performs piety to gain trust and power. Its satire provoked controversy; public performance was prohibited after the 1664 court presentation, and a revised version appeared in 1669.",
+            "author_bio": "Born Jean-Baptiste Poquelin on 15 January 1622 in Paris · died 17 February 1673 in Paris. Molière left a possible legal career to act, founding the Illustre-Théâtre in 1643. After years touring the provinces, his company gained royal patronage in Paris; he became a playwright, actor, and troupe leader. Tartuffe provoked a long controversy and was barred from public performance before a revised version was staged in 1669. He performed in The Imaginary Invalid shortly before his death. The troupe he led later became part of the Comédie-Française, but the familiar claim that he died onstage is a myth.",
+            "atmosphere": "Bright, theatrical, and increasingly tense as a household mistakes performance for virtue.",
+            "pacing": "A well-built stage comedy that tightens as deception meets resistance.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "The play’s target is hypocritical performance, but contemporary authorities worried that its satire could be read as an attack on sincere religious devotion. The performance ban is part of the play’s history, not proof of a single uncontested motive."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Molière sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         },
         {
           "title": "The Misanthrope",
-          "description": "A defining play by Molière, using conflict and performance to explore the pressures of its world.",
+          "description": "Alceste despises flattery and demands blunt honesty, yet he is in love with Célimène, whose wit and social ease thrive in the very world he condemns. Molière’s comedy tests whether principled candor can survive the compromises of friendship, love, and courtly life.",
           "genres": [
             "Drama"
           ],
@@ -2810,22 +2810,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A defining play by Molière, using conflict and performance to explore the pressures of its world.",
-            "historical_context": "The work reflects the literary and historical world in which Molière wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Molière is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Alceste despises flattery and demands blunt honesty, yet he is in love with Célimène, whose wit and social ease thrive in the very world he condemns. Molière’s comedy tests whether principled candor can survive the compromises of friendship, love, and courtly life.",
+            "historical_context": "The French subtitle Le Misanthrope ou l’Atrabilaire amoureux (“The Misanthrope, or the Melancholy Lover”) keeps Alceste’s romantic attachment in view alongside his contempt for society.",
+            "author_bio": "Born Jean-Baptiste Poquelin on 15 January 1622 in Paris · died 17 February 1673 in Paris. Molière left a possible legal career to act, founding the Illustre-Théâtre in 1643. After years touring the provinces, his company gained royal patronage in Paris; he became a playwright, actor, and troupe leader. Tartuffe provoked a long controversy and was barred from public performance before a revised version was staged in 1669. He performed in The Imaginary Invalid shortly before his death. The troupe he led later became part of the Comédie-Française, but the familiar claim that he died onstage is a myth.",
+            "atmosphere": "Witty and socially observant, with a sharper undertow of frustration and romantic disappointment.",
+            "pacing": "Driven by dialogue and social encounters rather than action-heavy plot.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "The French subtitle Le Misanthrope ou l’Atrabilaire amoureux (“The Misanthrope, or the Melancholy Lover”) keeps Alceste’s romantic attachment in view alongside his contempt for society."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Molière sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         }
@@ -2836,19 +2836,19 @@
         "name": "Voltaire",
         "country": "France",
         "region": "Europe",
-        "biography": "Voltaire is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Voltaire belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Voltaire belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "Candide offers a starting point for encountering Voltaire."
+        "biography": "Born François-Marie Arouet on 21 November 1694 in Paris · died 30 May 1778 in Paris. Writing under the name Voltaire, Arouet became a major French Enlightenment author across drama, history, poetry, and philosophical fiction. Satirical writing and a quarrel with a nobleman led to imprisonment in the Bastille and exile in England, where he encountered English political and intellectual life. After further disputes with authorities and rulers, he settled at Ferney near the Swiss border, where he wrote and campaigned against abuses of power and religious intolerance. Candide appeared in 1759 as a compact satire of philosophical optimism.",
+        "literary_period": "French Enlightenment, eighteenth century",
+        "literary_style": "Portable, ironic prose tales that turn philosophical claims into comic tests",
+        "influences": "Classical literature, English political thought, Newtonian science, and the public controversies of the Enlightenment",
+        "major_themes": "Intolerance, power, justice, suffering, reason, and the gap between doctrine and experience",
+        "historical_context": "Voltaire wrote amid censorship, imprisonment, and exile; Candide appeared in 1759 after the Lisbon earthquake and debates over providence.",
+        "why_they_matter": "He helped define the writer as a public critic and made satire a durable tool of philosophical argument.",
+        "where_to_start": "Start with Candide for a fast, comic entry, then read Zadig for a more episodic tale of fortune and judgment."
       },
       "books": [
         {
           "title": "Candide",
-          "description": "A widely read work by Voltaire, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Tutored to believe that all is for the best, the ingenuous Candide is driven from his sheltered home and swept through war, disaster, exploitation, and improbable reversals. Voltaire’s brisk, comic tale puts abstract optimism under pressure from lived experience.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2856,28 +2856,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Voltaire, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Voltaire wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Voltaire is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Tutored to believe that all is for the best, the ingenuous Candide is driven from his sheltered home and swept through war, disaster, exploitation, and improbable reversals. Voltaire’s brisk, comic tale puts abstract optimism under pressure from lived experience.",
+            "historical_context": "The full French title, Candide, ou l’Optimisme, announces a target: the optimistic philosophy debated in the eighteenth century. The tale appeared in 1759, after the Lisbon earthquake had sharpened Voltaire’s questions about suffering and providence.",
+            "author_bio": "Born François-Marie Arouet on 21 November 1694 in Paris · died 30 May 1778 in Paris. Writing under the name Voltaire, Arouet became a major French Enlightenment author across drama, history, poetry, and philosophical fiction. Satirical writing and a quarrel with a nobleman led to imprisonment in the Bastille and exile in England, where he encountered English political and intellectual life. After further disputes with authorities and rulers, he settled at Ferney near the Swiss border, where he wrote and campaigned against abuses of power and religious intolerance. Candide appeared in 1759 as a compact satire of philosophical optimism.",
+            "atmosphere": "Rapid, absurd, and irreverent; its episodic adventure carries the force of a philosophical satire.",
+            "pacing": "Very brisk and episodic, with abrupt reversals and compressed satire.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "Rather than present an abstract treatise, Voltaire tests philosophical positions through a wandering protagonist’s comic misadventures."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Voltaire sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         },
         {
           "title": "Zadig",
-          "description": "A widely read work by Voltaire, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Zadig, a thoughtful young Babylonian, moves through fortune, love, injustice, and political danger while trying to understand a world that rarely rewards simple virtue. Voltaire’s episodic tale combines adventure with satire of institutions and the limits of human certainty.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2885,22 +2885,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Voltaire, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Voltaire wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Voltaire is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Zadig, a thoughtful young Babylonian, moves through fortune, love, injustice, and political danger while trying to understand a world that rarely rewards simple virtue. Voltaire’s episodic tale combines adventure with satire of institutions and the limits of human certainty.",
+            "historical_context": "The subtitle “or, Destiny” foregrounds the tale’s recurring question: how much of human life is governed by reason and choice, and how much by forces that remain opaque?",
+            "author_bio": "Born François-Marie Arouet on 21 November 1694 in Paris · died 30 May 1778 in Paris. Writing under the name Voltaire, Arouet became a major French Enlightenment author across drama, history, poetry, and philosophical fiction. Satirical writing and a quarrel with a nobleman led to imprisonment in the Bastille and exile in England, where he encountered English political and intellectual life. After further disputes with authorities and rulers, he settled at Ferney near the Swiss border, where he wrote and campaigned against abuses of power and religious intolerance. Candide appeared in 1759 as a compact satire of philosophical optimism.",
+            "atmosphere": "Light-footed and episodic, balancing adventure with reflective irony.",
+            "pacing": "A sequence of adventures and trials, each posing a new problem of judgment.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "The subtitle “or, Destiny” foregrounds the tale’s recurring question: how much of human life is governed by reason and choice, and how much by forces that remain opaque?"
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Voltaire sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         }
@@ -2911,19 +2911,19 @@
         "name": "Stendhal",
         "country": "France",
         "region": "Europe",
-        "biography": "Stendhal is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Stendhal belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Stendhal belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "The Red and the Black offers a starting point for encountering Stendhal."
+        "biography": "Born Marie-Henri Beyle on 23 January 1783 in Grenoble · died 23 March 1842 in Paris. Stendhal was the pen name of Marie-Henri Beyle, who served in Napoleon’s administration and traveled widely in Europe. His novels examine ambition, social rank, and private feeling in the unsettled decades after Napoleon. The Red and the Black (1830) follows Julien Sorel, a provincial young man navigating Restoration-era society; The Charterhouse of Parma (1839) turns to political intrigue and private passion in an imagined Italian court. Neither novel was an immediate popular success, but both later became landmarks of psychological realism.",
+        "literary_period": "French Romanticism and the nineteenth-century realist novel",
+        "literary_style": "Irony, close psychological observation, rapid narration, and social analysis",
+        "influences": "Napoleonic experience, Italian culture, and the traditions of European fiction",
+        "major_themes": "Ambition, class, love, self-image, and political opportunity",
+        "historical_context": "His major novels appeared in the Restoration and July Monarchy periods, when France was renegotiating status after Napoleon.",
+        "why_they_matter": "He helped shape the modern psychological novel through inwardness and sharp analysis of social ambition.",
+        "where_to_start": "Start with The Red and the Black for provincial ambition in French society; read The Charterhouse of Parma for political intrigue and private passion."
       },
       "books": [
         {
           "title": "The Red and the Black",
-          "description": "A widely read work by Stendhal, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Julien Sorel, the ambitious son of a provincial carpenter, tries to rise through education, religious respectability, and relationships in Restoration France. His private desires and public calculations expose a society where birth still matters and talent must learn to perform.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2931,28 +2931,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Stendhal, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Stendhal wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Stendhal is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Julien Sorel, the ambitious son of a provincial carpenter, tries to rise through education, religious respectability, and relationships in Restoration France. His private desires and public calculations expose a society where birth still matters and talent must learn to perform.",
+            "historical_context": "The French title Le Rouge et le Noir is often read as invoking the competing routes of military ambition and clerical advancement available to a young man after Napoleon. The title’s symbolism is debated; it should not be reduced to one settled explanation.",
+            "author_bio": "Born Marie-Henri Beyle on 23 January 1783 in Grenoble · died 23 March 1842 in Paris. Stendhal was the pen name of Marie-Henri Beyle, who served in Napoleon’s administration and traveled widely in Europe. His novels examine ambition, social rank, and private feeling in the unsettled decades after Napoleon. The Red and the Black (1830) follows Julien Sorel, a provincial young man navigating Restoration-era society; The Charterhouse of Parma (1839) turns to political intrigue and private passion in an imagined Italian court. Neither novel was an immediate popular success, but both later became landmarks of psychological realism.",
+            "atmosphere": "Psychologically close and socially alert, moving between aspiration and inward calculation.",
+            "pacing": "Steady psychological development punctuated by sharp changes in Julien’s fortunes.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "The French title Le Rouge et le Noir is often read as invoking the competing routes of military ambition and clerical advancement available to a young man after Napoleon. The title’s symbolism is debated; it should not be reduced to one settled explanation."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Stendhal sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         },
         {
           "title": "The Charterhouse of Parma",
-          "description": "A widely read work by Stendhal, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "The young Italian nobleman Fabrice del Dongo dreams of military glory and finds himself entangled in the court politics and romantic intrigues of Parma. Stendhal pairs comic speed with psychological acuity as personal feeling collides with dynastic power.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2960,22 +2960,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Stendhal, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Stendhal wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Stendhal is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "The young Italian nobleman Fabrice del Dongo dreams of military glory and finds himself entangled in the court politics and romantic intrigues of Parma. Stendhal pairs comic speed with psychological acuity as personal feeling collides with dynastic power.",
+            "historical_context": "La Chartreuse de Parme takes its title from a monastery that becomes important late in Fabrice’s story; the novel’s wider world is the small Italian court of Parma, not a chronicle of monastic life.",
+            "author_bio": "Born Marie-Henri Beyle on 23 January 1783 in Grenoble · died 23 March 1842 in Paris. Stendhal was the pen name of Marie-Henri Beyle, who served in Napoleon’s administration and traveled widely in Europe. His novels examine ambition, social rank, and private feeling in the unsettled decades after Napoleon. The Red and the Black (1830) follows Julien Sorel, a provincial young man navigating Restoration-era society; The Charterhouse of Parma (1839) turns to political intrigue and private passion in an imagined Italian court. Neither novel was an immediate popular success, but both later became landmarks of psychological realism.",
+            "atmosphere": "Swift, romantic, and politically charged, with a comic eye for courtly intrigue.",
+            "pacing": "Lively and eventful, with political turns and romantic complications.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "La Chartreuse de Parme takes its title from a monastery that becomes important late in Fabrice’s story; the novel’s wider world is the small Italian court of Parma, not a chronicle of monastic life."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Stendhal sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         }
@@ -2986,19 +2986,19 @@
         "name": "Honoré de Balzac",
         "country": "France",
         "region": "Europe",
-        "biography": "Honoré de Balzac is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Honoré de Balzac belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Honoré de Balzac belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "Père Goriot offers a starting point for encountering Honoré de Balzac."
+        "biography": "Born 20 May 1799 in Tours · died 18 August 1850 in Paris. Balzac trained in law but chose writing and attempted several ventures in publishing and printing before turning to fiction full time. He wrote at extraordinary speed, often revising proofs heavily, and built La Comédie humaine into an interconnected sequence of more than ninety works portraying French society after the Revolution. His novels track how money, family, journalism, class, and social ambition shape private lives. Reappearing characters give the larger project a sense of a shared social world.",
+        "literary_period": "French realism and the nineteenth-century novel",
+        "literary_style": "Dense social detail, recurring characters, material observation, and interlinked narratives",
+        "influences": "The French Revolution’s social aftermath, journalism, commerce, and the broad European novel",
+        "major_themes": "Money, class, family, ambition, reputation, work, and social mobility",
+        "historical_context": "Balzac wrote during rapid changes in post-Revolutionary French society and gathered more than ninety works into La Comédie humaine.",
+        "why_they_matter": "He enlarged the novel into a connected social panorama and strongly influenced later realist fiction.",
+        "where_to_start": "Start with Père Goriot for a Paris boardinghouse and a young man entering society; Lost Illusions follows the literary marketplace."
       },
       "books": [
         {
           "title": "Père Goriot",
-          "description": "A widely read work by Honoré de Balzac, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "In a Paris boardinghouse, the aging Goriot’s devotion to his socially ambitious daughters crosses paths with student Eugène de Rastignac, who is learning how the city rewards wealth and influence. The novel turns one household into a portrait of family obligation and social climbing.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3006,28 +3006,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Honoré de Balzac, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Honoré de Balzac wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Honoré de Balzac is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "In a Paris boardinghouse, the aging Goriot’s devotion to his socially ambitious daughters crosses paths with student Eugène de Rastignac, who is learning how the city rewards wealth and influence. The novel turns one household into a portrait of family obligation and social climbing.",
+            "historical_context": "Père Goriot is part of La Comédie humaine, Balzac’s linked fictional panorama; characters and settings connect it to a wider Parisian world across other novels.",
+            "author_bio": "Born 20 May 1799 in Tours · died 18 August 1850 in Paris. Balzac trained in law but chose writing and attempted several ventures in publishing and printing before turning to fiction full time. He wrote at extraordinary speed, often revising proofs heavily, and built La Comédie humaine into an interconnected sequence of more than ninety works portraying French society after the Revolution. His novels track how money, family, journalism, class, and social ambition shape private lives. Reappearing characters give the larger project a sense of a shared social world.",
+            "atmosphere": "Intimate and unsparing, set in a cramped boardinghouse against the ambition of Paris.",
+            "pacing": "Gradually broadens from household drama into a larger social world.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "Père Goriot is part of La Comédie humaine, Balzac’s linked fictional panorama; characters and settings connect it to a wider Parisian world across other novels."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Honoré de Balzac sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         },
         {
           "title": "Lost Illusions",
-          "description": "A widely read work by Honoré de Balzac, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Poet Lucien de Rubempré leaves provincial Angoulême for Paris, hoping talent will open a path to literary success. He encounters a world where journalism, publishing, money, patronage, and reputation are tightly entangled, while his friend David Séchard faces a different struggle over invention and livelihood.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3035,28 +3035,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Honoré de Balzac, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Honoré de Balzac wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Honoré de Balzac is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Poet Lucien de Rubempré leaves provincial Angoulême for Paris, hoping talent will open a path to literary success. He encounters a world where journalism, publishing, money, patronage, and reputation are tightly entangled, while his friend David Séchard faces a different struggle over invention and livelihood.",
+            "historical_context": "Illusions perdues (“Lost Illusions”) belongs to La Comédie humaine and follows the movement from provincial hopes to the commercial literary world of Paris.",
+            "author_bio": "Born 20 May 1799 in Tours · died 18 August 1850 in Paris. Balzac trained in law but chose writing and attempted several ventures in publishing and printing before turning to fiction full time. He wrote at extraordinary speed, often revising proofs heavily, and built La Comédie humaine into an interconnected sequence of more than ninety works portraying French society after the Revolution. His novels track how money, family, journalism, class, and social ambition shape private lives. Reappearing characters give the larger project a sense of a shared social world.",
+            "atmosphere": "Energetic and increasingly disillusioned, with the commercial literary world as its arena.",
+            "pacing": "Long and multi-stranded, following parallel struggles across provincial and Parisian life.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "Illusions perdues (“Lost Illusions”) belongs to La Comédie humaine and follows the movement from provincial hopes to the commercial literary world of Paris."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Honoré de Balzac sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         },
         {
           "title": "Cousin Bette",
-          "description": "A widely read work by Honoré de Balzac, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Bette Fischer, a poor relation long overshadowed by wealthier family members, becomes entangled in a network of desire, jealousy, and financial dependence in Paris. Balzac traces how private resentments can exploit the weaknesses of a household and the social order around it.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3064,22 +3064,22 @@
             "Dark"
           ],
           "content": {
-            "about": "A widely read work by Honoré de Balzac, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Honoré de Balzac wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Honoré de Balzac is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Bette Fischer, a poor relation long overshadowed by wealthier family members, becomes entangled in a network of desire, jealousy, and financial dependence in Paris. Balzac traces how private resentments can exploit the weaknesses of a household and the social order around it.",
+            "historical_context": "La Cousine Bette is one of Balzac’s late works in La Comédie humaine. Its title centers a character often treated as marginal by her prosperous relatives, while the novel gives her grievances real narrative force.",
+            "author_bio": "Born 20 May 1799 in Tours · died 18 August 1850 in Paris. Balzac trained in law but chose writing and attempted several ventures in publishing and printing before turning to fiction full time. He wrote at extraordinary speed, often revising proofs heavily, and built La Comédie humaine into an interconnected sequence of more than ninety works portraying French society after the Revolution. His novels track how money, family, journalism, class, and social ambition shape private lives. Reappearing characters give the larger project a sense of a shared social world.",
+            "atmosphere": "Domestic, tense, and intricately plotted around resentment and social dependence.",
+            "pacing": "A sustained family plot, with tensions accumulating across many characters.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "La Cousine Bette is one of Balzac’s late works in La Comédie humaine. Its title centers a character often treated as marginal by her prosperous relatives, while the novel gives her grievances real narrative force."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Honoré de Balzac sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         }
@@ -3090,19 +3090,19 @@
         "name": "Victor Hugo",
         "country": "France",
         "region": "Europe",
-        "biography": "Victor Hugo is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Victor Hugo belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Victor Hugo belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "Les Misérables offers a starting point for encountering Victor Hugo."
+        "biography": "Born 26 February 1802 in Besançon · died 22 May 1885 in Paris. Hugo became a leading poet, novelist, and public figure of French Romanticism. After Louis-Napoléon’s 1851 coup, he opposed the new regime and spent nearly nineteen years in exile, on Jersey and Guernsey. He wrote major works during exile, including Les Misérables, published in 1862. His novels combine memorable characters with digression, historical detail, and advocacy for the poor and politically excluded. His earlier Notre-Dame de Paris (1831) made the cathedral and medieval Paris central to a story of desire, power, and social exclusion.",
+        "literary_period": "French Romanticism and nineteenth-century public literature",
+        "literary_style": "Epic scale, vivid contrasts, historical digressions, memorable characters, and civic argument",
+        "influences": "Romantic historical writing, political upheaval, architecture, and the public life of France",
+        "major_themes": "Poverty, punishment, justice, love, political power, exclusion, and mercy",
+        "historical_context": "Hugo opposed the 1851 coup and lived in exile until 1870; Les Misérables appeared in 1862, during that exile.",
+        "why_they_matter": "He joined literary imagination with public advocacy and shaped both French Romanticism and the social novel.",
+        "where_to_start": "Start with The Hunchback of Notre-Dame for a historical city novel centered on architecture, or Les Misérables for an expansive social epic."
       },
       "books": [
         {
           "title": "Les Misérables",
-          "description": "A widely read work by Victor Hugo, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Jean Valjean tries to build a life after prison in a France shaped by poverty, policing, revolt, and unequal power. His choices draw together a broad cast whose lives test what mercy and justice can ask of one another.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3110,28 +3110,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Victor Hugo, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Victor Hugo wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Victor Hugo is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Jean Valjean tries to build a life after prison in a France shaped by poverty, policing, revolt, and unequal power. His choices draw together a broad cast whose lives test what mercy and justice can ask of one another.",
+            "historical_context": "Hugo worked on the novel over many years and published it in 1862 while in exile. Its scale allows personal stories to intersect with questions about poverty, punishment, education, and political upheaval.",
+            "author_bio": "Born 26 February 1802 in Besançon · died 22 May 1885 in Paris. Hugo became a leading poet, novelist, and public figure of French Romanticism. After Louis-Napoléon’s 1851 coup, he opposed the new regime and spent nearly nineteen years in exile, on Jersey and Guernsey. He wrote major works during exile, including Les Misérables, published in 1862. His novels combine memorable characters with digression, historical detail, and advocacy for the poor and politically excluded. His earlier Notre-Dame de Paris (1831) made the cathedral and medieval Paris central to a story of desire, power, and social exclusion.",
+            "atmosphere": "Expansive and humane, alternating character drama with historical reflection.",
+            "pacing": "Long and digressive by design; plot is interwoven with history and social commentary.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "Hugo opens on Bishop Myriel and devotes a full section to his character before Jean Valjean enters. That choice makes the novel’s concern with mercy concrete before it turns to the man whose life it will transform."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Victor Hugo sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         },
         {
           "title": "The Hunchback of Notre-Dame",
-          "description": "A widely read work by Victor Hugo, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "In fifteenth-century Paris, the lives of Esmeralda, Quasimodo, and the archdeacon Claude Frollo converge around Notre-Dame Cathedral. Hugo’s historical novel explores desire, authority, exclusion, and the city itself, while giving the cathedral a presence as powerful as any character.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3139,22 +3139,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Victor Hugo, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Victor Hugo wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Victor Hugo is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "In fifteenth-century Paris, the lives of Esmeralda, Quasimodo, and the archdeacon Claude Frollo converge around Notre-Dame Cathedral. Hugo’s historical novel explores desire, authority, exclusion, and the city itself, while giving the cathedral a presence as powerful as any character.",
+            "historical_context": "Hugo’s original title is Notre-Dame de Paris (“Our Lady of Paris”): the English title shifts emphasis toward Quasimodo, while the cathedral remains the novel’s architectural and historical center.",
+            "author_bio": "Born 26 February 1802 in Besançon · died 22 May 1885 in Paris. Hugo became a leading poet, novelist, and public figure of French Romanticism. After Louis-Napoléon’s 1851 coup, he opposed the new regime and spent nearly nineteen years in exile, on Jersey and Guernsey. He wrote major works during exile, including Les Misérables, published in 1862. His novels combine memorable characters with digression, historical detail, and advocacy for the poor and politically excluded. His earlier Notre-Dame de Paris (1831) made the cathedral and medieval Paris central to a story of desire, power, and social exclusion.",
+            "atmosphere": "Gothic, atmospheric, and architectural, with medieval Paris rendered at epic scale.",
+            "pacing": "Alternates dramatic events with substantial historical and architectural reflection.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Character and society",
+              "description": "The opening preface describes an inscription discovered in the cathedral and launches a meditation on how buildings preserve history. Hugo’s novel became closely associated with public interest in Notre-Dame and architectural heritage."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power, desire, and judgment",
+              "description": "Victor Hugo sets private choices against the social conventions and institutions of the work’s world."
             }
           ]
         }

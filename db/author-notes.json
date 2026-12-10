@@ -3893,5 +3893,211 @@
       "summary": "A broad historical novel that tests large political systems against individual lives and choices.",
       "text": "A useful critical description of Life and Fate’s method, not a phrase Grossman coined."
     }
+  },
+  "Molière": {
+    "born": "Born Jean-Baptiste Poquelin on 15 January 1622 in Paris · died 17 February 1673 in Paris.",
+    "lifeNote": "Molière left a possible legal career to act, founding the Illustre-Théâtre in 1643. After years touring the provinces, his company gained royal patronage in Paris; he became a playwright, actor, and troupe leader. Tartuffe provoked a long controversy and was barred from public performance before a revised version was staged in 1669. He performed in The Imaginary Invalid shortly before his death. The troupe he led later became part of the Comédie-Française, but the familiar claim that he died onstage is a myth.",
+    "funFacts": [
+      {
+        "kind": "Actor as well as playwright",
+        "text": "Molière built his career inside a theatre company, acting in his own plays and leading the troupe. This practical knowledge of performance shaped the timing and physical comedy of his writing.",
+        "source": {
+          "label": "Château de Versailles, Molière",
+          "url": "https://en.chateauversailles.fr/discover/history/great-characters/moliere"
+        }
+      },
+      {
+        "kind": "Tartuffe was restricted",
+        "text": "The first version of Tartuffe was performed at court in 1664, but public performance was forbidden after objections to its satire of religious hypocrisy; a revised version was eventually allowed in 1669.",
+        "source": {
+          "label": "Théâtre Molière Sorbonne, Le Tartuffe ou l’hypocrite",
+          "url": "https://moliere.sorbonne-universite.fr/node/511"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Château de Versailles, Molière",
+        "url": "https://en.chateauversailles.fr/discover/history/great-characters/moliere"
+      },
+      {
+        "label": "Théâtre Molière Sorbonne, Le Tartuffe ou l’hypocrite",
+        "url": "https://moliere.sorbonne-universite.fr/node/511"
+      }
+    ],
+    "influenceNote": "Molière made comedy a sharp instrument for examining vanity, social performance, hypocrisy, and self-deception. His plays remain central to French theatre and helped establish comic characters and phrases that still circulate in everyday language.",
+    "signatureTerm": {
+      "term": "Molièresque comedy",
+      "summary": "Comedy that exposes social pretension and self-deception through wit, character, and performance.",
+      "text": "A later critical and cultural descriptor of Molière’s legacy, not a term he defined."
+    }
+  },
+  "Voltaire": {
+    "born": "Born François-Marie Arouet on 21 November 1694 in Paris · died 30 May 1778 in Paris.",
+    "lifeNote": "Writing under the name Voltaire, Arouet became a major French Enlightenment author across drama, history, poetry, and philosophical fiction. Satirical writing and a quarrel with a nobleman led to imprisonment in the Bastille and exile in England, where he encountered English political and intellectual life. After further disputes with authorities and rulers, he settled at Ferney near the Swiss border, where he wrote and campaigned against abuses of power and religious intolerance. Candide appeared in 1759 as a compact satire of philosophical optimism.",
+    "funFacts": [
+      {
+        "kind": "Ferney became a working base",
+        "text": "Voltaire settled at Ferney in 1759, near the French-Swiss border. The relative security of the estate let him write, receive visitors, and pursue public campaigns.",
+        "source": {
+          "label": "Voltaire Foundation, About Voltaire",
+          "url": "https://www.voltaire.ox.ac.uk/about-voltaire/"
+        }
+      },
+      {
+        "kind": "A satirist in many forms",
+        "text": "Voltaire wrote plays, poems, historical works, tales, and public interventions; Candide is one of his best-known works, but it represents only one part of a broad career.",
+        "source": {
+          "label": "Stanford Encyclopedia of Philosophy, Voltaire",
+          "url": "https://plato.stanford.edu/entries/voltaire/"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Voltaire Foundation, About Voltaire",
+        "url": "https://www.voltaire.ox.ac.uk/about-voltaire/"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy, Voltaire",
+        "url": "https://plato.stanford.edu/entries/voltaire/"
+      },
+      {
+        "label": "Bibliothèque nationale de France, Candide reference guide",
+        "url": "https://candide.bnf.fr/reperes"
+      }
+    ],
+    "influenceNote": "Voltaire helped shape the public role of the Enlightenment writer: nimble across genres, alert to abuses of institutional power, and committed to public argument. His satire remains influential, though it should be read in its eighteenth-century context.",
+    "signatureTerm": {
+      "term": "Philosophical tale",
+      "summary": "A short fictional narrative used to test ideas through character, adventure, and irony.",
+      "text": "A useful genre description for works such as Candide and Zadig, rather than a label unique to Voltaire."
+    }
+  },
+  "Stendhal": {
+    "born": "Born Marie-Henri Beyle on 23 January 1783 in Grenoble · died 23 March 1842 in Paris.",
+    "lifeNote": "Stendhal was the pen name of Marie-Henri Beyle, who served in Napoleon’s administration and traveled widely in Europe. His novels examine ambition, social rank, and private feeling in the unsettled decades after Napoleon. The Red and the Black (1830) follows Julien Sorel, a provincial young man navigating Restoration-era society; The Charterhouse of Parma (1839) turns to political intrigue and private passion in an imagined Italian court. Neither novel was an immediate popular success, but both later became landmarks of psychological realism.",
+    "funFacts": [
+      {
+        "kind": "A pen name and a European traveler",
+        "text": "Beyle took the name Stendhal and drew on experience of Napoleon’s campaigns and years spent in Italy; the novels’ contemporary France sits beside a much wider European cultural outlook.",
+        "source": {
+          "label": "Chambers Biographical Dictionary, Stendhal",
+          "url": "https://chambers.co.uk/search/?title=biog&xref=PN21367"
+        }
+      },
+      {
+        "kind": "A dedication borrowed from English literature",
+        "text": "The dedication “To the Happy Few,” used for both major novels, echoes Oliver Goldsmith’s The Vicar of Wakefield and reflects Stendhal’s imagined small readership.",
+        "source": {
+          "label": "Cambridge Companion to European Novelists, Stendhal",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-european-novelists/stendhal-17831842-romantic-irony/82209EA5343EA087092BF0D93BBBD7A8"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Chambers Biographical Dictionary, Stendhal",
+        "url": "https://chambers.co.uk/search/?title=biog&xref=PN21367"
+      },
+      {
+        "label": "Cambridge Companion to European Novelists, Stendhal",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-european-novelists/stendhal-17831842-romantic-irony/82209EA5343EA087092BF0D93BBBD7A8"
+      },
+      {
+        "label": "Harvard University, Stendhal reading",
+        "url": "https://legacy.sites.fas.harvard.edu/~frencha/DISDONC/DisDonc1/repository/frchpt1/1.1/frch/readings/stendhal.html"
+      }
+    ],
+    "influenceNote": "Stendhal’s psychologically precise, briskly ironic fiction helped shape the modern novel. He reads political ambition and romantic self-image from the inside, while making social circumstance part of character rather than mere background.",
+    "signatureTerm": {
+      "term": "Stendhalian psychology",
+      "summary": "A mode of fiction attentive to self-consciousness, ambition, and the private motives beneath public behavior.",
+      "text": "A critical shorthand for the close psychological observation associated with his novels."
+    }
+  },
+  "Honoré de Balzac": {
+    "born": "Born 20 May 1799 in Tours · died 18 August 1850 in Paris.",
+    "lifeNote": "Balzac trained in law but chose writing and attempted several ventures in publishing and printing before turning to fiction full time. He wrote at extraordinary speed, often revising proofs heavily, and built La Comédie humaine into an interconnected sequence of more than ninety works portraying French society after the Revolution. His novels track how money, family, journalism, class, and social ambition shape private lives. Reappearing characters give the larger project a sense of a shared social world.",
+    "funFacts": [
+      {
+        "kind": "A shared fictional society",
+        "text": "Balzac grouped novels and stories under the title La Comédie humaine and brought characters back across different works, creating an unusually connected fictional panorama.",
+        "source": {
+          "label": "Éditions Larousse, Honoré de Balzac",
+          "url": "https://www.editions-larousse.fr/auteur/honore-de-balzac/"
+        }
+      },
+      {
+        "kind": "Work built through revision",
+        "text": "Balzac’s prose was not simply dictated in a single burst: he repeatedly revised proofs, expanding and reshaping passages during publication.",
+        "source": {
+          "label": "Balzac-Études, Sorbonne Université, General biography",
+          "url": "https://balzac-etudes.sorbonne-universite.fr/balzac-au-jour-le-jour/biographie/"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Larousse Encyclopedia, Honoré de Balzac",
+        "url": "https://www.larousse.fr/encyclopedie/personnage/Honor%C3%A9_de_Balzac/107350"
+      },
+      {
+        "label": "Éditions Larousse, Honoré de Balzac",
+        "url": "https://www.editions-larousse.fr/auteur/honore-de-balzac/"
+      },
+      {
+        "label": "Balzac-Études, Sorbonne Université",
+        "url": "https://balzac-etudes.sorbonne-universite.fr/balzac-au-jour-le-jour/biographie/"
+      }
+    ],
+    "influenceNote": "Balzac helped establish the nineteenth-century social novel as a way to map institutions and private motives together. His recurring characters, precise material detail, and attention to money and status influenced generations of realist writers.",
+    "signatureTerm": {
+      "term": "Comédie humaine",
+      "summary": "Balzac’s interconnected cycle of novels and stories portraying French society.",
+      "text": "Balzac’s own umbrella title for the linked works that together form his social panorama."
+    }
+  },
+  "Victor Hugo": {
+    "born": "Born 26 February 1802 in Besançon · died 22 May 1885 in Paris.",
+    "lifeNote": "Hugo became a leading poet, novelist, and public figure of French Romanticism. After Louis-Napoléon’s 1851 coup, he opposed the new regime and spent nearly nineteen years in exile, on Jersey and Guernsey. He wrote major works during exile, including Les Misérables, published in 1862. His novels combine memorable characters with digression, historical detail, and advocacy for the poor and politically excluded. His earlier Notre-Dame de Paris (1831) made the cathedral and medieval Paris central to a story of desire, power, and social exclusion.",
+    "funFacts": [
+      {
+        "kind": "Exile shaped a major period of writing",
+        "text": "Hugo left France after the 1851 coup and remained in exile until 1870, declining an amnesty. Les Misérables was published while he was still abroad.",
+        "source": {
+          "label": "State Library Victoria, Les Misérables research guide",
+          "url": "https://guides.slv.vic.gov.au/lesmiserables"
+        }
+      },
+      {
+        "kind": "A novelist who made architecture a protagonist",
+        "text": "In Notre-Dame de Paris, the cathedral is more than a backdrop: Hugo’s narrative repeatedly turns to architecture, urban space, and the preservation of historical buildings.",
+        "source": {
+          "label": "Académie française, Victor Hugo",
+          "url": "https://www.academie-francaise.fr/les-immortels/victor-hugo"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Académie française, Victor Hugo",
+        "url": "https://www.academie-francaise.fr/les-immortels/victor-hugo"
+      },
+      {
+        "label": "State Library Victoria, Les Misérables research guide",
+        "url": "https://guides.slv.vic.gov.au/lesmiserables"
+      },
+      {
+        "label": "Maisons Victor Hugo, Questions about Victor Hugo’s life",
+        "url": "https://www.maisonsvictorhugo.paris.fr/en/paris/museum/find-out-more-about-victor-hugo/des-questions-sur-la-vie-de-victor-hugo"
+      }
+    ],
+    "influenceNote": "Hugo joined Romantic scale and emotional force to sustained attention to poverty, punishment, and political exclusion. His work shaped French literary and civic culture, and his public opposition to authoritarian rule became part of his legacy.",
+    "signatureTerm": {
+      "term": "Hugo’s social epic",
+      "summary": "A capacious novel joining individual destinies to historical and social forces.",
+      "text": "A critical description of the scale and civic concerns of works such as Les Misérables."
+    }
   }
 }

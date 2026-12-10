@@ -4,14 +4,14 @@ This tracker counts the catalog loaded from `catalog-phase-one.json` through `ca
 
 ## Current coverage
 
-Updated after batch 6, 10 December 2026:
+Updated after batch 7, 10 December 2026:
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 207 / 640 catalog entries | 433 generic |
+| Specific seed descriptions | 218 / 640 catalog entries | 422 generic |
 | Book synopsis records | 640 / 640 catalog entries | 0 missing |
-| Sourced book quotations | 139 / 640 catalog entries | 501 missing |
-| Supplemental author profiles | 119 / 427 catalog authors | 308 missing |
+| Sourced book quotations | 141 / 640 catalog entries | 499 missing |
+| Supplemental author profiles | 124 / 427 catalog authors | 303 missing |
 
 There are 619 distinct book titles across 640 catalog entries. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
 
@@ -64,6 +64,14 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 - Added title context for *The Foundation Pit*, *Soul*, *Kolyma Tales*, and *Life and Fate*. Described *The Gulag Archipelago* as literary historical investigation rather than a statistical census.
 - Sources include the Solzhenitsyn Center, Nobel Prize, Library of Congress, De Gruyter, Poetry Foundation, Northwestern University Press, Project Gutenberg, Shalamov.ru, New York Review of Books, Cambridge University Press, and *The New Yorker*.
 
+### Batch 7 — Molière, Voltaire, Stendhal, Balzac, and Hugo
+
+- Replaced generic descriptions and themes for eleven plays and novels, including *Tartuffe*, *Candide*, *The Red and the Black*, *Père Goriot*, *Les Misérables*, and *The Hunchback of Notre-Dame*.
+- Added five researched author profiles emphasizing Molière’s actor-led company and the restrictions on *Tartuffe*, Voltaire’s exile and Ferney years, Stendhal’s psychological realism, Balzac’s linked *Comédie humaine*, and Hugo’s political exile.
+- Added verified, translator-attributed quotations for *Tartuffe* (Curtis Hidden Page) and *The Hunchback of Notre-Dame* (Isabel F. Hapgood); preserved the already sourced opening quotation for *Les Misérables*. Other quotations remain pending edition-specific checks.
+- Distinguished *Notre-Dame de Paris* from its common English retitling, treated explanations of *The Red and the Black* title as debated, and avoided repeating the myth that Molière died onstage.
+- Sources include Château de Versailles, Théâtre Molière Sorbonne, Stanford Encyclopedia of Philosophy, Voltaire Foundation, Cambridge University Press, Sorbonne Université, Larousse, Académie française, State Library Victoria, and Project Gutenberg.
+
 ## Editorial rules
 
 - Keep summaries spoiler-free and specific to the work.
@@ -74,4 +82,4 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 
 ## Next batch
 
-Continue with the French and European author sections, prioritizing specific descriptions, verified quotations, and biographical profiles backed by reliable references. Review Molière, Voltaire, Stendhal, Honoré de Balzac, and Victor Hugo next.
+Continue through the remaining underwritten European author sections, checking catalog coverage and prioritizing specific descriptions, verified quotations, and researched author profiles. Review Gustave Flaubert, Émile Zola, Marcel Proust, Albert Camus, and Jean-Paul Sartre next.
