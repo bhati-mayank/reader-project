@@ -5771,10 +5771,20 @@
     ]
   },
   "Demons (Fyodor Dostoevsky)": {
-    "synopsis": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "In a provincial Russian town, the return of the magnetic Nikolai Stavrogin draws a circle of idealists, opportunists, and revolutionaries into increasingly dangerous schemes. As political agitation spreads, the novel examines how borrowed ideas, private resentments, and the desire for power can unsettle a whole community.",
+    "titleNote": { "text": "The Russian title Besy has appeared in English as Demons, The Devils, and The Possessed. Each version stresses a different shade of the title’s spiritual and political metaphor; no single English title captures every resonance.", "source": { "label": "Project Gutenberg, The Possessed, trans. Constance Garnett", "url": "https://www.gutenberg.org/cache/epub/8117/pg8117-images.html" } },
+    "quote": { "text": "Demons have bewitched our horses, / Led us in the wilds astray.", "attribution": "Alexander Pushkin epigraph · translated by Constance Garnett (1916)", "source": { "label": "Project Gutenberg, The Possessed, trans. Constance Garnett", "url": "https://www.gutenberg.org/cache/epub/8117/pg8117-images.html" } },
+    "notes": [
+      { "label": "A political novel with a fictional town", "text": "Dostoevsky drew on contemporary revolutionary politics, including the 1869 Nechaev affair, but reshaped his material into a fictional provincial community and a broader moral inquiry. The novel appeared in serial form in 1871–72.", "source": { "label": "Los Angeles Times, 'Demons? Devils? The Possessed?'", "url": "https://www.latimes.com/archives/la-xpm-1994-10-16-bk-50750-story.html" } },
+      { "label": "Check edition contents", "text": "Older English editions can differ in what material they include. The cited Project Gutenberg text is Constance Garnett’s 1916 translation and carries the Pushkin and Gospel epigraphs used here.", "source": { "label": "Project Gutenberg, The Possessed, trans. Constance Garnett", "url": "https://www.gutenberg.org/cache/epub/8117/pg8117-images.html" } }
+    ]
   },
   "War and Peace (Leo Tolstoy)": {
     "synopsis": "Several Russian families face love, inheritance, military service, and political upheaval as Napoleon’s wars approach and reshape their lives. Private decisions and public history keep colliding across a wide cast of characters.",
+    "titleNote": {
+      "text": "A common claim says the Russian title could mean “War and the World,” since modern Russian mir can mean either peace or world. That reading is misleading as a literal title: the pre-1918 spellings distinguished the two words, although modern readers may still hear a wider resonance.",
+      "source": { "label": "The Russian World: The Birth of a Mythologeme", "url": "https://epublications.vu.lt/object/elaba%3A190732936/190732936.pdf#page=4" }
+    },
     "quote": {
       "text": "Well, Prince, so Genoa and Lucca are now just family estates",
       "attribution": "Constance Garnett translation, opening line",
@@ -5784,6 +5794,10 @@
       "label": "A salon opens the epic",
       "text": "Tolstoy begins not on a battlefield but at a St. Petersburg reception in 1805, where aristocrats argue about Napoleon. The novel’s scale starts in conversation, then widens until private lives and continental history become inseparable.",
       "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html" }
+    }, {
+      "label": "A title myth worth qualifying",
+      "text": "After Russian spelling reform made the words for “peace” and “world” look alike, readers sometimes recast Tolstoy’s title as War and the World. The earlier spellings were distinct, so this is not the title’s literal meaning; any broader resonance belongs to interpretation.",
+      "source": { "label": "The Russian World: The Birth of a Mythologeme", "url": "https://epublications.vu.lt/object/elaba%3A190732936/190732936.pdf#page=4" }
     }]
   },
   "Resurrection (Leo Tolstoy)": {
@@ -7336,7 +7350,7 @@
     "synopsis": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia."
   },
   "Demons": {
-    "synopsis": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "In a provincial Russian town, the return of the magnetic Nikolai Stavrogin draws a circle of idealists, opportunists, and revolutionaries into increasingly dangerous schemes. As political agitation spreads, the novel examines how borrowed ideas, private resentments, and the desire for power can unsettle a whole community."
   },
   "War and Peace": {
     "synopsis": "A widely read work by Leo Tolstoy, bringing characters into contact with the history, social pressures, and imagination of Russia."

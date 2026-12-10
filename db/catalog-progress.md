@@ -4,13 +4,13 @@ This tracker counts the catalog loaded from `catalog-phase-one.json` through `ca
 
 ## Current coverage
 
-Updated after batch 3, 10 December 2026:
+Updated after batch 4, 10 December 2026:
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 190 / 640 catalog entries | 450 generic |
+| Specific seed descriptions | 196 / 640 catalog entries | 444 generic |
 | Book synopsis records | 640 / 640 catalog entries | 0 missing |
-| Sourced book quotations | 136 / 640 catalog entries | 504 missing |
+| Sourced book quotations | 137 / 640 catalog entries | 503 missing |
 | Supplemental author profiles | 111 / 427 catalog authors | 316 missing |
 
 There are 619 distinct book titles across 640 catalog entries. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
@@ -40,6 +40,14 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 - Preserved the Kyiv setting and complex national/political context in Bulgakov’s profile and *The White Guard* description.
 - Sources include Cambridge University Press, Encyclopedia of Modern Ukraine, Yale University Press, a peer-reviewed translation study, Project Gutenberg, and Cambridge’s *Slavic Review*.
 
+### Batch 4 — Dostoevsky and Tolstoy catalog stage
+
+- Replaced placeholder descriptions, author summaries, and generic themes for *The Brothers Karamazov*, *Crime and Punishment*, *The Idiot*, *Demons*, *War and Peace*, and *Resurrection*.
+- Added a verified Pushkin epigraph to *Demons*, clearly attributed and identified as Constance Garnett’s 1916 rendering. Existing notes already contain edition-sourced quotations for the other five works.
+- Added title context to *War and Peace* that qualifies the popular “War and the World” claim: modern spelling can obscure a historical distinction, but it is not a literal alternate title.
+- Dostoevsky and Tolstoy already had supplemental author profiles; the catalog-facing biographies and reading routes now reflect their actual literary and historical context.
+- Sources include Project Gutenberg, Penguin Random House’s *War and Peace* reader guide, academic studies of Russian literature and translation, and university press scholarship.
+
 ## Editorial rules
 
 - Keep summaries spoiler-free and specific to the work.
@@ -50,4 +58,4 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 
 ## Next batch
 
-Continue through the underwritten Russian author section, prioritizing specific descriptions, verified short quotations, and biographical profiles backed by reliable references. Review Fyodor Dostoevsky and Leo Tolstoy next.
+Continue through the underwritten Russian author section, prioritizing specific descriptions, verified short quotations, and biographical profiles backed by reliable references. Review Mikhail Sholokhov, Boris Pasternak, and Vladimir Nabokov next.

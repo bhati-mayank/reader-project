@@ -1868,19 +1868,19 @@
         "name": "Fyodor Dostoevsky",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Fyodor Dostoevsky is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Fyodor Dostoevsky belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Fyodor Dostoevsky belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
+    "biography": "Fyodor Dostoevsky (1821–1881) was a Russian novelist whose work grew from urban poverty, political repression, Siberian imprisonment, and a searching engagement with faith and moral responsibility.",
+    "literary_period": "Nineteenth-century Russian realism and psychological fiction",
+    "literary_style": "Polyphonic, dramatic novels driven by clashing ideas, unreliable self-understanding, heightened emotion, and close psychological pressure.",
+    "influences": "Petersburg life, Orthodox Christianity, European political thought, prison and exile, and earlier Russian and European fiction.",
+    "major_themes": "Freedom and responsibility, faith and doubt, poverty, crime and punishment, suffering, family, and the possibility of moral change.",
+    "historical_context": "Dostoevsky wrote amid debates over reform, radical politics, and Russia’s relation to Europe. His own arrest, staged execution, and Siberian penal labor shaped his later attention to punishment, belief, and human dignity.",
+    "why_they_matter": "Dostoevsky made philosophical and religious conflicts into urgent human drama. His novels’ competing voices and extreme psychological situations helped shape modern psychological fiction and remain open to sharply different readings.",
         "where_to_start": "The Brothers Karamazov offers a starting point for encountering Fyodor Dostoevsky."
       },
       "books": [
         {
           "title": "The Brothers Karamazov",
-          "description": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+      "description": "The Karamazov brothers—intellectual Ivan, passionate Dmitri, and novice monk Alyosha—are drawn into the orbit of their grasping father, Fyodor Pavlovich. As a family dispute turns toward a crime, the novel tests competing ideas about faith, freedom, responsibility, and how people should live together.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1888,28 +1888,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Fyodor Dostoevsky wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Fyodor Dostoevsky is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+        "about": "A family drama and philosophical novel in which a father’s murder brings the Karamazov brothers’ very different beliefs and desires into collision.",
+        "historical_context": "Published in 1880, the novel engages nineteenth-century debates about faith, rationalism, social responsibility, and moral freedom.",
+        "author_bio": "Fyodor Dostoevsky (1821–1881) was a Russian novelist whose fiction turns philosophical conflict into emotionally intense scenes and voices.",
+        "atmosphere": "Feverish, intimate, argumentative, and spiritually searching.",
+        "pacing": "A large family and courtroom narrative moves through confrontations, testimony, and long arguments.",
+        "difficulty": "Moderate to demanding; the cast is large and the ideas are debated from many sides.",
+        "length": "A very long novel; volume divisions and page counts vary by translation."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+          "theme": "Faith and doubt",
+          "description": "The brothers’ arguments test religious faith against suffering, reason, and the demand for justice."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+          "theme": "Freedom and responsibility",
+          "description": "The novel asks how far a person is answerable for the choices and harms of others."
             }
           ]
         },
         {
           "title": "Crime and Punishment",
-          "description": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+      "description": "Raskolnikov, an impoverished former student in St. Petersburg, convinces himself that an extraordinary person may step beyond ordinary moral rules. After a violent act, his theory collides with fear, illness, investigation, and his encounters with Sonia, whose compassion forces him to confront what he has done.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1917,28 +1917,28 @@
             "Dark"
           ],
           "content": {
-            "about": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Fyodor Dostoevsky wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Fyodor Dostoevsky is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+        "about": "A psychological crime novel about a theory of exceptionalism tested by guilt, investigation, poverty, and human connection.",
+        "historical_context": "Written amid nineteenth-century arguments about utilitarianism, radical ideas, and urban poverty, the novel places abstract theories inside the crowded streets of St. Petersburg.",
+        "author_bio": "Fyodor Dostoevsky (1821–1881) experienced imprisonment and Siberian exile, experiences that informed his sustained interest in punishment and moral change.",
+        "atmosphere": "Claustrophobic, feverish, and morally unsettled.",
+        "pacing": "A tightly focused sequence of encounters and investigations, often filtered through Raskolnikov’s unstable perceptions.",
+        "difficulty": "Approachable in plot, but psychologically intense and rich in religious and social questions.",
+        "length": "A full-length novel; chapter divisions and page counts vary by translation."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+          "theme": "Guilt and conscience",
+          "description": "Raskolnikov’s attempt to justify his crime gives way to the pressure of guilt and the possibility of accepting responsibility."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+          "theme": "Poverty and class",
+          "description": "The characters confront how material hardship shapes choices, dignity, and access to justice."
             }
           ]
         },
         {
           "title": "The Idiot",
-          "description": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+      "description": "Prince Myshkin returns to St. Petersburg after years of treatment abroad and enters a society organized around money, reputation, and romantic competition. His openness and compassion unsettle those around him, but the novel asks whether goodness can survive in a world that mistakes vulnerability for foolishness.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1946,28 +1946,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Fyodor Dostoevsky wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Fyodor Dostoevsky is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+        "about": "Dostoevsky’s attempt to imagine a radically good person, set amid a web of social ambition, love, and humiliation.",
+        "historical_context": "The novel engages the status-conscious world of the Russian aristocracy and Dostoevsky’s recurring inquiry into compassion, illness, and moral responsibility.",
+        "author_bio": "Fyodor Dostoevsky (1821–1881) drew on personal experience of epilepsy and a staged execution in scenes of vulnerability and psychological extremity.",
+        "atmosphere": "Tender, volatile, and often painfully ironic.",
+        "pacing": "An expansive social novel built from crowded gatherings, emotional reversals, and difficult conversations.",
+        "difficulty": "Moderate; its large cast and dense social relationships benefit from a character list.",
+        "length": "A long novel in four parts; page counts vary by translation."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+          "theme": "Compassion and society",
+          "description": "Myshkin’s openness exposes how quickly social circles turn kindness into weakness or spectacle."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+          "theme": "Love and possessiveness",
+          "description": "Romantic attachment becomes tangled with status, jealousy, and the wish to control another person’s future."
             }
           ]
         },
         {
           "title": "Demons",
-          "description": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+      "description": "In a provincial Russian town, the return of the magnetic Nikolai Stavrogin draws a circle of idealists, opportunists, and revolutionaries into increasingly dangerous schemes. As political agitation spreads, the novel examines how borrowed ideas, private resentments, and the desire for power can unsettle an entire community.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1975,22 +1975,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Fyodor Dostoevsky wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Fyodor Dostoevsky is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+        "about": "A political novel about a provincial circle where personal rivalries, radical conspiracies, and spiritual disorientation grow entangled.",
+        "historical_context": "Dostoevsky drew on contemporary revolutionary politics, including the 1869 Nechaev affair, while transforming specific events into a broader inquiry into ideology and responsibility.",
+        "author_bio": "Fyodor Dostoevsky (1821–1881) combined political and religious debate with psychological fiction; the novel is also translated as The Possessed or The Devils.",
+        "atmosphere": "Satirical, unstable, and increasingly ominous.",
+        "pacing": "An initially social, narrator-led account accelerates into intersecting political and personal crises.",
+        "difficulty": "Demanding; political references, shifting narrators, and translation differences call for context.",
+        "length": "A long novel in three parts; some editions vary in notes or included material."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+          "theme": "Ideology and violence",
+          "description": "Political theories become dangerous as characters use them to excuse coercion and acts of violence."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+          "theme": "Faith and disorientation",
+          "description": "The novel links political upheaval with a deeper loss of moral and spiritual bearings."
             }
           ]
         }
@@ -2001,19 +2001,19 @@
         "name": "Leo Tolstoy",
         "country": "Russia",
         "region": "Europe",
-        "biography": null,
-        "literary_period": null,
-        "literary_style": null,
-        "influences": null,
-        "major_themes": null,
-        "historical_context": null,
-        "why_they_matter": null,
-        "where_to_start": null
+    "biography": "Leo Tolstoy (1828–1910) was a Russian novelist, short-story writer, and moral thinker whose fiction ranges from intimate family life to the Napoleonic wars.",
+    "literary_period": "Nineteenth-century Russian realism",
+    "literary_style": "Panoramic realism, close psychological observation, large ensembles, and attention to the ordinary details through which history reaches private lives.",
+    "influences": "Aristocratic and rural Russian life, military service, Orthodox Christianity, moral philosophy, and the historical record of the Napoleonic era.",
+    "major_themes": "Family, history, war, conscience, social inequality, forgiveness, and the search for a meaningful life.",
+    "historical_context": "Tolstoy wrote across the transformation of nineteenth-century Russia, including the aftermath of serf emancipation and debates about religion, property, and social responsibility.",
+    "why_they_matter": "Tolstoy made large historical forces legible through individual lives while questioning the heroic explanations offered by official history. His fiction and later moral writings have had wide influence across literature and political thought.",
+    "where_to_start": "War and Peace for a vast ensemble set amid the Napoleonic campaigns; Resurrection for a later novel that directly challenges the justice system and social privilege."
       },
       "books": [
         {
           "title": "War and Peace",
-          "description": "A widely read work by Leo Tolstoy, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+      "description": "Across several Russian families, love, inheritance, military service, and ambition unfold as Napoleon’s campaigns reshape the country. Pierre Bezukhov, Prince Andrei Bolkonsky, and Natasha Rostova each search for a life of meaning, while the novel tests how much history is made by rulers and how much by ordinary people.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2021,28 +2021,28 @@
             "Dark"
           ],
           "content": {
-            "about": "A widely read work by Leo Tolstoy, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Leo Tolstoy wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Leo Tolstoy is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+        "about": "A historical and family novel that follows a broad cast through the Napoleonic wars and the private changes those campaigns bring.",
+        "historical_context": "The narrative begins in 1805 and reaches the French invasion of Russia in 1812. Tolstoy combines fictional families with historical figures and essays that question how history is explained.",
+        "author_bio": "Leo Tolstoy (1828–1910) was a Russian novelist whose experience as a soldier and observer of rural life informed his depictions of war and society.",
+        "atmosphere": "Intimate and expansive by turns, balancing salons, estates, battlefields, and family life.",
+        "pacing": "A broad multi-volume narrative alternates domestic storylines with campaigns and historical reflection.",
+        "difficulty": "Moderate to demanding; a large cast, French passages in some editions, and historical digressions reward a reading guide.",
+        "length": "An epic-length novel; volume divisions and page counts vary greatly by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+          "theme": "Family and historical change",
+          "description": "Intimate relationships shift as war and politics reshape the families’ expectations and social world."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+          "theme": "Agency and history",
+          "description": "Tolstoy questions whether leaders direct history or whether countless people shape events through ordinary actions."
             }
           ]
         },
         {
           "title": "Resurrection",
-          "description": "A widely read work by Leo Tolstoy, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+      "description": "At a criminal trial, Prince Dmitri Nekhlyudov recognizes Katusha Maslova, a woman he wronged years earlier. His attempt to take responsibility for the harm he helped cause leads him through courts, prisons, and the wider inequalities of imperial Russian society, where personal repentance meets institutional injustice.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2050,22 +2050,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Leo Tolstoy, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Leo Tolstoy wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Leo Tolstoy is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+        "about": "A late Tolstoy novel that connects one man’s attempt at moral repair with a searching indictment of courts, prisons, and privilege.",
+        "historical_context": "Published in 1899, the novel reflects Tolstoy’s late ethical concerns and critiques of punitive justice, property, and class inequality in the Russian Empire.",
+        "author_bio": "Leo Tolstoy (1828–1910) wrote Resurrection during the period of his public turn toward religious and social critique.",
+        "atmosphere": "Sober and reform-minded, with moments of moral renewal amid institutional bleakness.",
+        "pacing": "A journey novel that moves from courtroom and prison settings toward Siberian exile and reflection.",
+        "difficulty": "Approachable, though the novel’s social criticism and period institutions benefit from context.",
+        "length": "A full-length novel; chapter divisions and page counts vary by translation."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+          "theme": "Justice and law",
+          "description": "The trial and prison system reveal the distance between legal procedure and moral justice."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+          "theme": "Responsibility and renewal",
+          "description": "Nekhlyudov’s attempt to take responsibility asks whether personal change is possible inside unjust social structures."
             }
           ]
         }
