@@ -3,12 +3,32 @@ const express = require("express");
 const rateLimit = require("express-rate-limit");
 const session = require("express-session");
 const crypto = require("crypto");
+const bookNotes = require("./db/book-notes.json");
+const authorNotes = require("./db/author-notes.json");
 const { promisify } = require("util");
 const scrypt = promisify(crypto.scrypt);
 
 const db = require("./db/index.js");
 const recordFeedback = require("./db/feedback.js");
 const getRecommendation = require("./db/recommend.js");
+
+const GENERIC_BOOK_COPY = /^(?:a widely read work by\b|a defining play by\b|a landmark poetry collection by\b|a major work by\b|a classic work by\b)/i;
+const GENERIC_AUTHOR_COPY = /(?:writer represented in this canon through selected works from|^a distinctive voice shaped by language, place, and history\.?$|^these works offer a route into the literary history and cultural life of)/i;
+
+function selectBookDescription(...candidates) {
+  return candidates
+    .map((value) => String(value || "").trim())
+    .find((value) => value && !GENERIC_BOOK_COPY.test(value)) || null;
+}
+
+function selectAuthorText(value) {
+  const text = String(value || "").trim();
+  return text && !GENERIC_AUTHOR_COPY.test(text) ? text : null;
+}
+
+function bookEditorial(title, authorName) {
+  return bookNotes[`${title} (${authorName})`] || bookNotes[title] || null;
+}
 
 const app = express();
 
@@ -74,6 +94,14 @@ app.use(
 );
 
 app.use(express.static(path.join(__dirname, "public")));
+
+app.get("/book/:id", (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "book.html"));
+});
+
+app.get(["/login", "/signup", "/books"], (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "index.html"));
+});
 
 // =========================
 // HELPERS
@@ -701,6 +729,9 @@ app.get("/api/books", (req, res) => {
         b.id,
         b.title,
         b.description,
+        bc.about AS bookAbout,
+        bc.story_behind AS bookStoryBehind,
+        bc.historical_context AS bookHistoricalContext,
         a.id AS authorId,
         a.name AS authorName,
         a.biography AS authorBiography,
@@ -720,6 +751,9 @@ app.get("/api/books", (req, res) => {
 
       JOIN authors a
         ON b.author_id = a.id
+
+      LEFT JOIN book_content bc
+        ON bc.book_id = b.id
 
       LEFT JOIN countries c
         ON a.country_id = c.id
@@ -812,12 +846,17 @@ app.get("/api/books", (req, res) => {
         ORDER BY m.name
       `);
 
-    const result = books.map((book) => ({
+    const result = books.map((book) => {
+      const editorial = bookEditorial(book.title, book.authorName);
+      return {
       id: book.id,
 
       title: book.title,
 
-      description: book.description,
+      description: selectBookDescription(editorial?.synopsis, book.description),
+      editorialHook: editorial?.notes?.find((note) => note.text)?.text
+        || editorial?.titleNote?.text
+        || selectBookDescription(book.bookStoryBehind, book.bookHistoricalContext, book.bookAbout),
 
       author: {
         id: book.authorId,
@@ -838,21 +877,22 @@ app.get("/api/books", (req, res) => {
           : null,
 
         profile: {
-          biography: book.authorBiography,
-          literaryPeriod: book.authorLiteraryPeriod,
-          literaryStyle: book.authorLiteraryStyle,
-          influences: book.authorInfluences,
-          majorThemes: book.authorMajorThemes,
-          historicalContext: book.authorHistoricalContext,
-          whyTheyMatter: book.authorWhyTheyMatter,
-          whereToStart: book.authorWhereToStart,
+          biography: selectAuthorText(book.authorBiography),
+          literaryPeriod: selectAuthorText(book.authorLiteraryPeriod),
+          literaryStyle: selectAuthorText(book.authorLiteraryStyle),
+          influences: selectAuthorText(book.authorInfluences),
+          majorThemes: selectAuthorText(book.authorMajorThemes),
+          historicalContext: selectAuthorText(book.authorHistoricalContext),
+          whyTheyMatter: selectAuthorText(book.authorWhyTheyMatter),
+          whereToStart: selectAuthorText(book.authorWhereToStart),
         },
       },
 
       genres: getGenres.all(book.id),
 
       moods: getMoods.all(book.id),
-    }));
+    };
+    });
 
     res.json(result);
   } catch (error) {
@@ -995,12 +1035,14 @@ app.get("/api/book/:id", (req, res) => {
     )
     .all(bookId);
 
+  const editorial = bookEditorial(book.title, book.authorName);
+
   res.json({
     id: book.id,
 
     title: book.title,
 
-    description: book.description,
+    description: selectBookDescription(editorial?.synopsis, book.description),
 
     author: {
       id: book.authorId,
@@ -1021,14 +1063,14 @@ app.get("/api/book/:id", (req, res) => {
         : null,
 
       profile: {
-        biography: book.authorBiography,
-        literaryPeriod: book.authorLiteraryPeriod,
-        literaryStyle: book.authorLiteraryStyle,
-        influences: book.authorInfluences,
-        majorThemes: book.authorMajorThemes,
-        historicalContext: book.authorHistoricalContext,
-        whyTheyMatter: book.authorWhyTheyMatter,
-        whereToStart: book.authorWhereToStart,
+        biography: selectAuthorText(book.authorBiography),
+        literaryPeriod: selectAuthorText(book.authorLiteraryPeriod),
+        literaryStyle: selectAuthorText(book.authorLiteraryStyle),
+        influences: selectAuthorText(book.authorInfluences),
+        majorThemes: selectAuthorText(book.authorMajorThemes),
+        historicalContext: selectAuthorText(book.authorHistoricalContext),
+        whyTheyMatter: selectAuthorText(book.authorWhyTheyMatter),
+        whereToStart: selectAuthorText(book.authorWhereToStart),
       },
     },
 
@@ -1037,6 +1079,8 @@ app.get("/api/book/:id", (req, res) => {
     moods,
 
     content,
+
+    editorial,
 
     themes,
   });
@@ -1162,21 +1206,27 @@ app.get("/api/author/:id", (req, res) => {
       : null,
 
     profile: {
-      biography: author.biography,
+      biography: selectAuthorText(author.biography),
 
-      literaryPeriod: author.literary_period,
+      literaryPeriod: selectAuthorText(author.literary_period),
 
-      literaryStyle: author.literary_style,
+      literaryStyle: selectAuthorText(author.literary_style),
 
-      influences: author.influences,
+      influences: selectAuthorText(author.influences),
 
-      majorThemes: author.major_themes,
+      majorThemes: selectAuthorText(author.major_themes),
 
-      historicalContext: author.historical_context,
+      historicalContext: selectAuthorText(author.historical_context),
 
-      whyTheyMatter: author.why_they_matter,
+      whyTheyMatter: selectAuthorText(author.why_they_matter),
 
-      whereToStart: author.where_to_start,
+      whereToStart: selectAuthorText(author.where_to_start),
+      born: authorNotes[author.name]?.born || null,
+      lifeNote: authorNotes[author.name]?.lifeNote || null,
+      funFacts: authorNotes[author.name]?.funFacts || [],
+      factSources: authorNotes[author.name]?.factSources || [],
+      signatureTerm: authorNotes[author.name]?.signatureTerm || null,
+      influenceNote: authorNotes[author.name]?.influenceNote || null,
     },
 
     books,
@@ -1541,14 +1591,14 @@ app.get("/api/authors", (req, res) => {
           : null,
 
         profile: {
-          biography: author.biography,
-          literaryPeriod: author.literary_period,
-          literaryStyle: author.literary_style,
-          influences: author.influences,
-          majorThemes: author.major_themes,
-          historicalContext: author.historical_context,
-          whyTheyMatter: author.why_they_matter,
-          whereToStart: author.where_to_start,
+          biography: selectAuthorText(author.biography),
+          literaryPeriod: selectAuthorText(author.literary_period),
+          literaryStyle: selectAuthorText(author.literary_style),
+          influences: selectAuthorText(author.influences),
+          majorThemes: selectAuthorText(author.major_themes),
+          historicalContext: selectAuthorText(author.historical_context),
+          whyTheyMatter: selectAuthorText(author.why_they_matter),
+          whereToStart: selectAuthorText(author.where_to_start),
         },
       })),
     );

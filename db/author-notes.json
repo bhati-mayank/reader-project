@@ -1,0 +1,3189 @@
+{
+  "William Shakespeare": {
+    "born": "Born in Stratford-upon-Avon in April 1564; baptized on 26 April. His exact birthday is unknown, though 23 April is the traditional date.",
+    "lifeNote": "Shakespeare’s life survives through parish, legal, and theatre records rather than personal diaries. He grew up in Stratford, built a career as a London actor and playwright, and returned to Stratford later in life.",
+    "funFacts": [
+      {
+        "kind": "A birthday by tradition",
+        "text": "The baptism is recorded on 26 April 1564, but no birth date is known. April 23 became the traditional birthday because baptisms commonly followed birth by a few days; it also matches the accepted date of his death.",
+        "source": { "label": "Shakespeare Birthplace Trust", "url": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/when-was-shakespeare-born/" }
+      },
+      {
+        "kind": "Stratford beginnings",
+        "text": "His father John was a leatherworker specializing in gloves. Shakespeare probably attended Stratford’s grammar school, where pupils studied Latin classics intensely; the school record itself has not survived.",
+        "source": { "label": "Folger Shakespeare Library", "url": "https://www.folger.edu/explore/shakespeares-life/" }
+      },
+      {
+        "kind": "Actor and company shareholder",
+        "text": "He was not only a playwright: Shakespeare acted and held a financial stake in the playing company that became the King’s Men, tying his writing to the practical world of repertory theatre.",
+        "source": { "label": "Royal Shakespeare Company", "url": "https://www.rsc.org.uk/shakespeares-life-and-times/" }
+      }
+    ],
+    "influenceNote": "Shakespeare transformed chronicles, classical stories, and older plays into drama driven by language and conflicted characters. His works still shape how English speakers talk about love, power, jealousy, and ambition.",
+    "signatureTerm": {
+      "term": "Shakespearean",
+      "summary": "An adjective, not a formal literary movement.",
+      "text": "It can mean anything from a tragic reversal or tangled identity to language that echoes Shakespeare. The label is broad, so it is most useful when a specific feature is named."
+    }
+  },
+  "John Milton": {
+    "born": "Born 9 December 1608 on Bread Street in London, England · died 8 November 1674.",
+    "lifeNote": "Milton studied at Cambridge, then spent years in private study before entering public life as a political writer and government official. After losing his sight, he composed his major poems by dictating them to assistants.",
+    "funFacts": [
+      {
+        "kind": "A poem dictated, not written by hand",
+        "text": "Milton was totally blind by the time he devoted himself to Paradise Lost, Paradise Regained, and Samson Agonistes; he dictated the poems to others.",
+        "source": { "label": "Westminster Abbey", "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/john-milton" }
+      },
+      {
+        "kind": "Poet and political polemicist",
+        "text": "Milton supported the Commonwealth and served as Latin Secretary to its Council. His prose writings argued about political and religious power alongside his poetry.",
+        "source": { "label": "Westminster Abbey", "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/john-milton" }
+      },
+      {
+        "kind": "A long apprenticeship",
+        "text": "After Cambridge, Milton spent about six years in independent study, preparing himself for a life as a poet rather than immediately taking a conventional job.",
+        "source": { "label": "Academy of American Poets", "url": "https://poets.org/poet/john-milton" }
+      }
+    ],
+    "influenceNote": "Milton made blank verse carry the scale and complexity of epic. Paradise Lost became a landmark in English poetry, while his political prose made him a consequential public voice in the conflicts of his century.",
+    "signatureTerm": {
+      "term": "Miltonic",
+      "summary": "An echo of Milton’s elevated epic style and blank verse.",
+      "text": "The adjective often points to grand, formally controlled language, especially the long unrhymed lines associated with Paradise Lost. It describes a style, not a school Milton founded."
+    }
+  },
+  "Agatha Christie": {
+    "born": "Born 15 September 1890 in Torquay, Devon, England · died 12 January 1976.",
+    "lifeNote": "Christie’s quiet Devon childhood was followed by hospital work during the First World War. In a dispensary she learned about medicines and poisons—knowledge that later supplied her mysteries with convincing means of death.",
+    "funFacts": [
+      {
+        "kind": "Unresolved story",
+        "text": "In 1926 she vanished for eleven days after her husband announced he wanted a divorce. She was found at a Harrogate hotel registered under the name of his lover. The family explanation was memory loss; theories of a publicity stunt or an attempt to frame her husband remain unproven.",
+        "source": {
+          "label": "Smithsonian on the disappearance",
+          "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
+        }
+      },
+      {
+        "kind": "A career in numbers",
+        "text": "She wrote 66 detective novels and 14 short-story collections. Christie’s estate describes her as the best-selling novelist of all time.",
+        "source": {
+          "label": "Agatha Christie official site",
+          "url": "https://www.agathachristie.com/en/about-christie%20"
+        }
+      },
+      {
+        "kind": "The stage record",
+        "text": "The Mousetrap began in 1952 and became the longest-running play in the world. Christie reportedly wanted the ending kept secret, so audiences are still asked not to reveal it.",
+        "source": {
+          "label": "The Mousetrap official site",
+          "url": "https://mousetrapontour.com/"
+        }
+      }
+    ],
+    "influenceNote": "Christie made the detective novel a reader-participation game: the clues are public, the suspects are vivid, and the solution rewards careful attention.",
+    "signatureTerm": {
+      "term": "Christie-style mystery",
+      "summary": "A fair-play puzzle with a tight suspect list and a late reveal.",
+      "text": "The phrase is an informal label rather than a formal literary movement. It points to Christie’s signature craft: planting clues in plain sight, then making an apparently ordinary detail matter."
+    }
+  },
+  "N.K. Jemisin": {
+    "born": "Born 19 September 1972 in Iowa City, Iowa, United States.",
+    "lifeNote": "Jemisin trained in psychology and counseling before turning to writing full time. Her professional interest in how people cope with unequal systems shows up in worlds where power is built into everyday life.",
+    "funFacts": [
+      {
+        "kind": "A first in the Hugos",
+        "text": "She became the first author to win three consecutive Hugo Awards for Best Novel, one for each book in the Broken Earth trilogy.",
+        "source": {
+          "label": "Jemisin’s official press kit",
+          "url": "https://nkjemisin.com/wp-content/uploads/2021/01/NK-Jemisin-Press-Kit-202101.pdf"
+        }
+      },
+      {
+        "kind": "Before the awards",
+        "text": "Her first novel, The Hundred Thousand Kingdoms, appeared in 2010, when Jemisin was 37. The later Hugo streak followed years of writing and short-fiction publications.",
+        "source": {
+          "label": "TIME interview",
+          "url": "https://time.com/5802555/nk-jemisin-the-city-we-became/"
+        }
+      },
+      {
+        "kind": "A distinctive craft choice",
+        "text": "Jemisin has said she often builds societies first and lets the story emerge from the systems and pressures inside them—a reason her settings feel politically alive.",
+        "source": {
+          "label": "Lightspeed interview",
+          "url": "https://www.lightspeedmagazine.com/nonfiction/interview-n-k-jemisin/"
+        }
+      }
+    ],
+    "influenceNote": "Jemisin has widened the genre’s center of gravity, bringing structural power, race, and environmental collapse into ambitious fantasy and science fiction without sacrificing narrative scale.",
+    "signatureTerm": {
+      "term": "fifth season",
+      "summary": "A civilization-scale catastrophe in Jemisin’s Stillness.",
+      "text": "In the series, it is not simply a harsh winter. A fifth season can last for years and reshape the society that must survive it.",
+      "source": {
+        "label": "Lightspeed interview",
+        "url": "https://www.lightspeedmagazine.com/nonfiction/interview-n-k-jemisin/"
+      }
+    }
+  },
+  "Andy Weir": {
+    "born": "Born 16 June 1972 in Davis, California, United States.",
+    "lifeNote": "Weir worked as a software engineer and kept learning about space, orbital mechanics, and engineering for fun. That hobbyist research habit became the signature engine of his fiction: meet a crisis, understand the system, work the problem.",
+    "funFacts": [
+      {
+        "kind": "Readers helped launch the book",
+        "text": "The Martian began as a free serial on Weir’s site. He built a following of roughly 3,000 readers before a Kindle edition helped turn the story into a publishing hit.",
+        "source": {
+          "label": "Smithsonian interview",
+          "url": "https://www.smithsonianmag.com/science-nature/secret-martian-success-scientific-peer-review-180956745/"
+        }
+      },
+      {
+        "kind": "Code, comics, and space",
+        "text": "Before the novels, Weir made the webcomic Casey and Andy and worked on software, including work at AOL. He has described himself as a lifelong space and science-fiction fan.",
+        "source": {
+          "label": "Smithsonian Air & Space interview",
+          "url": "https://www.smithsonianmag.com/air-space-magazine/andy-weir-author-martian-180950383/"
+        }
+      },
+      {
+        "kind": "Readers checked the science",
+        "text": "As chapters appeared online, readers questioned details and sent suggestions. The serial’s audience acted like an informal peer-review group for the story’s technical puzzles.",
+        "source": {
+          "label": "Smithsonian on the serial",
+          "url": "https://www.smithsonianmag.com/science-nature/secret-martian-success-scientific-peer-review-180956745/"
+        }
+      }
+    ],
+    "influenceNote": "Weir made technical problem-solving feel warm, funny, and propulsive, helping hard science fiction reach readers who might not otherwise pick it up."
+  },
+  "Jane Austen": {
+    "born": "Born 16 December 1775 in Steventon, Hampshire, England · died 18 July 1817.",
+    "lifeNote": "Austen grew up in a lively family with access to her father’s library. She wrote while living in a society that restricted women’s financial independence, then published anonymously because a woman novelist’s public reputation could be delicate.",
+    "funFacts": [
+      {
+        "kind": "Published without her name",
+        "text": "Her early title pages called the author “A Lady” or “the author of Sense and Sensibility.” Her identity as a novelist was publicly confirmed only after her death.",
+        "source": {
+          "label": "British Library on Austen’s anonymity",
+          "url": "https://www.bl.uk/stories/blogs/posts/jane-austen-names-and-notability"
+        }
+      },
+      {
+        "kind": "An offer she turned down",
+        "text": "Austen accepted a marriage proposal from Harris Bigg-Wither in 1802, then changed her mind the next morning. The decision mattered: marriage could have offered security, but it would also have changed her independence and daily life.",
+        "source": {
+          "label": "Jane Austen’s House",
+          "url": "https://janeaustens.house/"
+        }
+      },
+      {
+        "kind": "Her writing room was a family room",
+        "text": "At Chawton, Austen wrote and revised in a shared part of the house. The small table associated with her is part of the museum today; the exact routines of her writing life are reconstructed from family accounts and surviving letters.",
+        "source": {
+          "label": "Jane Austen’s House",
+          "url": "https://janeaustens.house/"
+        }
+      }
+    ],
+    "influenceNote": "Austen’s close, ironic narration shaped the modern novel of manners and the romantic comedy. She makes social behavior funny while showing how much money, class, and gender constrain choice.",
+    "signatureTerm": {
+      "term": "Austenian",
+      "summary": "Witty, observant, and alert to social manners.",
+      "text": "Austenian writing often uses irony and conversation to expose status, money, and self-deception beneath polite behavior."
+    }
+  },
+  "Kazuo Ishiguro": {
+    "born": "Born 8 November 1954 in Nagasaki, Japan · moved to Britain at age five.",
+    "lifeNote": "Ishiguro’s family moved from Japan to England in 1960, expecting the stay to be temporary. He grew up between cultures and has often written about memory, distance, and the stories people use to make a life feel coherent.",
+    "funFacts": [
+      {
+        "kind": "A Nobel for the space between memory and truth",
+        "text": "Ishiguro received the 2017 Nobel Prize in Literature. The Swedish Academy praised his novels for revealing “the abyss beneath our illusory sense of connection with the world.”",
+        "source": {
+          "label": "Nobel Prize biography",
+          "url": "https://www.nobelprize.org/prizes/literature/2017/ishiguro/biographical/"
+        }
+      },
+      {
+        "kind": "He writes for jazz too",
+        "text": "Ishiguro has written lyrics for jazz singer Stacey Kent, including songs for her albums. The collaboration connects his interest in voice and memory with another kind of first-person storytelling.",
+        "source": {
+          "label": "The Guardian interview",
+          "url": "https://www.theguardian.com/books/2025/mar/08/ai-will-become-very-good-at-manipulating-emotions-kazuo-ishiguro-on-the-future-of-fiction-and-truth"
+        }
+      },
+      {
+        "kind": "The title song is invented",
+        "text": "The singer Judy Bridgewater and her song “Never Let Me Go” were created for the novel; they are not an obscure real recording waiting to be discovered.",
+        "source": {
+          "label": "The Guardian interview",
+          "url": "https://www.theguardian.com/books/2025/mar/08/ai-will-become-very-good-at-manipulating-emotions-kazuo-ishiguro-on-the-future-of-fiction-and-truth"
+        }
+      }
+    ],
+    "influenceNote": "Ishiguro’s restrained narrators turn memory into a mystery: readers learn not only what happened, but how a person has learned to live with it."
+  },
+  "John Steinbeck": {
+    "born": "Born 27 February 1902 in Salinas, California, United States · died 20 December 1968.",
+    "lifeNote": "Steinbeck knew California’s farms and valleys firsthand, and he spent time among migrant workers while reporting on the Depression. His best-known social novels combine that field reporting with vivid, regionally grounded storytelling.",
+    "funFacts": [
+      {
+        "kind": "A 100-day sprint",
+        "text": "He wrote The Grapes of Wrath in about 100 working days and kept a journal to hold himself accountable. The notebooks show a writer wrestling with deadlines, illness, noise, and self-doubt.",
+        "source": {
+          "label": "Stanford’s Steinbeck Institute",
+          "url": "https://steinbeck.stanford.edu/grapeshistorical"
+        }
+      },
+      {
+        "kind": "He traveled with a poodle",
+        "text": "In 1960 Steinbeck drove across the United States with his French poodle Charley. The journey became Travels with Charley, a memoir of the country he encountered on the road.",
+        "source": {
+          "label": "National Steinbeck Center",
+          "url": "https://www.steinbeck.org/"
+        }
+      },
+      {
+        "kind": "The Nobel speech was self-questioning",
+        "text": "When Steinbeck received the Nobel Prize in 1962, he warned that writers should not celebrate human degradation. The speech is a useful counterpoint to the bleakness of some of his fiction.",
+        "source": {
+          "label": "Nobel Prize lecture",
+          "url": "https://www.nobelprize.org/prizes/literature/1962/steinbeck/lecture/"
+        }
+      }
+    ],
+    "influenceNote": "Steinbeck brought working people and labor conditions to the center of American fiction. His reporting and novels helped make economic hardship a public story, not just a private misfortune."
+  },
+  "F. Scott Fitzgerald": {
+    "born": "Born 24 September 1896 in St. Paul, Minnesota, United States · died 21 December 1940.",
+    "lifeNote": "Fitzgerald became famous young, then spent years trying to match the success of his first novel. His own rise, money worries, and fascination with social status fed the tension between glamour and disappointment in his fiction.",
+    "funFacts": [
+      {
+        "kind": "The cover got into the story",
+        "text": "Francis Cugat’s now-iconic eyes-in-the-sky jacket was finished before Fitzgerald completed the manuscript. Fitzgerald told his editor that he had written the image into the book.",
+        "source": {
+          "label": "Smithsonian on the cover art",
+          "url": "https://www.smithsonianmag.com/arts-culture/when-f-scott-fitzgerald-judged-gatsby-by-its-cover-61925763/"
+        }
+      },
+      {
+        "kind": "Gatsby needed a second life",
+        "text": "The novel sold poorly at first. Its major revival came during World War II, when a wartime program distributed free paperback copies to U.S. troops.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/exhibits/treasures/trm053.html"
+        }
+      },
+      {
+        "kind": "He was a Hollywood screenwriter too",
+        "text": "In the 1930s Fitzgerald worked in Hollywood, including an uncredited stint on the screenplay for Gone with the Wind. The film industry brought steady work, but not the literary comeback he wanted.",
+        "source": {
+          "label": "F. Scott Fitzgerald Society",
+          "url": "https://fscottfitzgeraldsociety.org/"
+        }
+      }
+    ],
+    "influenceNote": "Fitzgerald’s lyrical prose and restless portraits of money, class, and self-invention made the Jazz Age into a lasting literary lens."
+  },
+  "J.R.R. Tolkien": {
+    "born": "Born 3 January 1892 in Bloemfontein, in what is now South Africa · died 2 September 1973.",
+    "lifeNote": "Tolkien was a philologist, medievalist, and maker of languages. His imagined histories grew from words and sound patterns outward, giving Middle-earth the feeling of a place with a past beyond the page.",
+    "funFacts": [
+      {
+        "kind": "The exam-paper origin story",
+        "text": "Tolkien recalled writing “In a hole in the ground there lived a hobbit” on a blank student exam page. He later told the story with comic precision, but biographers disagree about the exact year.",
+        "source": {
+          "label": "The Tolkien Estate",
+          "url": "https://www.tolkienestate.com/writing/john-d-rateliff-the-hobbit/"
+        }
+      },
+      {
+        "kind": "He helped define fantasy’s vocabulary",
+        "text": "Tolkien worked on the Oxford English Dictionary early in his career, researching words beginning with W. He was trained to care about a word’s history as much as its sound.",
+        "source": {
+          "label": "Oxford University Press",
+          "url": "https://blog.oup.com/2013/01/oed-hobbit-definition-word-origin-etymology/"
+        }
+      },
+      {
+        "kind": "A myth built from languages",
+        "text": "Tolkien invented languages before many of the stories that used them. He described the narratives as growing partly to give those languages a history and a world in which to live.",
+        "source": {
+          "label": "The Tolkien Estate: Writing",
+          "url": "https://www.tolkienestate.com/Writing/"
+        }
+      }
+    ],
+    "influenceNote": "Tolkien’s philology, maps, and layered histories helped establish epic fantasy as a world-building tradition, changing what readers expect a fictional setting to contain."
+  },
+  "Frank Herbert": {
+    "born": "Born 8 October 1920 in Tacoma, Washington, United States · died 11 February 1986.",
+    "lifeNote": "Herbert worked as a journalist before writing Dune. A reporting trip to Oregon’s shifting dunes caught his attention; the unfinished article became a five-year fascination with ecology, desert survival, and managed environments.",
+    "funFacts": [
+      {
+        "kind": "A magazine assignment became a saga",
+        "text": "Herbert went to Oregon to report on a project stabilizing coastal dunes. He never published the article, but the research planted the seed for Arrakis.",
+        "source": {
+          "label": "The Guardian on Dune’s origins",
+          "url": "https://www.theguardian.com/books/2015/jul/03/dune-50-years-on-science-fiction-novel-world"
+        }
+      },
+      {
+        "kind": "Twenty publishers passed",
+        "text": "Dune was rejected by more than twenty publishers before Chilton Books, known for automotive manuals, accepted it. The book’s length and complexity were considered commercial risks.",
+        "source": {
+          "label": "The Guardian on Dune’s publication",
+          "url": "https://www.theguardian.com/books/2021/oct/18/dune-science-fiction-answer-to-lord-of-the-rings-frank-herbert-neil-gaiman"
+        }
+      },
+      {
+        "kind": "He built the ecology before the empire",
+        "text": "Herbert worked out how water, sandworms, spice, and the Fremen way of life connect. The details make the planet’s politics feel like consequences of its ecology, not just a stage for a hero.",
+        "source": {
+          "label": "The Guardian on Dune’s world",
+          "url": "https://www.theguardian.com/books/2015/jul/03/dune-50-years-on-science-fiction-novel-world"
+        }
+      }
+    ],
+    "influenceNote": "Herbert made ecology and resource control central to a blockbuster-scale science-fiction epic, influencing later writers, environmental fiction, and screen world-building."
+  },
+  "Arthur Conan Doyle": {
+    "born": "Born 22 May 1859 in Edinburgh, Scotland · died 7 July 1930.",
+    "lifeNote": "Doyle trained as a doctor and studied under Joseph Bell, whose habit of drawing conclusions from tiny details impressed him. Holmes’s powers of observation grew out of that medical world, then Doyle made them theatrical.",
+    "funFacts": [
+      {
+        "kind": "Holmes had a real-life model",
+        "text": "Doyle credited Edinburgh surgeon Joseph Bell with inspiring Holmes’s observational method. Bell could infer a patient’s occupation or background from small clues before a word was spoken.",
+        "source": {
+          "label": "History on Joseph Bell and Holmes",
+          "url": "https://www.history.com/articles/was-sherlock-holmes-based-on-a-real-person"
+        }
+      },
+      {
+        "kind": "Doyle tried to kill the brand",
+        "text": "He killed Holmes in “The Final Problem” because he wanted to focus on other writing. Public grief and pressure from readers helped bring the detective back years later.",
+        "source": {
+          "label": "History on Doyle and Holmes",
+          "url": "https://www.history.com/articles/was-sherlock-holmes-based-on-a-real-person"
+        }
+      },
+      {
+        "kind": "Holmes was not the whole career",
+        "text": "Doyle wrote historical novels, science fiction, plays, and nonfiction as well as the four Holmes novels and 56 Holmes short stories. He sometimes considered the detective a distraction from his other work.",
+        "source": {
+          "label": "History on Doyle’s bibliography",
+          "url": "https://www.history.com/articles/was-sherlock-holmes-based-on-a-real-person"
+        }
+      }
+    ],
+    "influenceNote": "Doyle established the consulting detective as a popular hero and helped set enduring mystery conventions: the observant investigator, the admiring companion, and the final explanation.",
+    "signatureTerm": {
+      "term": "Sherlockian",
+      "summary": "Devoted to Sherlock Holmes—or marked by Holmes-like logic.",
+      "text": "The word can describe Holmes scholarship and fandom, as well as a character’s habit of observing details and reasoning from them."
+    }
+  },
+  "Leo Tolstoy": {
+    "born": "Born 9 September 1828 (Gregorian calendar) at Yasnaya Polyana, Russia · died 20 November 1910.",
+    "lifeNote": "Tolstoy’s aristocratic upbringing, military service, and later moral crisis all fed his writing. In old age he rejected wealth and status, while the people closest to him struggled with what that renunciation meant for their family.",
+    "funFacts": [
+      {
+        "kind": "A brutal wedding-eve disclosure",
+        "text": "On the eve of their wedding, Tolstoy handed Sophia his diaries, which recorded earlier sexual relationships, including with women who worked on his estate. Biographers describe the disclosure as deeply painful for her.",
+        "source": {
+          "label": "Project Gutenberg biography",
+          "url": "https://www.gutenberg.org/cache/epub/52242/pg52242-images.html"
+        }
+      },
+      {
+        "kind": "A final flight, a station full of strangers",
+        "text": "At 82, Tolstoy left home secretly in the night. He fell ill on the journey and died at Astapovo; reporters, admirers, government watchers, and a film crew crowded the station. Sofia reached him but was initially kept from his room.",
+        "source": {
+          "label": "The New Yorker on his last journey",
+          "url": "https://www.newyorker.com/books/page-turner/facing-death-with-tolstoy"
+        }
+      },
+      {
+        "kind": "A marriage followed by a family archive",
+        "text": "Sophia copied and edited many of Tolstoy’s manuscripts by hand, often more than once. Their partnership made his literary output possible and became the subject of bitter conflict over property, diaries, and copyright.",
+        "source": {
+          "label": "The New Yorker on the Tolstoys",
+          "url": "https://www.newyorker.com/magazine/1994/08/08/1994-08-08-076-tny-cards-000148520"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Project Gutenberg biography",
+        "url": "https://www.gutenberg.org/cache/epub/52242/pg52242-images.html"
+      },
+      {
+        "label": "The New Yorker on his last journey",
+        "url": "https://www.newyorker.com/books/page-turner/facing-death-with-tolstoy"
+      },
+      {
+        "label": "The New Yorker on the Tolstoys",
+        "url": "https://www.newyorker.com/magazine/1994/08/08/1994-08-08-076-tny-cards-000148520"
+      }
+    ],
+    "influenceNote": "Tolstoy’s panoramic realism made private lives inseparable from social systems. His later writings on nonviolence and conscience influenced political thinkers including Gandhi.",
+    "signatureTerm": {
+      "term": "Tolstoyan",
+      "summary": "Expansive, psychologically detailed realism.",
+      "text": "A Tolstoyan story often follows many lives at once and tests private moral choices against family, society, and history."
+    }
+  },
+  "Ursula K. Le Guin": {
+    "born": "Born 21 October 1929 in Berkeley, California, United States · died 22 January 2018.",
+    "lifeNote": "Her father, anthropologist Alfred Kroeber, and her mother, writer Theodora Kroeber, made stories and cultural difference part of family life. Le Guin carried that curiosity into speculative worlds that ask how a society might be organized differently.",
+    "funFacts": [
+      {
+        "kind": "Anthropology was part of the household",
+        "text": "Le Guin grew up around her father’s anthropological work and Indigenous California histories. She later said that anthropology helped her imagine cultures without treating her own as the default.",
+        "source": {
+          "label": "National Endowment for the Arts",
+          "url": "https://www.arts.gov/initiatives/nea-big-read/wizard-earthsea"
+        }
+      },
+      {
+        "kind": "Her Earthsea map came before its full history",
+        "text": "Le Guin described drawing islands and then discovering what they were like by traveling through them with her characters. The map was a creative starting point, not a finished atlas.",
+        "source": {
+          "label": "PBS American Masters transcript",
+          "url": "https://www.pbs.org/wnet/americanmasters/"
+        }
+      },
+      {
+        "kind": "She pushed back on the word “genre”",
+        "text": "Le Guin used speeches and essays to challenge the idea that fantasy and science fiction were lesser forms. Her acceptance speech for the National Book Foundation Medal became a widely shared defense of imaginative literature.",
+        "source": {
+          "label": "National Book Foundation",
+          "url": "https://www.nationalbook.org/author/ursula-k-le-guin/"
+        }
+      }
+    ],
+    "influenceNote": "Le Guin made anthropology, ecology, gender, and political imagination central to speculative fiction. Writers across genres cite her as proof that imagined worlds can sharpen our view of the real one."
+  },
+  "Philip K. Dick": {
+    "born": "Born 16 December 1928 in Chicago, Illinois, United States · died 2 March 1982.",
+    "lifeNote": "Dick spent much of his career writing fast for the paperback science-fiction market, often under financial pressure. His fiction kept worrying at the same question: how can a person tell what is real when institutions, memories, and machines can all deceive them?",
+    "funFacts": [
+      {
+        "kind": "The film title is not from the book",
+        "text": "Blade Runner was taken from an unrelated novel by Alan Nourse and a William Burroughs adaptation. Ridley Scott’s film is based on Dick’s Androids novel, but the famous title came from elsewhere.",
+        "source": {
+          "label": "TIME on Blade Runner’s title",
+          "url": "https://time.com/3834604/blade-runner-ridley-scott-harrison-ford/"
+        }
+      },
+      {
+        "kind": "His books became a screen universe",
+        "text": "Adaptations of Dick’s work include Blade Runner, Total Recall, Minority Report, A Scanner Darkly, and The Man in the High Castle. The adaptations often take different routes through his ideas rather than reproducing his plots.",
+        "source": {
+          "label": "Philip K. Dick official site",
+          "url": "https://www.philipkdick.com/"
+        }
+      },
+      {
+        "kind": "He was writing about empathy as technology accelerated",
+        "text": "In a 1972 speech, Dick argued that machines and artificial systems were increasingly being treated as if they were alive. That concern is visible throughout his fiction about androids and simulated worlds.",
+        "source": {
+          "label": "Philip K. Dick speech archive",
+          "url": "https://www.philipdick.com/"
+        }
+      }
+    ],
+    "influenceNote": "Dick’s unstable realities, artificial identities, and ethical questions became foundational to philosophical science fiction and its screen adaptations."
+  },
+  "Raymond Chandler": {
+    "born": "Born 23 July 1888 in Chicago, Illinois, United States · died 26 March 1959.",
+    "lifeNote": "Chandler worked in California’s oil business until the Depression cost him his job. He turned to fiction in middle age, drawing on the city, the people he had met, and a sharp ear for how polished talk can disguise ugly motives.",
+    "funFacts": [
+      {
+        "kind": "A late-starting novelist",
+        "text": "Chandler published his first novel, The Big Sleep, at 51. Before that he had spent years writing short stories for pulp magazines such as Black Mask.",
+        "source": {
+          "label": "The Raymond Chandler Estate",
+          "url": "https://www.raymondchandler.com/biography"
+        }
+      },
+      {
+        "kind": "A noir legend got attached to the novel",
+        "text": "The famous “I don’t know” answer about chauffeur Owen Taylor belongs to the 1946 film adaptation’s production story: Howard Hawks and William Faulkner were puzzling over the movie’s plot. Retellings often slide the anecdote onto Chandler’s novel, where it becomes a story about an author who never planned his mysteries. The real tale is messier—and a great example of film lore reshaping a book’s reputation.",
+        "source": {
+          "label": "Los Angeles Times on the film’s mystery",
+          "url": "https://www.latimes.com/archives/la-xpm-1997-dec-04-ca-60391-story.html"
+        }
+      },
+      {
+        "kind": "Hollywood needed his voice",
+        "text": "Chandler co-wrote the screenplay for Double Indemnity and received an Academy Award nomination. The sharpness of his prose carried into film noir’s clipped dialogue and cynical mood.",
+        "source": {
+          "label": "Academy Awards database",
+          "url": "https://www.oscars.org/oscars/ceremonies/1945"
+        }
+      }
+    ],
+    "influenceNote": "Chandler helped define the hard-boiled detective and made Los Angeles feel like a character: sunlit, rich, corrupt, and full of people who know how to lie.",
+    "signatureTerm": {
+      "term": "Chandleresque",
+      "summary": "Hard-boiled, witty, and sharpened by vivid similes.",
+      "text": "A Chandleresque voice mixes streetwise dialogue with lyrical comparisons and a detective who keeps his moral bearings in a compromised city."
+    }
+  },
+  "Emily Brontë": {
+    "born": "Born 30 July 1818 in Thornton, Yorkshire, England · died 19 December 1848.",
+    "lifeNote": "Brontë spent most of her life in and around Haworth, but the image of a sealed-off hermit is misleading. She studied and taught away from home, including a period at a school in Brussels, before returning to the Yorkshire parsonage.",
+    "funFacts": [
+      {
+        "kind": "Ellis Bell was a deliberate shield",
+        "text": "Emily published Wuthering Heights as Ellis Bell. Charlotte later explained that the sisters chose ambiguous names because they worried women writers would be judged through their personal identities rather than their work.",
+        "source": {
+          "label": "Charlotte Brontë’s note on the pseudonyms",
+          "url": "https://www.gutenberg.org/files/771/old/brnte10h.htm"
+        }
+      },
+      {
+        "kind": "A famous authorship rumor was wrong",
+        "text": "Early readers and later commentators sometimes credited Wuthering Heights to Emily’s brother Branwell or to Charlotte. Scholarly analysis supports Emily as the author; the rumor grew from the book’s fierce style and the sisters’ pseudonyms.",
+        "source": {
+          "label": "Oxford Academic study",
+          "url": "https://academic.oup.com/dsh/article-abstract/36/2/383/5862913"
+        }
+      },
+      {
+        "kind": "One novel, a whole literary afterlife",
+        "text": "Wuthering Heights is Emily’s only novel. She also wrote poetry, and her sister Charlotte recalled that Emily was reluctant to publish it at all.",
+        "source": {
+          "label": "The Guardian on Brontë",
+          "url": "https://www.theguardian.com/books/2018/jul/21/emily-bronte-strange-cult-wuthering-heights-romantic-novel"
+        }
+      }
+    ],
+    "influenceNote": "Brontë’s only novel broke through the conventions of domestic fiction with layered narration, regional speech, and a troubling intensity that still resists tidy romantic readings."
+  },
+  "Albert Camus": {
+    "born": "Born 7 November 1913 in Mondovi, French Algeria (now Dréan, Algeria) · died 4 January 1960.",
+    "lifeNote": "Camus grew up poor in colonial Algeria, studied philosophy, and became a journalist. During the German occupation of France he worked with the Resistance newspaper Combat; his writing stayed alert to both political violence and the ordinary people caught inside it.",
+    "funFacts": [
+      {
+        "kind": "A goalkeeper before the novels",
+        "text": "As a young man Camus played goalkeeper for the Racing Universitaire d’Alger. Tuberculosis forced him to stop playing competitively, but football remained a lifelong passion.",
+        "source": {
+          "label": "Nobel Prize biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1957/camus/biographical/"
+        }
+      },
+      {
+        "kind": "A newspaper in the Resistance",
+        "text": "Camus edited Combat, a clandestine newspaper during the occupation, then continued it openly after liberation. His editorials argued about justice, punishment, and what freedom should mean after war.",
+        "source": {
+          "label": "Nobel Prize biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1957/camus/biographical/"
+        }
+      },
+      {
+        "kind": "A Nobel at 43",
+        "text": "Camus was 43 when the Nobel Prize in Literature was announced in 1957, among the youngest laureates at the time. His Nobel lecture returned to the writer’s responsibility to speak for people without a voice.",
+        "source": {
+          "label": "Nobel Prize biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1957/camus/biographical/"
+        }
+      }
+    ],
+    "influenceNote": "Camus made the absurd, moral responsibility, and resistance to injustice accessible through lucid fiction and essays. His Algerian background also keeps the colonial setting of his work in view.",
+    "signatureTerm": {
+      "term": "Camusian absurdism",
+      "summary": "The clash between our hunger for meaning and an indifferent world.",
+      "text": "It does not simply mean “life is pointless.” Camus’s absurd begins in the tension between wanting clear answers and living in a world that does not supply them."
+    }
+  },
+  "Aldous Huxley": {
+    "born": "Born 26 July 1894 in Godalming, Surrey, England · died 22 November 1963.",
+    "lifeNote": "Huxley came from a family of scientists and writers. At 16 a severe eye illness left him almost blind for close to two years, ending his hopes of following a scientific career and redirecting him toward literature.",
+    "funFacts": [
+      {
+        "kind": "Near-blindness changed his path",
+        "text": "The illness damaged his sight so severely that Huxley learned to read Braille and later used magnification. He wrote about vision and perception in The Art of Seeing decades afterward.",
+        "source": {
+          "label": "National Endowment for the Humanities",
+          "url": "https://www.neh.gov/humanities/2015/novemberdecember/feature/the-talented-mr-huxley"
+        }
+      },
+      {
+        "kind": "He knew the future could look cheerful",
+        "text": "Huxley wrote Brave New World in 1931, amid debates about mass production, advertising, and behaviorism. His imagined control system works through pleasure and convenience as much as force.",
+        "source": {
+          "label": "National Endowment for the Humanities",
+          "url": "https://www.neh.gov/humanities/2015/novemberdecember/feature/the-talented-mr-huxley"
+        }
+      },
+      {
+        "kind": "A friendship with D. H. Lawrence",
+        "text": "Huxley became close to Lawrence and was with him during his final illness in France. After Lawrence died, Huxley edited a collection of his letters.",
+        "source": {
+          "label": "The Aldous Huxley Society",
+          "url": "https://www.huxley.net/"
+        }
+      }
+    ],
+    "influenceNote": "Huxley’s satire made a lasting distinction between control by terror and control by entertainment, consumption, and conditioning.",
+    "signatureTerm": {
+      "term": "Huxleyan",
+      "summary": "A future controlled through pleasure, consumption, and conditioning.",
+      "text": "The adjective points to a society that keeps people compliant by making them comfortable and entertained, rather than relying only on visible coercion."
+    }
+  },
+  "Daphne du Maurier": {
+    "born": "Born 13 May 1907 in London, England · died 19 April 1989.",
+    "lifeNote": "Du Maurier spent much of her life in Cornwall, where old houses, coastlines, and local histories gave her fiction its sense of place. She did not consider herself a conventional romance writer; she liked stories where the past presses into the present.",
+    "funFacts": [
+      {
+        "kind": "Manderley’s real-world echo",
+        "text": "Du Maurier rented the Cornish estate Menabilly for years. Its setting is often connected to Manderley, but she described the house’s hold on her imagination as more than a simple one-to-one model.",
+        "source": {
+          "label": "Country Life on Menabilly and Manderley",
+          "url": "https://www.countrylife.co.uk/architecture/the-real-life-manderley-and-the-other-country-houses-of-daphne-du-maurier"
+        }
+      },
+      {
+        "kind": "A Hitchcock favorite",
+        "text": "Hitchcock adapted three du Maurier stories or novels: Jamaica Inn, Rebecca, and The Birds. Rebecca won Best Picture at the 1941 Academy Awards.",
+        "source": {
+          "label": "Academy Awards database",
+          "url": "https://www.oscars.org/oscars/ceremonies/1941"
+        }
+      },
+      {
+        "kind": "The Birds began with a walk",
+        "text": "Du Maurier’s short story grew from watching gulls attack a farmer near her home in Cornwall. Hitchcock changed the setting and scale for his film adaptation.",
+        "source": {
+          "label": "Daphne du Maurier Society",
+          "url": "https://www.dumaurier.org/"
+        }
+      }
+    ],
+    "influenceNote": "Du Maurier brought Gothic suspense into modern domestic settings, where a house, a memory, or a marriage can feel more dangerous than a distant castle."
+  },
+  "Alexandre Dumas": {
+    "born": "Born 24 July 1802 in Villers-Cotterêts, France · died 5 December 1870.",
+    "lifeNote": "Dumas’s father was a general in the French Revolutionary army and the son of an enslaved woman from Saint-Domingue. Dumas drew on that family history while building a public career in Paris theatre and serialized fiction.",
+    "funFacts": [
+      {
+        "kind": "A writing partnership",
+        "text": "Auguste Maquet supplied research and drafts for several celebrated novels, including The Three Musketeers and The Count of Monte Cristo. Dumas shaped, rewrote, and gave the work its distinctive pace; the collaboration is part of the books’ real history.",
+        "source": {
+          "label": "Penguin Random House author page",
+          "url": "https://www.penguinrandomhouse.com/authors/7552/alexandre-dumas/"
+        }
+      },
+      {
+        "kind": "More than adventure novels",
+        "text": "Dumas wrote plays, travel books, memoirs, histories, and fiction. Exact claims that he wrote “300 novels” flatten a huge output across forms and collaborations into a number that is difficult to verify.",
+        "source": {
+          "label": "Le Monde on Dumas’s varied output",
+          "url": "https://www.lemonde.fr/culture/article/2025/07/11/alexandre-dumas-l-action-avant-le-verbe_6620699_3246.html"
+        }
+      },
+      {
+        "kind": "A dramatic escape",
+        "text": "After creditors and political trouble mounted, Dumas left France for Belgium in 1851. His life often moved with the same speed and theatricality as his fiction.",
+        "source": {
+          "label": "Penguin Random House author page",
+          "url": "https://www.penguinrandomhouse.com/authors/7552/alexandre-dumas/"
+        }
+      }
+    ],
+    "influenceNote": "Dumas and his collaborators helped shape the modern serial adventure, with ensemble casts, cliffhangers, and historical spectacle."
+  },
+  "Louis-Ferdinand Céline": {
+    "born": "Born 27 May 1894 in Courbevoie, France · died 1 July 1961.",
+    "lifeNote": "A physician as well as a novelist, Céline drew on wartime injury and medical work for his fiction. His technical influence must be read beside his virulent antisemitic writing and collaborationist politics.",
+    "funFacts": [
+      {
+        "kind": "A radical new voice",
+        "text": "Journey to the End of the Night broke sharply with polished literary French through slang, ellipses, and speech-like rhythm.",
+        "source": {
+          "label": "Le Figaro on the novel’s 1932 reception",
+          "url": "https://www.lefigaro.fr/histoire/archives/2017/12/06/26010-20171206ARTFIG00290--voyage-au-bout-de-la-nuit-le-figaro-etudie-en-1932-le-cas-celine.php"
+        }
+      },
+      {
+        "kind": "The record is severe",
+        "text": "Céline published antisemitic pamphlets and aligned himself with collaborationist politics during the German occupation of France. He fled to Germany and Denmark at the end of the war.",
+        "source": {
+          "label": "Le Monde on Céline’s politics",
+          "url": "https://www.lemonde.fr/culture/article/2024/03/27/louis-ferdinand-celine-le-voyage-sans-retour-sur-france-inter-l-ideologie-de-plume-et-d-action-de-l-ecrivain-en-question_6220699_3246.html"
+        }
+      },
+      {
+        "kind": "A doctor’s work",
+        "text": "He worked in public health, including in Detroit, before becoming known as a novelist; medical practice informs his attention to bodies and illness.",
+        "source": {
+          "label": "National Library of Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30336472/"
+        }
+      }
+    ],
+    "influenceNote": "Céline’s fractured, colloquial prose influenced modern fiction; that influence does not excuse the political harm in his writing."
+  },
+  "Charles Dickens": {
+    "born": "Born 7 February 1812 in Portsmouth, England · died 9 June 1870.",
+    "lifeNote": "Dickens worked as a journalist and became one of the most visible public authors of Victorian Britain. His childhood experience of financial insecurity and factory work informed his attention to institutions and class.",
+    "funFacts": [
+      {
+        "kind": "The novels arrived in installments",
+        "text": "Most of Dickens’s major novels were serialized. Great Expectations appeared weekly in his own magazine, All the Year Round, in 1860–61.",
+        "source": {
+          "label": "Oxford Reference",
+          "url": "https://academic.oup.com/reference/62420/reference-article-abstract/556028688"
+        }
+      },
+      {
+        "kind": "He performed his own fiction",
+        "text": "Dickens toured Britain and the United States giving dramatic public readings, turning passages from his novels into live performance.",
+        "source": {
+          "label": "Charles Dickens Museum",
+          "url": "https://dickensmuseum.com/"
+        }
+      },
+      {
+        "kind": "What “Dickensian” means now",
+        "text": "The word can describe Dickens’s style, but modern use often points to grim institutions, crowded poverty, and grotesque social conditions.",
+        "source": {
+          "label": "Journal of Cultural Geography",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14649365.2024.2403099"
+        }
+      }
+    ],
+    "influenceNote": "Dickens helped shape serialized storytelling and the social novel, joining memorable characters to criticism of law, poverty, and work.",
+    "signatureTerm": {
+      "term": "Dickensian",
+      "summary": "Associated with Dickens or his fiction; often evoking grim social conditions.",
+      "text": "“Dickensian” first referred to Dickens or his style. Its common modern use also evokes harsh institutions, poverty, and vivid social grotesques."
+    }
+  },
+  "Jorge Luis Borges": {
+    "born": "Born 24 August 1899 in Buenos Aires, Argentina · died 14 June 1986.",
+    "lifeNote": "Borges grew up among Spanish and English books and spent much of his career in Buenos Aires. Blindness later prevented him from reading print, but he continued composing through dictation and memory.",
+    "funFacts": [
+      {
+        "kind": "A librarian who became director",
+        "text": "Borges worked at Buenos Aires municipal libraries and later directed Argentina’s National Library, where he joked that God gave him both books and night.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/item/n79007035/jorge-luis-borges-argentina-1899-1986/"
+        }
+      },
+      {
+        "kind": "A universe in a short story",
+        "text": "“The Library of Babel” imagines a library containing every possible book, compressing questions about knowledge and infinity into a short fiction.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/item/n79007035/jorge-luis-borges-argentina-1899-1986/"
+        }
+      },
+      {
+        "kind": "A Nobel he never received",
+        "text": "Borges became one of the most discussed writers never awarded the Nobel Prize in Literature; the Academy’s reasons were never officially explained.",
+        "source": {
+          "label": "Nobel Prize, Borges profile",
+          "url": "https://www.nobelprize.org/prizes/literature/"
+        }
+      }
+    ],
+    "influenceNote": "Borges made the short story a laboratory for speculative ideas, influencing writers across literary fiction, fantasy, and criticism."
+  },
+  "Murasaki Shikibu": {
+    "born": "Born around 973 in Japan · died around 1014 or later; exact dates are uncertain.",
+    "lifeNote": "Murasaki Shikibu is a literary byname rather than a securely known personal name. She wrote at the Heian court, where Japanese vernacular writing flourished alongside Chinese literary learning.",
+    "funFacts": [
+      {
+        "kind": "A court nickname, not a certain name",
+        "text": "The name by which she is known is reconstructed from court references; her exact personal name and many biographical details remain uncertain.",
+        "source": {
+          "label": "Europeana",
+          "url": "https://www.europeana.eu/en/stories/murasaki-shikibu-and-the-tale-of-genji"
+        }
+      },
+      {
+        "kind": "A long court narrative",
+        "text": "The Tale of Genji follows court life and relationships across generations; its surviving text is often described as one of the earliest great prose narratives.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/resource/gdcwdl.wdl_02930_001/?sp=1&st=slideshow"
+        }
+      },
+      {
+        "kind": "Poetry inside the prose",
+        "text": "More than 700 waka poems are woven through the tale, reflecting how poetry shaped court communication and emotional expression.",
+        "source": {
+          "label": "Library of Congress blog",
+          "url": "https://blogs.loc.gov/loc/2025/05/the-tale-of-genji-1000-years-of-romance/"
+        }
+      }
+    ],
+    "influenceNote": "The Tale of Genji became foundational to Japanese narrative and remains striking for its attention to psychology, status, and time."
+  },
+  "Rabindranath Tagore": {
+    "born": "Born 7 May 1861 in Calcutta, British India · died 7 August 1941.",
+    "lifeNote": "Tagore was a poet, novelist, composer, playwright, and educator. His work crossed Bengali and English literary worlds, while his school at Santiniketan developed an influential approach to education.",
+    "funFacts": [
+      {
+        "kind": "A Nobel first",
+        "text": "Tagore became the first non-European laureate in Literature when he received the 1913 Nobel Prize, recognized largely through the English Gitanjali.",
+        "source": {
+          "label": "Nobel Prize biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/"
+        }
+      },
+      {
+        "kind": "A school under the open sky",
+        "text": "He founded an experimental school at Santiniketan that grew into Visva-Bharati University, with learning connected to nature, arts, and international exchange.",
+        "source": {
+          "label": "UNESCO World Heritage Centre",
+          "url": "https://whc.unesco.org/en/list/1375/"
+        }
+      },
+      {
+        "kind": "Two national anthems",
+        "text": "Songs written by Tagore became the national anthems of India and Bangladesh, an unusual legacy for a literary composer.",
+        "source": {
+          "label": "Visva-Bharati University",
+          "url": "https://www.visvabharati.ac.in/home/rabindranath-tagore/"
+        }
+      }
+    ],
+    "influenceNote": "Tagore renewed Bengali literature across genres and connected lyric experimentation with education and international exchange."
+  },
+  "Clarice Lispector": {
+    "born": "Born 10 December 1920 in Chechelnyk, Ukraine · died 9 December 1977 in Rio de Janeiro, Brazil.",
+    "lifeNote": "Lispector came to Brazil as a child and wrote in Portuguese. Her fiction is known for intense interior attention, sudden shifts in perspective, and questions about what language can reveal.",
+    "funFacts": [
+      {
+        "kind": "A debut that startled readers",
+        "text": "Near to the Wild Heart appeared when Lispector was 23 and drew attention for its daring interior voice and structure.",
+        "source": {
+          "label": "FAPESP Research",
+          "url": "https://revistapesquisa.fapesp.br/en/the-traps-for-reality/"
+        }
+      },
+      {
+        "kind": "A journalist as well as a novelist",
+        "text": "Lispector wrote columns and interviews for Brazilian newspapers and magazines, often under pseudonyms.",
+        "source": {
+          "label": "The New Yorker interview archive",
+          "url": "https://www.newyorker.com/culture/the-new-yorker-interview/a-lost-interview-with-clarice-lispector"
+        }
+      },
+      {
+        "kind": "A book with thirteen possible titles",
+        "text": "The Hour of the Star’s title page offers thirteen alternatives, drawing attention to the narrator’s power to name and frame another person’s life.",
+        "source": {
+          "label": "Academic study of the novel",
+          "url": "https://jflc.hunnu.edu.cn/system/_content/download.jsp?owner=1564202825&urltype=news.DownloadAttachUrl&wbfileid=5194348"
+        }
+      }
+    ],
+    "influenceNote": "Lispector’s intimate, searching prose widened the possibilities of Brazilian modernist fiction and influenced writers around the world."
+  },
+  "Naguib Mahfouz": {
+    "born": "Born 11 December 1911 in Cairo, Egypt · died 30 August 2006.",
+    "lifeNote": "Mahfouz spent much of his life in Cairo and turned its streets, neighborhoods, and changing social classes into a sustained literary landscape.",
+    "funFacts": [
+      {
+        "kind": "A Nobel landmark",
+        "text": "Mahfouz was the first Arabic-language writer to receive the Nobel Prize in Literature, in 1988.",
+        "source": {
+          "label": "Nobel Prize biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1988/mahfouz/biographical/"
+        }
+      },
+      {
+        "kind": "The city became a recurring cast",
+        "text": "Cairo appears across Mahfouz’s novels not merely as a setting but as a changing social world, from alley communities to family sagas.",
+        "source": {
+          "label": "Penguin Random House author page",
+          "url": "https://www.penguinrandomhouse.com/authors/18698/naguib-mahfouz/"
+        }
+      },
+      {
+        "kind": "A street gives the trilogy its first title",
+        "text": "Palace Walk translates Bayn al-Qasrayn, the name of a real Cairo street between two former palaces.",
+        "source": {
+          "label": "Study of Cairo Trilogy titles",
+          "url": "https://press.psu.ru/index.php/philology/article/download/8954/5718/20264"
+        }
+      }
+    ],
+    "influenceNote": "Mahfouz helped bring modern Arabic fiction to a global readership while preserving the specificity of Cairo’s daily life."
+  },
+  "Chinua Achebe": {
+    "born": "Born 16 November 1930 in Ogidi, Nigeria · died 21 March 2013.",
+    "lifeNote": "Achebe grew up in an Igbo community during British colonial rule and became a novelist, poet, critic, and editor. His work placed African perspectives at the center of English-language literature.",
+    "funFacts": [
+      {
+        "kind": "A title borrowed from Yeats",
+        "text": "Things Fall Apart takes its title from W. B. Yeats’s poem “The Second Coming.” Achebe said he selected the line for the novel.",
+        "source": {
+          "label": "The Paris Review interview",
+          "url": "https://www.theparisreview.org/interviews/1720/the-art-of-fiction-no-139-chinua-achebe"
+        }
+      },
+      {
+        "kind": "A landmark novel in translation",
+        "text": "Things Fall Apart has been translated into dozens of languages and is widely taught as a foundational modern African novel.",
+        "source": {
+          "label": "Oxford Research Encyclopedia",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553477603"
+        }
+      },
+      {
+        "kind": "A publisher of other writers",
+        "text": "Achebe edited the Heinemann African Writers Series, helping bring novels by African writers to readers across the continent and beyond.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/loc/lcib/0812/achebe.html"
+        }
+      }
+    ],
+    "influenceNote": "Achebe reshaped English-language fiction by centering Igbo experience, oral forms, and the complexities of colonial encounter."
+  },
+  "Mariama Bâ": {
+    "born": "Born 17 April 1929 in Dakar, Senegal · died 17 August 1981.",
+    "lifeNote": "Bâ worked as a teacher and advocate for women’s education. Her fiction examines intimate relationships alongside social structures in post-independence Senegal.",
+    "funFacts": [
+      {
+        "kind": "A debut that won the Noma Award",
+        "text": "So Long a Letter received the Noma Award for Publishing in Africa in 1980 and became an influential work of African feminist writing.",
+        "source": {
+          "label": "South African History Online",
+          "url": "https://sahistory.org.za/article/women-african-literature-writing-and-representation"
+        }
+      },
+      {
+        "kind": "She was a teacher",
+        "text": "Bâ’s years in education informed her public advocacy for girls’ schooling and women’s rights.",
+        "source": {
+          "label": "South African History Online",
+          "url": "https://sahistory.org.za/archive/biography-mariama-ba-lauren-daugherty"
+        }
+      },
+      {
+        "kind": "Her second novel came after her death",
+        "text": "Scarlet Song was published in 1981, the year Bâ died, and follows an intercultural marriage under pressures of race, class, and family expectations.",
+        "source": {
+          "label": "South African History Online",
+          "url": "https://sahistory.org.za/article/women-african-literature-writing-and-representation"
+        }
+      }
+    ],
+    "influenceNote": "Bâ made women’s education, friendship, marriage, and social choice central subjects in Senegalese and world literature."
+  },
+  "Ngũgĩ wa Thiong’o": {
+    "born": "Born 5 January 1938 in Kamiriithu, Kenya · died 28 May 2025.",
+    "lifeNote": "Ngũgĩ began publishing in English and later chose to write fiction and drama in Gĩkũyũ, arguing that language carries culture and political memory.",
+    "funFacts": [
+      {
+        "kind": "A novel drafted on toilet paper",
+        "text": "While detained without trial in 1978, Ngũgĩ wrote the first draft of Devil on the Cross in Gĩkũyũ on prison toilet paper.",
+        "source": {
+          "label": "Ngũgĩ wa Thiong’o Foundation",
+          "url": "https://www.ngugiwathiongofoundation.org/bio"
+        }
+      },
+      {
+        "kind": "Language was a political choice",
+        "text": "Ngũgĩ’s move to Gĩkũyũ was part of a sustained argument for African languages as vehicles for literature and public thought.",
+        "source": {
+          "label": "Ngũgĩ wa Thiong’o Foundation",
+          "url": "https://www.ngugiwathiongofoundation.org/bio"
+        }
+      },
+      {
+        "kind": "A major postcolonial voice",
+        "text": "His novels and essays examined colonial education, land, class, and the afterlife of empire in Kenya.",
+        "source": {
+          "label": "Associated Press obituary",
+          "url": "https://apnews.com/article/fd9aa8ee5d5441c5bc9ef006fc0b8a30"
+        }
+      }
+    ],
+    "influenceNote": "Ngũgĩ’s work made language choice central to debates about education, power, and decolonization."
+  },
+  "Toni Morrison": {
+    "born": "Born 18 February 1931 in Lorain, Ohio, United States · died 5 August 2019.",
+    "lifeNote": "Morrison was a novelist, editor, and teacher. Her fiction explored Black American life, memory, history, family, and the lasting effects of slavery and racism.",
+    "funFacts": [
+      {
+        "kind": "An editor who opened doors",
+        "text": "At Random House, Morrison became one of the first Black women to hold a senior editorial role and helped publish Black writers and cultural voices.",
+        "source": {
+          "label": "Princeton University memorial resolution",
+          "url": "https://humanities.princeton.edu/wp-content/uploads/2020/12/Toni-Morrison-Memorial-Resolution-November-24-2020.pdf"
+        }
+      },
+      {
+        "kind": "Beloved began with a historical case",
+        "text": "The novel was inspired in part by Margaret Garner, an enslaved woman who escaped and resisted recapture under the Fugitive Slave Law.",
+        "source": {
+          "label": "National Women’s History Museum",
+          "url": "https://www.womenshistory.org/stories/biographies/toni-morrison"
+        }
+      },
+      {
+        "kind": "A Nobel and a Pulitzer",
+        "text": "Morrison received the 1993 Nobel Prize in Literature; Beloved won the 1988 Pulitzer Prize for Fiction.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
+        }
+      }
+    ],
+    "influenceNote": "Morrison changed American fiction through formally daring novels that center Black interior life and confront how history lives in the present."
+  },
+  "Saadat Hasan Manto": {
+    "born": "Born 11 May 1912 in Samrala, British India · died 18 January 1955 in Lahore, Pakistan.",
+    "lifeNote": "Manto wrote short stories, essays, and screenplays in Urdu. Partition violence, urban precarity, and people pushed to society’s margins recur in his unsparing work.",
+    "funFacts": [
+      {
+        "kind": "Partition from an asylum’s point of view",
+        "text": "“Toba Tek Singh” imagines the exchange of Hindu and Muslim patients between India and Pakistan, making a political border look absurd and devastating.",
+        "source": {
+          "label": "Words Without Borders",
+          "url": "https://wordswithoutborders.org/read/article/2003-09/toba-tek-singh/"
+        }
+      },
+      {
+        "kind": "Tried for obscenity",
+        "text": "Manto faced several obscenity prosecutions for stories that confronted sexuality and social hypocrisy; he defended the writer’s duty to show what society preferred to hide.",
+        "source": {
+          "label": "IGNOU study guide",
+          "url": "https://www.egyankosh.ac.in/bitstream/123456789/39702/1/Unit-3.pdf"
+        }
+      },
+      {
+        "kind": "A screenwriter in Bombay",
+        "text": "Before Partition, Manto worked in Bombay’s film industry, writing scripts and dialogues alongside his literary work.",
+        "source": {
+          "label": "Springer study of Manto",
+          "url": "https://link.springer.com/article/10.1007/s10912-019-09590-w"
+        }
+      }
+    ],
+    "influenceNote": "Manto’s compressed, darkly comic stories preserve the human disorientation of Partition and challenge respectable silence."
+  },
+  "Keri Hulme": {
+    "born": "Born 9 March 1947 in Christchurch, New Zealand · died 27 December 2021.",
+    "lifeNote": "Hulme was a writer of Māori and Pākehā descent whose work drew on her connections to Kāi Tahu and the South Island. She worked many jobs while writing her fiction and poetry.",
+    "funFacts": [
+      {
+        "kind": "A Booker first",
+        "text": "The Bone People became the first debut novel to win the Booker Prize and the first novel from New Zealand to do so, in 1985.",
+        "source": {
+          "label": "New Zealand History, Ministry for Culture and Heritage",
+          "url": "https://nzhistory.govt.nz/keri-hulme-wins-booker-prize"
+        }
+      },
+      {
+        "kind": "A small press launched the novel",
+        "text": "Hulme first published The Bone People through the small New Zealand press Spiral, before its later UK publication and Booker win.",
+        "source": {
+          "label": "The Booker Prizes author page",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/keri-hulme"
+        }
+      },
+      {
+        "kind": "A Māori word at the center",
+        "text": "The title phrase “bone people” refers to the novel’s interwoven human lives; Hulme’s work also uses Māori words and cultural references that editions often gloss.",
+        "source": {
+          "label": "The Booker Prizes author page",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/keri-hulme"
+        }
+      }
+    ],
+    "influenceNote": "Hulme brought Māori and Pākehā experience into a formally unconventional novel that challenged expectations of the literary mainstream."
+  },
+  "Saul Bellow": {
+    "born": "Born 10 June 1915 in Lachine, Quebec, Canada · died 5 April 2005.",
+    "lifeNote": "Bellow was raised in Chicago after his family moved from Montreal when he was a child. His fiction made the city’s immigrant neighborhoods and intellectual life central to the postwar American novel.",
+    "funFacts": [
+      {
+        "kind": "Born in Canada, made by Chicago",
+        "text": "Bellow was born to Russian Jewish parents in Lachine, Quebec, and grew up in Chicago, the city that became a recurring setting in his fiction.",
+        "source": {
+          "label": "National Book Foundation",
+          "url": "https://www.nationalbook.org/people/saul-bellow/"
+        }
+      },
+      {
+        "kind": "A Nobel and a Pulitzer",
+        "text": "Bellow won the 1976 Nobel Prize in Literature and the 1976 Pulitzer Prize for Humboldt’s Gift.",
+        "source": {
+          "label": "Nobel Prize biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1976/bellow/biographical/"
+        }
+      },
+      {
+        "kind": "A Merchant Marine novelist",
+        "text": "During the Second World War Bellow served in the Merchant Marine; he had already published his first novel, Dangling Man, in 1944.",
+        "source": {
+          "label": "National Book Foundation",
+          "url": "https://www.nationalbook.org/people/saul-bellow/"
+        }
+      }
+    ],
+    "influenceNote": "Bellow fused comic voice and philosophical reflection, giving postwar American fiction an energetic new model for the intellectual novel."
+  },
+  "Ralph Ellison": {
+    "born": "Born 1 March 1914 in Oklahoma City, Oklahoma, United States · died 16 April 1994.",
+    "lifeNote": "Ellison studied music before turning to writing. His essays, criticism, and one completed novel drew on jazz, blues, and the varied traditions of American life.",
+    "funFacts": [
+      {
+        "kind": "A novel that took seven years",
+        "text": "Ellison worked for years on Invisible Man, which appeared in 1952 and won the National Book Award the following year.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/item/n50010027/ralph-ellison/"
+        }
+      },
+      {
+        "kind": "Music came first",
+        "text": "Ellison initially went to Tuskegee Institute to study music and brought a musician’s attention to rhythm and improvisation into his prose.",
+        "source": {
+          "label": "Library of Congress collection guide",
+          "url": "https://wwws.loc.gov/rr/rarebook/coll/ellison.html"
+        }
+      },
+      {
+        "kind": "A literary life beyond the novel",
+        "text": "Ellison wrote essays and criticism and served as the Library of Congress’s Honorary Consultant in American Letters from 1966 to 1972.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/item/n50010027/ralph-ellison/"
+        }
+      }
+    ],
+    "influenceNote": "Ellison brought jazz-like structure, social satire, and modernist experimentation into a searching account of American identity."
+  },
+  "James Baldwin": {
+    "born": "Born 2 August 1924 in Harlem, New York, United States · died 1 December 1987.",
+    "lifeNote": "Baldwin grew up in Harlem in a large family and was a teenage preacher. He moved to Paris in 1948, where distance helped him write about the United States with unusual clarity.",
+    "funFacts": [
+      {
+        "kind": "A preacher before a novelist",
+        "text": "Baldwin preached in a Harlem church from his teens, an experience that later shaped the rhythms and conflicts of Go Tell It on the Mountain.",
+        "source": {
+          "label": "National Museum of African American History and Culture",
+          "url": "https://nmaahc.si.edu/explore/stories/makings-man"
+        }
+      },
+      {
+        "kind": "Paris gave him distance",
+        "text": "He moved to Paris in 1948, seeking room to write outside the racial constraints of the United States; he completed his first novel there.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/item/n79076619/james-baldwin/"
+        }
+      },
+      {
+        "kind": "A novelist and movement voice",
+        "text": "Baldwin’s friendships with civil rights leaders and artists connected his literary work to public debates about race, sexuality, and justice.",
+        "source": {
+          "label": "National Museum of African American History and Culture",
+          "url": "https://nmaahc.si.edu/james-baldwin"
+        }
+      }
+    ],
+    "influenceNote": "Baldwin connected intimate literary lives to urgent public questions, helping shape modern writing about race, sexuality, and belonging."
+  },
+  "Cormac McCarthy": {
+    "born": "Born 20 July 1933 in Providence, Rhode Island, United States · died 13 June 2023.",
+    "lifeNote": "McCarthy avoided the literary celebrity circuit for much of his career and lived for many years in the American Southwest. His spare punctuation and biblical cadence became instantly recognizable.",
+    "funFacts": [
+      {
+        "kind": "A late breakthrough",
+        "text": "All the Pretty Horses brought McCarthy broad recognition and won the National Book Award in 1992, after decades of writing.",
+        "source": {
+          "label": "National Book Foundation",
+          "url": "https://www.nationalbook.org/people/cormac-mccarthy/"
+        }
+      },
+      {
+        "kind": "A Pulitzer for The Road",
+        "text": "The Road received the 2007 Pulitzer Prize for Fiction, bringing his stark post-apocalyptic novel to a wide readership.",
+        "source": {
+          "label": "The Pulitzer Prizes",
+          "url": "https://www.pulitzer.org/winners/cormac-mccarthy"
+        }
+      },
+      {
+        "kind": "Science alongside fiction",
+        "text": "McCarthy spent years connected to the Santa Fe Institute, where scientists and writers discuss complex systems and ideas across disciplines.",
+        "source": {
+          "label": "Santa Fe Institute",
+          "url": "https://www.santafe.edu/people/profile/cormac-mccarthy"
+        }
+      }
+    ],
+    "influenceNote": "McCarthy’s lean, lyrical sentences renewed the western and survival novel, combining physical danger with questions about history and moral choice."
+  },
+  "Kurt Vonnegut": {
+    "born": "Born 11 November 1922 in Indianapolis, Indiana, United States · died 11 April 2007.",
+    "lifeNote": "Vonnegut studied biochemistry, served in the Second World War, and survived as a prisoner of war in Dresden. His experiences became part of the imaginative world of Slaughterhouse-Five.",
+    "funFacts": [
+      {
+        "kind": "Dresden stayed with him",
+        "text": "Captured during the Battle of the Bulge, Vonnegut was held in Dresden and survived the 1945 bombing while sheltered in an underground meat locker.",
+        "source": {
+          "label": "Kurt Vonnegut Museum and Library",
+          "url": "https://www.vonnegutlibrary.org/biography/"
+        }
+      },
+      {
+        "kind": "A science student turned novelist",
+        "text": "Vonnegut studied chemistry and biology at Cornell before wartime service and a career that included newspaper reporting and public relations.",
+        "source": {
+          "label": "Kurt Vonnegut Museum and Library",
+          "url": "https://www.vonnegutlibrary.org/biography/"
+        }
+      },
+      {
+        "kind": "A recurring phrase became a signature",
+        "text": "The refrain “So it goes” in Slaughterhouse-Five turns death into a repeated, unsettling beat rather than a single dramatic event.",
+        "source": {
+          "label": "Kurt Vonnegut Museum and Library",
+          "url": "https://www.vonnegutlibrary.org/biography/"
+        }
+      }
+    ],
+    "influenceNote": "Vonnegut used science-fiction ideas and absurd humor to make the moral consequences of war and technology hard to ignore."
+  },
+  "Thomas Pynchon": {
+    "born": "Born 8 May 1937 in Glen Cove, New York, United States.",
+    "lifeNote": "Pynchon studied engineering physics at Cornell before becoming a novelist. He is famously private, while his books are famously expansive, dense, and playful.",
+    "funFacts": [
+      {
+        "kind": "Engineering in the fiction",
+        "text": "Pynchon studied engineering physics, and his novels repeatedly draw on mathematics, systems, and technological language.",
+        "source": {
+          "label": "MacArthur Foundation",
+          "url": "https://www.macfound.org/fellows/class-of-1988/thomas-pynchon"
+        }
+      },
+      {
+        "kind": "A major early novel",
+        "text": "The Crying of Lot 49 is much shorter than Gravity’s Rainbow and is often used as a compact entrance to Pynchon’s puzzles and comic paranoia.",
+        "source": {
+          "label": "National Book Foundation",
+          "url": "https://www.nationalbook.org/people/thomas-pynchon/"
+        }
+      },
+      {
+        "kind": "A MacArthur fellow",
+        "text": "Pynchon received a MacArthur Fellowship in 1988, an unusual public recognition for a writer who keeps a low profile.",
+        "source": {
+          "label": "MacArthur Foundation",
+          "url": "https://www.macfound.org/fellows/class-of-1988/thomas-pynchon"
+        }
+      }
+    ],
+    "influenceNote": "Pynchon expanded postmodern fiction through intricate structures that connect popular culture, science, history, and political power."
+  },
+  "Don DeLillo": {
+    "born": "Born 20 November 1936 in the Bronx, New York, United States.",
+    "lifeNote": "Before publishing fiction, DeLillo worked as an advertising copywriter. The slogans, images, and rhythms of mass media became lasting material for his novels.",
+    "funFacts": [
+      {
+        "kind": "White Noise won a major award",
+        "text": "White Noise received the National Book Award for Fiction in 1985 and helped establish DeLillo as a leading American novelist.",
+        "source": {
+          "label": "National Book Foundation",
+          "url": "https://www.nationalbook.org/people/don-delillo/"
+        }
+      },
+      {
+        "kind": "Underworld nearly swept the field",
+        "text": "Underworld was a finalist for both the National Book Award and the Pulitzer Prize, and later became one of DeLillo’s most discussed novels.",
+        "source": {
+          "label": "National Book Foundation",
+          "url": "https://www.nationalbook.org/people/don-delillo/"
+        }
+      },
+      {
+        "kind": "Advertising left a trace",
+        "text": "DeLillo wrote his first fiction while working in advertising; consumer language and public imagery became central subjects in his work.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n79059951/don-delillo/"
+        }
+      }
+    ],
+    "influenceNote": "DeLillo made media, consumer language, and public anxiety central subjects of the contemporary American novel."
+  },
+  "Philip Roth": {
+    "born": "Born 19 March 1933 in Newark, New Jersey, United States · died 22 May 2018.",
+    "lifeNote": "Roth returned to Newark and its surrounding neighborhoods throughout his fiction. His narrators often blur autobiography and invention, forcing readers to question whose version of events they are hearing.",
+    "funFacts": [
+      {
+        "kind": "A major award from the first book",
+        "text": "Goodbye, Columbus and Five Short Stories won the National Book Award for Fiction in 1960, early in Roth’s career.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n79125808/philip-roth/"
+        }
+      },
+      {
+        "kind": "American Pastoral won the Pulitzer",
+        "text": "Roth received the 1998 Pulitzer Prize for Fiction for American Pastoral.",
+        "source": {
+          "label": "The Pulitzer Prizes",
+          "url": "https://www.pulitzer.org/winners/philip-roth"
+        }
+      },
+      {
+        "kind": "Newark became literary terrain",
+        "text": "Roth repeatedly returned to Newark, turning its neighborhoods and history into settings for questions of identity and American life.",
+        "source": {
+          "label": "Library of Congress, Read.gov",
+          "url": "https://read.gov/fiction/roth.html"
+        }
+      }
+    ],
+    "influenceNote": "Roth used comedy, unstable narrators, and Newark’s social history to examine how identity is made and remade."
+  },
+  "Flannery O’Connor": {
+    "born": "Born 25 March 1925 in Savannah, Georgia, United States · died 3 August 1964.",
+    "lifeNote": "O’Connor lived with lupus and spent much of her adult life at Andalusia, her family farm in Georgia. She wrote two novels and more than thirty short stories.",
+    "funFacts": [
+      {
+        "kind": "A peacock farm",
+        "text": "O’Connor raised peafowl at Andalusia; the birds became part of the landscape around her writing life and appear in her letters and essays.",
+        "source": {
+          "label": "Andalusia, the home of Flannery O’Connor",
+          "url": "https://www.flanneryoconnorhome.org/flannery"
+        }
+      },
+      {
+        "kind": "A small but influential body of fiction",
+        "text": "She published two novels and 31 short stories, many written or revised while living at Andalusia.",
+        "source": {
+          "label": "Andalusia, the home of Flannery O’Connor",
+          "url": "https://www.flanneryoconnorhome.org/flannery"
+        }
+      },
+      {
+        "kind": "A Catholic writer of the grotesque",
+        "text": "O’Connor used startling violence and dark humor to press spiritual questions, especially the possibility of grace among people who do not expect it.",
+        "source": {
+          "label": "National Park Service",
+          "url": "https://npgallery.nps.gov/GetAsset/4f6c6957-aefb-457f-b4a0-5d1ca3efcaed"
+        }
+      }
+    ],
+    "influenceNote": "O’Connor made the Southern Gothic a vehicle for religious and moral inquiry, using comedy and shock to expose self-deception."
+  },
+  "Margaret Atwood": {
+    "born": "Born 18 November 1939 in Ottawa, Ontario, Canada.",
+    "lifeNote": "Atwood grew up between Ottawa and northern Quebec, where her father studied insects. She is a prolific poet, novelist, essayist, and critic whose books have been translated widely.",
+    "funFacts": [
+      {
+        "kind": "A broad body of work",
+        "text": "Atwood has published more than fifty books across fiction, poetry, criticism, and graphic storytelling.",
+        "source": {
+          "label": "Margaret Atwood official biography",
+          "url": "https://margaretatwood.ca/biography/"
+        }
+      },
+      {
+        "kind": "Two Booker-winning novels",
+        "text": "The Blind Assassin won the Booker Prize in 2000, and The Testaments won in 2019.",
+        "source": {
+          "label": "The Booker Prizes",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
+        }
+      },
+      {
+        "kind": "The Handmaid’s Tale has a sequel",
+        "text": "Atwood returned to the world of The Handmaid’s Tale decades later with The Testaments, shaped in part by readers’ questions about what came next.",
+        "source": {
+          "label": "The Booker Prizes",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
+        }
+      }
+    ],
+    "influenceNote": "Atwood brought feminist, historical, and ecological concerns into popular literary fiction, while moving freely between poetry, essays, and novels."
+  },
+  "Alice Munro": {
+    "born": "Born 10 July 1931 in Wingham, Ontario, Canada · died 13 May 2024.",
+    "lifeNote": "Munro grew up in rural Ontario, a landscape she returned to throughout her fiction. She published short stories for decades, making the form her life’s work.",
+    "funFacts": [
+      {
+        "kind": "A Nobel first",
+        "text": "Munro received the 2013 Nobel Prize in Literature, recognized for her contemporary short fiction.",
+        "source": {
+          "label": "Nobel Prize biography",
+          "url": "https://www.nobelprize.org/prizes/literature/2013/munro/biographical/"
+        }
+      },
+      {
+        "kind": "Her stories returned to Ontario",
+        "text": "Wingham and the surrounding region informed the settings of many stories, including autobiographical pieces in Dear Life.",
+        "source": {
+          "label": "Associated Press obituary",
+          "url": "https://apnews.com/article/f2311484b33c450ab16331aef6548631"
+        }
+      },
+      {
+        "kind": "A first collection won a major award",
+        "text": "Dance of the Happy Shades, her first story collection, received Canada’s Governor General’s Award in 1968.",
+        "source": {
+          "label": "TIME obituary",
+          "url": "https://time.com/6977937/alice-munro-dies/"
+        }
+      },
+      {
+        "kind": "A painful family account",
+        "text": "After Munro’s death, her daughter Andrea Robin Skinner publicly described childhood sexual abuse by her stepfather and said Munro stayed with him after learning of the abuse. This is Skinner’s account; her stepfather was later convicted of indecent assault.",
+        "source": {
+          "label": "The Atlantic report on Skinner’s account",
+          "url": "https://www.theatlantic.com/politics/archive/2024/07/alice-munro-daughter-stepfather-sexual-abuse/678950/"
+        }
+      }
+    ],
+    "influenceNote": "Munro demonstrated how the short story could carry the scope, emotional depth, and temporal reach often associated with the novel."
+  },
+  "Robertson Davies": {
+    "born": "Born 28 August 1913 in Thamesville, Ontario, Canada · died 2 December 1995.",
+    "lifeNote": "Davies worked as a journalist, editor, playwright, and professor before becoming widely known for his novels. His writing combined theatrical energy with wide-ranging learning.",
+    "funFacts": [
+      {
+        "kind": "A newspaper editor",
+        "text": "Davies edited and later published the Peterborough Examiner, bringing journalism and public life into his career.",
+        "source": {
+          "label": "Canada Post biography",
+          "url": "https://www.canadapost-postescanada.ca/cpo/mc/assets/pdf/personal/collect/detailsvolxxiino3.pdf"
+        }
+      },
+      {
+        "kind": "A college founder",
+        "text": "He became the founding master of Massey College at the University of Toronto in 1961.",
+        "source": {
+          "label": "Canada Post biography",
+          "url": "https://www.canadapost-postescanada.ca/cpo/mc/assets/pdf/personal/collect/detailsvolxxiino3.pdf"
+        }
+      },
+      {
+        "kind": "A trilogy set in Deptford",
+        "text": "Fifth Business, The Manticore, and World of Wonders form the Deptford Trilogy, following connected lives from different angles.",
+        "source": {
+          "label": "Penguin Random House",
+          "url": "https://www.penguinrandomhouse.com/authors/6514/"
+        }
+      }
+    ],
+    "influenceNote": "Davies joined psychology, myth, and comic storytelling in novels that helped define modern Canadian literary culture."
+  },
+  "Mordecai Richler": {
+    "born": "Born 27 January 1931 in Montreal, Quebec, Canada · died 3 July 2001.",
+    "lifeNote": "Richler grew up in Montreal’s Jewish community and later spent years in London before returning to Canada. His fiction was matched by a combative, comic career in journalism.",
+    "funFacts": [
+      {
+        "kind": "Montreal never left the books",
+        "text": "His novels repeatedly return to the city’s Jewish neighborhoods and language politics.",
+        "source": {
+          "label": "Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/people/literature-and-arts/english-canadian-literature-biographies/mordecai-richler"
+        }
+      },
+      {
+        "kind": "Duddy moved from page to screen",
+        "text": "The Apprenticeship of Duddy Kravitz was adapted as a 1974 film, with Richard Dreyfuss in the title role.",
+        "source": {
+          "label": "Canadian Encyclopedia / Infoplease",
+          "url": "https://sudoku.infoplease.com/encyclopedia/arts/english-lit/canada-bios/richler-mordecai"
+        }
+      },
+      {
+        "kind": "A final novel won a major Canadian prize",
+        "text": "Barney’s Version, published in 1997, became a bestseller and won the Giller Prize.",
+        "source": {
+          "label": "Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/people/literature-and-arts/english-canadian-literature-biographies/mordecai-richler"
+        }
+      }
+    ],
+    "influenceNote": "Richler’s satire made Montreal’s cultural divisions and ambitious outsiders central to Canadian fiction."
+  },
+  "Mavis Gallant": {
+    "born": "Born 11 August 1922 in Montreal, Quebec, Canada · died 18 February 2014 in Paris, France.",
+    "lifeNote": "Gallant moved to Paris in 1950 and built a long career writing short fiction. Her stories observe expatriate life and social manners with a reporter’s eye.",
+    "funFacts": [
+      {
+        "kind": "A New Yorker regular",
+        "text": "Her first story appeared in The New Yorker in 1951, beginning a long association with the magazine.",
+        "source": {
+          "label": "University of Toronto finding aid",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/gallant189.pdf"
+        }
+      },
+      {
+        "kind": "A life in Paris",
+        "text": "Gallant spent most of her adult life in Paris, often writing about Europeans and expatriates from an outsider’s perspective.",
+        "source": {
+          "label": "The Atlantic",
+          "url": "https://www.theatlantic.com/books/archive/2025/05/mavis-gallant-knew-costs-freedom/682652/"
+        }
+      },
+      {
+        "kind": "Fifty-two stories in one volume",
+        "text": "The Selected Stories of Mavis Gallant gathers 52 stories from across her career.",
+        "source": {
+          "label": "Penguin Random House Canada",
+          "url": "https://www.penguinrandomhouse.ca/books/57663/the-selected-stories-of-mavis-gallant-by-mavis-gallant/9781551996349"
+        }
+      }
+    ],
+    "influenceNote": "Gallant renewed the international short story through precise, layered portraits of exile, class, and everyday performance."
+  },
+  "Michael Ondaatje": {
+    "born": "Born 12 September 1943 in Colombo, Ceylon (now Sri Lanka).",
+    "lifeNote": "Ondaatje moved to Canada as a teenager and began his literary career as a poet. His fiction often combines archival history with invention and lyrical fragments.",
+    "funFacts": [
+      {
+        "kind": "A poet before a novelist",
+        "text": "Ondaatje first won critical attention as a poet, with The Collected Works of Billy the Kid among his early landmarks.",
+        "source": {
+          "label": "Academy of American Poets",
+          "url": "https://poets.org/poet/michael-ondaatje"
+        }
+      },
+      {
+        "kind": "The English Patient won the Booker",
+        "text": "His 1992 novel shared the Booker Prize and later inspired the Academy Award-winning film.",
+        "source": {
+          "label": "The Booker Prizes",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/michael-ondaatje"
+        }
+      },
+      {
+        "kind": "A city’s hidden builders",
+        "text": "In the Skin of a Lion recovers the immigrant workers who built Toronto’s early infrastructure.",
+        "source": {
+          "label": "Academy of American Poets",
+          "url": "https://poets.org/poet/michael-ondaatje"
+        }
+      }
+    ],
+    "influenceNote": "Ondaatje brought poetic compression and collage to historical fiction, making migration and overlooked lives central to the narrative."
+  },
+  "Margaret Laurence": {
+    "born": "Born 18 July 1926 in Neepawa, Manitoba, Canada · died 5 January 1987.",
+    "lifeNote": "Laurence lived and worked in Ghana before returning to Canada. She drew on prairie towns and African experience, writing fiction, essays, and memoir.",
+    "funFacts": [
+      {
+        "kind": "Manawaka is based on home",
+        "text": "The fictional town of Manawaka is patterned after Neepawa, where Laurence grew up.",
+        "source": {
+          "label": "Penguin Random House",
+          "url": "https://www.penguinrandomhouse.com/authors/16845/margaret-laurence/"
+        }
+      },
+      {
+        "kind": "A novel written in England",
+        "text": "Laurence wrote The Stone Angel while living in England, far from the Manitoba setting she was rebuilding in fiction.",
+        "source": {
+          "label": "Parks Canada",
+          "url": "https://www.canada.ca/en/parks-canada/news/2023/01/margaret-laurence-1926-1987.html"
+        }
+      },
+      {
+        "kind": "A Jest of God became a film",
+        "text": "The novel won the Governor General’s Award and was adapted into Rachel, Rachel, directed by Paul Newman.",
+        "source": {
+          "label": "Margaret Laurence Home",
+          "url": "https://www.margaretlaurencehome.ca/biography.html"
+        }
+      }
+    ],
+    "influenceNote": "Laurence created a sustained fictional map of prairie life and gave complex interior lives to women often overlooked in public stories."
+  },
+  "Anne Carson": {
+    "born": "Born 21 June 1950 in Toronto, Ontario, Canada.",
+    "lifeNote": "Carson trained as a classicist and has taught ancient Greek literature. Her books often combine translation, poetry, essay, images, and unconventional physical forms.",
+    "funFacts": [
+      {
+        "kind": "Classicist turned poet",
+        "text": "Carson’s scholarship on Greek literature informs her creative work, especially her rewritings of ancient myth.",
+        "source": {
+          "label": "Lannan Foundation",
+          "url": "https://www.lannan.org/bios/anne-carson"
+        }
+      },
+      {
+        "kind": "A MacArthur fellow",
+        "text": "She received a MacArthur Fellowship in 2000 for her innovative work across poetry and scholarship.",
+        "source": {
+          "label": "Lannan Foundation",
+          "url": "https://www.lannan.org/bios/anne-carson"
+        }
+      },
+      {
+        "kind": "A verse novel from an ancient fragment",
+        "text": "Autobiography of Red reimagines Geryon, a brief figure in Greek myth, as a modern boy telling his own story.",
+        "source": {
+          "label": "Lannan Foundation",
+          "url": "https://www.lannan.org/bios/anne-carson"
+        }
+      },
+      {
+        "kind": "A Nobel Prize in Literature",
+        "text": "Carson received the 2026 Nobel Prize in Literature, recognizing her genre-crossing writing and engagement with classical sources.",
+        "source": {
+          "label": "Associated Press",
+          "url": "https://apnews.com/article/05a268ffc76827d273f9d986c5a5a65e"
+        }
+      }
+    ],
+    "influenceNote": "Carson’s genre-crossing books make translation and classical scholarship feel immediate, intimate, and formally new."
+  },
+  "Juan Rulfo": {
+    "born": "Born 16 May 1917 in Apulco, Jalisco, Mexico · died 7 January 1986.",
+    "lifeNote": "Orphaned young, Rulfo grew up amid the upheaval of rural Jalisco. He later worked in government and film, and became a distinguished photographer alongside his remarkably compact literary career.",
+    "funFacts": [
+      [
+        "A tiny bibliography, an enormous shadow",
+        "Rulfo published just one novel and one story collection during his lifetime; both became landmarks of Spanish-language fiction.",
+        "Library of Congress",
+        "https://www.loc.gov/item/n50022117/juan-rulfo-mexico-1917-1986/"
+      ],
+      [
+        "Seven drafts to Comala",
+        "The Mexican Culture Ministry notes that Pedro Páramo went through seven versions before publication—a reminder that its eerie simplicity was intensely revised.",
+        "Mexico Secretariat of Culture",
+        "https://www.gob.mx/cultura/prensa/juan-rulfo-el-prodigio-literario-que-se-consagro-con-solo-dos-obras"
+      ],
+      [
+        "Writer behind the camera",
+        "Rulfo was also a photographer; his images of Mexican people and landscapes form a substantial body of work in their own right.",
+        "Mexico Secretariat of Culture",
+        "https://www.gob.mx/cultura/articulos/juan-rulfo-137510?idiom=es"
+      ]
+    ],
+    "influenceNote": "Rulfo’s compressed voices, fractured time, and rural landscapes became a deep well for later Latin American writers."
+  },
+  "Carlos Fuentes": {
+    "born": "Born 11 November 1928 in Panama City, Panama, to Mexican parents · died 15 May 2012 in Mexico City.",
+    "lifeNote": "Fuentes spent parts of his childhood abroad as his father served in Mexico’s diplomatic service. He later became a diplomat himself, an experience that sharpened his view of national identity from both inside and outside Mexico.",
+    "funFacts": [
+      [
+        "Aura in five days",
+        "An INAH literary feature recounts Fuentes saying he wrote the novella Aura in five days, an astonishingly short gestation for one of his most enduring works.",
+        "Mexico National Institute of Anthropology and History",
+        "https://www.revistas.inah.gob.mx/index.php/correodelasculturasdelmundo/article/download/23252/24679/51038#page=2"
+      ],
+      [
+        "Six years in one novel",
+        "The Cervantes Institute reports that Fuentes spent six years writing Terra Nostra, his sprawling attempt to imagine the histories connecting Spain and the Americas.",
+        "Instituto Cervantes",
+        "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/praga_carlos_fuentes.htm"
+      ],
+      [
+        "A diplomat as well as a novelist",
+        "Fuentes served as Mexico’s ambassador to France from 1975 to 1977, while his fiction continued to question national stories and political power.",
+        "Library of Congress",
+        "https://www.loc.gov/item/n80022904/carlos-fuentes-mexico-1928-2012/"
+      ]
+    ],
+    "influenceNote": "Fuentes joined historical ambition to formal risk, helping make the modern Mexican novel a major force in world literature."
+  },
+  "Octavio Paz": {
+    "born": "Born 31 March 1914 in Mexico City · died 19 April 1998.",
+    "lifeNote": "Paz grew up around books and political debate, began publishing poetry as a teenager, and later worked in Mexico’s diplomatic service. His writing moved between lyric poetry, cultural criticism, and reflections on world literature.",
+    "funFacts": [
+      [
+        "Nobel at 76",
+        "Paz received the 1990 Nobel Prize in Literature for writing described by the Nobel committee as marked by passionate breadth and sensuous intelligence.",
+        "Nobel Prize",
+        "https://www.nobelprize.org/prizes/literature/1990/summary/"
+      ],
+      [
+        "A poem measured in Venus time",
+        "Sunstone has 584 lines, matching the number of days in the synodic cycle of Venus; its Spanish title refers to the Aztec Sun Stone.",
+        "Poetry Foundation",
+        "https://www.poetryfoundation.org/poems/48954/sunstone"
+      ],
+      [
+        "He resigned over a massacre",
+        "In 1968 Paz resigned as Mexico’s ambassador to India in protest after the government’s violent repression of student demonstrators at Tlatelolco.",
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/literature/1990/paz/biographical/"
+      ]
+    ],
+    "influenceNote": "Paz made poetry and the essay meet at questions of identity, history, love, and how language shapes experience."
+  },
+  "Sor Juana Inés de la Cruz": {
+    "born": "Born 12 November 1648 (or 1651; records differ) in San Miguel Nepantla, New Spain · died 17 April 1695 in Mexico City.",
+    "lifeNote": "A self-taught prodigy, Juana entered a convent partly to preserve the time and independence needed for study. There she built an extraordinary library and wrote poetry, plays, and prose in a society that restricted women’s intellectual lives.",
+    "funFacts": [
+      [
+        "A famous examination",
+        "A contemporary account says the viceroy gathered learned men to question the young Juana, who answered their questions with remarkable ease. The vivid story comes through a later biographical account, so details should be treated cautiously.",
+        "Oxford Reference",
+        "https://academic.oup.com/reference/62335/reference-article-abstract/554028762"
+      ],
+      [
+        "Her opponent was a bishop in disguise",
+        "Sor Filotea, who admonished Sor Juana over her theological writing, was the pen name of Manuel Fernández de Santa Cruz, the bishop of Puebla.",
+        "Mexico Secretariat of Government",
+        "https://www.gob.mx/segob/articulos/conoce-mas-acerca-de-sor-juana-ines-de-la-cruz?idiom=es"
+      ],
+      [
+        "A defense of learning",
+        "In The Answer, Sor Juana describes studying everything from household tasks to astronomy as part of her effort to understand the world.",
+        "Poetry Foundation",
+        "https://www.poetryfoundation.org/poets/sor-juana"
+      ]
+    ],
+    "influenceNote": "Sor Juana’s daring defense of women’s education remains one of the most vivid intellectual interventions in early modern literature."
+  },
+  "Elena Garro": {
+    "born": "Born 11 December 1916 in Puebla, Mexico · died 22 August 1998 in Cuernavaca.",
+    "lifeNote": "Garro worked across theatre, journalism, fiction, and screenwriting. Her life was shaped by political exile and controversy, while her writing kept returning to memory, power, and the stories erased from official history.",
+    "funFacts": [
+      [
+        "The town tells the story",
+        "In Recollections of Things to Come, the town of Ixtepec narrates its own history—a bold choice that lets collective memory become a character.",
+        "University of British Columbia Press",
+        "https://www.ubcpress.ca/recollections-of-things-to-come"
+      ],
+      [
+        "A foundational book often overlooked",
+        "King’s College London describes the novel as a foundational work for later Latin American writing, including magical realism, while noting that it is less recognized than many canonical Boom works.",
+        "King’s College London",
+        "https://www.kcl.ac.uk/events/elena-garro-recollections-of-things-to-come"
+      ],
+      [
+        "Many literary lives",
+        "Garro wrote plays, novels, short stories, journalism, screenplays, memoir, and poetry across a long career.",
+        "King’s College London",
+        "https://www.kcl.ac.uk/events/elena-garro-recollections-of-things-to-come"
+      ]
+    ],
+    "influenceNote": "Garro’s nonlinear, politically alert fiction shows how memory and the fantastic can expose what official histories leave out."
+  },
+  "Rosario Castellanos": {
+    "born": "Born 25 May 1925 in Mexico City · died 7 August 1974 in Tel Aviv, Israel.",
+    "lifeNote": "Raised in Comitán, Chiapas, Castellanos became a novelist, poet, philosopher, professor, and diplomat. Her work drew on the region she knew while interrogating the inequalities between Indigenous and Ladino communities and between women and men.",
+    "funFacts": [
+      [
+        "A debut rooted in Chiapas",
+        "Balún Canán was Castellanos’s first novel and drew on her childhood in Comitán, turning local memory into a critique of class and ethnic hierarchy.",
+        "Instituto Cervantes",
+        "https://cervantes.org/es/sobre-nosotros/sala-prensa/notas-prensa/obra-rosario-castellanos-pionera-feminista-entra-caja"
+      ],
+      [
+        "A diplomat who kept writing",
+        "Castellanos served as Mexico’s ambassador to Israel from 1971 until her death in 1974, alongside her writing and intellectual work.",
+        "University of Guadalajara",
+        "https://www.gaceta.udg.mx/La-voz-del-silencio/"
+      ],
+      [
+        "An original title with a liturgical echo",
+        "Oficio de tinieblas, the Spanish title of The Book of Lamentations, evokes the Catholic Holy Week service known as Tenebrae, linking ritual language to the novel’s historical darkness.",
+        "Fondo de Cultura Económica",
+        "https://www.fcede.es/site/es/libros/detalles.aspx?id_libro=686"
+      ]
+    ],
+    "influenceNote": "Castellanos made the lives and voices of people pushed to the margins central to Mexican literature and public thought."
+  },
+  "José Martí": {
+    "born": "Born 28 January 1853 in Havana, Cuba · died 19 May 1895 at Dos Ríos, Cuba.",
+    "lifeNote": "José Martí was a Cuban poet, essayist, journalist, and revolutionary who became a central figure in the struggle for Cuban independence. Martí joined literary innovation to political commitment and remains a foundational voice in Cuban and Latin American writing.",
+    "funFacts": [
+      {
+        "kind": "A poet and independence leader",
+        "text": "Martí was both a major poet and a civilian leader of the Cuban independence movement.",
+        "source": {
+          "label": "Oxford Research Encyclopedia",
+          "url": "https://academic.oup.com/edited-volume/61883/chapter-abstract/547839248"
+        }
+      },
+      {
+        "kind": "A poem became a song",
+        "text": "Versos sencillos supplied verses later adapted for the Cuban song “Guantanamera.”",
+        "source": {
+          "label": "Oxford Research Encyclopedia",
+          "url": "https://academic.oup.com/edited-volume/61883/chapter-abstract/547839248"
+        }
+      },
+      {
+        "kind": "Exile shaped his life",
+        "text": "Martí spent years in exile, living in Spain, Mexico, Guatemala, Venezuela, and New York while organizing for Cuban independence.",
+        "source": {
+          "label": "Columbia University",
+          "url": "https://www.columbia.edu/cu/spanish/courses/spanish3350/04modernidadhispano/marti.html"
+        }
+      }
+    ],
+    "influenceNote": "Martí joined literary innovation to political commitment and remains a foundational voice in Cuban and Latin American writing."
+  },
+  "Alejo Carpentier": {
+    "born": "Born 26 December 1904 in Lausanne, Switzerland, to Cuban parents · died 24 April 1980 in Paris.",
+    "lifeNote": "Alejo Carpentier was a Cuban novelist, musicologist, and journalist whose work explored the collision of European and Caribbean histories. Carpentier helped define modern Latin American fiction and gave influential language to the region’s distinctive historical imagination.",
+    "funFacts": [
+      {
+        "kind": "A Swiss birthplace, a Cuban literary life",
+        "text": "Carpentier was born in Lausanne to a French father and Russian mother, then grew up in Cuba and became a major Cuban writer.",
+        "source": {
+          "label": "Encyclopedia of Latin American Literature, Oxford",
+          "url": "https://www.oxfordreference.com/"
+        }
+      },
+      {
+        "kind": "A phrase that shaped criticism",
+        "text": "Carpentier’s essay “The Marvelous Real” argued that the extraordinary in Latin America arises from lived history and belief, not merely authorial invention.",
+        "source": {
+          "label": "The Paris Review",
+          "url": "https://www.theparisreview.org/blog/2017/09/07/alejo-carpentier-marvelous-real/"
+        }
+      },
+      {
+        "kind": "Music was part of the method",
+        "text": "A trained musicologist, Carpentier brought musical structure and rhythm into his fiction.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Alejo-Carpentier"
+        }
+      }
+    ],
+    "influenceNote": "Carpentier helped define modern Latin American fiction and gave influential language to the region’s distinctive historical imagination."
+  },
+  "José Lezama Lima": {
+    "born": "Born 19 December 1910 in Havana, Cuba · died 9 August 1976.",
+    "lifeNote": "José Lezama Lima was a Cuban poet, essayist, and novelist whose dense, image-rich writing became one of the most distinctive voices in Spanish-language literature. Lezama’s ambitious style expanded the possibilities of the Latin American novel and became a touchstone for later experimental writers.",
+    "funFacts": [
+      {
+        "kind": "A major Cuban poet before his novel",
+        "text": "Lezama first became known for poetry and literary magazines; Paradiso appeared when he was already an established intellectual.",
+        "source": {
+          "label": "El País",
+          "url": "https://elpais.com/babelia/2026-03-07/jose-lezama-lima-metodo-y-biografia.html"
+        }
+      },
+      {
+        "kind": "A novel that crossed boundaries",
+        "text": "Paradiso’s frank treatment of sexuality led to controversy and censorship in some editions and contexts.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Jose-Lezama-Lima"
+        }
+      },
+      {
+        "kind": "The neobaroque connection",
+        "text": "Lezama’s elaborate style helped inspire later Latin American neobaroque writers and critics.",
+        "source": {
+          "label": "Oxford Research Encyclopedia",
+          "url": "https://oxfordre.com/literature/"
+        }
+      }
+    ],
+    "influenceNote": "Lezama’s ambitious style expanded the possibilities of the Latin American novel and became a touchstone for later experimental writers."
+  },
+  "Guillermo Cabrera Infante": {
+    "born": "Born 22 April 1929 in Gibara, Cuba · died 21 February 2005 in London.",
+    "lifeNote": "Guillermo Cabrera Infante was a Cuban novelist, essayist, and film critic who turned Havana’s speech, jokes, and nightlife into linguistic play. He made language itself the subject and engine of fiction, giving Havana an exuberant, polyphonic literary form.",
+    "funFacts": [
+      {
+        "kind": "A film critic’s ear",
+        "text": "Cabrera Infante worked as a film critic and editor before exile; the rhythms of dialogue and montage run through his fiction.",
+        "source": {
+          "label": "JSTOR, Guillermo Cabrera Infante biography",
+          "url": "https://www.jstor.org/stable/10.7560/776951"
+        }
+      },
+      {
+        "kind": "Exile and reinvention",
+        "text": "After the Cuban Revolution he left Cuba and settled in London, where he continued to write about the island from exile.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Guillermo-Cabrera-Infante"
+        }
+      },
+      {
+        "kind": "A playful English title",
+        "text": "The Spanish title Tres tristes tigres is a tongue-twister; its sound play is part of the book’s central fascination with speech.",
+        "source": {
+          "label": "JSTOR",
+          "url": "https://www.jstor.org/stable/10.7560/776951"
+        }
+      }
+    ],
+    "influenceNote": "He made language itself the subject and engine of fiction, giving Havana an exuberant, polyphonic literary form."
+  },
+  "Juan Bosch": {
+    "born": "Born 30 June 1909 in La Vega, Dominican Republic · died 1 November 2001.",
+    "lifeNote": "Juan Bosch was a Dominican short-story writer, essayist, and political leader whose fiction drew on rural life and social inequality. Bosch helped establish the modern Dominican short story and brought the lives of ordinary people into the center of national literature.",
+    "funFacts": [
+      {
+        "kind": "Writer and president",
+        "text": "Bosch was elected president of the Dominican Republic in 1962, then overthrown in a military coup in 1963.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Juan-Bosch"
+        }
+      },
+      {
+        "kind": "A political exile",
+        "text": "After the coup, Bosch spent years outside the country and continued writing and organizing politically.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/"
+        }
+      },
+      {
+        "kind": "A landmark short-story writer",
+        "text": "Bosch’s stories are widely regarded as foundational to modern Dominican fiction.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Juan-Bosch"
+        }
+      }
+    ],
+    "influenceNote": "Bosch helped establish the modern Dominican short story and brought the lives of ordinary people into the center of national literature."
+  },
+  "Junot Díaz": {
+    "born": "Born 31 December 1968 in Santo Domingo, Dominican Republic.",
+    "lifeNote": "Junot Díaz is a Dominican American writer whose fiction explores migration, family, masculinity, and the afterlives of dictatorship. Díaz made immigrant and diasporic experience central to contemporary American fiction while connecting family stories to Dominican history.",
+    "funFacts": [
+      {
+        "kind": "Pulitzer-winning debut novel",
+        "text": "The Brief Wondrous Life of Oscar Wao won the 2008 Pulitzer Prize for Fiction.",
+        "source": {
+          "label": "The Pulitzer Prizes",
+          "url": "https://www.pulitzer.org/winners/junot-diaz"
+        }
+      },
+      {
+        "kind": "Born in the Dominican Republic, raised in New Jersey",
+        "text": "Díaz moved to the United States as a child and grew up in New Jersey, a migration that informs much of his fiction.",
+        "source": {
+          "label": "MacArthur Foundation",
+          "url": "https://www.macfound.org/fellows/class-of-2012/junot-diaz"
+        }
+      },
+      {
+        "kind": "A coined word with a life beyond the book",
+        "text": "“Fukú” draws on Caribbean language and history; Díaz uses it for a curse that shadows the novel’s family and national story.",
+        "source": {
+          "label": "Pulitzer Prize citation",
+          "url": "https://www.pulitzer.org/winners/junot-diaz"
+        }
+      }
+    ],
+    "influenceNote": "Díaz made immigrant and diasporic experience central to contemporary American fiction while connecting family stories to Dominican history."
+  },
+  "Claude McKay": {
+    "born": "Born 15 September 1889 in Sunny Ville, Clarendon Parish, Jamaica · died 22 May 1948.",
+    "lifeNote": "Claude McKay was a Jamaican poet and novelist, a key Harlem Renaissance writer whose work challenged racism and celebrated Black life across the Caribbean and the diaspora. McKay carried Jamaican voices into international modern literature and helped shape the Harlem Renaissance.",
+    "funFacts": [
+      {
+        "kind": "A Jamaican pioneer of the Harlem Renaissance",
+        "text": "McKay was born in Jamaica and became one of the leading writers associated with the Harlem Renaissance.",
+        "source": {
+          "label": "Poetry Foundation",
+          "url": "https://www.poetryfoundation.org/poets/claude-mckay"
+        }
+      },
+      {
+        "kind": "Home to Harlem was a bestseller",
+        "text": "His first novel became one of the most popular novels by a Black American author at the time of publication.",
+        "source": {
+          "label": "Jamaica Gleaner",
+          "url": "https://old.jamaica-gleaner.com/pages/history/story0039.htm"
+        }
+      },
+      {
+        "kind": "A sonnet became a protest anthem",
+        "text": "“If We Must Die,” written amid racial violence in 1919, became one of McKay’s best-known poems of resistance.",
+        "source": {
+          "label": "Academy of American Poets",
+          "url": "https://poets.org/poet/claude-mckay"
+        }
+      }
+    ],
+    "influenceNote": "McKay carried Jamaican voices into international modern literature and helped shape the Harlem Renaissance."
+  },
+  "Marlon James": {
+    "born": "Born 24 November 1970 in Kingston, Jamaica.",
+    "lifeNote": "Marlon James is a Jamaican novelist whose formally ambitious fiction revisits Caribbean history, violence, faith, and memory. James brought a formally daring Caribbean historical novel to a global audience and won the Booker Prize.",
+    "funFacts": [
+      {
+        "kind": "The Booker Prize breakthrough",
+        "text": "A Brief History of Seven Killings won the 2015 Man Booker Prize.",
+        "source": {
+          "label": "The Booker Prizes",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/marlon-james"
+        }
+      },
+      {
+        "kind": "A title that undercounts",
+        "text": "Despite its title, the novel encompasses many more than seven killings and a sprawling cast across decades.",
+        "source": {
+          "label": "The Atlantic",
+          "url": "https://www.theatlantic.com/magazine/2026/09/marlon-james-the-disappearers/687960/"
+        }
+      },
+      {
+        "kind": "A novel sparked by a real attempt",
+        "text": "The book is inspired by the 1976 attempted assassination of Bob Marley, while imagining a much wider set of lives around that event.",
+        "source": {
+          "label": "The Booker Prizes",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/marlon-james"
+        }
+      }
+    ],
+    "influenceNote": "James brought a formally daring Caribbean historical novel to a global audience and won the Booker Prize."
+  },
+  "Louise Bennett-Coverley": {
+    "born": "Born 7 September 1919 in Kingston, Jamaica · died 26 July 2006.",
+    "lifeNote": "Louise Bennett-Coverley, known as Miss Lou, was a Jamaican poet, performer, folklorist, and broadcaster who championed Jamaican Creole as a literary language. She helped legitimize Jamaican Creole in poetry and public culture, making local speech a source of literary pride.",
+    "funFacts": [
+      {
+        "kind": "“Miss Lou” made patois poetry mainstream",
+        "text": "Bennett performed and published in Jamaican Creole when it was often dismissed as improper English.",
+        "source": {
+          "label": "National Library of Jamaica",
+          "url": "https://nlj.gov.jm/"
+        }
+      },
+      {
+        "kind": "A performer as well as a poet",
+        "text": "She built a long career in radio, theatre, television, and folklore, carrying Jamaican speech to audiences at home and abroad.",
+        "source": {
+          "label": "Jamaica Information Service",
+          "url": "https://jis.gov.jm/information/heroes/louise-bennett-coverley/"
+        }
+      },
+      {
+        "kind": "A national honor",
+        "text": "Bennett was appointed to the Order of Merit, Jamaica’s third-highest honor.",
+        "source": {
+          "label": "Jamaica Information Service",
+          "url": "https://jis.gov.jm/information/heroes/louise-bennett-coverley/"
+        }
+      }
+    ],
+    "influenceNote": "She helped legitimize Jamaican Creole in poetry and public culture, making local speech a source of literary pride."
+  },
+  "Jacques Roumain": {
+    "born": "Born 4 June 1907 in Port-au-Prince, Haiti · died 18 August 1944.",
+    "lifeNote": "Jacques Roumain was a Haitian novelist, poet, political activist, and ethnologist whose work joined social criticism with a deep respect for Haitian rural life. Roumain helped establish a modern Haitian literature grounded in local language, history, and the lives of working people.",
+    "funFacts": [
+      {
+        "kind": "Writer and political organizer",
+        "text": "Roumain founded the Haitian Communist Party and was repeatedly imprisoned for his political activities.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Jacques-Roumain"
+        }
+      },
+      {
+        "kind": "A novel rooted in collective labor",
+        "text": "Masters of the Dew centers a community organizing around a shared resource and collective action.",
+        "source": {
+          "label": "UNESCO Courier",
+          "url": "https://courier.unesco.org/en/articles/jacques-roumain-master-dew"
+        }
+      },
+      {
+        "kind": "The novel travelled widely",
+        "text": "Masters of the Dew became one of Haiti’s most widely translated novels.",
+        "source": {
+          "label": "UNESCO Courier",
+          "url": "https://courier.unesco.org/en/articles/jacques-roumain-master-dew"
+        }
+      }
+    ],
+    "influenceNote": "Roumain helped establish a modern Haitian literature grounded in local language, history, and the lives of working people."
+  },
+  "Marie Vieux-Chauvet": {
+    "born": "Born 16 September 1916 in Port-au-Prince, Haiti · died 19 June 1973 in New York.",
+    "lifeNote": "Marie Vieux-Chauvet was a Haitian novelist, playwright, and short-story writer whose fiction confronted class, gender, and state violence. Her writing exposed the terror of dictatorship and the pressures placed on women, making her a major voice in Haitian literature.",
+    "funFacts": [
+      {
+        "kind": "Exile after publication",
+        "text": "Vieux-Chauvet left Haiti after the publication of Love, Anger, Madness, a work that directly challenged the Duvalier dictatorship.",
+        "source": {
+          "label": "Canada-Haiti Information Project",
+          "url": "https://canada-haiti.ca/content/their-own-words-haitis-rich-culture-through-8-haitian-novels"
+        }
+      },
+      {
+        "kind": "A trilogy with three emotional registers",
+        "text": "The French title Amour, colère et folie names three linked novellas, each examining a different pressure on Haitian life.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Marie-Vieux-Chauvet"
+        }
+      },
+      {
+        "kind": "Her work returned to print",
+        "text": "Her writing has been translated and reissued for new readers after long periods of limited availability.",
+        "source": {
+          "label": "Canada-Haiti Information Project",
+          "url": "https://canada-haiti.ca/content/their-own-words-haitis-rich-culture-through-8-haitian-novels"
+        }
+      }
+    ],
+    "influenceNote": "Her writing exposed the terror of dictatorship and the pressures placed on women, making her a major voice in Haitian literature."
+  },
+  "Émile Ollivier": {
+    "born": "Born 19 February 1940 in Port-au-Prince, Haiti · died 10 November 2002 in Montreal.",
+    "lifeNote": "Émile Ollivier was a Haitian-born Quebec novelist and educator whose fiction explored exile, memory, migration, and the afterlives of political violence. Ollivier became a major voice in Haitian and Quebec literature, writing about displacement without reducing it to a single story.",
+    "funFacts": [
+      {
+        "kind": "A writer shaped by exile",
+        "text": "Ollivier left Haiti in 1964 during the rise of François Duvalier and settled in Quebec.",
+        "source": {
+          "label": "Encyclopedia of French Cultural Heritage in North America",
+          "url": "https://www.ameriquefrancaise.org/en/article-531/%C3%89mile_Ollivier_(1940-2002).html"
+        }
+      },
+      {
+        "kind": "A life between two literary worlds",
+        "text": "He taught in Montreal and wrote fiction that linked Haitian experience to migration and Quebec society.",
+        "source": {
+          "label": "University of Ottawa, Haitian Canadian literature",
+          "url": "https://www.ameriquefrancaise.org/en/article-531/%C3%89mile_Ollivier_(1940-2002).html"
+        }
+      },
+      {
+        "kind": "A prize-winning career",
+        "text": "Ollivier received major literary recognition in Quebec, including the Prix Carbet de la Caraïbe.",
+        "source": {
+          "label": "L’Île, Quebec authors database",
+          "url": "https://www.litterature.org/"
+        }
+      }
+    ],
+    "influenceNote": "Ollivier became a major voice in Haitian and Quebec literature, writing about displacement without reducing it to a single story."
+  },
+  "Julio Cortázar": {
+    "born": "Born 26 August 1914 in Brussels, Belgium, to Argentine parents · died 12 February 1984 in Paris.",
+    "lifeNote": "Argentine writer, translator, and teacher whose fiction made games, chance, and the uncanny part of everyday life. Cortázar stretched the short story and the novel into spaces where readers help create meaning.",
+    "funFacts": [
+      {
+        "kind": "A novel that can be read in more than one order",
+        "text": "Hopscotch offers a “Table of Instructions” for a non-linear route through its chapters.",
+        "source": {
+          "label": "Open Library",
+          "url": "https://openlibrary.org/works/OL45802W/Rayuela"
+        }
+      },
+      {
+        "kind": "Translator as well as novelist",
+        "text": "Cortázar translated Edgar Allan Poe and Marguerite Yourcenar into Spanish.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Julio-Cortazar"
+        }
+      },
+      {
+        "kind": "He spent his adult life in France",
+        "text": "Cortázar settled in Paris in 1951 and lived there for most of his later life.",
+        "source": {
+          "label": "The Paris Review",
+          "url": "https://www.theparisreview.org/interviews/3069/julio-cortazar-the-art-of-fiction-no-83-julio-cortazar"
+        }
+      }
+    ],
+    "influenceNote": "Cortázar stretched the short story and the novel into spaces where readers help create meaning."
+  },
+  "Ernesto Sábato": {
+    "born": "Born 24 June 1911 in Rojas, Argentina · died 30 April 2011.",
+    "lifeNote": "Argentine novelist, essayist, and physicist whose fiction probes isolation, obsession, and moral crisis. Sábato brought philosophical unease and psychological extremity to the twentieth-century Argentine novel.",
+    "funFacts": [
+      {
+        "kind": "Physics before fiction",
+        "text": "Sábato trained as a physicist and worked at the Curie Institute in Paris before turning fully to literature.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Ernesto-Sabato"
+        }
+      },
+      {
+        "kind": "A public role after dictatorship",
+        "text": "He chaired the commission that investigated disappearances under Argentina’s military dictatorship; its report became Nunca Más.",
+        "source": {
+          "label": "Argentina National Memory Archive",
+          "url": "https://www.argentina.gob.ar/derechoshumanos/ANM"
+        }
+      },
+      {
+        "kind": "A late-career Cervantes Prize",
+        "text": "Sábato received the Miguel de Cervantes Prize in 1984.",
+        "source": {
+          "label": "Instituto Cervantes",
+          "url": "https://www.cervantes.es/imagenes/File/biblioteca/biblioteca_miguel_cervantes/sabato.pdf"
+        }
+      }
+    ],
+    "influenceNote": "Sábato brought philosophical unease and psychological extremity to the twentieth-century Argentine novel."
+  },
+  "Adolfo Bioy Casares": {
+    "born": "Born 15 September 1914 in Buenos Aires, Argentina · died 8 March 1999.",
+    "lifeNote": "Argentine novelist and short-story writer celebrated for elegant fantastic fiction and intellectual puzzles. Bioy Casares helped establish modern Spanish-language fantastic fiction and collaborated closely with Jorge Luis Borges.",
+    "funFacts": [
+      {
+        "kind": "A teenage debut",
+        "text": "Bioy published his first book as a teenager, then later disowned his early work.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Adolfo-Bioy-Casares"
+        }
+      },
+      {
+        "kind": "A long creative partnership",
+        "text": "He and Borges co-wrote detective fiction under the pen name H. Bustos Domecq.",
+        "source": {
+          "label": "The Paris Review",
+          "url": "https://www.theparisreview.org/interviews/2737/adolfo-bioy-casares-the-art-of-fiction-no-73-adolfo-bioy-casares"
+        }
+      },
+      {
+        "kind": "A fantastic classic written young",
+        "text": "Bioy wrote The Invention of Morel in 1940; it became one of his defining works.",
+        "source": {
+          "label": "Le Monde",
+          "url": "https://www.lemonde.fr/archives/article/1999/03/11/adolfo-bioy-casares-un-rire-fantastique_3557426_1819218.html"
+        }
+      }
+    ],
+    "influenceNote": "Bioy Casares helped establish modern Spanish-language fantastic fiction and collaborated closely with Jorge Luis Borges."
+  },
+  "Manuel Puig": {
+    "born": "Born 28 December 1932 in General Villegas, Argentina · died 22 July 1990 in Cuernavaca, Mexico.",
+    "lifeNote": "Argentine novelist and screenwriter who transformed popular culture, gossip, and everyday speech into literary form. Puig challenged literary conventions by treating popular melodrama and mass culture as serious artistic material.",
+    "funFacts": [
+      {
+        "kind": "Film was his first ambition",
+        "text": "Puig studied cinema and hoped to become a film director before turning to fiction.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Manuel-Puig"
+        }
+      },
+      {
+        "kind": "A novel built almost entirely from voices",
+        "text": "Kiss of the Spider Woman unfolds through dialogue, memories, and stories told by two cellmates.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Manuel-Puig"
+        }
+      },
+      {
+        "kind": "The screen adaptation reached a wide audience",
+        "text": "The 1985 film version of Kiss of the Spider Woman won William Hurt an Academy Award for Best Actor.",
+        "source": {
+          "label": "Academy Awards",
+          "url": "https://www.oscars.org/oscars/ceremonies/1986"
+        }
+      }
+    ],
+    "influenceNote": "Puig challenged literary conventions by treating popular melodrama and mass culture as serious artistic material."
+  },
+  "Ricardo Piglia": {
+    "born": "Born 24 November 1941 in Adrogué, Argentina · died 6 January 2017.",
+    "lifeNote": "Argentine novelist, critic, and teacher whose fiction explores political memory, crime, and the hidden structures of narrative. Piglia joined fiction and criticism in formally inventive books that interrogate Argentina’s history and literary tradition.",
+    "funFacts": [
+      {
+        "kind": "A critic inside the fiction",
+        "text": "Piglia’s novels often turn reading, writing, and interpretation into part of the plot.",
+        "source": {
+          "label": "The Paris Review",
+          "url": "https://www.theparisreview.org/interviews/6337/ricardo-piglia-the-art-of-fiction-no-210-ricardo-piglia"
+        }
+      },
+      {
+        "kind": "A major Argentine literary award",
+        "text": "He received the Rómulo Gallegos International Novel Prize for Blanco nocturno in 2011.",
+        "source": {
+          "label": "Fundación CELARG",
+          "url": "https://www.celarg.org.ve/"
+        }
+      },
+      {
+        "kind": "An archive became literature",
+        "text": "His three-volume diaries were edited and published late in life as a literary project he had shaped for decades.",
+        "source": {
+          "label": "The New York Review of Books",
+          "url": "https://www.nybooks.com/articles/2017/08/17/ricardo-piglia-argentine-novelists-secret/"
+        }
+      }
+    ],
+    "influenceNote": "Piglia joined fiction and criticism in formally inventive books that interrogate Argentina’s history and literary tradition."
+  },
+  "Roberto Arlt": {
+    "born": "Born 2 April 1900 in Buenos Aires, Argentina · died 26 July 1942.",
+    "lifeNote": "Argentine novelist, playwright, and journalist whose restless urban fiction captured working-class Buenos Aires and its hustlers. Arlt’s raw, modern voice anticipated later urban fiction and gave literary force to Buenos Aires slang.",
+    "funFacts": [
+      {
+        "kind": "A journalist who wrote on deadline",
+        "text": "Arlt supported himself with newspaper work, including the popular Aguafuertes porteñas columns.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Roberto-Arlt"
+        }
+      },
+      {
+        "kind": "A marginal figure became a modern classic",
+        "text": "His novels were once dismissed by literary elites, but later writers and critics helped establish him as a central Argentine modernist.",
+        "source": {
+          "label": "Universidad de Buenos Aires",
+          "url": "https://www.uba.ar/"
+        }
+      },
+      {
+        "kind": "The Seven Madmen has a sequel",
+        "text": "The Flamethrowers continues the story begun in The Seven Madmen.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Roberto-Arlt"
+        }
+      }
+    ],
+    "influenceNote": "Arlt’s raw, modern voice anticipated later urban fiction and gave literary force to Buenos Aires slang."
+  },
+  "Samanta Schweblin": {
+    "born": "Born 8 March 1978 in Buenos Aires, Argentina.",
+    "lifeNote": "Argentine short-story writer and novelist known for precise prose, unsettling premises, and ecological unease. Schweblin has become one of the most internationally read contemporary Spanish-language writers of the uncanny.",
+    "funFacts": [
+      {
+        "kind": "Short fiction won early recognition",
+        "text": "Her first collection, El núcleo del disturbio, received Argentina’s National Arts Fund award in 2001.",
+        "source": {
+          "label": "International Booker Prize",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/samanta-schweblin"
+        }
+      },
+      {
+        "kind": "Fever Dream reached the Booker shortlist",
+        "text": "The novel was shortlisted for the 2017 Man Booker International Prize.",
+        "source": {
+          "label": "International Booker Prize",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/samanta-schweblin"
+        }
+      },
+      {
+        "kind": "A writer working across languages",
+        "text": "Schweblin lives in Berlin and writes in Spanish while her work is translated widely.",
+        "source": {
+          "label": "International Booker Prize",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/samanta-schweblin"
+        }
+      }
+    ],
+    "influenceNote": "Schweblin has become one of the most internationally read contemporary Spanish-language writers of the uncanny."
+  },
+  "Gabriel García Márquez": {
+    "born": "Born 6 March 1927 in Aracataca, Colombia · died 17 April 2014 in Mexico City.",
+    "lifeNote": "Colombian novelist, journalist, and Nobel laureate whose fiction transformed family stories and political history into richly imagined worlds. García Márquez made the histories and everyday life of Latin America central to world literature.",
+    "funFacts": [
+      {
+        "kind": "A Nobel Prize for a whole continent’s imagination",
+        "text": "He received the 1982 Nobel Prize in Literature for novels and short stories in which the fantastic and realistic are combined.",
+        "source": {
+          "label": "Nobel Prize",
+          "url": "https://www.nobelprize.org/prizes/literature/1982/summary/"
+        }
+      },
+      {
+        "kind": "Journalism never left his fiction",
+        "text": "He worked as a reporter and foreign correspondent; the habits of journalism appear throughout his narrative work.",
+        "source": {
+          "label": "Nobel Prize biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1982/marquez/biographical/"
+        }
+      },
+      {
+        "kind": "One Hundred Years of Solitude took years to write",
+        "text": "He described isolating himself for over a year to finish the novel, which became his international breakthrough.",
+        "source": {
+          "label": "The Paris Review",
+          "url": "https://www.theparisreview.org/interviews/3196/the-art-of-fiction-no-69-gabriel-garcia-marquez"
+        }
+      }
+    ],
+    "influenceNote": "García Márquez made the histories and everyday life of Latin America central to world literature."
+  },
+  "Álvaro Mutis": {
+    "born": "Born 25 August 1923 in Bogotá, Colombia · died 22 September 2013 in Mexico City.",
+    "lifeNote": "Colombian poet and novelist whose wandering sailor Maqroll the Gaviero became one of Latin American literature’s great recurring characters. Mutis created a connected literary world in which poetry and fiction follow the same restless traveler.",
+    "funFacts": [
+      {
+        "kind": "Cervantes Prize laureate",
+        "text": "Mutis received the Miguel de Cervantes Prize in 2001.",
+        "source": {
+          "label": "Instituto Cervantes",
+          "url": "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/mutis_alvaro.htm"
+        }
+      },
+      {
+        "kind": "Maqroll crosses genres",
+        "text": "The Gaviero first appeared in Mutis’s poetry before becoming the central figure of a sequence of novels.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Alvaro-Mutis"
+        }
+      },
+      {
+        "kind": "A life in radio and publishing",
+        "text": "Mutis worked in advertising, broadcasting, and publishing before becoming widely known as a novelist.",
+        "source": {
+          "label": "Instituto Cervantes",
+          "url": "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/mutis_alvaro.htm"
+        }
+      }
+    ],
+    "influenceNote": "Mutis created a connected literary world in which poetry and fiction follow the same restless traveler."
+  },
+  "José Eustasio Rivera": {
+    "born": "Born 19 February 1888 in Neiva, Colombia · died 1 December 1928 in New York City.",
+    "lifeNote": "Colombian poet, lawyer, and novelist whose work exposed the brutal conditions of the Amazon rubber economy. Rivera’s novel made the exploitation of rubber workers and the violence of the jungle impossible to ignore.",
+    "funFacts": [
+      {
+        "kind": "A lawyer who investigated the frontier",
+        "text": "Rivera travelled in the Orinoco and Amazon regions as part of a boundary commission, witnessing conditions that informed his novel.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/resource/gdcwdl.wdl_08995_003/?sp=2&st=text"
+        }
+      },
+      {
+        "kind": "A novel with a documentary afterlife",
+        "text": "The Vortex helped bring international attention to violence in the rubber boom.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/resource/gdcwdl.wdl_08995_003/?sp=2&st=text"
+        }
+      },
+      {
+        "kind": "He died young abroad",
+        "text": "Rivera died in New York at forty, while seeking treatment and pursuing publication opportunities.",
+        "source": {
+          "label": "Biblioteca Nacional de Colombia",
+          "url": "https://bibliotecanacional.gov.co/"
+        }
+      }
+    ],
+    "influenceNote": "Rivera’s novel made the exploitation of rubber workers and the violence of the jungle impossible to ignore."
+  },
+  "Laura Restrepo": {
+    "born": "Born 1 January 1950 in Bogotá, Colombia.",
+    "lifeNote": "Colombian novelist and journalist whose fiction investigates political violence, memory, and social inequality. Restrepo connects intimate lives to Colombia’s political history without losing the suspense of storytelling.",
+    "funFacts": [
+      {
+        "kind": "Journalism and politics shaped her work",
+        "text": "Restrepo worked as a journalist and was involved in peace negotiations before publishing fiction.",
+        "source": {
+          "label": "Instituto Cervantes",
+          "url": "https://cvc.cervantes.es/actcult/ilustres/restrepo/"
+        }
+      },
+      {
+        "kind": "Delirium won the Alfaguara Prize",
+        "text": "Her novel Delirio received the 2004 Alfaguara Novel Prize.",
+        "source": {
+          "label": "Premio Alfaguara",
+          "url": "https://www.premioalfaguara.com/"
+        }
+      },
+      {
+        "kind": "She has written from exile",
+        "text": "Restrepo lived outside Colombia during periods of political danger and returned to write about the country’s conflicts.",
+        "source": {
+          "label": "Instituto Cervantes",
+          "url": "https://cvc.cervantes.es/actcult/ilustres/restrepo/"
+        }
+      }
+    ],
+    "influenceNote": "Restrepo connects intimate lives to Colombia’s political history without losing the suspense of storytelling."
+  },
+  "Fernando Vallejo": {
+    "born": "Born 24 October 1942 in Medellín, Colombia.",
+    "lifeNote": "Colombian-born novelist, essayist, and filmmaker known for autobiographical narrators, sharp invective, and attacks on hypocrisy. Vallejo’s controversial fiction gives anger a distinctive literary form and confronts Colombia’s violence without softening it.",
+    "funFacts": [
+      {
+        "kind": "A filmmaker before his breakthrough novel",
+        "text": "Vallejo studied biology and filmmaking, and made several films before becoming internationally known as a novelist.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Fernando-Vallejo"
+        }
+      },
+      {
+        "kind": "The novel became a cult film",
+        "text": "Our Lady of the Assassins was adapted into a 2000 film directed by Barbet Schroeder.",
+        "source": {
+          "label": "Festival de Cannes",
+          "url": "https://www.festival-cannes.com/en/f/our-lady-of-the-assassins/"
+        }
+      },
+      {
+        "kind": "A Cervantes Prize he declined",
+        "text": "Vallejo was awarded the Miguel de Cervantes Prize in 2011 and declined to accept it.",
+        "source": {
+          "label": "Instituto Cervantes",
+          "url": "https://www.cervantes.es/imagenes/File/biblioteca/biblioteca_miguel_cervantes/vallejo.pdf"
+        }
+      }
+    ],
+    "influenceNote": "Vallejo’s controversial fiction gives anger a distinctive literary form and confronts Colombia’s violence without softening it."
+  },
+  "Machado de Assis": {
+    "born": "Born 21 June 1839 in Rio de Janeiro, Brazil · died 29 September 1908.",
+    "lifeNote": "Brazilian novelist, short-story writer, and poet whose irony and psychological insight made him a central figure in world literature. Machado de Assis helped transform the Brazilian novel through formal play and unsparing social intelligence.",
+    "funFacts": [
+      {
+        "kind": "A founder of the Brazilian Academy of Letters",
+        "text": "Machado was the academy’s first president and remained in the role until his death.",
+        "source": {
+          "label": "Academia Brasileira de Letras",
+          "url": "https://www.academia.org.br/academicos/machado-de-assis/biografia"
+        }
+      },
+      {
+        "kind": "A narrator who begins after death",
+        "text": "The narrator of Posthumous Memoirs of Brás Cubas tells his life as a dead man, interrupting and teasing the reader.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Joaquim-Maria-Machado-de-Assis"
+        }
+      },
+      {
+        "kind": "Self-educated literary giant",
+        "text": "Born into a poor family, Machado built a career in journalism and government service while becoming Brazil’s leading novelist.",
+        "source": {
+          "label": "Academia Brasileira de Letras",
+          "url": "https://www.academia.org.br/academicos/machado-de-assis/biografia"
+        }
+      }
+    ],
+    "influenceNote": "Machado de Assis helped transform the Brazilian novel through formal play and unsparing social intelligence."
+  },
+  "Jorge Amado": {
+    "born": "Born 10 August 1912 in Itabuna, Bahia, Brazil · died 6 August 2001.",
+    "lifeNote": "Brazilian novelist whose popular fiction portrays Bahia’s working people, cultural diversity, sensuality, and social struggles. Amado brought Bahia’s people and culture to international audiences through accessible, politically engaged fiction.",
+    "funFacts": [
+      {
+        "kind": "A bestselling Brazilian novelist",
+        "text": "His books have been translated into dozens of languages and adapted for film and television.",
+        "source": {
+          "label": "Academia Brasileira de Letras",
+          "url": "https://www.academia.org.br/academicos/jorge-amado/biografia"
+        }
+      },
+      {
+        "kind": "Gabriela launched a new phase",
+        "text": "The publication of Gabriela, Clove and Cinnamon in 1958 marked a shift toward a lighter, more sensual comic style.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Jorge-Amado"
+        }
+      },
+      {
+        "kind": "A political exile",
+        "text": "Amado was briefly imprisoned and later lived in exile because of his Communist Party activity.",
+        "source": {
+          "label": "Academia Brasileira de Letras",
+          "url": "https://www.academia.org.br/academicos/jorge-amado/biografia"
+        }
+      }
+    ],
+    "influenceNote": "Amado brought Bahia’s people and culture to international audiences through accessible, politically engaged fiction."
+  },
+  "João Guimarães Rosa": {
+    "born": "Born 27 June 1908 in Cordisburgo, Brazil · died 19 November 1967.",
+    "lifeNote": "Brazilian novelist, physician, and diplomat whose language remade the literature of the sertão, the country’s semi-arid backlands. Rosa transformed regional language into a daring literary instrument with international reach.",
+    "funFacts": [
+      {
+        "kind": "Diplomat and physician",
+        "text": "Rosa worked as a doctor in rural Brazil and later served in the diplomatic corps.",
+        "source": {
+          "label": "Academia Brasileira de Letras",
+          "url": "https://www.academia.org.br/academicos/joao-guimaraes-rosa/biografia"
+        }
+      },
+      {
+        "kind": "One novel, an entire world",
+        "text": "Grande Sertão: Veredas is Rosa’s only novel and is widely regarded as one of Brazil’s great literary achievements.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Joao-Guimaraes-Rosa"
+        }
+      },
+      {
+        "kind": "A language he reinvented",
+        "text": "Rosa combined regional speech with neologisms and unusual syntax to create the voice of his backlands narrator.",
+        "source": {
+          "label": "The New York Review of Books",
+          "url": "https://www.nybooks.com/articles/2013/12/19/joao-guimaraes-rosa-wild-heart/"
+        }
+      }
+    ],
+    "influenceNote": "Rosa transformed regional language into a daring literary instrument with international reach."
+  },
+  "Graciliano Ramos": {
+    "born": "Born 27 October 1892 in Quebrangulo, Brazil · died 20 March 1953.",
+    "lifeNote": "Brazilian novelist, memoirist, and journalist whose austere fiction portrays poverty and power in the country’s northeast. Ramos made the harshness of rural life impossible to romanticize and became a defining voice of Brazilian modernism.",
+    "funFacts": [
+      {
+        "kind": "He was imprisoned by the Vargas regime",
+        "text": "Ramos was arrested in 1936 without formal charges; the experience informed his memoir Memories of Prison.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Graciliano-Ramos"
+        }
+      },
+      {
+        "kind": "A novel of extreme compression",
+        "text": "Barren Lives uses short chapters and spare language to mirror the family’s restricted circumstances.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Graciliano-Ramos"
+        }
+      },
+      {
+        "kind": "A literary career alongside public service",
+        "text": "Ramos worked as a journalist, teacher, and public official before devoting himself to writing.",
+        "source": {
+          "label": "Academia Brasileira de Letras",
+          "url": "https://www.academia.org.br/academicos/graciliano-ramos/biografia"
+        }
+      }
+    ],
+    "influenceNote": "Ramos made the harshness of rural life impossible to romanticize and became a defining voice of Brazilian modernism."
+  },
+  "Euclides da Cunha": {
+    "born": "Born 20 January 1866 in Cantagalo, Brazil · died 15 August 1909 in Rio de Janeiro.",
+    "lifeNote": "Brazilian journalist, engineer, and writer whose account of the Canudos conflict fused reportage, history, and literary analysis. Da Cunha’s work challenged official accounts of Brazil’s interior and remains a foundational text of Brazilian nonfiction.",
+    "funFacts": [
+      {
+        "kind": "Reporter at the Canudos War",
+        "text": "Da Cunha travelled as a correspondent to cover the military campaign against the settlement of Canudos.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Euclides-da-Cunha"
+        }
+      },
+      {
+        "kind": "A book in three movements",
+        "text": "Rebellion in the Backlands is organized into sections on the land, the people, and the conflict.",
+        "source": {
+          "label": "Library of Congress",
+          "url": "https://www.loc.gov/item/2002563222/"
+        }
+      },
+      {
+        "kind": "A work between genres",
+        "text": "The book combines eyewitness reporting with history, sociology, and literary prose.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Euclides-da-Cunha"
+        }
+      }
+    ],
+    "influenceNote": "Da Cunha’s work challenged official accounts of Brazil’s interior and remains a foundational text of Brazilian nonfiction."
+  },
+  "Carlos Drummond de Andrade": {
+    "born": "Born 31 October 1902 in Itabira, Brazil · died 17 August 1987.",
+    "lifeNote": "Brazilian poet and essayist whose wit, self-questioning, and social observation made him a central modern voice. Drummond brought the textures of ordinary life and public history into a distinctive modern Brazilian poetry.",
+    "funFacts": [
+      {
+        "kind": "A poem became a national touchstone",
+        "text": "“No meio do caminho” (“In the Middle of the Road”) became one of the most discussed Brazilian poems of the twentieth century.",
+        "source": {
+          "label": "Academia Brasileira de Letras",
+          "url": "https://www.academia.org.br/academicos/carlos-drummond-de-andrade/biografia"
+        }
+      },
+      {
+        "kind": "He worked as a civil servant",
+        "text": "Drummond spent much of his career in public service while writing poetry and essays.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Carlos-Drummond-de-Andrade"
+        }
+      },
+      {
+        "kind": "Itabira stayed in his poems",
+        "text": "His birthplace and its mining landscape recur as sources of memory and reflection in his work.",
+        "source": {
+          "label": "Instituto Moreira Salles",
+          "url": "https://ims.com.br/titular-colecao/carlos-drummond-de-andrade/"
+        }
+      }
+    ],
+    "influenceNote": "Drummond brought the textures of ordinary life and public history into a distinctive modern Brazilian poetry."
+  },
+  "Hilda Hilst": {
+    "born": "Born 21 April 1930 in Jaú, Brazil · died 4 February 2004.",
+    "lifeNote": "Brazilian poet, playwright, and novelist whose bold work explores desire, the body, God, and the limits of language. Hilst pushed Brazilian literature into fearless conversations about sexuality, spirituality, and what language can contain.",
+    "funFacts": [
+      {
+        "kind": "A private estate became a writers’ home",
+        "text": "Hilst lived and wrote at Casa do Sol, which she opened to fellow writers and artists.",
+        "source": {
+          "label": "Instituto Hilda Hilst",
+          "url": "https://www.hildahilst.com.br/"
+        }
+      },
+      {
+        "kind": "An extensive body across forms",
+        "text": "She wrote poetry, theatre, fiction, and essays, often crossing genres within a single work.",
+        "source": {
+          "label": "Encyclopedia Britannica",
+          "url": "https://www.britannica.com/biography/Hilda-Hilst"
+        }
+      },
+      {
+        "kind": "Late recognition abroad",
+        "text": "Her work has been translated widely and received renewed international attention decades after publication.",
+        "source": {
+          "label": "Instituto Hilda Hilst",
+          "url": "https://www.hildahilst.com.br/"
+        }
+      }
+    ],
+    "influenceNote": "Hilst pushed Brazilian literature into fearless conversations about sexuality, spirituality, and what language can contain."
+  },
+  "Mario Vargas Llosa": {
+    "lifeNote": "Peruvian novelist, essayist, and public intellectual whose fiction examines power, class, and political life. He brought the military academy of his adolescence into The Time of the Hero, then later entered politics himself and ran for Peru’s presidency in 1990.",
+    "influenceNote": "He brought the military academy of his adolescence into The Time of the Hero, then later entered politics himself and ran for Peru’s presidency in 1990.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "He brought the military academy of his adolescence into The Time of the Hero, then later entered politics himself and ran for Peru’s presidency in 1990.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.nobelprize.org/prizes/literature/2010/vargas_llosa/biographical/"
+        }
+      }
+    ]
+  },
+  "José María Arguedas": {
+    "lifeNote": "Peruvian novelist, poet, anthropologist, and translator whose work carries Quechua and Spanish worlds into the same literary space. After his mother died when he was three, family upheaval brought him into close contact with Quechua-speaking communities; he later wrote and translated in Quechua as well as Spanish.",
+    "influenceNote": "After his mother died when he was three, family upheaval brought him into close contact with Quechua-speaking communities; he later wrote and translated in Quechua as well as Spanish.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "After his mother died when he was three, family upheaval brought him into close contact with Quechua-speaking communities; he later wrote and translated in Quechua as well as Spanish.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.ccincagarcilaso.gob.pe/la-palabra-escrita/jose-maria-arguedas/"
+        }
+      }
+    ]
+  },
+  "César Vallejo": {
+    "lifeNote": "Peruvian poet whose formally daring work made grief, injustice, and human solidarity part of a radically new poetic language. Vallejo died in Paris on Good Friday in 1938; his poem “Black Stone on a White Stone” imagines his death in Paris on a rainy day.",
+    "influenceNote": "Vallejo died in Paris on Good Friday in 1938; his poem “Black Stone on a White Stone” imagines his death in Paris on a rainy day.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Vallejo died in Paris on Good Friday in 1938; his poem “Black Stone on a White Stone” imagines his death in Paris on a rainy day.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.poetryfoundation.org/poets/cesar-vallejo"
+        }
+      }
+    ]
+  },
+  "Julio Ramón Ribeyro": {
+    "lifeNote": "Peruvian short-story writer and essayist, celebrated for attentive portraits of ordinary people and urban life. His stories became a touchstone for Peru’s Generation of ’50; Peru’s Ministry of Culture later declared 22 bibliographic units of his work National Cultural Heritage.",
+    "influenceNote": "His stories became a touchstone for Peru’s Generation of ’50; Peru’s Ministry of Culture later declared 22 bibliographic units of his work National Cultural Heritage.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "His stories became a touchstone for Peru’s Generation of ’50; Peru’s Ministry of Culture later declared 22 bibliographic units of his work National Cultural Heritage.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.gob.pe/institucion/cultura/noticias/1340576-ministerio-de-cultura-declara-patrimonio-cultural-de-la-nacion-a-obras-de-julio-ramon-ribeyro"
+        }
+      }
+    ]
+  },
+  "Pablo Neruda": {
+    "lifeNote": "Chilean poet, diplomat, and Nobel laureate whose work ranges from intimate love poems to a sweeping poetic history of the Americas. Neruda was born Neftalí Ricardo Reyes Basoalto and adopted his pen name as a teenager; he met Gabriela Mistral while still a student in Temuco.",
+    "influenceNote": "Neruda was born Neftalí Ricardo Reyes Basoalto and adopted his pen name as a teenager; he met Gabriela Mistral while still a student in Temuco.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Neruda was born Neftalí Ricardo Reyes Basoalto and adopted his pen name as a teenager; he met Gabriela Mistral while still a student in Temuco.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://fundacionneruda.org/biografia-pablo-neruda/"
+        }
+      }
+    ]
+  },
+  "Gabriela Mistral": {
+    "lifeNote": "Chilean poet, teacher, diplomat, and the first Latin American writer to receive the Nobel Prize in Literature. Gabriela Mistral was a pen name: she was born Lucila Godoy Alcayaga. Before becoming a Nobel laureate, she worked as a teacher and school head.",
+    "influenceNote": "Gabriela Mistral was a pen name: she was born Lucila Godoy Alcayaga. Before becoming a Nobel laureate, she worked as a teacher and school head.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Gabriela Mistral was a pen name: she was born Lucila Godoy Alcayaga. Before becoming a Nobel laureate, she worked as a teacher and school head.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.nobelprize.org/prizes/literature/1945/mistral/biographical/"
+        }
+      }
+    ]
+  },
+  "Roberto Bolaño": {
+    "lifeNote": "Chilean novelist and poet whose restless, searching fiction follows writers, outsiders, and the aftermath of political violence. His novel 2666 appeared after his death in 2003; the work’s scale and structure became a defining part of its international reception.",
+    "influenceNote": "His novel 2666 appeared after his death in 2003; the work’s scale and structure became a defining part of its international reception.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "His novel 2666 appeared after his death in 2003; the work’s scale and structure became a defining part of its international reception.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.britannica.com/biography/Roberto-Bolano"
+        }
+      }
+    ]
+  },
+  "José Donoso": {
+    "lifeNote": "Chilean novelist and short-story writer associated with the Latin American Boom and formally adventurous fiction. The Obscene Bird of Night became one of the most ambitious novels of the Boom; Donoso also documented that literary moment in his memoir-like History of the Boom.",
+    "influenceNote": "The Obscene Bird of Night became one of the most ambitious novels of the Boom; Donoso also documented that literary moment in his memoir-like History of the Boom.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "The Obscene Bird of Night became one of the most ambitious novels of the Boom; Donoso also documented that literary moment in his memoir-like History of the Boom.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-3477.html"
+        }
+      }
+    ]
+  },
+  "Isabel Allende": {
+    "lifeNote": "Chilean-American novelist whose family sagas weave political history, memory, and the fantastic. Allende began writing The House of the Spirits as a letter to her dying grandfather on 8 January 1981; she has kept that date as a writing ritual.",
+    "influenceNote": "Allende began writing The House of the Spirits as a letter to her dying grandfather on 8 January 1981; she has kept that date as a writing ritual.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Allende began writing The House of the Spirits as a letter to her dying grandfather on 8 January 1981; she has kept that date as a writing ritual.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.isabelallende.com/en/book/house"
+        }
+      }
+    ]
+  },
+  "María Luisa Bombal": {
+    "lifeNote": "Chilean novelist and short-story writer whose dreamlike, inward narratives helped reshape modern Latin American fiction. Bombal spent nearly three decades in the United States and even worked in film dubbing; she kept close ties with Latin American writers there, including Gabriela Mistral.",
+    "influenceNote": "Bombal spent nearly three decades in the United States and even worked in film dubbing; she kept close ties with Latin American writers there, including Gabriela Mistral.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Bombal spent nearly three decades in the United States and even worked in film dubbing; she kept close ties with Latin American writers there, including Gabriela Mistral.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-92556.html"
+        }
+      }
+    ]
+  },
+  "Juan Carlos Onetti": {
+    "lifeNote": "Uruguayan novelist and short-story writer whose fictional city of Santa María became a recurring setting across his work. Before literary success, Onetti held a string of jobs including porter, clerk, and ticket seller; he later received the Cervantes Prize.",
+    "influenceNote": "Before literary success, Onetti held a string of jobs including porter, clerk, and ticket seller; he later received the Cervantes Prize.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Before literary success, Onetti held a string of jobs including porter, clerk, and ticket seller; he later received the Cervantes Prize.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://cvc.cervantes.es/literatura/escritores/onetti/default.htm"
+        }
+      }
+    ]
+  },
+  "Mario Benedetti": {
+    "lifeNote": "Uruguayan poet, novelist, journalist, and essayist whose accessible voice made him one of the region’s most widely read writers. The 1973 military coup forced Benedetti into years of exile across Argentina, Peru, Cuba, and Spain; many of his poems were later set to music.",
+    "influenceNote": "The 1973 military coup forced Benedetti into years of exile across Argentina, Peru, Cuba, and Spain; many of his poems were later set to music.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "The 1973 military coup forced Benedetti into years of exile across Argentina, Peru, Cuba, and Spain; many of his poems were later set to music.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.cervantes.es/bibliotecas_documentacion_espanol/creadores/benedetti_mario.htm"
+        }
+      }
+    ]
+  },
+  "Felisberto Hernández": {
+    "lifeNote": "Uruguayan writer and concert pianist whose uncanny stories make everyday objects, memories, and rooms feel strangely alive. He worked as a pianist, accompanying silent films and giving concerts in small towns; music and performance rhythms echo through his prose.",
+    "influenceNote": "He worked as a pianist, accompanying silent films and giving concerts in small towns; music and performance rhythms echo through his prose.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "He worked as a pianist, accompanying silent films and giving concerts in small towns; music and performance rhythms echo through his prose.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://anaforas.fic.edu.uy/jspui/handle/123456789/"
+        }
+      }
+    ]
+  },
+  "Augusto Roa Bastos": {
+    "lifeNote": "Paraguayan novelist, poet, and screenwriter whose fiction reworks national history, dictatorship, and the meeting of Guarani and Spanish. Roa Bastos spent about three decades in exile during Alfredo Stroessner’s dictatorship and later won the Cervantes Prize in 1989.",
+    "influenceNote": "Roa Bastos spent about three decades in exile during Alfredo Stroessner’s dictatorship and later won the Cervantes Prize in 1989.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Roa Bastos spent about three decades in exile during Alfredo Stroessner’s dictatorship and later won the Cervantes Prize in 1989.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://cvc.cervantes.es/actcult/roa/cronologia/default.htm"
+        }
+      }
+    ]
+  },
+  "Miguel Ángel Asturias": {
+    "lifeNote": "Guatemalan novelist, poet, diplomat, and Nobel laureate whose writing drew on Maya culture and political realities. Asturias studied Maya culture in Paris and translated the Popol Vuh tradition into Spanish literary imagination; he received the 1967 Nobel Prize.",
+    "influenceNote": "Asturias studied Maya culture in Paris and translated the Popol Vuh tradition into Spanish literary imagination; he received the 1967 Nobel Prize.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Asturias studied Maya culture in Paris and translated the Popol Vuh tradition into Spanish literary imagination; he received the 1967 Nobel Prize.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.nobelprize.org/prizes/literature/1967/asturias/biographical/"
+        }
+      }
+    ]
+  },
+  "Augusto Monterroso": {
+    "lifeNote": "Guatemalan-Honduran writer renowned for compact fables, irony, and some of the shortest fiction in Spanish. His famous micro-story “El dinosaurio” is seven words in Spanish: “Cuando despertó, el dinosaurio todavía estaba allí.”",
+    "influenceNote": "His famous micro-story “El dinosaurio” is seven words in Spanish: “Cuando despertó, el dinosaurio todavía estaba allí.”",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "His famous micro-story “El dinosaurio” is seven words in Spanish: “Cuando despertó, el dinosaurio todavía estaba allí.”",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://cvc.cervantes.es/artes/ciudades_patrimonio/antigua/personalidades/monterroso.htm"
+        }
+      }
+    ]
+  },
+  "Rómulo Gallegos": {
+    "lifeNote": "Venezuelan novelist, educator, and politician whose fiction brought the country’s rural landscapes and social conflicts to a wide readership. Gallegos became Venezuela’s first popularly elected president in 1948, but a military coup removed him after only nine months.",
+    "influenceNote": "Gallegos became Venezuela’s first popularly elected president in 1948, but a military coup removed him after only nine months.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Gallegos became Venezuela’s first popularly elected president in 1948, but a military coup removed him after only nine months.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt7/pdf/GPO-CRECB-1969-pt7-8-2.pdf"
+        }
+      }
+    ]
+  },
+  "Adriano González León": {
+    "lifeNote": "Venezuelan novelist, journalist, and cultural figure whose fiction gave modern Caracas a restless political voice. País portátil won the Biblioteca Breve Prize in 1968 and follows a family story through Venezuela’s political past and present.",
+    "influenceNote": "País portátil won the Biblioteca Breve Prize in 1968 and follows a family story through Venezuela’s political past and present.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "País portátil won the Biblioteca Breve Prize in 1968 and follows a family story through Venezuela’s political past and present.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.mincultura.gob.ve/noticias/12-de-enero-fallece-adriano-gonzalez-leon/"
+        }
+      }
+    ]
+  },
+  "Alcides Arguedas": {
+    "lifeNote": "Bolivian writer, historian, diplomat, and politician whose fiction examined Indigenous life and the social structure of Bolivia. He represented Bolivia as a diplomat in several countries; his best-known novel, Raza de bronce, became a landmark of Bolivian literature.",
+    "influenceNote": "He represented Bolivia as a diplomat in several countries; his best-known novel, Raza de bronce, became a landmark of Bolivian literature.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "He represented Bolivia as a diplomat in several countries; his best-known novel, Raza de bronce, became a landmark of Bolivian literature.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/ms016044/ms016044.pdf"
+        }
+      }
+    ]
+  },
+  "Jaime Sáenz": {
+    "lifeNote": "Bolivian poet and novelist whose dark, visionary writing is closely bound to La Paz and its nocturnal life. Felipe Delgado turns La Paz into more than a setting: the city’s bars, streets, and underground life shape the book’s strange, searching atmosphere.",
+    "influenceNote": "Felipe Delgado turns La Paz into more than a setting: the city’s bars, streets, and underground life shape the book’s strange, searching atmosphere.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Felipe Delgado turns La Paz into more than a setting: the city’s bars, streets, and underground life shape the book’s strange, searching atmosphere.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.boliviabpb.org/"
+        }
+      }
+    ]
+  },
+  "Herman Melville": {
+    "lifeNote": "American novelist, sailor, and short-story writer whose fiction turns maritime experience into philosophical inquiry. Before becoming a writer, Melville sailed on merchant and whaling ships; those voyages informed Moby-Dick and other sea stories.",
+    "influenceNote": "Moby-Dick transformed a whaling voyage into a searching novel about obsession, knowledge, nature, and the limits of human control.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Before becoming a writer, Melville sailed on merchant and whaling ships; those voyages informed Moby-Dick and other sea stories.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.britannica.com/biography/Herman-Melville"
+        }
+      }
+    ]
+  },
+  "Nathaniel Hawthorne": {
+    "lifeNote": "American novelist and short-story writer known for examining Puritan history, guilt, secrecy, and moral consequence. Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
+    "influenceNote": "His stories and novels turned New England’s Puritan past into psychologically complex fiction.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.britannica.com/biography/Nathaniel-Hawthorne"
+        }
+      }
+    ]
+  },
+  "Mark Twain": {
+    "lifeNote": "American novelist, humorist, lecturer, and travel writer whose work drew on the Mississippi River and vernacular speech. “Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
+    "influenceNote": "Twain helped make regional American speech and humor central to the novel, while his best-known books confront race and freedom.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "“Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.britannica.com/biography/Mark-Twain"
+        }
+      }
+    ]
+  },
+  "Walt Whitman": {
+    "lifeNote": "American poet, essayist, and journalist whose free verse expanded the scale and sound of English-language poetry. Whitman published the first edition of Leaves of Grass himself in 1855 and continued revising the book throughout his life.",
+    "influenceNote": "Leaves of Grass helped establish a distinctly expansive American poetic voice and influenced generations of poets.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Whitman published the first edition of Leaves of Grass himself in 1855 and continued revising the book throughout his life.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.poetryfoundation.org/poets/walt-whitman"
+        }
+      }
+    ]
+  },
+  "Emily Dickinson": {
+    "lifeNote": "American poet whose compressed lyrics explore death, nature, faith, perception, and the inner life. Only a small number of Dickinson’s poems appeared during her lifetime; her family found a large body of poems after her death, and early editors altered their punctuation and form.",
+    "influenceNote": "Her startling compression, slant rhyme, and unconventional punctuation became central to modern poetry.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Only a small number of Dickinson’s poems appeared during her lifetime; her family found a large body of poems after her death, and early editors altered their punctuation and form.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.poetryfoundation.org/poets/emily-dickinson"
+        }
+      }
+    ]
+  },
+  "Henry James": {
+    "lifeNote": "American-born novelist and critic who became a central figure in transatlantic fiction and psychological realism. James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
+    "influenceNote": "James made point of view and consciousness major engines of the modern novel.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.britannica.com/biography/Henry-James"
+        }
+      }
+    ]
+  },
+  "Ernest Hemingway": {
+    "lifeNote": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction. Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
+    "influenceNote": "His controlled, understated style became one of the most influential approaches to modern prose.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+        }
+      }
+    ]
+  },
+  "William Faulkner": {
+    "lifeNote": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South. Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
+    "influenceNote": "His shifting timelines, multiple voices, and invented county changed the possibilities of the modern novel.",
+    "funFacts": [
+      {
+        "kind": "A detail worth knowing",
+        "text": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
+        "source": {
+          "label": "Biographical reference",
+          "url": "https://www.nobelprize.org/prizes/literature/1949/faulkner/biographical/"
+        }
+      }
+    ]
+  },
+  "Fyodor Dostoevsky": {
+    "born": "Born 11 November 1821 in Moscow, Russia · died 9 February 1881 in St Petersburg.",
+    "lifeNote": "Dostoevsky trained as a military engineer before turning to fiction. In 1849, after his involvement with the Petrashevsky Circle, he endured a staged execution, four years of hard labor in Siberia, and further military exile. The experience of punishment, belief, and human extremity became central to his later work.",
+    "funFacts": [
+      {
+        "kind": "A reprieve staged as an execution",
+        "text": "Dostoevsky and fellow prisoners stood before a firing squad in December 1849 and believed they were about to die. The sentence had been commuted, but the reprieve was announced only after the mock execution had begun.",
+        "source": { "label": "History: the reprieve", "url": "https://www.history.com/this-day-in-history/december-22/dostoevsky-reprieved-at-last-minute" }
+      },
+      {
+        "kind": "Siberia changed the subject of his fiction",
+        "text": "After four years in a Siberian hard-labor camp, Dostoevsky spent additional years in compulsory military service and exile. His later writing repeatedly returns to prison, guilt, punishment, and the struggle to believe in human change.",
+        "source": { "label": "Project Gutenberg Canada biography", "url": "https://gutenberg.ca/authors-preview-ca/fyodor-dostoyevsky/" }
+      },
+      {
+        "kind": "The near-death experience enters The Idiot",
+        "text": "In The Idiot, Prince Myshkin describes the final moments of a man awaiting execution. The scene draws on Dostoevsky’s own experience of a staged firing squad, though the novel transforms it into a meditation on time, fear, and consciousness.",
+        "source": { "label": "Project Gutenberg, The Idiot", "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm" }
+      }
+    ],
+    "factSources": [
+      { "label": "History: the reprieve", "url": "https://www.history.com/this-day-in-history/december-22/dostoevsky-reprieved-at-last-minute" },
+      { "label": "Project Gutenberg Canada biography", "url": "https://gutenberg.ca/authors-preview-ca/fyodor-dostoyevsky/" },
+      { "label": "Project Gutenberg, The Idiot", "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm" }
+    ],
+    "influenceNote": "Dostoevsky made philosophical conflict feel like lived drama: characters argue about freedom, faith, money, shame, and violence while acting under real psychological pressure. His novels helped shape modern psychological fiction and existential thought.",
+    "signatureTerm": {
+      "term": "Dostoevskian",
+      "summary": "Psychologically intense, morally conflicted, and driven by competing ideas.",
+      "text": "The adjective usually describes characters pushed toward extremes by guilt, belief, obsession, or a crisis of conscience. It points to a style of moral and psychological pressure rather than a literary movement."
+    }
+  }
+}

@@ -7,19 +7,27 @@
     <title>Reader — Discover your next book</title>
 
     <style>
+      @view-transition { navigation: auto; }
+      @keyframes route-fade-in { from { opacity: 0; } to { opacity: 1; } }
+      ::view-transition-new(root) { animation: route-fade-in 180ms ease-out both; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        ::view-transition-new(root) { animation: none; }
+      }
+
       :root {
-        --bg: #0d0f0e;
-        --bg-soft: #151816;
-        --card: #191d1a;
-        --card-hover: #202520;
-        --ink: #f3efe6;
-        --muted: #9c9a91;
-        --line: #2b302c;
-        --green: #9bb89b;
-        --green-dark: #26382d;
-        --cream: #e8dfcf;
-        --red: #b87970;
-        --shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+        --bg: #f4f2e9;
+        --bg-soft: #ebe9df;
+        --card: #fffdf8;
+        --card-hover: #f4f3eb;
+        --ink: #253229;
+        --muted: #59665b;
+        --line: #d8dacf;
+        --green: #416d4b;
+        --green-dark: #355e40;
+        --cream: #dce9d8;
+        --red: #8d463d;
+        --shadow: 0 18px 50px rgba(40, 53, 41, 0.10);
       }
 
       * {
@@ -35,12 +43,12 @@
         background:
           radial-gradient(
             circle at 80% 0%,
-            rgba(83, 108, 87, 0.2),
+            rgba(83, 108, 87, 0.12),
             transparent 30%
           ),
           radial-gradient(
             circle at 10% 30%,
-            rgba(111, 82, 61, 0.12),
+            rgba(111, 82, 61, 0.06),
             transparent 25%
           ),
           var(--bg);
@@ -64,6 +72,13 @@
         font: inherit;
       }
 
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible {
+        outline: 3px solid #416d4b;
+        outline-offset: 3px;
+      }
+
       button {
         cursor: pointer;
       }
@@ -82,19 +97,27 @@
 ========================= */
 
       .nav {
-        height: 82px;
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        min-height: 82px;
 
         display: flex;
         align-items: center;
         justify-content: space-between;
+        gap: 18px;
 
-        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        border-bottom: 1px solid var(--line);
+        background: rgba(244, 242, 233, 0.96);
+        backdrop-filter: blur(12px);
       }
 
       .brand {
         font-family: Georgia, serif;
         font-size: 30px;
         letter-spacing: -1px;
+        color: var(--ink);
+        text-decoration: none;
       }
 
       .brand span {
@@ -110,11 +133,16 @@
       .nav-links a {
         color: var(--muted);
         text-decoration: none;
-        font-size: 14px;
+        font-size: 15px;
       }
 
       .nav-links a:hover {
         color: var(--ink);
+      }
+
+      .nav-links a[aria-current="location"] {
+        color: var(--green);
+        font-weight: 800;
       }
 
       .nav-actions {
@@ -192,7 +220,7 @@
       .eyebrow {
         text-transform: uppercase;
         letter-spacing: 3px;
-        font-size: 11px;
+        font-size: 13px;
         font-weight: 800;
         color: var(--green);
       }
@@ -234,9 +262,9 @@
       .hero-note {
         margin-top: 22px;
 
-        color: #676b65;
+        color: var(--muted);
 
-        font-size: 12px;
+        font-size: 14px;
       }
 
       /* =========================
@@ -246,6 +274,8 @@
       .section {
         padding: 55px 0;
       }
+
+      #discover { scroll-margin-top: 105px; }
 
       .section-header {
         display: flex;
@@ -281,6 +311,136 @@
         gap: 16px;
       }
 
+      .book-status {
+        margin: 0 0 16px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      .book-status button {
+        margin-left: 8px;
+        padding: 8px 12px;
+        color: var(--ink);
+        background: var(--card);
+        border: 1px solid var(--line);
+      }
+
+      .catalog-tools {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 24px 0 18px;
+      }
+
+      .catalog-search-wrap {
+        position: relative;
+        flex: 1;
+        min-width: 0;
+      }
+
+      .catalog-search-wrap::before {
+        content: "⌕";
+        position: absolute;
+        left: 17px;
+        top: 50%;
+        transform: translateY(-55%);
+        color: var(--green);
+        font-size: 25px;
+        pointer-events: none;
+      }
+
+      #book-search {
+        width: 100%;
+        min-height: 54px;
+        padding: 13px 18px 13px 48px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--card);
+        color: var(--ink);
+        box-shadow: 0 4px 16px rgba(40, 53, 41, .04);
+      }
+
+      #book-search::placeholder { color: #69756a; }
+
+      .surprise-button {
+        min-height: 54px;
+        white-space: nowrap;
+        border: 1px solid #cbd7c7;
+        background: #e8eee5;
+        color: #294d32;
+      }
+
+      .catalog-more-row { display: flex; justify-content: center; padding: 26px 0 10px; }
+      #load-more-books { min-width: 170px; }
+
+      .catalog-empty {
+        grid-column: 1 / -1;
+        padding: 36px;
+        border: 1px dashed #bdc9bb;
+        border-radius: 16px;
+        background: rgba(255, 253, 248, .7);
+        color: var(--muted);
+        text-align: center;
+      }
+
+      .catalog-empty strong { display: block; color: var(--ink); font-family: Georgia, serif; font-size: 22px; margin-bottom: 6px; }
+
+      .hero { position: relative; overflow: hidden; }
+      .hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr); gap: 24px; }
+      .hero-content { position: relative; z-index: 1; }
+      .hero-art {
+        position: relative;
+        z-index: 1;
+        min-height: 390px;
+        display: grid;
+        place-items: center;
+      }
+      .shelf-note {
+        position: absolute;
+        top: 26px;
+        right: 3%;
+        max-width: 205px;
+        padding: 16px 19px;
+        border: 1px solid #d8dacf;
+        border-radius: 12px;
+        background: rgba(255, 253, 248, .92);
+        box-shadow: 0 14px 35px rgba(40, 53, 41, .10);
+        color: var(--muted);
+        font-family: Georgia, serif;
+        font-size: 18px;
+        line-height: 1.35;
+        transform: rotate(3deg);
+      }
+      .shelf-note span { display: block; margin-bottom: 7px; color: var(--green); font: 800 10px/1.2 Inter, sans-serif; letter-spacing: 1.5px; text-transform: uppercase; }
+      .shelf-books { position: relative; width: 275px; height: 245px; transform: rotate(-7deg); }
+      .shelf-book { position: absolute; bottom: 30px; width: 178px; height: 228px; padding: 21px 18px; border: 1px solid rgba(28, 41, 31, .18); border-radius: 5px 13px 13px 5px; box-shadow: 10px 18px 28px rgba(37, 50, 41, .18); color: #fffdf4; font: 24px/1.06 Georgia, serif; display: flex; align-items: flex-end; }
+      .shelf-book::before { content: ""; position: absolute; left: 10px; top: 0; bottom: 0; border-left: 1px solid rgba(255,255,255,.3); }
+      .shelf-book-one { left: 4px; bottom: 5px; transform: rotate(-12deg); background: linear-gradient(145deg, #71816a, #3b5944); }
+      .shelf-book-two { left: 62px; bottom: 13px; transform: rotate(3deg); background: linear-gradient(145deg, #ad7655, #754c39); }
+      .shelf-book-three { left: 111px; bottom: 3px; transform: rotate(14deg); background: linear-gradient(145deg, #74838a, #44585e); }
+      .hero::after {
+        content: "";
+        position: absolute;
+        width: 360px;
+        height: 360px;
+        right: 4%;
+        top: 50%;
+        transform: translateY(-43%);
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(219, 230, 213, .82), rgba(219, 230, 213, 0) 68%);
+        pointer-events: none;
+      }
+
+      .reader-feature-card {
+        background: var(--card);
+        border-color: var(--line);
+        box-shadow: 0 10px 28px rgba(40, 53, 41, .055);
+      }
+
+      .reader-feature-card:hover { border-color: #aebea9; box-shadow: var(--shadow); }
+      .reader-feature-card p { color: var(--muted); }
+      .reader-feature-link { color: var(--green-dark); font-weight: 750; text-decoration: none; }
+
       .book-card {
         background: var(--card);
 
@@ -307,7 +467,11 @@
         border-color: #3b443d;
       }
 
+      .book-card:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+
       .book-cover {
+        position: relative;
+        overflow: hidden;
         height: 170px;
 
         border-radius: 11px;
@@ -349,13 +513,13 @@
 
       .book-author {
         color: var(--muted);
-        font-size: 13px;
+        font-size: 15px;
       }
 
       .book-description {
-        color: #777b75;
+        color: var(--muted);
 
-        font-size: 13px;
+        font-size: 15px;
         line-height: 1.55;
 
         margin-top: 12px;
@@ -378,15 +542,15 @@
       }
 
       .chip {
-        background: #252a26;
+        background: #e8eee5;
 
-        color: #aeb8ad;
+        color: #365640;
 
         border-radius: 999px;
 
         padding: 5px 9px;
 
-        font-size: 10px;
+        font-size: 13px;
         font-weight: 700;
       }
 
@@ -442,7 +606,7 @@
       }
 
       .book-details-description {
-        color: #aaa9a2;
+        color: var(--muted);
         line-height: 1.8;
         max-width: 700px;
         font-size: 16px;
@@ -547,7 +711,7 @@
       .book-page-description {
         max-width: 720px;
 
-        color: #aaa9a2;
+        color: var(--muted);
 
         font-size: 17px;
 
@@ -577,11 +741,11 @@
 
         letter-spacing: 3px;
 
-        font-size: 10px;
+        font-size: 13px;
 
         font-weight: 800;
 
-        color: #9aaa9c;
+        color: var(--green);
 
         margin-bottom: 12px;
       }
@@ -645,7 +809,7 @@
       .theme-card span {
         color: var(--muted);
 
-        font-size: 13px;
+        font-size: 15px;
 
         line-height: 1.6;
       }
@@ -679,7 +843,7 @@
 
         color: var(--muted);
 
-        font-size: 12px;
+        font-size: 14px;
 
         margin-bottom: 9px;
       }
@@ -809,7 +973,7 @@
 
         line-height: 0.5;
 
-        color: #91a394;
+        color: var(--green);
       }
 
       .quote-card blockquote {
@@ -825,7 +989,7 @@
       .quote-note {
         color: var(--muted);
 
-        font-size: 12px;
+        font-size: 14px;
 
         line-height: 1.6;
       }
@@ -1009,7 +1173,7 @@
       .explore-card p {
         color: var(--muted);
 
-        font-size: 13px;
+        font-size: 15px;
 
         margin: 0 0 20px;
       }
@@ -1021,28 +1185,29 @@
       }
 
       .filter-button {
-        background: #202420;
+        background: var(--card);
 
         border: 1px solid var(--line);
 
-        color: #c9cdc7;
+        color: var(--ink);
 
         padding: 9px 13px;
 
         border-radius: 999px;
 
-        font-size: 12px;
+        font-size: 14px;
       }
 
       .filter-button:hover {
         background: var(--green-dark);
         border-color: #526957;
+        color: #fff;
       }
 
       .filter-button.active {
         background: var(--green-dark);
-        border-color: #9bb7ae;
-        color: #eee;
+        border-color: #fff;
+        color: #fff;
       }
 
       .clear-filters {
@@ -1055,14 +1220,14 @@
         color: var(--muted);
 
         font-family: inherit;
-        font-size: 12px;
+        font-size: 14px;
 
         cursor: pointer;
         padding: 4px 0;
       }
 
       .clear-filters:hover {
-        color: #eee;
+        color: var(--ink);
         text-decoration: underline;
       }
 
@@ -1090,6 +1255,20 @@
         font-family: Georgia, serif;
 
         font-size: 22px;
+        text-shadow: 0 1px 8px rgba(20, 30, 23, .3);
+        box-shadow: inset 7px 0 0 rgba(255,255,255,.12), 0 5px 14px rgba(40,53,41,.08);
+      }
+
+      .book-cover::before {
+        content: "";
+        position: absolute;
+        width: 150px;
+        height: 150px;
+        right: -42px;
+        top: -54px;
+        border: 1px solid rgba(255,255,255,.28);
+        border-radius: 50%;
+        box-shadow: 0 0 0 12px rgba(255,255,255,.07), 0 0 0 24px rgba(255,255,255,.05);
       }
 
       .step-card h3 {
@@ -1113,15 +1292,16 @@
 ========================= */
 
       .auth-section {
-        padding: 70px 0;
+        min-height: calc(100vh - 83px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 48px 0 72px;
       }
 
       .auth-grid {
-        display: grid;
-
-        grid-template-columns: 1fr 1fr;
-
-        gap: 18px;
+        width: min(440px, 100%);
+        margin: 0 auto;
       }
 
       .card {
@@ -1136,6 +1316,52 @@
         box-shadow: var(--shadow);
       }
 
+      .auth-section .section-header {
+        text-align: center;
+        margin-bottom: 28px;
+      }
+
+      .auth-section .section-header h2 {
+        font-size: clamp(34px, 5vw, 46px);
+        margin: 8px 0 0;
+      }
+
+      .auth-card {
+        padding: 34px;
+        border-radius: 18px;
+        background: var(--card);
+        backdrop-filter: blur(14px);
+      }
+
+      .auth-card h2 { font-size: 25px; }
+      .auth-card .card-description { line-height: 1.6; }
+      .auth-card .auth-switch {
+        color: var(--muted);
+        text-align: center;
+        font-size: 14px;
+        margin: 20px 0 0;
+      }
+      #auth-message { text-align: center; }
+      .auth-switch a {
+        color: var(--green);
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .auth-switch a:hover { text-decoration: underline; }
+      .auth-view[hidden] { display: none; }
+      .auth-shell .nav { border-bottom-color: transparent; }
+      .auth-shell .nav-links { display: none; }
+      .auth-shell .nav-actions { display: flex; }
+      .nav-back { display: inline-flex; }
+      .auth-shell .nav-back { display: inline-flex; }
+      .auth-shell #nav-login,
+      .auth-shell #nav-signup { display: none; }
+      .catalog-shell #home > .hero,
+      .catalog-shell #home > .reader-features,
+      .catalog-shell #home > .section:not(#discover) { display: none; }
+      .catalog-shell #discover { padding-top: 34px; }
+      .catalog-shell .home { padding-bottom: 36px; }
+
       .card h2 {
         font-family: Georgia, serif;
 
@@ -1147,7 +1373,7 @@
       .card-description {
         color: var(--muted);
 
-        font-size: 13px;
+        font-size: 15px;
 
         margin-bottom: 22px;
       }
@@ -1155,7 +1381,7 @@
       label {
         display: block;
 
-        font-size: 12px;
+        font-size: 14px;
         font-weight: 700;
 
         margin: 15px 0 7px;
@@ -1171,7 +1397,7 @@
 
         border-radius: 9px;
 
-        background: #101310;
+        background: #fffefa;
 
         color: var(--ink);
 
@@ -1192,16 +1418,16 @@
 
         margin: 14px 0;
 
-        font-size: 13px;
+        font-size: 14px;
         font-weight: 700;
       }
 
       .error {
-        color: #d7867c;
+        color: #8f3932;
       }
 
       .success {
-        color: #9fbd9f;
+        color: #356b43;
       }
 
       /* =========================
@@ -1232,7 +1458,7 @@
       .progress {
         color: var(--muted);
 
-        font-size: 12px;
+        font-size: 14px;
       }
 
       .step {
@@ -1254,7 +1480,7 @@
       }
 
       .choice {
-        background: #151916;
+        background: var(--card);
 
         color: var(--ink);
 
@@ -1351,15 +1577,15 @@
       .description {
         line-height: 1.75;
 
-        color: #aaa9a2;
+        color: var(--muted);
 
         max-width: 680px;
       }
 
       .why {
-        background: #20251f;
+        background: #e8eee5;
 
-        border: 1px solid #2c352d;
+        border: 1px solid #d1dbce;
 
         border-radius: 14px;
 
@@ -1401,9 +1627,9 @@
       }
 
       .reason {
-        background: #151916;
+        background: #fffdf8;
 
-        color: #bbbeb9;
+        color: var(--ink);
 
         border: 1px solid var(--line);
 
@@ -1417,7 +1643,7 @@
 
         background: var(--green-dark);
 
-        color: #dbe7db;
+        color: #fff;
       }
 
       /* =========================
@@ -1427,11 +1653,11 @@
       .footer {
         padding: 70px 0 35px;
 
-        color: #626760;
+        color: var(--muted);
 
-        font-size: 12px;
+        font-size: 14px;
 
-        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        border-top: 1px solid var(--line);
       }
 
       /* =========================
@@ -1444,9 +1670,9 @@
         right: 22px;
         bottom: 22px;
 
-        background: #e8dfcf;
+        background: var(--cream);
 
-        color: #171916;
+        color: var(--ink);
 
         padding: 14px 18px;
 
@@ -1456,7 +1682,7 @@
 
         z-index: 20;
 
-        font-size: 13px;
+        font-size: 14px;
 
         font-weight: 700;
       }
@@ -1476,16 +1702,29 @@
           grid-template-columns: 1fr;
         }
 
-        .nav-links {
-          display: none;
-        }
+        .nav { flex-wrap: wrap; padding: 12px 0; gap: 8px 14px; }
+        .nav-links { display: flex; order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 5px 0; }
+        .nav-links a { flex: 0 0 auto; }
+        .nav-actions { margin-left: auto; gap: 7px; }
+        .nav-actions button { padding: 10px 12px; font-size: 14px; }
+        .hero { grid-template-columns: minmax(0, 1fr) minmax(220px, .7fr); gap: 8px; }
+        .hero-art { transform: scale(.88); }
+        .reader-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .reader-feature-card:last-child { grid-column: 1 / -1; }
       }
 
       @media (max-width: 650px) {
+        .auth-section { min-height: calc(100vh - 70px); padding: 28px 0 48px; }
+        .auth-card { padding: 26px 22px; }
         .hero {
+          display: flex;
+          flex-direction: column;
           min-height: auto;
           padding: 55px 0;
         }
+        .hero-art { min-height: 260px; width: 100%; }
+        .shelf-books { transform: scale(.82) rotate(-7deg); }
+        .shelf-note { right: 0; top: 0; }
 
         .hero h1 {
           font-size: 55px;
@@ -1495,6 +1734,13 @@
         .book-grid {
           grid-template-columns: 1fr;
         }
+
+        .catalog-tools { align-items: stretch; flex-direction: column; }
+        .surprise-button { width: 100%; }
+        .reader-features { padding: 56px 0 64px; }
+        .reader-feature-grid { grid-template-columns: 1fr; gap: 14px; }
+        .reader-feature-card:last-child { grid-column: auto; }
+        .reader-feature-card { padding: 24px; }
 
         .recommendation {
           grid-template-columns: 1fr;
@@ -1515,6 +1761,10 @@
         .nav {
           height: 70px;
         }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
       }
 
       .reader-features {
@@ -1592,24 +1842,32 @@
   </head>
 
   <body>
-    <div class="shell">
+    <div class="shell" id="site-shell">
       <!-- =========================
      NAVIGATION
 ========================= -->
 
       <nav class="nav">
-        <div class="brand">reader<span>.</span></div>
+        <a class="brand" href="/" aria-label="Reader home">reader<span>.</span></a>
 
         <div class="nav-links">
-          <a href="#discover"> Discover </a>
+          <a id="home-nav-link" href="/"> Home </a>
 
-          <a href="#how"> How it works </a>
+          <a id="books-nav-link" href="/books"> Books </a>
+
+          <a href="/authors.html"> Authors </a>
+
+          <a href="/regions.html"> Regions </a>
         </div>
 
         <div class="nav-actions">
+          <button id="nav-back" class="secondary nav-back" type="button">← Back</button>
+
           <button id="nav-login" class="secondary">Log in</button>
 
-          <button id="nav-start" class="primary">Start discovering</button>
+          <button id="nav-signup" class="primary">Create account</button>
+
+          <button id="nav-start" class="primary hidden">Start discovering</button>
 
           <button id="logout" class="secondary hidden">Log out</button>
         </div>
@@ -1638,13 +1896,21 @@
             <div class="hero-actions">
               <button id="hero-start" class="primary">Find a book</button>
 
-              <button id="hero-explore" class="secondary">Ask Reader</button>
+              <button id="hero-explore" class="secondary">Explore the library ↓</button>
             </div>
 
             <div class="hero-note">
               Discover books. Explore stories. Ask anything.
             </div>
           </div>
+          <aside class="hero-art" aria-label="A small stack of books, with a note about discovering stories">
+            <div class="shelf-note"><span>A note from the shelf</span>Every book opens a door somewhere.</div>
+            <div class="shelf-books" aria-hidden="true">
+              <div class="shelf-book shelf-book-one">A world<br />waiting</div>
+              <div class="shelf-book shelf-book-two">Words<br />that stay</div>
+              <div class="shelf-book shelf-book-three">Stories<br />to wander</div>
+            </div>
+          </aside>
         </div>
 
         <section class="reader-features">
@@ -1727,17 +1993,29 @@
   ========================= -->
 
         <section id="discover" class="section">
-          <div class="section-header">
+        <div class="section-header">
             <div>
               <div class="eyebrow">From the Reader library</div>
 
-              <h2>Start exploring.</h2>
+              <h2>Find your next read.</h2>
             </div>
 
-            <p>A small collection, chosen carefully.</p>
+            <p>Follow a feeling, a place, or a curious detail.</p>
           </div>
 
-          <div id="book-grid" class="book-grid"></div>
+          <div class="catalog-tools">
+            <label class="catalog-search-wrap" for="book-search">
+              <input id="book-search" type="search" autocomplete="off" placeholder="Search titles, authors, places, or themes…" aria-label="Search books by title, author, place, or theme" />
+            </label>
+            <button id="surprise-book" type="button" class="surprise-button">✦ Surprise me</button>
+          </div>
+
+          <p class="book-status" role="status" aria-live="polite">
+            <span id="book-status-text">Loading books…</span>
+            <button id="retry-books" type="button" class="hidden">Try again</button>
+          </p>
+          <div id="book-grid" class="book-grid" aria-busy="true"></div>
+          <div class="catalog-more-row"><button id="load-more-books" type="button" class="secondary hidden">Show more books</button></div>
 
           <section id="book-details" class="book-details hidden"></section>
         </section>
@@ -1827,63 +2105,72 @@
        AUTHENTICATION
   ========================= -->
 
-        <section id="auth" class="auth-section hidden">
+      </section>
+
+      <main id="auth" class="auth-section hidden">
           <div class="section-header">
             <div>
-              <div class="eyebrow">Begin your reading profile</div>
+              <div class="eyebrow">A quieter way to find your next read</div>
 
-              <h2>Let's find your next book.</h2>
+              <h2 id="auth-heading">Welcome back.</h2>
             </div>
           </div>
 
           <div class="auth-grid">
-            <div class="card">
-              <h2>Create an account</h2>
+            <div id="signup-view" class="auth-view" hidden>
+            <div class="card auth-card">
+              <h2>Create your account</h2>
 
               <div class="card-description">
-                Start with a few preferences. Reader will learn from there.
+                A few thoughtful picks will make your recommendations yours.
               </div>
 
               <form id="signup">
-                <label> Email </label>
+                <label for="signup-email">Email</label>
 
-                <input id="signup-email" type="email" required />
+                <input id="signup-email" type="email" autocomplete="email" placeholder="you@example.com" required />
 
-                <label> Password </label>
+                <label for="signup-password">Password</label>
 
                 <input
                   id="signup-password"
                   type="password"
+                  autocomplete="new-password"
+                  placeholder="At least 8 characters"
                   minlength="8"
                   required
                 />
 
-                <button class="primary">Start reading</button>
+                <button class="primary">Create account</button>
               </form>
+              <p class="auth-switch">Already have an account? <a href="/login">Log in</a></p>
+            </div>
             </div>
 
-            <div class="card">
-              <h2>Welcome back</h2>
+            <div id="login-view" class="auth-view">
+            <div class="card auth-card">
+              <h2>Log in</h2>
 
-              <div class="card-description">Pick up where you left off.</div>
+              <div class="card-description">Pick up where you left off in your reading journey.</div>
 
               <form id="login">
-                <label> Email </label>
+                <label for="login-email">Email</label>
 
-                <input id="login-email" type="email" required />
+                <input id="login-email" type="email" autocomplete="email" placeholder="you@example.com" required />
 
-                <label> Password </label>
+                <label for="login-password">Password</label>
 
-                <input id="login-password" type="password" required />
+                <input id="login-password" type="password" autocomplete="current-password" placeholder="Your password" required />
 
-                <button class="secondary">Log in</button>
+                <button class="primary">Continue</button>
               </form>
+              <p class="auth-switch">New to Reader? <a href="/signup">Create an account</a></p>
+            </div>
             </div>
           </div>
 
           <div id="auth-message" class="message"></div>
-        </section>
-      </section>
+      </main>
 
       <!-- =========================
      LOGGED-IN APP
@@ -2047,14 +2334,109 @@
       /* =========================
        PUBLIC HOMEPAGE
     ========================= */
+      const initialBrowseParams = new URLSearchParams(window.location.search);
+      const parseFilterList = (value) =>
+        [...new Set(String(value || "").split(",").map((item) => item.trim()).filter(Boolean))];
       let activeFilters = {
-        genres: [],
-        moods: [],
+        genres: parseFilterList(initialBrowseParams.get("genres")),
+        moods: parseFilterList(initialBrowseParams.get("moods")),
       };
+      let browseSearch = initialBrowseParams.get("q") || "";
+      let publicBooks = [];
+      let visibleBooksLimit = 12;
+      let publicBooksRequest = 0;
+
+      function browseQueryString() {
+        const params = new URLSearchParams();
+        if (activeFilters.genres.length) params.set("genres", activeFilters.genres.join(","));
+        if (activeFilters.moods.length) params.set("moods", activeFilters.moods.join(","));
+        if (browseSearch.trim()) params.set("q", browseSearch.trim());
+        return params.toString();
+      }
+
+      function browsePageUrl(path) {
+        const query = browseQueryString();
+        return `${path}${query ? `?${query}` : ""}`;
+      }
+
+      function authorUrl(authorId) {
+        const params = new URLSearchParams({ id: String(Number(authorId)) });
+        const filters = browseQueryString();
+        return `/author.html?${params.toString()}${filters ? `&${filters}` : ""}`;
+      }
+
+      function syncBrowseNavigation() {
+        $("#books-nav-link").href = browsePageUrl("/books");
+        document.querySelectorAll('a[href^="/authors.html"], a[href^="/regions.html"]').forEach((link) => {
+          const target = new URL(link.href, window.location.origin);
+          target.searchParams.delete("genres");
+          target.searchParams.delete("moods");
+          target.searchParams.delete("q");
+          if (activeFilters.genres.length) {
+            target.searchParams.set("genres", activeFilters.genres.join(","));
+          }
+          if (activeFilters.moods.length) {
+            target.searchParams.set("moods", activeFilters.moods.join(","));
+          }
+          if (browseSearch.trim()) target.searchParams.set("q", browseSearch.trim());
+          link.href = `${target.pathname}${target.search}${target.hash}`;
+          link.onclick = saveBrowsePosition;
+        });
+      }
+
+      function syncBrowseUrl() {
+        const url = new URL(window.location.href);
+        url.searchParams.delete("book");
+        url.searchParams.delete("genres");
+        url.searchParams.delete("moods");
+        url.searchParams.delete("q");
+        if (activeFilters.genres.length) {
+          url.searchParams.set("genres", activeFilters.genres.join(","));
+        }
+        if (activeFilters.moods.length) {
+          url.searchParams.set("moods", activeFilters.moods.join(","));
+        }
+        if (browseSearch.trim()) url.searchParams.set("q", browseSearch.trim());
+        history.replaceState(history.state, "", `${url.pathname}${url.search}${url.hash}`);
+        syncBrowseNavigation();
+      }
+
+      function bookUrl(bookId) {
+        const query = browseQueryString();
+        return `/book/${Number(bookId)}${query ? `?${query}` : ""}`;
+      }
+
+      function saveBrowsePosition() {
+        try {
+          sessionStorage.setItem("reader_browse_scroll", JSON.stringify({
+            path: window.location.pathname,
+            y: window.scrollY,
+          }));
+        } catch {}
+      }
+
+      function restoreBrowsePosition() {
+        try {
+          const referrer = new URL(document.referrer);
+          const cameFromBrowseDetail =
+            /^\/book\/\d+\/?$/.test(referrer.pathname) ||
+            ["/book.html", "/author.html", "/authors.html", "/regions.html"].includes(referrer.pathname) ||
+            referrer.pathname === "/books";
+          if (referrer.origin !== window.location.origin || !cameFromBrowseDetail) return;
+          const saved = JSON.parse(sessionStorage.getItem("reader_browse_scroll") || "null");
+          if (!saved) return;
+          sessionStorage.removeItem("reader_browse_scroll");
+          if (saved.path !== window.location.pathname) return;
+          requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo(0, Number(saved.y) || 0)));
+        } catch {}
+      }
 
       async function loadPublicBooks() {
-        const genre = activeFilters.genre;
-        const mood = activeFilters.mood;
+        const requestId = ++publicBooksRequest;
+        const grid = $("#book-grid");
+        grid.setAttribute("aria-busy", "true");
+        $("#retry-books").classList.add("hidden");
+        $("#book-status-text").textContent = "Loading books…";
 
         try {
           let url = "/api/books";
@@ -2075,38 +2457,55 @@
 
           const books = await api(url);
 
-          renderPublicBooks(books);
+          if (requestId !== publicBooksRequest) return;
+
+          publicBooks = books;
+          visibleBooksLimit = 12;
+          renderPublicBooks();
         } catch (error) {
+          if (requestId !== publicBooksRequest) return;
           console.error("Could not load public books:", error);
-
-          const grid = $("#book-grid");
-
-          if (grid) {
-            grid.innerHTML = `
-        <div class="empty">
-          Unable to load the books right now. Please refresh and try again.
-        </div>
-      `;
-          }
+          grid.innerHTML = `<div class="empty">Books could not load. Please try again.</div>`;
+          $("#book-status-text").textContent = error.message || "Books could not load.";
+          $("#retry-books").classList.remove("hidden");
+        } finally {
+          if (requestId === publicBooksRequest) grid.setAttribute("aria-busy", "false");
         }
       }
 
-      function renderPublicBooks(books) {
+      function filteredPublicBooks() {
+        const query = browseSearch.trim().toLocaleLowerCase();
+        if (!query) return publicBooks;
+        return publicBooks.filter((book) => {
+          const searchable = [
+            book.title,
+            book.author?.name,
+            book.description,
+            book.author?.country?.name,
+            book.author?.region?.name,
+            ...(book.genres || []).map((item) => item.name),
+            ...(book.moods || []).map((item) => item.name),
+          ].filter(Boolean).join(" ").toLocaleLowerCase();
+          return searchable.includes(query);
+        });
+      }
+
+      function renderPublicBooks() {
         const grid = $("#book-grid");
+        const books = filteredPublicBooks();
 
         if (!books.length) {
-          grid.innerHTML = `
-      <div class="empty">
-        No books found for this combination.
-      </div>
-    `;
+          grid.innerHTML = `<div class="catalog-empty"><strong>No matching pages yet.</strong>Try another title, author, place, or theme.</div>`;
+          $("#book-status-text").textContent = "No books match your search and filters.";
+          $("#load-more-books").classList.add("hidden");
 
           return;
         }
 
         grid.innerHTML = books
-          .slice(0, 8)
+          .slice(0, visibleBooksLimit)
           .map((book) => {
+            const bookIntro = book.description || book.editorialHook || "A fuller spoiler-free introduction is being researched.";
             const genres = (book.genres || [])
               .slice(0, 2)
               .map((g) => `<span class="chip">${escapeHtml(g.name)}</span>`)
@@ -2121,7 +2520,10 @@
 
         <article 
         class="book-card"
-          data-book-id="${book.id}">
+          data-book-id="${book.id}"
+          role="link"
+          tabindex="0"
+          aria-label="View ${escapeHtml(book.title)}">
                           
 
           <div class="book-cover">
@@ -2135,7 +2537,7 @@
           <div class="book-author">
             by
             <a
-              href="/author.html?id=${book.author.id}"
+              href="${escapeHtml(authorUrl(book.author.id))}"
               class="author-page-link"
             >
               ${escapeHtml(book.author.name)}
@@ -2143,7 +2545,7 @@
           </div>
 
           <div class="book-description">
-            ${escapeHtml(book.description)}
+            ${escapeHtml(bookIntro)}
           </div>
 
           <div class="chips">
@@ -2160,8 +2562,14 @@
         $$("#book-grid .book-card").forEach((card) => {
           card.onclick = () => {
             const bookId = Number(card.dataset.bookId);
+            saveBrowsePosition();
+            window.location.href = bookUrl(bookId);
+          };
 
-            openBookDetails(bookId);
+          card.onkeydown = (event) => {
+            if (event.target !== card || !["Enter", " "].includes(event.key)) return;
+            event.preventDefault();
+            card.click();
           };
 
           const authorLink = card.querySelector(".author-page-link");
@@ -2169,9 +2577,14 @@
           if (authorLink) {
             authorLink.onclick = (event) => {
               event.stopPropagation();
+              saveBrowsePosition();
             };
           }
         });
+
+        const shown = Math.min(books.length, visibleBooksLimit);
+        $("#book-status-text").textContent = `Showing ${shown} of ${books.length} ${books.length === 1 ? "book" : "books"}${browseSearch.trim() ? ` for “${browseSearch.trim()}”` : ""}`;
+        $("#load-more-books").classList.toggle("hidden", shown >= books.length);
       }
 
       /* =========================
@@ -2230,7 +2643,7 @@
             by
 
             <a
-              href="/author.html?id=${book.author.id}"
+              href="${escapeHtml(authorUrl(book.author.id))}"
               class="author-page-link"
             >
               ${escapeHtml(book.author.name)}
@@ -2481,7 +2894,7 @@
           <div>
             <h3>
               <a
-                href="/author.html?id=${book.author.id}"
+                href="${escapeHtml(authorUrl(book.author.id))}"
                 class="author-page-link"
               >
                 ${escapeHtml(book.author.name)}
@@ -2939,6 +3352,7 @@
             }
 
             updateFilterButtons();
+            syncBrowseUrl();
             loadPublicBooks();
 
             document.querySelector("#discover").scrollIntoView({
@@ -2960,6 +3374,7 @@
             }
 
             updateFilterButtons();
+            syncBrowseUrl();
 
             loadPublicBooks();
 
@@ -3000,6 +3415,7 @@
           activeFilters.moods = [];
 
           updateFilterButtons();
+          syncBrowseUrl();
 
           loadPublicBooks();
 
@@ -3007,7 +3423,35 @@
             behavior: "smooth",
           });
         };
+
+        updateFilterButtons();
       }
+
+      $("#retry-books").onclick = loadPublicBooks;
+
+      $("#book-search").value = browseSearch;
+      $("#book-search").addEventListener("input", (event) => {
+        browseSearch = event.target.value;
+        visibleBooksLimit = 12;
+        renderPublicBooks();
+        syncBrowseUrl();
+      });
+
+      $("#load-more-books").onclick = () => {
+        visibleBooksLimit += 12;
+        renderPublicBooks();
+      };
+
+      $("#surprise-book").onclick = () => {
+        const books = filteredPublicBooks();
+        if (!books.length) {
+          toast("Try a different search to find a surprise.");
+          return;
+        }
+        const book = books[Math.floor(Math.random() * books.length)];
+        saveBrowsePosition();
+        window.location.href = bookUrl(book.id);
+      };
 
       /* =========================
        HOMEPAGE FEATURE BUTTONS
@@ -3028,11 +3472,18 @@
     ========================= */
 
       function showAuth() {
-        $("#auth").classList.remove("hidden");
+        window.location.href = "/login";
+      }
 
-        $("#auth").scrollIntoView({
-          behavior: "smooth",
-        });
+      function showAuthPage() {
+        $("#site-shell").classList.remove("catalog-shell");
+        const signup = window.location.pathname.replace(/\/+$/, "") === "/signup";
+        $("#site-shell").classList.add("auth-shell");
+        $("#home").classList.add("hidden");
+        $("#auth").classList.remove("hidden");
+        $("#signup-view").hidden = !signup;
+        $("#login-view").hidden = signup;
+        $("#auth-heading").textContent = signup ? "Make room for a new read." : "Welcome back.";
       }
 
       function hidePublicHome() {
@@ -3042,10 +3493,13 @@
 
         $("#nav-login").classList.add("hidden");
 
+        $("#nav-signup").classList.add("hidden");
+
         $("#nav-start").classList.add("hidden");
       }
 
       function showLoggedInApp() {
+        $("#site-shell").classList.remove("catalog-shell");
         $("#home").classList.add("hidden");
 
         $("#app").classList.remove("hidden");
@@ -3054,19 +3508,35 @@
 
         $("#nav-login").classList.add("hidden");
 
+        $("#nav-signup").classList.add("hidden");
+
         $("#nav-start").classList.add("hidden");
       }
 
       function showPublicHome() {
+        $("#site-shell").classList.remove("auth-shell");
+        $("#site-shell").classList.remove("catalog-shell");
         $("#home").classList.remove("hidden");
-
+        $("#auth").classList.add("hidden");
         $("#app").classList.add("hidden");
-
         $("#logout").classList.add("hidden");
-
         $("#nav-login").classList.remove("hidden");
+        $("#nav-signup").classList.remove("hidden");
+        $("#nav-start").classList.add("hidden");
+        syncBrowseNavigation();
+      }
 
-        $("#nav-start").classList.remove("hidden");
+      function showBooksPage(isLoggedIn = false) {
+        $("#site-shell").classList.remove("auth-shell");
+        $("#site-shell").classList.add("catalog-shell");
+        $("#home").classList.remove("hidden");
+        $("#auth").classList.add("hidden");
+        $("#app").classList.add("hidden");
+        $("#logout").classList.toggle("hidden", !isLoggedIn);
+        $("#nav-login").classList.toggle("hidden", isLoggedIn);
+        $("#nav-signup").classList.toggle("hidden", isLoggedIn);
+        $("#nav-start").classList.add("hidden");
+        syncBrowseNavigation();
       }
 
       /* =========================
@@ -3525,6 +3995,33 @@
 
       $("#nav-start").onclick = showAuth;
 
+      $("#nav-signup").onclick = () => {
+        window.location.href = "/signup";
+      };
+
+      $("#nav-back").onclick = () => {
+        const referrer = document.referrer;
+        if (referrer && new URL(referrer).origin === window.location.origin && history.length > 1) {
+          history.back();
+        } else {
+          window.location.href = "/";
+        }
+      };
+
+      try {
+        const hasInternalPreviousPage = document.referrer &&
+          new URL(document.referrer).origin === window.location.origin;
+        const isAuthRoute = ["/login", "/signup"].includes(
+          window.location.pathname.replace(/\/+$/, ""),
+        );
+        $("#nav-back").classList.toggle(
+          "hidden",
+          !hasInternalPreviousPage && !isAuthRoute,
+        );
+      } catch {
+        $("#nav-back").classList.add("hidden");
+      }
+
       $("#hero-start").onclick = showAuth;
 
       $("#nav-login").onclick = showAuth;
@@ -3534,6 +4031,27 @@
           behavior: "smooth",
         });
       };
+
+      function updateBrowseNavLocation() {
+        if ($("#home").classList.contains("hidden")) {
+          $("#home-nav-link").removeAttribute("aria-current");
+          $("#books-nav-link").removeAttribute("aria-current");
+          return;
+        }
+        const inBooks = $("#discover").getBoundingClientRect().top <= 150;
+        const homeLink = $("#home-nav-link");
+        const booksLink = $("#books-nav-link");
+        if (inBooks) {
+          homeLink.removeAttribute("aria-current");
+          booksLink.setAttribute("aria-current", "location");
+        } else {
+          booksLink.removeAttribute("aria-current");
+          homeLink.setAttribute("aria-current", "location");
+        }
+      }
+
+      window.addEventListener("scroll", updateBrowseNavLocation, { passive: true });
+      updateBrowseNavLocation();
 
       /* =========================
        ONBOARDING BUTTONS
@@ -3587,8 +4105,15 @@
       (async () => {
         try {
           const me = await api("/api/me");
+          const routePath = window.location.pathname.replace(/\/+$/, "") || "/";
+          const legacyBookId = Number(initialBrowseParams.get("book"));
 
-          if (me.loggedIn) {
+          if (routePath === "/" && Number.isInteger(legacyBookId) && legacyBookId > 0) {
+            window.location.replace(bookUrl(legacyBookId));
+            return;
+          }
+
+          if (me.loggedIn && routePath !== "/books") {
             await loadOptions();
 
             showOnboarding();
@@ -3606,36 +4131,33 @@
 
               await loadRecommendation();
             }
+          } else if (!me.loggedIn && ["/login", "/signup"].includes(routePath)) {
+            showAuthPage();
           } else {
-            showPublicHome();
+            if (routePath === "/books") {
+              showBooksPage(me.loggedIn);
+            } else {
+              showPublicHome();
+            }
 
-            // Load filters independently so a problem with /api/options
-            // cannot prevent the public book library from rendering.
             try {
               const data = await api("/api/options");
-
               options = {
                 genres: Array.isArray(data.genres) ? data.genres : [],
                 authors: Array.isArray(data.authors) ? data.authors : [],
                 moods: Array.isArray(data.moods) ? data.moods : [],
               };
-
               renderFilters();
             } catch (error) {
               console.error("Could not load filters:", error);
             }
 
-            // Always load the books independently.
             await loadPublicBooks();
-
-            // Open a book directly when the URL contains ?book=ID
-            const params = new URLSearchParams(window.location.search);
-
-            const bookId = Number(params.get("book"));
-
-            if (Number.isInteger(bookId) && bookId > 0) {
-              await openBookDetails(bookId);
+            if (routePath === "/books") {
+              document.querySelector("#discover").scrollIntoView({ behavior: "auto" });
+              updateBrowseNavLocation();
             }
+            restoreBrowsePosition();
           }
         } catch (error) {
           console.error(error);

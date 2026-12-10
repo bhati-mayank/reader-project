@@ -1,0 +1,1187 @@
+{
+  "geography": [
+    {
+      "name": "Latin America",
+      "description": "Literatures shaped by Indigenous histories, colonial encounters, migration, political change, and many languages.",
+      "countries": [
+        {
+          "name": "Argentina",
+          "description": "A literary tradition shaped by urban modernity, political upheaval, formal experimentation, and the fantastic."
+        },
+        {
+          "name": "Colombia",
+          "description": "A literary tradition shaped by regional landscapes, political violence, memory, and globally influential fiction."
+        },
+        {
+          "name": "Brazil",
+          "description": "A multilingual literary culture shaped by regional histories, modernism, social struggle, and formal innovation."
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "author": {
+        "name": "Julio Cortázar",
+        "country": "Argentina",
+        "region": "Latin America",
+        "biography": "Argentine writer, translator, and teacher whose fiction made games, chance, and the uncanny part of everyday life.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Playful structures, shifting realities, jazz rhythms, and reader participation.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Cortázar stretched the short story and the novel into spaces where readers help create meaning.",
+        "why_they_matter": "Cortázar stretched the short story and the novel into spaces where readers help create meaning.",
+        "where_to_start": "Hopscotch offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "Hopscotch",
+          "description": "An Argentine translator in Paris drifts through friendships, love, jazz, and intellectual debates in a novel that invites readers to choose their route.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A playful, searching novel about desire, chance, and the wish to find a different way of living.",
+            "story_behind": "Its “Table of Instructions” proposes alternative chapter orders, including a route that jumps between chapters.",
+            "historical_context": "Its “Table of Instructions” proposes alternative chapter orders, including a route that jumps between chapters.",
+            "author_bio": "Argentine writer, translator, and teacher whose fiction made games, chance, and the uncanny part of everyday life.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        },
+        {
+          "title": "Blow-Up and Other Stories",
+          "description": "A collection of uncanny stories makes ordinary rooms, journeys, and relationships open onto unsettling possibilities.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Cortázar’s short fiction turns the familiar slightly askew until readers question what they thought they saw.",
+            "story_behind": "The title story inspired Antonioni’s film Blow-Up, which transforms the story’s questions about images and evidence.",
+            "historical_context": "The title story inspired Antonioni’s film Blow-Up, which transforms the story’s questions about images and evidence.",
+            "author_bio": "Argentine writer, translator, and teacher whose fiction made games, chance, and the uncanny part of everyday life.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Ernesto Sábato",
+        "country": "Argentina",
+        "region": "Latin America",
+        "biography": "Argentine novelist, essayist, and physicist whose fiction probes isolation, obsession, and moral crisis.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Existential intensity, psychological tension, and symbolic urban landscapes.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Sábato brought philosophical unease and psychological extremity to the twentieth-century Argentine novel.",
+        "why_they_matter": "Sábato brought philosophical unease and psychological extremity to the twentieth-century Argentine novel.",
+        "where_to_start": "The Tunnel offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "The Tunnel",
+          "description": "A painter confesses to murder and attempts to explain the jealousy and isolation that led him there.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A short, claustrophobic psychological novel narrated by a man whose certainty increasingly traps him.",
+            "story_behind": "Published in 1948, the novel became Sábato’s best-known work and was praised by Thomas Mann and Albert Camus.",
+            "historical_context": "Published in 1948, the novel became Sábato’s best-known work and was praised by Thomas Mann and Albert Camus.",
+            "author_bio": "Argentine novelist, essayist, and physicist whose fiction probes isolation, obsession, and moral crisis.",
+            "atmosphere": "Tense, intimate, and unsettled.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        },
+        {
+          "title": "On Heroes and Tombs",
+          "description": "A family’s decline and a young man’s turbulent relationships unfold against the social tensions of Buenos Aires.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A sweeping novel that moves from intimate crisis to a famously unsettling account of a secretive group.",
+            "story_behind": "The novel’s “Report on the Blind” section became a notorious, self-contained descent into paranoia.",
+            "historical_context": "The novel’s “Report on the Blind” section became a notorious, self-contained descent into paranoia.",
+            "author_bio": "Argentine novelist, essayist, and physicist whose fiction probes isolation, obsession, and moral crisis.",
+            "atmosphere": "Tense, intimate, and unsettled.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Adolfo Bioy Casares",
+        "country": "Argentina",
+        "region": "Latin America",
+        "biography": "Argentine novelist and short-story writer celebrated for elegant fantastic fiction and intellectual puzzles.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Clear prose, speculative premises, irony, and tightly engineered plots.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Bioy Casares helped establish modern Spanish-language fantastic fiction and collaborated closely with Jorge Luis Borges.",
+        "why_they_matter": "Bioy Casares helped establish modern Spanish-language fantastic fiction and collaborated closely with Jorge Luis Borges.",
+        "where_to_start": "The Invention of Morel offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "The Invention of Morel",
+          "description": "A fugitive hides on a remote island and discovers that its visitors behave as if they cannot see him.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A compact mystery that becomes a meditation on technology, desire, and what it means to preserve a person.",
+            "story_behind": "Borges wrote a famous prologue calling the novel a work of “reasoned imagination.”",
+            "historical_context": "Borges wrote a famous prologue calling the novel a work of “reasoned imagination.”",
+            "author_bio": "Argentine novelist and short-story writer celebrated for elegant fantastic fiction and intellectual puzzles.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Manuel Puig",
+        "country": "Argentina",
+        "region": "Latin America",
+        "biography": "Argentine novelist and screenwriter who transformed popular culture, gossip, and everyday speech into literary form.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Dialogue, letters, movie references, and dramatic shifts in voice.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Puig challenged literary conventions by treating popular melodrama and mass culture as serious artistic material.",
+        "why_they_matter": "Puig challenged literary conventions by treating popular melodrama and mass culture as serious artistic material.",
+        "where_to_start": "Kiss of the Spider Woman offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "Kiss of the Spider Woman",
+          "description": "Two prisoners share a cell and begin telling each other stories, forming an unexpected bond under pressure.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "An intimate novel about storytelling, desire, politics, and the fragile trust built between strangers.",
+            "story_behind": "Puig combines political dialogue with lush movie narration, making storytelling itself an act of intimacy.",
+            "historical_context": "Puig combines political dialogue with lush movie narration, making storytelling itself an act of intimacy.",
+            "author_bio": "Argentine novelist and screenwriter who transformed popular culture, gossip, and everyday speech into literary form.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Ricardo Piglia",
+        "country": "Argentina",
+        "region": "Latin America",
+        "biography": "Argentine novelist, critic, and teacher whose fiction explores political memory, crime, and the hidden structures of narrative.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Detective plots, archival fragments, metafiction, and close attention to how stories are constructed.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Piglia joined fiction and criticism in formally inventive books that interrogate Argentina’s history and literary tradition.",
+        "why_they_matter": "Piglia joined fiction and criticism in formally inventive books that interrogate Argentina’s history and literary tradition.",
+        "where_to_start": "Artificial Respiration offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "Artificial Respiration",
+          "description": "A young man writes to an uncle whose life and disappearance connect a family story to Argentina’s political history.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "An intricate novel of letters, conversations, and questions about what can be said under authoritarian rule.",
+            "story_behind": "Written during Argentina’s military dictatorship, its indirect and fragmented form became part of its political force.",
+            "historical_context": "Written during Argentina’s military dictatorship, its indirect and fragmented form became part of its political force.",
+            "author_bio": "Argentine novelist, critic, and teacher whose fiction explores political memory, crime, and the hidden structures of narrative.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        },
+        {
+          "title": "Money to Burn",
+          "description": "A gang’s spectacular robbery and violent escape become the basis for a tense novel about crime, loyalty, and the media.",
+          "genres": [
+            "Crime Fiction"
+          ],
+          "moods": [
+            "Fast-Paced"
+          ],
+          "content": {
+            "about": "A fast-moving account of a real 1965 Buenos Aires robbery, reshaped into a meditation on violence and spectacle.",
+            "story_behind": "Piglia based the novel on a notorious 1965 robbery and later won the 1997 Planeta Prize for it.",
+            "historical_context": "Piglia based the novel on a notorious 1965 robbery and later won the 1997 Planeta Prize for it.",
+            "author_bio": "Argentine novelist, critic, and teacher whose fiction explores political memory, crime, and the hidden structures of narrative.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Roberto Arlt",
+        "country": "Argentina",
+        "region": "Latin America",
+        "biography": "Argentine novelist, playwright, and journalist whose restless urban fiction captured working-class Buenos Aires and its hustlers.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Colloquial city speech, grotesque humor, social anger, and dreamlike invention.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Arlt’s raw, modern voice anticipated later urban fiction and gave literary force to Buenos Aires slang.",
+        "why_they_matter": "Arlt’s raw, modern voice anticipated later urban fiction and gave literary force to Buenos Aires slang.",
+        "where_to_start": "The Seven Madmen offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "The Seven Madmen",
+          "description": "A failed inventor and would-be conspirators drift through Buenos Aires, chasing schemes that promise to remake society.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A dark, feverish city novel about humiliation, money, and the dangerous seduction of grand plans.",
+            "story_behind": "Its sequel, The Flamethrowers, carries the characters and their schemes into a second novel.",
+            "historical_context": "Its sequel, The Flamethrowers, carries the characters and their schemes into a second novel.",
+            "author_bio": "Argentine novelist, playwright, and journalist whose restless urban fiction captured working-class Buenos Aires and its hustlers.",
+            "atmosphere": "Tense, intimate, and unsettled.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Samanta Schweblin",
+        "country": "Argentina",
+        "region": "Latin America",
+        "biography": "Argentine short-story writer and novelist known for precise prose, unsettling premises, and ecological unease.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Compressed, eerie narratives, ambiguous threats, and controlled psychological tension.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Schweblin has become one of the most internationally read contemporary Spanish-language writers of the uncanny.",
+        "why_they_matter": "Schweblin has become one of the most internationally read contemporary Spanish-language writers of the uncanny.",
+        "where_to_start": "Fever Dream offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "Fever Dream",
+          "description": "A woman in a hospital speaks with a boy about the chain of events that brought them there.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A short, unnerving novel about parenthood, environmental danger, and the frightening distance between a person and the people they love.",
+            "story_behind": "The English title Fever Dream emphasizes the book’s delirious pacing; the original title names a parent’s protective calculation.",
+            "historical_context": "The English title Fever Dream emphasizes the book’s delirious pacing; the original title names a parent’s protective calculation.",
+            "author_bio": "Argentine short-story writer and novelist known for precise prose, unsettling premises, and ecological unease.",
+            "atmosphere": "Tense, intimate, and unsettled.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        },
+        {
+          "title": "Little Eyes",
+          "description": "People around the world adopt small remote-controlled animal robots that let strangers watch and interact with them.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A near-future novel about surveillance, loneliness, and the intimacy people form with devices.",
+            "story_behind": "The premise turns a cute consumer gadget into a global experiment in privacy and connection.",
+            "historical_context": "The premise turns a cute consumer gadget into a global experiment in privacy and connection.",
+            "author_bio": "Argentine short-story writer and novelist known for precise prose, unsettling premises, and ecological unease.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Gabriel García Márquez",
+        "country": "Colombia",
+        "region": "Latin America",
+        "biography": "Colombian novelist, journalist, and Nobel laureate whose fiction transformed family stories and political history into richly imagined worlds.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Lush narrative, oral storytelling, cyclical time, political satire, and the marvelous beside the ordinary.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "García Márquez made the histories and everyday life of Latin America central to world literature.",
+        "why_they_matter": "García Márquez made the histories and everyday life of Latin America central to world literature.",
+        "where_to_start": "One Hundred Years of Solitude offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "One Hundred Years of Solitude",
+          "description": "Generations of the Buendía family build lives in Macondo, where private desires and political upheaval keep circling back.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A family saga that turns a fictional town into a vivid map of memory, solitude, and Latin American history.",
+            "story_behind": "Macondo became one of world literature’s most recognizable imagined places.",
+            "historical_context": "Macondo became one of world literature’s most recognizable imagined places.",
+            "author_bio": "Colombian novelist, journalist, and Nobel laureate whose fiction transformed family stories and political history into richly imagined worlds.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        },
+        {
+          "title": "Love in the Time of Cholera",
+          "description": "Two people’s long, complicated love story unfolds across decades in a Caribbean port city.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A comic and tender novel about aging, desire, patience, and the stories people tell about love.",
+            "story_behind": "García Márquez drew inspiration for the lovers’ story from his parents’ courtship.",
+            "historical_context": "García Márquez drew inspiration for the lovers’ story from his parents’ courtship.",
+            "author_bio": "Colombian novelist, journalist, and Nobel laureate whose fiction transformed family stories and political history into richly imagined worlds.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        },
+        {
+          "title": "The Autumn of the Patriarch",
+          "description": "A dictator’s long reign and inner life emerge through a shifting chorus of voices and memories.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A demanding political novel about absolute power, loneliness, and the distortions created by a ruler’s mythology.",
+            "story_behind": "García Márquez experimented with long, flowing sentences and shifting narration to evoke dictatorship as a collective nightmare.",
+            "historical_context": "García Márquez experimented with long, flowing sentences and shifting narration to evoke dictatorship as a collective nightmare.",
+            "author_bio": "Colombian novelist, journalist, and Nobel laureate whose fiction transformed family stories and political history into richly imagined worlds.",
+            "atmosphere": "Tense, intimate, and unsettled.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Álvaro Mutis",
+        "country": "Colombia",
+        "region": "Latin America",
+        "biography": "Colombian poet and novelist whose wandering sailor Maqroll the Gaviero became one of Latin American literature’s great recurring characters.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Lyrical adventure, maritime imagery, melancholy, and an outsider’s view of history.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Mutis created a connected literary world in which poetry and fiction follow the same restless traveler.",
+        "why_they_matter": "Mutis created a connected literary world in which poetry and fiction follow the same restless traveler.",
+        "where_to_start": "The Adventures and Misadventures of Maqroll offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "The Adventures and Misadventures of Maqroll",
+          "description": "The Gaviero drifts through ports, rivers, and risky schemes in a cycle of interconnected journeys.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Fast-Paced"
+          ],
+          "content": {
+            "about": "A travel-soaked sequence about a charismatic wanderer who keeps moving despite knowing how rarely plans work.",
+            "story_behind": "Maqroll first appeared in Mutis’s poetry, then became the protagonist of linked prose narratives.",
+            "historical_context": "Maqroll first appeared in Mutis’s poetry, then became the protagonist of linked prose narratives.",
+            "author_bio": "Colombian poet and novelist whose wandering sailor Maqroll the Gaviero became one of Latin American literature’s great recurring characters.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "José Eustasio Rivera",
+        "country": "Colombia",
+        "region": "Latin America",
+        "biography": "Colombian poet, lawyer, and novelist whose work exposed the brutal conditions of the Amazon rubber economy.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Regional language, landscape writing, social realism, and the sublime force of nature.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Rivera’s novel made the exploitation of rubber workers and the violence of the jungle impossible to ignore.",
+        "why_they_matter": "Rivera’s novel made the exploitation of rubber workers and the violence of the jungle impossible to ignore.",
+        "where_to_start": "The Vortex offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "The Vortex",
+          "description": "A poet and his companion travel into the Amazon, where the rubber trade’s brutality and the jungle’s scale engulf their plans.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A gripping frontier novel that confronts exploitation, violence, and the limits of human control.",
+            "story_behind": "Rivera drew on reports and experience from Colombia’s boundary regions during the rubber boom.",
+            "historical_context": "Rivera drew on reports and experience from Colombia’s boundary regions during the rubber boom.",
+            "author_bio": "Colombian poet, lawyer, and novelist whose work exposed the brutal conditions of the Amazon rubber economy.",
+            "atmosphere": "Tense, intimate, and unsettled.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Laura Restrepo",
+        "country": "Colombia",
+        "region": "Latin America",
+        "biography": "Colombian novelist and journalist whose fiction investigates political violence, memory, and social inequality.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Investigative energy, multiple voices, dark humor, and documentary detail.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Restrepo connects intimate lives to Colombia’s political history without losing the suspense of storytelling.",
+        "why_they_matter": "Restrepo connects intimate lives to Colombia’s political history without losing the suspense of storytelling.",
+        "where_to_start": "Delirium offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "Delirium",
+          "description": "A man returns to Bogotá to find his wife in a state of psychological collapse and tries to understand what happened during his absence.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A layered mystery that links one marriage to Colombia’s history of violence, class, and drug-era upheaval.",
+            "story_behind": "Restrepo’s novel won the 2004 Alfaguara Prize and was praised for making psychological crisis a route into national history.",
+            "historical_context": "Restrepo’s novel won the 2004 Alfaguara Prize and was praised for making psychological crisis a route into national history.",
+            "author_bio": "Colombian novelist and journalist whose fiction investigates political violence, memory, and social inequality.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Fernando Vallejo",
+        "country": "Colombia",
+        "region": "Latin America",
+        "biography": "Colombian-born novelist, essayist, and filmmaker known for autobiographical narrators, sharp invective, and attacks on hypocrisy.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "First-person polemic, dark comedy, anti-institutional critique, and street-level voice.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Vallejo’s controversial fiction gives anger a distinctive literary form and confronts Colombia’s violence without softening it.",
+        "why_they_matter": "Vallejo’s controversial fiction gives anger a distinctive literary form and confronts Colombia’s violence without softening it.",
+        "where_to_start": "Our Lady of the Assassins offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "Our Lady of the Assassins",
+          "description": "An aging writer returns to Medellín and forms a volatile relationship with a young man from the city’s violent streets.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A short, provocative novel about love, violence, class, and a city struggling to recognize itself.",
+            "story_behind": "Vallejo’s narrator is deliberately abrasive; the novel asks readers to face the violence he describes and the biases in his voice.",
+            "historical_context": "Vallejo’s narrator is deliberately abrasive; the novel asks readers to face the violence he describes and the biases in his voice.",
+            "author_bio": "Colombian-born novelist, essayist, and filmmaker known for autobiographical narrators, sharp invective, and attacks on hypocrisy.",
+            "atmosphere": "Tense, intimate, and unsettled.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Machado de Assis",
+        "country": "Brazil",
+        "region": "Latin America",
+        "biography": "Brazilian novelist, short-story writer, and poet whose irony and psychological insight made him a central figure in world literature.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Unreliable narrators, metafiction, social satire, and precise psychological observation.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Machado de Assis helped transform the Brazilian novel through formal play and unsparing social intelligence.",
+        "why_they_matter": "Machado de Assis helped transform the Brazilian novel through formal play and unsparing social intelligence.",
+        "where_to_start": "The Posthumous Memoirs of Brás Cubas offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "The Posthumous Memoirs of Brás Cubas",
+          "description": "A dead man recounts his life with wit, digressions, and an unsettling freedom from ordinary social politeness.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A playful, sharply observant novel about ambition, status, and the stories people tell to excuse themselves.",
+            "story_behind": "The narrator’s death comes before the story begins, giving him license to mock the living.",
+            "historical_context": "The narrator’s death comes before the story begins, giving him license to mock the living.",
+            "author_bio": "Brazilian novelist, short-story writer, and poet whose irony and psychological insight made him a central figure in world literature.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        },
+        {
+          "title": "Dom Casmurro",
+          "description": "An aging man revisits a youthful romance and tries to decide whether he was betrayed.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A masterclass in unreliable narration: the reader must weigh the narrator’s memories against the gaps in his account.",
+            "story_behind": "The novel never settles its central accusation, making the reader an active judge of the narrator.",
+            "historical_context": "The novel never settles its central accusation, making the reader an active judge of the narrator.",
+            "author_bio": "Brazilian novelist, short-story writer, and poet whose irony and psychological insight made him a central figure in world literature.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Jorge Amado",
+        "country": "Brazil",
+        "region": "Latin America",
+        "biography": "Brazilian novelist whose popular fiction portrays Bahia’s working people, cultural diversity, sensuality, and social struggles.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Warm humor, vivid regional settings, popular speech, social critique, and celebratory storytelling.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Amado brought Bahia’s people and culture to international audiences through accessible, politically engaged fiction.",
+        "why_they_matter": "Amado brought Bahia’s people and culture to international audiences through accessible, politically engaged fiction.",
+        "where_to_start": "Gabriela, Clove and Cinnamon offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "Gabriela, Clove and Cinnamon",
+          "description": "A lively young woman arrives in a port town and becomes a cook whose presence unsettles local customs and romances.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Cozy"
+          ],
+          "content": {
+            "about": "A comic, sensual portrait of a changing Bahia, where old hierarchies meet new appetites.",
+            "story_behind": "The novel’s success helped bring Amado a large international readership and inspired screen adaptations.",
+            "historical_context": "The novel’s success helped bring Amado a large international readership and inspired screen adaptations.",
+            "author_bio": "Brazilian novelist whose popular fiction portrays Bahia’s working people, cultural diversity, sensuality, and social struggles.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        },
+        {
+          "title": "Dona Flor and Her Two Husbands",
+          "description": "A cooking teacher remarries after the death of her unpredictable first husband, whose presence refuses to stay entirely in the past.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Cozy"
+          ],
+          "content": {
+            "about": "A playful novel about desire, respectability, appetite, and the compromises of marriage.",
+            "story_behind": "Food and cooking are central to the novel’s sensual portrait of Bahian life.",
+            "historical_context": "Food and cooking are central to the novel’s sensual portrait of Bahian life.",
+            "author_bio": "Brazilian novelist whose popular fiction portrays Bahia’s working people, cultural diversity, sensuality, and social struggles.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "João Guimarães Rosa",
+        "country": "Brazil",
+        "region": "Latin America",
+        "biography": "Brazilian novelist, physician, and diplomat whose language remade the literature of the sertão, the country’s semi-arid backlands.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Invented words, oral rhythms, philosophical digression, and regional speech.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Rosa transformed regional language into a daring literary instrument with international reach.",
+        "why_they_matter": "Rosa transformed regional language into a daring literary instrument with international reach.",
+        "where_to_start": "The Devil to Pay in the Backlands offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "The Devil to Pay in the Backlands",
+          "description": "A former bandit tells the story of his life, his companions, and a pact he may or may not have made with the devil.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A vast, intimate monologue about violence, faith, loyalty, and the uncertain border between good and evil.",
+            "story_behind": "Rosa’s invented language and winding narrative make the sertão both a real landscape and a moral universe.",
+            "historical_context": "Rosa’s invented language and winding narrative make the sertão both a real landscape and a moral universe.",
+            "author_bio": "Brazilian novelist, physician, and diplomat whose language remade the literature of the sertão, the country’s semi-arid backlands.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Graciliano Ramos",
+        "country": "Brazil",
+        "region": "Latin America",
+        "biography": "Brazilian novelist, memoirist, and journalist whose austere fiction portrays poverty and power in the country’s northeast.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Lean prose, psychological realism, social criticism, and close attention to deprivation.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Ramos made the harshness of rural life impossible to romanticize and became a defining voice of Brazilian modernism.",
+        "why_they_matter": "Ramos made the harshness of rural life impossible to romanticize and became a defining voice of Brazilian modernism.",
+        "where_to_start": "Barren Lives offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "Barren Lives",
+          "description": "A poor family and their dog move across Brazil’s drought-stricken northeast, searching for work and water.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A spare, compassionate novel about hunger, poverty, and the systems that narrow a family’s choices.",
+            "story_behind": "Ramos gives the family’s dog a chapter of her own, briefly shifting the book’s point of view.",
+            "historical_context": "Ramos gives the family’s dog a chapter of her own, briefly shifting the book’s point of view.",
+            "author_bio": "Brazilian novelist, memoirist, and journalist whose austere fiction portrays poverty and power in the country’s northeast.",
+            "atmosphere": "Tense, intimate, and unsettled.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Euclides da Cunha",
+        "country": "Brazil",
+        "region": "Latin America",
+        "biography": "Brazilian journalist, engineer, and writer whose account of the Canudos conflict fused reportage, history, and literary analysis.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Documentary detail, scientific language, social critique, and epic landscape description.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Da Cunha’s work challenged official accounts of Brazil’s interior and remains a foundational text of Brazilian nonfiction.",
+        "why_they_matter": "Da Cunha’s work challenged official accounts of Brazil’s interior and remains a foundational text of Brazilian nonfiction.",
+        "where_to_start": "Rebellion in the Backlands offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "Rebellion in the Backlands",
+          "description": "A journalist’s account of the Brazilian army’s devastating campaign against the religious settlement of Canudos.",
+          "genres": [
+            "History"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A monumental work of nonfiction about the people of the sertão and the state’s violent attempt to suppress them.",
+            "story_behind": "Da Cunha’s report complicated the government’s portrayal of the people of Canudos as simple fanatics.",
+            "historical_context": "Da Cunha’s report complicated the government’s portrayal of the people of Canudos as simple fanatics.",
+            "author_bio": "Brazilian journalist, engineer, and writer whose account of the Canudos conflict fused reportage, history, and literary analysis.",
+            "atmosphere": "Tense, intimate, and unsettled.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Carlos Drummond de Andrade",
+        "country": "Brazil",
+        "region": "Latin America",
+        "biography": "Brazilian poet and essayist whose wit, self-questioning, and social observation made him a central modern voice.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Conversational lyric, irony, modernist experimentation, and reflective humor.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Drummond brought the textures of ordinary life and public history into a distinctive modern Brazilian poetry.",
+        "why_they_matter": "Drummond brought the textures of ordinary life and public history into a distinctive modern Brazilian poetry.",
+        "where_to_start": "Selected Poems offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "Selected Poems",
+          "description": "A selection follows Drummond from early modernist play to poems of memory, love, city life, and political unease.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "An accessible entry into a poet who could make ordinary speech carry philosophical weight.",
+            "story_behind": "His famous “No meio do caminho” sparked public debate over whether an ordinary image could sustain a major poem.",
+            "historical_context": "His famous “No meio do caminho” sparked public debate over whether an ordinary image could sustain a major poem.",
+            "author_bio": "Brazilian poet and essayist whose wit, self-questioning, and social observation made him a central modern voice.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Hilda Hilst",
+        "country": "Brazil",
+        "region": "Latin America",
+        "biography": "Brazilian poet, playwright, and novelist whose bold work explores desire, the body, God, and the limits of language.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Lyrical intensity, erotic frankness, philosophical questioning, and formal experimentation.",
+        "influences": "The language, history, and social life of the author’s home region, alongside international literary currents.",
+        "major_themes": "Identity, memory, power, belonging, and the pressures of history.",
+        "historical_context": "Hilst pushed Brazilian literature into fearless conversations about sexuality, spirituality, and what language can contain.",
+        "why_they_matter": "Hilst pushed Brazilian literature into fearless conversations about sexuality, spirituality, and what language can contain.",
+        "where_to_start": "With My Dog-Eyes offers a strong introduction to the author’s voice."
+      },
+      "books": [
+        {
+          "title": "With My Dog-Eyes",
+          "description": "A mathematics professor confronts aging, desire, and a vision of life that unsettles his rational self-image.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A short, strange novel about intellect, the body, and what happens when a person can no longer keep experience neatly ordered.",
+            "story_behind": "Hilst’s prose shifts between lyrical reflection, bodily experience, and philosophical inquiry.",
+            "historical_context": "Hilst’s prose shifts between lyrical reflection, bodily experience, and philosophical inquiry.",
+            "author_bio": "Brazilian poet, playwright, and novelist whose bold work explores desire, the body, God, and the limits of language.",
+            "atmosphere": "Vivid, searching, and alive to language.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        },
+        {
+          "title": "The Obscene Madame D",
+          "description": "After her husband’s death, Hillé withdraws to a stairwell and confronts desire, mortality, God, and the body.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A compact, daring novel that makes grief and philosophical doubt intimate and physically immediate.",
+            "story_behind": "The book’s stairwell setting becomes a threshold between ordinary domestic life and Hillé’s inward questioning.",
+            "historical_context": "The book’s stairwell setting becomes a threshold between ordinary domestic life and Hillé’s inward questioning.",
+            "author_bio": "Brazilian poet, playwright, and novelist whose bold work explores desire, the body, God, and the limits of language.",
+            "atmosphere": "Tense, intimate, and unsettled.",
+            "pacing": "Voice- and character-led, with a strong sense of place.",
+            "difficulty": "Approachable to moderate; some historical or cultural context adds depth.",
+            "length": "Novel / poetry collection as titled."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives are shaped by place, history, and the stories people tell."
+            },
+            {
+              "theme": "Power and belonging",
+              "description": "The book examines who has agency and what it costs to find a place in the world."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

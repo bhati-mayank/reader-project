@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f2e9" />
+    <title>Book — Reader</title>
+    <style>
+      @view-transition { navigation: auto; }
+      @keyframes route-fade-in { from { opacity: 0; } to { opacity: 1; } }
+      ::view-transition-new(root) { animation: route-fade-in 180ms ease-out both; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } ::view-transition-new(root) { animation: none; } .quote-overlay, .cover-title { transition: none; } }
+
+      :root {
+        color-scheme: light;
+        --paper: #f4f2e9;
+        --card: #fffdf8;
+        --ink: #253229;
+        --muted: #536254;
+        --line: #d9ddd1;
+        --green: #355e40;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: radial-gradient(circle at 84% 0, rgba(92, 128, 89, .10), transparent 28%), var(--paper);
+        font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      a:focus-visible, button:focus-visible { outline: 3px solid #416d4b; outline-offset: 3px; }
+      .shell { width: min(1120px, 92%); margin: auto; }
+      .site-nav {
+        position: sticky; top: 0; z-index: 10;
+        display: flex; align-items: center; justify-content: space-between; gap: 20px;
+        min-height: 78px; padding: 12px 0;
+        border-bottom: 1px solid var(--line);
+        background: rgba(244, 242, 233, .96); backdrop-filter: blur(12px);
+      }
+      .brand { color: var(--ink); text-decoration: none; font: 30px Georgia, serif; letter-spacing: -1px; white-space: nowrap; }
+      .brand span { color: #416d4b; }
+      .nav-links, .nav-actions { display: flex; align-items: center; gap: 10px; }
+      .nav-links a, .nav-actions a, .nav-actions button {
+        display: inline-flex; align-items: center; justify-content: center;
+        min-height: 42px; padding: 8px 14px; border: 1px solid #cfd5c9; border-radius: 999px;
+        background: var(--card); color: #34483a; font: 15px Arial, sans-serif; text-decoration: none; cursor: pointer;
+      }
+      .nav-links a:hover, .nav-actions a:hover, .nav-actions button:hover { background: #edf3e9; border-color: #416d4b; }
+      .nav-links a[aria-current="page"] { background: #e5eddf; color: #2f5739; border-color: #a9bba7; }
+      .nav-actions a.signup { color: #fff; background: var(--green); border-color: var(--green); }
+      main { padding: 38px 0 90px; }
+      .back-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 700; text-decoration: none; }
+      .back-link:hover { text-decoration: underline; }
+      .book-hero { display: grid; grid-template-columns: minmax(220px, 330px) 1fr; gap: clamp(30px, 7vw, 90px); align-items: center; margin: 20px 0 70px; }
+      .cover {
+        position: relative; overflow: hidden; display: grid; place-items: end start; min-height: 430px; width: 100%; padding: 30px;
+        border-radius: 8px 18px 18px 8px; color: #fff;
+        background: linear-gradient(150deg, #355e40, #987257 85%);
+        box-shadow: 12px 18px 36px rgba(48, 54, 43, .18), inset 7px 0 0 rgba(255,255,255,.12);
+        font: clamp(26px, 4vw, 38px)/1.12 Georgia, serif; text-align: left; cursor: pointer;
+        border-top: 0; border-right: 0; border-bottom: 0;
+      }
+      .cover-wrap { width: min(100%, 330px); }
+      .cover-title { position: relative; z-index: 1; transition: opacity .18s ease; }
+      .quote-overlay { position: absolute; inset: 0; z-index: 2; display: grid; align-content: center; gap: 16px; padding: 28px; color: #fff; background: rgba(25, 42, 30, .96); opacity: 0; transform: translateY(8px); transition: opacity .18s ease, transform .18s ease; pointer-events: none; }
+      .quote-overlay q { font: clamp(19px, 2.5vw, 25px)/1.45 Georgia, serif; }
+      .quote-overlay .cover-note-text { font: clamp(18px, 2.3vw, 23px)/1.55 Georgia, serif; }
+      .quote-label { display: block; color: #dce7d7; font: 800 11px/1.4 Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+      .quote-overlay cite { color: #dce7d7; font: 13px/1.5 Arial, sans-serif; }
+      .cover:hover .quote-overlay, .cover:focus-visible .quote-overlay, .cover.is-quote-visible .quote-overlay { opacity: 1; transform: translateY(0); }
+      .cover:hover .cover-title, .cover:focus-visible .cover-title, .cover.is-quote-visible .cover-title { opacity: 0; }
+      .cover-hint { margin: 12px 0 0; color: var(--muted); font-size: 13px; text-align: center; }
+      .cover-source { display: block; margin-top: 5px; color: var(--green); font-size: 13px; font-weight: 700; text-align: center; text-underline-offset: 3px; }
+      .eyebrow { margin: 0 0 12px; color: var(--green); font-size: 14px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+      h1 { max-width: 780px; margin: 0; font: clamp(42px, 7vw, 72px)/1.04 Georgia, serif; letter-spacing: -.035em; }
+      .author-line { margin: 18px 0; color: var(--muted); font-size: 19px; }
+      .author-line a { color: var(--green); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+      .description { max-width: 720px; color: #435247; font-size: 18px; line-height: 1.8; }
+      .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+      .chip { padding: 7px 12px; border: 1px solid #d1d8cb; border-radius: 999px; background: #e8eee5; color: #365640; font-size: 14px; }
+      .detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+      .detail-card { padding: clamp(22px, 4vw, 34px); border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+      .detail-card h2 { margin: 0 0 12px; font: 30px/1.2 Georgia, serif; }
+      .detail-card p { margin: 0; color: #435247; }
+      .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .fact { padding: 16px; border-radius: 12px; background: #edf1e8; }
+      .fact span { display: block; color: var(--muted); font-size: 14px; }
+      .fact strong { color: var(--ink); font-size: 16px; }
+      .themes { display: grid; gap: 12px; }
+      .theme { padding-top: 12px; border-top: 1px solid var(--line); }
+      .theme h3 { margin: 0 0 4px; font: 20px Georgia, serif; }
+      .theme p { color: var(--muted); }
+      .editorial-notes { margin: 0 0 18px; }
+      .editorial-intro { max-width: 720px; margin: -2px 0 20px; color: var(--muted); }
+      .note-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+      .note-card { padding: 20px; border: 1px solid var(--line); border-radius: 13px; background: #edf1e8; }
+      .note-kind { display: inline-block; margin: 0 0 9px; padding: 4px 8px; border: 1px solid #c6d3c3; border-radius: 999px; color: #405946; background: #f7f8f2; font: 800 11px/1.3 Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+      .note-card h3 { margin: 0 0 8px; font: 20px/1.2 Georgia, serif; }
+      .note-card p { margin: 0; color: #435247; font-size: 16px; line-height: 1.7; }
+      .note-source { display: inline-block; margin-top: 12px; color: var(--green); font-size: 14px; font-weight: 700; text-underline-offset: 3px; }
+      .synopsis-label { margin: 26px 0 0; color: var(--green); font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+      .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+      .crumbs a { color: var(--green); text-underline-offset: 3px; }
+      .loading, .error { max-width: 720px; margin: 42px auto; padding: 28px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); color: var(--muted); }
+      .error { color: #7c332d; }
+      .error button { margin-top: 12px; padding: 11px 16px; border: 0; border-radius: 9px; color: white; background: var(--green); cursor: pointer; font: inherit; }
+      [hidden] { display: none !important; }
+      @media (max-width: 820px) {
+        .site-nav { flex-wrap: wrap; }
+        .nav-links { order: 3; width: 100%; overflow-x: auto; }
+        .nav-links a { flex: 0 0 auto; }
+        .book-hero { grid-template-columns: minmax(180px, 270px) 1fr; gap: 28px; }
+        .cover { min-height: 350px; }
+      }
+      @media (max-width: 600px) {
+        .site-nav { gap: 8px; }
+        .nav-actions { margin-left: auto; }
+        .nav-actions a, .nav-actions button, .nav-links a { min-height: 44px; padding: 8px 11px; font-size: 14px; }
+        main { padding-top: 22px; }
+        .book-hero { grid-template-columns: 1fr; gap: 28px; margin: 14px 0 44px; }
+        .cover { min-height: 300px; width: min(100%, 280px); }
+        .description { font-size: 17px; }
+        .detail-grid { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="site-nav">
+        <a class="brand" href="/" aria-label="Reader home">reader<span>.</span></a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a id="home-link" href="/">Home</a>
+        <a id="books-link" href="/books#discover" aria-current="page">Books</a>
+          <a href="/authors.html">Authors</a>
+          <a href="/regions.html">Regions</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="/login">Log in</a>
+          <a class="signup" href="/signup">Create account</a>
+        </div>
+      </header>
+
+      <main>
+        <a id="back-link" class="back-link" href="/books#discover">← Back to results</a>
+        <p id="loading" class="loading" role="status">Loading book details…</p>
+        <section id="book-content" hidden></section>
+        <section id="error" class="error" role="alert" hidden>
+          <strong>We couldn’t load this book.</strong>
+          <p id="error-message">Check your connection and try again.</p>
+          <button id="retry" type="button">Try again</button>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      const params = new URLSearchParams(location.search);
+      const match = location.pathname.match(/^\/book\/(\d+)\/?$/);
+      const bookId = Number(match?.[1] || params.get("id"));
+      const filters = new URLSearchParams();
+      for (const key of ["genres", "moods", "q"]) {
+        const value = params.get(key);
+        if (value) filters.set(key, value);
+      }
+      function withBrowseContext(path) {
+        const target = new URL(path, location.origin);
+        for (const [key, value] of filters) target.searchParams.set(key, value);
+        return `${target.pathname}${target.search}${target.hash}`;
+      }
+      const resultsUrl = `/books${filters.size ? `?${filters.toString()}` : ""}#discover`;
+      document.querySelector("#back-link").href = resultsUrl;
+      document.querySelector("#books-link").href = resultsUrl;
+      document.querySelectorAll('a[href="/authors.html"], a[href="/regions.html"]').forEach((link) => {
+        link.href = withBrowseContext(link.getAttribute("href"));
+      });
+      const backLink = document.querySelector("#back-link");
+      try {
+        const referrer = new URL(document.referrer);
+        if (referrer.origin === location.origin) {
+          if (referrer.pathname === "/author.html") backLink.textContent = "← Back to author";
+          else if (referrer.pathname === "/regions.html") backLink.textContent = "← Back to regions";
+          backLink.addEventListener("click", (event) => {
+            if (history.length > 1) {
+              event.preventDefault();
+              history.back();
+            }
+          });
+        }
+      } catch {}
+      document.title = "Book — Reader";
+
+      function escapeHtml(value) {
+        return String(value ?? "").replace(/[&<>"']/g, (char) => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;",
+        })[char]);
+      }
+
+      function textBlock(value) {
+        const text = String(value || "").trim();
+        return text ? `<p>${escapeHtml(text)}</p>` : "";
+      }
+
+      async function loadBook() {
+        const loading = document.querySelector("#loading");
+        const error = document.querySelector("#error");
+        const content = document.querySelector("#book-content");
+        loading.hidden = false;
+        error.hidden = true;
+        content.hidden = true;
+
+        if (!Number.isInteger(bookId) || bookId <= 0) {
+          document.querySelector("#error-message").textContent = "This book link is missing a valid ID.";
+          loading.hidden = true;
+          error.hidden = false;
+          return;
+        }
+
+        try {
+          const response = await fetch(`/api/book/${bookId}`);
+          const book = await response.json();
+          if (!response.ok) throw new Error(book.error || "Could not load the book.");
+
+          document.title = `${book.title} — Reader`;
+          const authorPlace = [book.author?.country?.name, book.author?.region?.name].filter(Boolean).join(" · ");
+          const tags = [...(book.genres || []), ...(book.moods || [])]
+            .map((item) => `<span class="chip">${escapeHtml(item.name)}</span>`).join("");
+          const themes = (book.themes || []).map((theme) => `
+            <article class="theme"><h3>${escapeHtml(theme.theme)}</h3>${textBlock(theme.description)}</article>
+          `).join("");
+          const notes = (book.editorial?.notes || []).map((note) => `
+            <article class="note-card">
+              ${note.kind ? `<span class="note-kind">${escapeHtml(note.kind)}</span>` : ""}
+              <h3>${escapeHtml(note.label)}</h3>
+              ${textBlock(note.text)}
+              ${note.source?.url ? `<a class="note-source" href="${escapeHtml(note.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(note.source.label || "Read more")} ↗</a>` : ""}
+            </article>
+          `).join("");
+          const titleNote = book.editorial?.titleNote;
+          const quote = book.editorial?.quote;
+          const coverSource = quote?.source;
+          const facts = [
+            ["Atmosphere", book.content?.atmosphere],
+            ["Pacing", book.content?.pacing],
+            ["Difficulty", book.content?.difficulty],
+            ["Length", book.content?.length],
+          ].filter(([, value]) => value).map(([label, value]) => `
+            <div class="fact"><span>${escapeHtml(label)}</span><strong>${escapeHtml(value)}</strong></div>
+          `).join("");
+          const isPlaceholder = (value) => /^(the work reflects the literary and historical world|the work reflects the cultural and historical context)/i.test(String(value || "").trim());
+          const sections = [
+            ["About this book", book.content?.about],
+            ["The story behind it", book.content?.story_behind],
+            ["Historical context", book.content?.historical_context],
+          ].filter(([title, value]) => value && !isPlaceholder(value) && !(title === "About this book" && value.trim() === String(book.description || "").trim())).map(([title, value]) => `
+            <article class="detail-card"><h2>${escapeHtml(title)}</h2>${textBlock(value)}</article>
+          `).join("");
+          const authorProfile = book.author?.profile || {};
+          const authorContext = [
+            ["Why they matter", authorProfile.whyTheyMatter],
+            ["Literary style", authorProfile.literaryStyle],
+            ["Influences", authorProfile.influences],
+            ["Major themes", authorProfile.majorThemes],
+          ].filter(([, value]) => value && !isPlaceholder(value));
+
+          content.innerHTML = `
+            <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="${escapeHtml(resultsUrl)}">Books</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(book.title)}</span></nav>
+            <article class="book-hero">
+              <div class="cover-wrap">
+                <button class="cover" type="button" aria-pressed="false" aria-label="${quote?.text ? `Reveal a quote from ${escapeHtml(book.title)}` : `No sourced quotation is available yet for ${escapeHtml(book.title)}`}" aria-describedby="book-cover-note">
+                  <span class="cover-title">${escapeHtml(book.title)}</span>
+                  <span id="book-cover-note" class="quote-overlay">
+                    ${quote?.text
+                      ? `<span class="quote-label">From the book</span><q>${escapeHtml(quote.text)}</q><cite>— ${escapeHtml(quote.attribution || book.title)}${quote.source?.label ? ` · ${escapeHtml(quote.source.label)}` : ""}</cite>`
+                      : `<span class="quote-label">Quote being researched</span><span class="cover-note-text">A verified passage from this book will appear here.</span>`}
+                  </span>
+                </button>
+                <p class="cover-hint">${quote?.text ? "Hover, focus, or tap for a line from the book" : "A sourced quote is not available for this title yet"}</p>
+                ${coverSource?.url ? `<a class="cover-source" href="${escapeHtml(coverSource.url)}" target="_blank" rel="noopener noreferrer">Quote source: ${escapeHtml(coverSource.label || "Read more")} ↗</a>` : ""}
+              </div>
+              <div>
+                <p class="eyebrow">A book from the Reader library</p>
+                <h1>${escapeHtml(book.title)}</h1>
+                <p class="author-line">by <a href="${escapeHtml(withBrowseContext(`/author.html?id=${Number(book.author.id)}`))}">${escapeHtml(book.author.name)}</a></p>
+                ${authorPlace ? `<p class="author-line">${escapeHtml(authorPlace)}</p>` : ""}
+                <p class="synopsis-label">Spoiler-free synopsis</p>
+                ${textBlock(book.description || "A fuller spoiler-free introduction is being researched for this title.")}
+                ${tags ? `<div class="chips" aria-label="Genres and moods">${tags}</div>` : ""}
+              </div>
+            </article>
+            ${titleNote?.text ? `<section class="detail-card editorial-notes"><p class="eyebrow">The title</p><h2>Why this name?</h2>${textBlock(titleNote.text)}${titleNote.source?.url ? `<a class="note-source" href="${escapeHtml(titleNote.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(titleNote.source.label || "Read more")} ↗</a>` : ""}</section>` : ""}
+            ${notes ? `<section class="detail-card editorial-notes"><p class="eyebrow">A few rabbit holes</p><h2>Little things worth knowing</h2><p class="editorial-intro">True stories, strange details, and the occasional unresolved legend behind the book.</p><div class="note-grid">${notes}</div></section>` : ""}
+            <div class="detail-grid">
+              ${sections}
+              ${facts ? `<section class="detail-card"><h2>At a glance</h2><div class="facts">${facts}</div></section>` : ""}
+              ${themes ? `<section class="detail-card"><h2>Themes</h2><div class="themes">${themes}</div></section>` : ""}
+              <section class="detail-card">
+                <h2>Explore the author</h2>
+                ${textBlock(book.author?.profile?.biography)}
+                ${authorContext.length ? `<div class="themes">${authorContext.map(([label, value]) => `<article class="theme"><h3>${escapeHtml(label)}</h3>${textBlock(value)}</article>`).join("")}</div>` : ""}
+                <a class="back-link" href="${escapeHtml(withBrowseContext(`/author.html?id=${Number(book.author.id)}`))}">Read about ${escapeHtml(book.author.name)} →</a>
+              </section>
+            </div>
+          `;
+          loading.hidden = true;
+          content.hidden = false;
+        } catch (error) {
+          document.querySelector("#error-message").textContent = error.message;
+          loading.hidden = true;
+          document.querySelector("#error").hidden = false;
+        }
+      }
+
+      document.querySelector("#retry").addEventListener("click", loadBook);
+      document.addEventListener("click", (event) => {
+        const cover = event.target.closest(".cover");
+        if (cover) {
+          const isVisible = cover.classList.toggle("is-quote-visible");
+          cover.setAttribute("aria-pressed", String(isVisible));
+        }
+        else {
+          const visibleCover = document.querySelector(".cover.is-quote-visible");
+          visibleCover?.classList.remove("is-quote-visible");
+          visibleCover?.setAttribute("aria-pressed", "false");
+        }
+      });
+      loadBook();
+    </script>
+  </body>
+</html>

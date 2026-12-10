@@ -1,0 +1,870 @@
+{
+  "geography": [
+    {
+      "name": "North America",
+      "description": "A broad literary region shaped by diverse cultures, histories, identities, and modern literary movements.",
+      "countries": [
+        {
+          "name": "United States",
+          "description": "A diverse literary tradition shaped by regional voices, social change, experimentation, and a wide range of cultural experiences."
+        },
+        {
+          "name": "Canada",
+          "description": "A multilingual literary tradition shaped by Indigenous nations, migration, regional histories, and changing ideas of identity."
+        }
+      ]
+    },
+    {
+      "name": "Latin America",
+      "description": "Literatures shaped by Indigenous histories, colonial encounters, migration, political change, and many languages.",
+      "countries": [
+        {
+          "name": "Mexico",
+          "description": "A literary tradition shaped by Indigenous cultures, revolution, political change, and formal experimentation."
+        },
+        {
+          "name": "Cuba",
+          "description": "A literary tradition shaped by colonialism, revolution, migration, and multilingual cultural exchange."
+        },
+        {
+          "name": "Dominican Republic",
+          "description": "A literary tradition shaped by colonial history, dictatorship, migration, and diaspora."
+        },
+        {
+          "name": "Jamaica",
+          "description": "A literary tradition shaped by African diasporic culture, colonial history, Creole languages, and independence."
+        },
+        {
+          "name": "Haiti",
+          "description": "A literary tradition shaped by revolution, Creole and French, political struggle, and diaspora."
+        },
+        {
+          "name": "Argentina",
+          "description": "A literary tradition shaped by urban modernity, political upheaval, formal experimentation, and the fantastic."
+        },
+        {
+          "name": "Colombia",
+          "description": "A literary tradition shaped by regional landscapes, political violence, memory, and globally influential fiction."
+        },
+        {
+          "name": "Brazil",
+          "description": "A multilingual literary culture shaped by regional histories, modernism, social struggle, and formal innovation."
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "author": {
+        "name": "Herman Melville",
+        "country": "United States",
+        "region": "North America",
+        "biography": "American novelist, sailor, and short-story writer whose fiction turns maritime experience into philosophical inquiry.",
+        "literary_period": "19th- and 20th-century literature",
+        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
+        "historical_context": "Moby-Dick transformed a whaling voyage into a searching novel about obsession, knowledge, nature, and the limits of human control.",
+        "why_they_matter": "Moby-Dick transformed a whaling voyage into a searching novel about obsession, knowledge, nature, and the limits of human control.",
+        "where_to_start": "Moby-Dick"
+      },
+      "books": [
+        {
+          "title": "Moby-Dick",
+          "description": "A whaling ship’s voyage becomes a consuming pursuit when Captain Ahab turns the crew toward the white whale that took his leg.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A whaling ship’s voyage becomes a consuming pursuit when Captain Ahab turns the crew toward the white whale that took his leg.",
+            "story_behind": "Before becoming a writer, Melville sailed on merchant and whaling ships; those voyages informed Moby-Dick and other sea stories.",
+            "historical_context": "The work reflects its literary period and the social world in which Herman Melville wrote.",
+            "author_bio": "American novelist, sailor, and short-story writer whose fiction turns maritime experience into philosophical inquiry.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        },
+        {
+          "title": "Bartleby the Scrivener",
+          "description": "A Wall Street lawyer tries to understand a copyist whose quiet refusal to work unsettles the routines of the office.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A Wall Street lawyer tries to understand a copyist whose quiet refusal to work unsettles the routines of the office.",
+            "story_behind": "Before becoming a writer, Melville sailed on merchant and whaling ships; those voyages informed Moby-Dick and other sea stories.",
+            "historical_context": "The work reflects its literary period and the social world in which Herman Melville wrote.",
+            "author_bio": "American novelist, sailor, and short-story writer whose fiction turns maritime experience into philosophical inquiry.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Nathaniel Hawthorne",
+        "country": "United States",
+        "region": "North America",
+        "biography": "American novelist and short-story writer known for examining Puritan history, guilt, secrecy, and moral consequence.",
+        "literary_period": "19th- and 20th-century literature",
+        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
+        "historical_context": "His stories and novels turned New England’s Puritan past into psychologically complex fiction.",
+        "why_they_matter": "His stories and novels turned New England’s Puritan past into psychologically complex fiction.",
+        "where_to_start": "The Scarlet Letter"
+      },
+      "books": [
+        {
+          "title": "The Scarlet Letter",
+          "description": "In a Puritan settlement, Hester Prynne faces public punishment and private scrutiny after giving birth outside marriage.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "In a Puritan settlement, Hester Prynne faces public punishment and private scrutiny after giving birth outside marriage.",
+            "story_behind": "Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
+            "historical_context": "The work reflects its literary period and the social world in which Nathaniel Hawthorne wrote.",
+            "author_bio": "American novelist and short-story writer known for examining Puritan history, guilt, secrecy, and moral consequence.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        },
+        {
+          "title": "The House of the Seven Gables",
+          "description": "A New England family lives beneath the shadow of an old house and the history attached to its land.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A New England family lives beneath the shadow of an old house and the history attached to its land.",
+            "story_behind": "Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
+            "historical_context": "The work reflects its literary period and the social world in which Nathaniel Hawthorne wrote.",
+            "author_bio": "American novelist and short-story writer known for examining Puritan history, guilt, secrecy, and moral consequence.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Mark Twain",
+        "country": "United States",
+        "region": "North America",
+        "biography": "American novelist, humorist, lecturer, and travel writer whose work drew on the Mississippi River and vernacular speech.",
+        "literary_period": "19th- and 20th-century literature",
+        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
+        "historical_context": "Twain helped make regional American speech and humor central to the novel, while his best-known books confront race and freedom.",
+        "why_they_matter": "Twain helped make regional American speech and humor central to the novel, while his best-known books confront race and freedom.",
+        "where_to_start": "Adventures of Huckleberry Finn"
+      },
+      "books": [
+        {
+          "title": "Adventures of Huckleberry Finn",
+          "description": "Huck travels down the Mississippi with Jim, encountering a society whose laws and customs test his sense of right and wrong.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Huck travels down the Mississippi with Jim, encountering a society whose laws and customs test his sense of right and wrong.",
+            "story_behind": "“Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
+            "historical_context": "The work reflects its literary period and the social world in which Mark Twain wrote.",
+            "author_bio": "American novelist, humorist, lecturer, and travel writer whose work drew on the Mississippi River and vernacular speech.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        },
+        {
+          "title": "The Adventures of Tom Sawyer",
+          "description": "Tom Sawyer turns boyhood in a Mississippi River town into a string of schemes, games, and unexpected danger.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Tom Sawyer turns boyhood in a Mississippi River town into a string of schemes, games, and unexpected danger.",
+            "story_behind": "“Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
+            "historical_context": "The work reflects its literary period and the social world in which Mark Twain wrote.",
+            "author_bio": "American novelist, humorist, lecturer, and travel writer whose work drew on the Mississippi River and vernacular speech.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Walt Whitman",
+        "country": "United States",
+        "region": "North America",
+        "biography": "American poet, essayist, and journalist whose free verse expanded the scale and sound of English-language poetry.",
+        "literary_period": "19th- and 20th-century literature",
+        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
+        "historical_context": "Leaves of Grass helped establish a distinctly expansive American poetic voice and influenced generations of poets.",
+        "why_they_matter": "Leaves of Grass helped establish a distinctly expansive American poetic voice and influenced generations of poets.",
+        "where_to_start": "Leaves of Grass"
+      },
+      "books": [
+        {
+          "title": "Leaves of Grass",
+          "description": "Whitman’s evolving collection celebrates the body, democracy, work, nature, and the many voices of a changing America.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Whitman’s evolving collection celebrates the body, democracy, work, nature, and the many voices of a changing America.",
+            "story_behind": "Whitman published the first edition of Leaves of Grass himself in 1855 and continued revising the book throughout his life.",
+            "historical_context": "The work reflects its literary period and the social world in which Walt Whitman wrote.",
+            "author_bio": "American poet, essayist, and journalist whose free verse expanded the scale and sound of English-language poetry.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Emily Dickinson",
+        "country": "United States",
+        "region": "North America",
+        "biography": "American poet whose compressed lyrics explore death, nature, faith, perception, and the inner life.",
+        "literary_period": "19th- and 20th-century literature",
+        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
+        "historical_context": "Her startling compression, slant rhyme, and unconventional punctuation became central to modern poetry.",
+        "why_they_matter": "Her startling compression, slant rhyme, and unconventional punctuation became central to modern poetry.",
+        "where_to_start": "The Complete Poems"
+      },
+      "books": [
+        {
+          "title": "The Complete Poems",
+          "description": "A broad gathering of Dickinson’s concise, formally adventurous poems about death, nature, faith, and perception.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A broad gathering of Dickinson’s concise, formally adventurous poems about death, nature, faith, and perception.",
+            "story_behind": "Only a small number of Dickinson’s poems appeared during her lifetime; her family found a large body of poems after her death, and early editors altered their punctuation and form.",
+            "historical_context": "The work reflects its literary period and the social world in which Emily Dickinson wrote.",
+            "author_bio": "American poet whose compressed lyrics explore death, nature, faith, perception, and the inner life.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Henry James",
+        "country": "United States",
+        "region": "North America",
+        "biography": "American-born novelist and critic who became a central figure in transatlantic fiction and psychological realism.",
+        "literary_period": "19th- and 20th-century literature",
+        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
+        "historical_context": "James made point of view and consciousness major engines of the modern novel.",
+        "why_they_matter": "James made point of view and consciousness major engines of the modern novel.",
+        "where_to_start": "The Portrait of a Lady"
+      },
+      "books": [
+        {
+          "title": "The Portrait of a Lady",
+          "description": "Isabel Archer travels from America to Europe and must reckon with the choices made in the name of independence.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Isabel Archer travels from America to Europe and must reckon with the choices made in the name of independence.",
+            "story_behind": "James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
+            "historical_context": "The work reflects its literary period and the social world in which Henry James wrote.",
+            "author_bio": "American-born novelist and critic who became a central figure in transatlantic fiction and psychological realism.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        },
+        {
+          "title": "The Turn of the Screw",
+          "description": "A governess at an isolated country house becomes convinced that the children in her care are threatened by unseen visitors.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "A governess at an isolated country house becomes convinced that the children in her care are threatened by unseen visitors.",
+            "story_behind": "James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
+            "historical_context": "The work reflects its literary period and the social world in which Henry James wrote.",
+            "author_bio": "American-born novelist and critic who became a central figure in transatlantic fiction and psychological realism.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "F. Scott Fitzgerald",
+        "country": "United States",
+        "region": "North America",
+        "biography": "F. Scott Fitzgerald is a writer represented in this canon through selected works from United States.",
+        "literary_period": "Literary tradition represented in the global canon",
+        "literary_style": "A distinctive voice shaped by language, place, and history.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Memory, identity, belonging, power, and social change.",
+        "historical_context": "These works offer a route into the literary history and cultural life of United States.",
+        "why_they_matter": "These works offer a route into the literary history and cultural life of United States.",
+        "where_to_start": "Tender Is the Night"
+      },
+      "books": [
+        {
+          "title": "Tender Is the Night",
+          "description": "An American psychiatrist and his wife build a life among expatriates on the French Riviera, where affection and ambition shift over time.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "An American psychiatrist and his wife build a life among expatriates on the French Riviera, where affection and ambition shift over time.",
+            "historical_context": "The work reflects its literary period and the social world in which F. Scott Fitzgerald wrote.",
+            "author_bio": "F. Scott Fitzgerald is a writer represented in this canon through selected works from United States.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Ernest Hemingway",
+        "country": "United States",
+        "region": "North America",
+        "biography": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
+        "literary_period": "19th- and 20th-century literature",
+        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
+        "historical_context": "His controlled, understated style became one of the most influential approaches to modern prose.",
+        "why_they_matter": "His controlled, understated style became one of the most influential approaches to modern prose.",
+        "where_to_start": "The Old Man and the Sea"
+      },
+      "books": [
+        {
+          "title": "The Old Man and the Sea",
+          "description": "An aging Cuban fisherman returns to sea after a long run of bad luck and hooks an enormous marlin far from shore.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "An aging Cuban fisherman returns to sea after a long run of bad luck and hooks an enormous marlin far from shore.",
+            "story_behind": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
+            "historical_context": "The work reflects its literary period and the social world in which Ernest Hemingway wrote.",
+            "author_bio": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        },
+        {
+          "title": "A Farewell to Arms",
+          "description": "An American ambulance driver and a British nurse fall in love amid the Italian front of the First World War.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "An American ambulance driver and a British nurse fall in love amid the Italian front of the First World War.",
+            "story_behind": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
+            "historical_context": "The work reflects its literary period and the social world in which Ernest Hemingway wrote.",
+            "author_bio": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        },
+        {
+          "title": "For Whom the Bell Tolls",
+          "description": "An American volunteer joins a Spanish guerrilla band on a mission during the Spanish Civil War.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "An American volunteer joins a Spanish guerrilla band on a mission during the Spanish Civil War.",
+            "story_behind": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
+            "historical_context": "The work reflects its literary period and the social world in which Ernest Hemingway wrote.",
+            "author_bio": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "William Faulkner",
+        "country": "United States",
+        "region": "North America",
+        "biography": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South.",
+        "literary_period": "19th- and 20th-century literature",
+        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
+        "historical_context": "His shifting timelines, multiple voices, and invented county changed the possibilities of the modern novel.",
+        "why_they_matter": "His shifting timelines, multiple voices, and invented county changed the possibilities of the modern novel.",
+        "where_to_start": "The Sound and the Fury"
+      },
+      "books": [
+        {
+          "title": "The Sound and the Fury",
+          "description": "The decline of a Southern family is told through fractured memories and sharply different points of view.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "The decline of a Southern family is told through fractured memories and sharply different points of view.",
+            "story_behind": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
+            "historical_context": "The work reflects its literary period and the social world in which William Faulkner wrote.",
+            "author_bio": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        },
+        {
+          "title": "As I Lay Dying",
+          "description": "A rural family carries the body of its matriarch across Mississippi, each member narrating a different part of the journey.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A rural family carries the body of its matriarch across Mississippi, each member narrating a different part of the journey.",
+            "story_behind": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
+            "historical_context": "The work reflects its literary period and the social world in which William Faulkner wrote.",
+            "author_bio": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        },
+        {
+          "title": "Absalom, Absalom!",
+          "description": "The rise and collapse of a Southern family are reconstructed through layered, sometimes conflicting memories.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "The rise and collapse of a Southern family are reconstructed through layered, sometimes conflicting memories.",
+            "story_behind": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
+            "historical_context": "The work reflects its literary period and the social world in which William Faulkner wrote.",
+            "author_bio": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "John Steinbeck",
+        "country": "United States",
+        "region": "North America",
+        "biography": "John Steinbeck is a writer represented in this canon through selected works from United States.",
+        "literary_period": "Literary tradition represented in the global canon",
+        "literary_style": "A distinctive voice shaped by language, place, and history.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Memory, identity, belonging, power, and social change.",
+        "historical_context": "These works offer a route into the literary history and cultural life of United States.",
+        "why_they_matter": "These works offer a route into the literary history and cultural life of United States.",
+        "where_to_start": "East of Eden"
+      },
+      "books": [
+        {
+          "title": "East of Eden",
+          "description": "Two California families live through inheritance, rivalry, and the possibility of choosing a different path.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Two California families live through inheritance, rivalry, and the possibility of choosing a different path.",
+            "historical_context": "The work reflects its literary period and the social world in which John Steinbeck wrote.",
+            "author_bio": "John Steinbeck is a writer represented in this canon through selected works from United States.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        },
+        {
+          "title": "Of Mice and Men",
+          "description": "Two migrant workers travel through Depression-era California in search of work and a more secure life.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Two migrant workers travel through Depression-era California in search of work and a more secure life.",
+            "historical_context": "The work reflects its literary period and the social world in which John Steinbeck wrote.",
+            "author_bio": "John Steinbeck is a writer represented in this canon through selected works from United States.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Ursula K. Le Guin",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Ursula K. Le Guin is a writer represented in this canon through selected works from United States.",
+        "literary_period": "Literary tradition represented in the global canon",
+        "literary_style": "A distinctive voice shaped by language, place, and history.",
+        "influences": "The languages, histories, and social worlds of United States.",
+        "major_themes": "Memory, identity, belonging, power, and social change.",
+        "historical_context": "These works offer a route into the literary history and cultural life of United States.",
+        "why_they_matter": "These works offer a route into the literary history and cultural life of United States.",
+        "where_to_start": "The Left Hand of Darkness"
+      },
+      "books": [
+        {
+          "title": "The Left Hand of Darkness",
+          "description": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
+            "historical_context": "The work reflects its literary period and the social world in which Ursula K. Le Guin wrote.",
+            "author_bio": "Ursula K. Le Guin is a writer represented in this canon through selected works from United States.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        },
+        {
+          "title": "The Dispossessed",
+          "description": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
+            "historical_context": "The work reflects its literary period and the social world in which Ursula K. Le Guin wrote.",
+            "author_bio": "Ursula K. Le Guin is a writer represented in this canon through selected works from United States.",
+            "atmosphere": "Vivid, character-led, and attentive to its setting.",
+            "pacing": "Led by voice and the choices facing its characters.",
+            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Identity and belonging",
+              "description": "Characters negotiate who they are and where they belong."
+            },
+            {
+              "theme": "Power and society",
+              "description": "Private lives meet wider social expectations and historical change."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

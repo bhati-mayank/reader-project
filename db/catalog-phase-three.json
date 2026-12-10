@@ -1,0 +1,551 @@
+{
+  "geography": [],
+  "library": [
+    {
+      "author": {
+        "name": "Alice Munro",
+        "country": "Canada",
+        "region": "North America",
+        "biography": "Alice Munro was a Canadian short-story writer whose precise, quietly daring fiction follows ordinary lives across years and generations.",
+        "literary_period": "20th-century and contemporary literature",
+        "literary_style": "Psychological realism, shifts in chronology, precise detail, and open-ended conclusions.",
+        "influences": "Rural Ontario, family life, modern short fiction, and the rhythms of small-town communities.",
+        "major_themes": "Memory, love, time, class, family, and the hidden turns of ordinary lives.",
+        "historical_context": "Munro wrote during a period when the short story was often treated as secondary to the novel, demonstrating its capacity for large-scale emotional and social portraits.",
+        "why_they_matter": "She transformed the modern short story through narrative compression, temporal shifts, and intimate social observation.",
+        "where_to_start": "Runaway for stories of choice and consequence; Dear Life for a late-career collection that includes autobiographical sketches."
+      },
+      "books": [
+        {
+          "title": "Runaway",
+          "description": "A collection of stories about women facing difficult choices, quiet ruptures, and the complicated pull of home.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A story collection about love, freedom, regret, and the lives people imagine they might have lived.",
+            "story_behind": "Munro’s stories often leap forward and backward in time, letting small moments acquire new meanings as a life unfolds.",
+            "historical_context": "Published in 2004, the collection reflects Munro’s continuing focus on rural Ontario and women’s interior lives.",
+            "author_bio": "Alice Munro was a Canadian short-story writer and Nobel laureate.",
+            "atmosphere": "Quiet, intimate, and emotionally surprising.",
+            "pacing": "Measured stories with sudden shifts in time and perspective.",
+            "difficulty": "Approachable prose with subtle structural turns.",
+            "length": "Story collection."
+          },
+          "themes": [
+            {
+              "theme": "Choice and consequence",
+              "description": "A decision that looks small in the moment can redirect an entire life."
+            },
+            {
+              "theme": "Home and escape",
+              "description": "The stories examine both the desire to leave and the ties that pull people back."
+            }
+          ]
+        },
+        {
+          "title": "Dear Life",
+          "description": "Munro’s final story collection moves between invented lives and four autobiographical pieces that revisit the places and relationships of her childhood.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A late collection about memory, family, aging, and how a life becomes a story.",
+            "story_behind": "The book closes with four pieces Munro called “not quite stories,” drawing directly on childhood and family memories.",
+            "historical_context": "Published in 2012, it was her last collection of new stories.",
+            "author_bio": "Alice Munro was a Canadian short-story writer whose work often returned to rural Ontario.",
+            "atmosphere": "Reflective, lucid, and quietly moving.",
+            "pacing": "Stories move through time by association rather than strict chronology.",
+            "difficulty": "Accessible prose with emotional and temporal complexity.",
+            "length": "Story collection."
+          },
+          "themes": [
+            {
+              "theme": "Memory and invention",
+              "description": "The book lets remembered experience sit beside fiction without making the boundary simple."
+            },
+            {
+              "theme": "Family and time",
+              "description": "Childhood relationships are reconsidered from the distance of later life."
+            }
+          ]
+        },
+        {
+          "title": "The Moons of Jupiter",
+          "description": "A celebrated collection of stories follows people through family change, aging, romance, and the uneasy work of understanding one another.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A story collection about relationships, time, and the fragile ways people make sense of each other.",
+            "story_behind": "The title story follows a daughter visiting her aging father in hospital and uses a view of Jupiter’s moons to widen a family conversation.",
+            "historical_context": "First published in 1982, the book helped consolidate Munro’s international reputation.",
+            "author_bio": "Alice Munro was a Canadian short-story writer and Nobel laureate.",
+            "atmosphere": "Patient, domestic, and quietly expansive.",
+            "pacing": "Varied; each story builds toward a shift in understanding.",
+            "difficulty": "Approachable language, with subtle emotional turns.",
+            "length": "Story collection."
+          },
+          "themes": [
+            {
+              "theme": "Generational distance",
+              "description": "Parents and children struggle to see each other clearly."
+            },
+            {
+              "theme": "The ordinary and the cosmic",
+              "description": "Small domestic scenes open onto questions of time and scale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Robertson Davies",
+        "country": "Canada",
+        "region": "North America",
+        "biography": "Robertson Davies was a Canadian novelist, playwright, critic, and newspaper editor whose comic fiction explored psychology, myth, and small-town life.",
+        "literary_period": "20th-century Canadian literature",
+        "literary_style": "Learned comedy, theatrical framing, psychological symbolism, and intricate social observation.",
+        "influences": "Shakespeare, Jungian psychology, theater, journalism, and Canadian small-town life.",
+        "major_themes": "Identity, guilt, fate, art, education, and the stories communities tell about themselves.",
+        "historical_context": "Davies wrote as Canadian universities, newspapers, and literary institutions were developing a larger national public culture.",
+        "why_they_matter": "His Deptford novels made intellectual and psychological questions lively, accessible, and distinctly Canadian.",
+        "where_to_start": "Fifth Business as the start of the Deptford Trilogy; The Manticore continues the story from another perspective."
+      },
+      "books": [
+        {
+          "title": "Fifth Business",
+          "description": "A retired schoolteacher recounts a life shaped by a childhood accident, a lifelong rival, and a question about the roles people play in a story.",
+          "genres": [
+            "Literary Fiction",
+            "Mystery"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A novel about memory, guilt, myth, and the strange role a person can occupy in other people’s lives.",
+            "story_behind": "Davies added an explanation of the theatrical phrase “fifth business” after an editor asked what the title meant; he described a supporting role essential to the drama.",
+            "historical_context": "Published in 1970, it begins the Deptford Trilogy, set around a fictional Ontario town.",
+            "author_bio": "Robertson Davies was a Canadian novelist, playwright, critic, and newspaper editor.",
+            "atmosphere": "Witty, reflective, and full of mythic echoes.",
+            "pacing": "A letter-like retrospective that gradually reveals how events connect.",
+            "difficulty": "Moderate; literary and psychological references enrich the story.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Memory and responsibility",
+              "description": "The narrator revisits the past to decide what he owes to it."
+            },
+            {
+              "theme": "Roles and identity",
+              "description": "The novel asks whether people choose their roles or inherit them."
+            }
+          ]
+        },
+        {
+          "title": "The Manticore",
+          "description": "A man in midlife enters Jungian analysis and revisits the family history he thought he understood.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A psychological novel about self-knowledge, family inheritance, and the stories that shape identity.",
+            "story_behind": "The Manticore is the second book in the Deptford Trilogy, shifting to a new narrator and to the form of a therapeutic case history.",
+            "historical_context": "Published in 1972, it continues Davies’s fictional exploration of Deptford and its connected families.",
+            "author_bio": "Robertson Davies was a Canadian novelist whose fiction combined comedy, myth, and psychology.",
+            "atmosphere": "Introspective, witty, and symbolically rich.",
+            "pacing": "Structured around sessions and recollections rather than external action.",
+            "difficulty": "Moderate; Jungian ideas appear as part of the plot.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Self-knowledge",
+              "description": "The novel tests how much a person can learn by examining their own life."
+            },
+            {
+              "theme": "Family inheritance",
+              "description": "Private identity is shaped by histories passed down through generations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Mordecai Richler",
+        "country": "Canada",
+        "region": "North America",
+        "biography": "Mordecai Richler was a Canadian novelist, essayist, and journalist whose sharp comic writing drew on Montreal’s Jewish community and the city’s divisions.",
+        "literary_period": "20th-century Canadian literature",
+        "literary_style": "Satire, irreverent dialogue, social comedy, and lively urban narration.",
+        "influences": "Montreal, Jewish immigrant life, journalism, and the comedy of ambition.",
+        "major_themes": "Belonging, class, language, family, ambition, and cultural identity.",
+        "historical_context": "Richler wrote amid debates over Quebec language politics and the place of Jewish communities in Canadian public life.",
+        "why_they_matter": "His comic fiction gave Montreal’s neighborhoods and conflicts an enduring place in Canadian literature.",
+        "where_to_start": "The Apprenticeship of Duddy Kravitz for youthful ambition; Barney’s Version for an older narrator’s self-serving memories."
+      },
+      "books": [
+        {
+          "title": "The Apprenticeship of Duddy Kravitz",
+          "description": "A driven young man from Montreal’s working-class Jewish neighborhood pursues success and land, learning what ambition can cost.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Fast-Paced"
+          ],
+          "content": {
+            "about": "A comic coming-of-age novel about class, family loyalty, and the moral compromises of getting ahead.",
+            "story_behind": "Richler’s novel turned Duddy into a lasting antihero and was adapted into a 1974 film starring Richard Dreyfuss.",
+            "historical_context": "Published in 1959, it portrays postwar Montreal and the pressures of class and ethnic belonging.",
+            "author_bio": "Mordecai Richler was a Canadian novelist and journalist from Montreal.",
+            "atmosphere": "Raucous, energetic, and satirical.",
+            "pacing": "Fast, driven by the protagonist’s schemes and reversals.",
+            "difficulty": "Accessible, with period and cultural context adding depth.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Ambition and ethics",
+              "description": "The novel asks whether success is worth the damage done along the way."
+            },
+            {
+              "theme": "Belonging and class",
+              "description": "Duddy’s neighborhood shapes both his opportunities and the limits he wants to escape."
+            }
+          ]
+        },
+        {
+          "title": "Barney’s Version",
+          "description": "An aging Montreal producer writes a version of his life, correcting the record while revealing how unreliable memory can be.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Fast-Paced"
+          ],
+          "content": {
+            "about": "A comic, self-conscious memoir-like novel about love, friendship, aging, and competing accounts of the past.",
+            "story_behind": "The novel is framed as Barney Panofsky’s attempt to answer a published account of his life, making its contradictions part of the entertainment.",
+            "historical_context": "Published in 1997, it was Richler’s final novel and won the Giller Prize.",
+            "author_bio": "Mordecai Richler was a Canadian writer known for satire and Montreal-set fiction.",
+            "atmosphere": "Comic, irreverent, and rueful.",
+            "pacing": "Brisk monologue, interrupted by memories and corrections.",
+            "difficulty": "Approachable, though the narrator’s timeline and self-editing require attention.",
+            "length": "Long."
+          },
+          "themes": [
+            {
+              "theme": "Memory and self-defense",
+              "description": "Barney tells his story as both confession and rebuttal."
+            },
+            {
+              "theme": "Friendship and aging",
+              "description": "The novel asks what remains when old loyalties are tested by time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Mavis Gallant",
+        "country": "Canada",
+        "region": "North America",
+        "biography": "Mavis Gallant was a Canadian short-story writer who spent much of her adult life in Paris and wrote with precision about exile, class, and social performance.",
+        "literary_period": "20th-century Canadian literature",
+        "literary_style": "Elegant, observant short fiction, shifting perspective, irony, and tightly controlled detail.",
+        "influences": "Montreal, postwar Europe, journalism, and the modern short story.",
+        "major_themes": "Exile, class, identity, memory, and the fragile arrangements of social life.",
+        "historical_context": "Gallant wrote across Canadian and European settings during the postwar decades, often portraying expatriate communities.",
+        "why_they_matter": "Her stories expanded the geographic and psychological range of Canadian short fiction.",
+        "where_to_start": "The Selected Stories for a broad view of her craft."
+      },
+      "books": [
+        {
+          "title": "The Selected Stories",
+          "description": "A wide-ranging collection brings together stories of expatriates, families, and strangers navigating social worlds in Canada and Europe.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A selection of Gallant’s short fiction, attentive to the hidden tensions beneath polite conversation.",
+            "story_behind": "The 1996 collection gathers 52 stories, spanning decades of Gallant’s work and giving readers a substantial overview of her career.",
+            "historical_context": "Gallant published many stories in The New Yorker after moving to Paris in the 1950s.",
+            "author_bio": "Mavis Gallant was a Canadian writer of short stories who lived for decades in Paris.",
+            "atmosphere": "Elegant, ironic, and observant.",
+            "pacing": "Each story stands alone, with meaning often arriving obliquely.",
+            "difficulty": "Moderate; social context and carefully withheld information matter.",
+            "length": "Story collection."
+          },
+          "themes": [
+            {
+              "theme": "Exile and belonging",
+              "description": "Characters try to build a sense of home in places where they remain outsiders."
+            },
+            {
+              "theme": "Public face and private life",
+              "description": "Gallant reveals the unease beneath manners and social performance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Michael Ondaatje",
+        "country": "Canada",
+        "region": "North America",
+        "biography": "Michael Ondaatje is a Sri Lankan-born Canadian novelist and poet whose fiction blends history, memory, lyricism, and fragmented storytelling.",
+        "literary_period": "Contemporary literature",
+        "literary_style": "Lyrical prose, collage, multiple perspectives, and poetic compression.",
+        "influences": "Poetry, film editing, oral histories, Sri Lankan and Canadian experience, and archival fragments.",
+        "major_themes": "Memory, migration, war, identity, love, and the stories that survive history.",
+        "historical_context": "Ondaatje writes across national histories and genres, often placing imagined lives beside documented events.",
+        "why_they_matter": "He brought a poet’s formal attention to the contemporary historical novel and to stories of migration and memory.",
+        "where_to_start": "The English Patient for layered wartime history; In the Skin of a Lion for immigrant Toronto."
+      },
+      "books": [
+        {
+          "title": "The English Patient",
+          "description": "Four people inhabit an abandoned Italian villa near the end of World War II, while a badly burned patient’s past slowly emerges.",
+          "genres": [
+            "Literary Fiction",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A lyrical wartime novel about love, identity, memory, and the damage history leaves on individual lives.",
+            "story_behind": "Ondaatje’s novel took the Booker Prize in 1992 and later inspired the Academy Award-winning film adaptation.",
+            "historical_context": "Set near the end of World War II, the story moves among a desert expedition, a villa, and the lives of people caught in conflict.",
+            "author_bio": "Michael Ondaatje is a Sri Lankan-born Canadian novelist and poet.",
+            "atmosphere": "Lyrical, intimate, and atmospheric.",
+            "pacing": "Fragmented and multi-voiced, moving through memories and testimony.",
+            "difficulty": "Moderate; timelines and identities unfold gradually.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Identity and history",
+              "description": "The novel asks how identity survives when names and national loyalties become uncertain."
+            },
+            {
+              "theme": "Love amid war",
+              "description": "Private attachments persist inside a world damaged by conflict."
+            }
+          ]
+        },
+        {
+          "title": "In the Skin of a Lion",
+          "description": "The lives of immigrant workers, an actress, and a bridge builder intersect as Toronto grows in the early 20th century.",
+          "genres": [
+            "Literary Fiction",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A layered novel about labor, migration, art, and the people omitted from official histories.",
+            "story_behind": "Ondaatje drew on Toronto’s early infrastructure and immigrant histories, centering workers who built the city but rarely appear in its monuments.",
+            "historical_context": "The novel is set in Toronto from the 1910s into the 1930s, during rapid urban growth.",
+            "author_bio": "Michael Ondaatje is a Canadian novelist and poet whose work often recovers hidden histories.",
+            "atmosphere": "Lyrical, restless, and vivid.",
+            "pacing": "Episodic, with characters and histories gradually converging.",
+            "difficulty": "Moderate; the structure is associative rather than strictly chronological.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Invisible labor",
+              "description": "The story restores attention to workers whose effort shaped the city."
+            },
+            {
+              "theme": "Migration and belonging",
+              "description": "Characters make lives in a city that does not always recognize them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Margaret Laurence",
+        "country": "Canada",
+        "region": "North America",
+        "biography": "Margaret Laurence was a Canadian novelist and essayist whose Manawaka books explored prairie life, family memory, and women’s constrained choices.",
+        "literary_period": "20th-century Canadian literature",
+        "literary_style": "Psychological realism, first-person narration, regional detail, and moral complexity.",
+        "influences": "Manitoba prairie towns, travel and work in Africa, and Canadian oral histories.",
+        "major_themes": "Memory, gender, family, aging, faith, and community.",
+        "historical_context": "Laurence wrote during the emergence of a confident Canadian literary culture and drew on both prairie experience and years in Ghana.",
+        "why_they_matter": "Her Manawaka fiction made a small prairie community a deep and interconnected literary world.",
+        "where_to_start": "The Stone Angel for Hagar Shipley; A Jest of God for Rachel Cameron."
+      },
+      "books": [
+        {
+          "title": "The Stone Angel",
+          "description": "Ninety-year-old Hagar Shipley looks back on a life shaped by pride, family conflict, and a longing for independence.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A first-person novel about aging, memory, pride, and the cost of refusing vulnerability.",
+            "story_behind": "Laurence has said the title came from the first line she wrote, describing a stone angel above the fictional town.",
+            "historical_context": "Published in 1964, it is one of the Manawaka novels, set in a fictional Manitoba community.",
+            "author_bio": "Margaret Laurence was a Canadian novelist whose fiction often returned to prairie communities.",
+            "atmosphere": "Reflective, unsparing, and deeply human.",
+            "pacing": "Moves between Hagar’s present and remembered past.",
+            "difficulty": "Moderate; the narrator’s self-understanding shifts over time.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Pride and vulnerability",
+              "description": "Hagar’s independence protects her and isolates her."
+            },
+            {
+              "theme": "Aging and memory",
+              "description": "The novel examines how a person revisits choices near the end of life."
+            }
+          ]
+        },
+        {
+          "title": "A Jest of God",
+          "description": "A schoolteacher in Manawaka lives with her mother and struggles to imagine a life beyond the roles others expect of her.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A psychological novel about loneliness, desire, family duty, and the possibility of change.",
+            "story_behind": "The novel is narrated in Rachel Cameron’s close first-person voice; its adaptation became the film Rachel, Rachel.",
+            "historical_context": "Published in 1966, it won the Governor General’s Award and belongs to Laurence’s Manawaka cycle.",
+            "author_bio": "Margaret Laurence was a Canadian novelist and essayist.",
+            "atmosphere": "Intimate, tense, and quietly hopeful.",
+            "pacing": "Interior and measured, shaped by Rachel’s thoughts and daily routines.",
+            "difficulty": "Accessible prose with close psychological focus.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Voice and selfhood",
+              "description": "Rachel’s narration reveals the distance between how she speaks publicly and what she wants."
+            },
+            {
+              "theme": "Family duty and freedom",
+              "description": "The novel asks what it takes to make a life beyond inherited expectations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Anne Carson",
+        "country": "Canada",
+        "region": "North America",
+        "biography": "Anne Carson is a Canadian poet, essayist, and classicist whose books move between poetry, translation, scholarship, and visual form.",
+        "literary_period": "Contemporary poetry and literature",
+        "literary_style": "Genre-crossing forms, classical allusion, translation, fragments, and visual experimentation.",
+        "influences": "Ancient Greek literature, classical scholarship, lyric poetry, and book arts.",
+        "major_themes": "Desire, grief, translation, myth, memory, and the limits of genre.",
+        "historical_context": "Carson’s writing brings ancient texts into conversation with modern experience through unusual forms and visual design.",
+        "why_they_matter": "She has expanded expectations of what a book of poetry or literary criticism can look and sound like.",
+        "where_to_start": "Autobiography of Red for a verse novel; Nox for an experimental elegy in book-object form."
+      },
+      "books": [
+        {
+          "title": "Autobiography of Red",
+          "description": "A red-winged monster from Greek myth becomes a modern boy and artist navigating love, adolescence, and the work of making an autobiography.",
+          "genres": [
+            "Literary Fiction",
+            "Fantasy"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A novel in verse that reimagines the myth of Geryon as a contemporary coming-of-age story.",
+            "story_behind": "Carson combines a translation of fragments from the ancient poet Stesichorus with an original story about Geryon and Herakles.",
+            "historical_context": "Published in 1998, it joins classical scholarship to modern lyric and narrative forms.",
+            "author_bio": "Anne Carson is a Canadian poet, essayist, and classicist.",
+            "atmosphere": "Strange, tender, witty, and vividly red.",
+            "pacing": "Verse episodes move through time like a coming-of-age narrative.",
+            "difficulty": "Accessible language with classical references that reward curiosity.",
+            "length": "Short novel in verse."
+          },
+          "themes": [
+            {
+              "theme": "Myth and reinvention",
+              "description": "Carson gives a minor figure from Greek myth a voice and an inner life."
+            },
+            {
+              "theme": "Desire and difference",
+              "description": "Geryon’s experience of love is bound up with being seen as strange."
+            }
+          ]
+        },
+        {
+          "title": "Nox",
+          "description": "A box unfolds into a long elegy as Carson reconstructs the life of her estranged brother through memory, documents, and translation.",
+          "genres": [
+            "Poetry",
+            "Memoir"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "An experimental book about grief, family distance, language, and the impossibility of fully recovering another person.",
+            "story_behind": "Nox reproduces Carson’s handmade memorial to her brother as an accordion-fold book, mixing photographs, notes, and translation of Catullus 101.",
+            "historical_context": "Published in 2010, it is both a book and a facsimile of an intimate art object.",
+            "author_bio": "Anne Carson is a Canadian poet and classicist whose books often combine scholarship and visual form.",
+            "atmosphere": "Fragmentary, intimate, and elegiac.",
+            "pacing": "Readers unfold and move through its fragments rather than follow a conventional linear narrative.",
+            "difficulty": "Best approached slowly; its physical format is part of its meaning.",
+            "length": "Artist book / accordion-fold elegy."
+          },
+          "themes": [
+            {
+              "theme": "Grief and reconstruction",
+              "description": "The book assembles traces while acknowledging that a person cannot be restored whole."
+            },
+            {
+              "theme": "Translation and loss",
+              "description": "Carson’s work on Catullus becomes a way to think about language, distance, and mourning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

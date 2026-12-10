@@ -8,10 +8,15 @@
     <title>Explore by Region — Reader</title>
 
     <style>
+      @view-transition { navigation: auto; }
+      @keyframes route-fade-in { from { opacity: 0; } to { opacity: 1; } }
+      ::view-transition-new(root) { animation: route-fade-in 180ms ease-out both; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } ::view-transition-new(root) { animation: none; } }
+
       body {
         margin: 0;
-        background: #111;
-        color: #eee;
+        background: #f4f2e9;
+        color: #253229;
         font-family: Georgia, serif;
       }
 
@@ -21,23 +26,51 @@
         padding: 80px 40px;
       }
 
+      .site-nav {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 16px 0 24px;
+        margin-bottom: 32px;
+        border-bottom: 1px solid #d8dacf;
+        background: rgba(244, 242, 233, 0.96);
+        backdrop-filter: blur(12px);
+        font-family: Arial, sans-serif;
+      }
+      .site-brand { color: #253229; text-decoration: none; font: 30px Georgia, serif; letter-spacing: -1px; }
+      .site-brand span { color: #416d4b; }
+      .site-nav-actions { display: flex; align-items: center; gap: 10px; }
+      .site-nav a, .site-nav button {
+        color: #34483a; background: #fffdf8; border: 1px solid #cfd5c9;
+        border-radius: 999px; padding: 9px 14px; font: 15px Arial, sans-serif;
+        text-decoration: none; cursor: pointer;
+      }
+      .site-nav a:hover, .site-nav button:hover { border-color: #416d4b; background: #edf3e9; color: #253229; }
+      .site-nav a:focus-visible, .site-nav button:focus-visible { outline: 2px solid #416d4b; outline-offset: 3px; }
+      .site-nav [aria-current="page"] { background: #e5eddf; color: #2f5739; border-color: #a9bba7; }
+      .site-nav a[href="/signup"] { background: #355e40; color: #fff; border-color: #355e40; }
+
       .back {
         display: inline-block;
         margin-bottom: 70px;
-        color: #aaa;
+        color: #4d5b50;
         text-decoration: none;
         font-family: Arial, sans-serif;
       }
 
       .back:hover {
-        color: #eee;
+        color: #253229;
       }
 
       .label {
         letter-spacing: 4px;
         text-transform: uppercase;
-        color: #9bb7ae;
-        font-size: 12px;
+        color: #416d4b;
+        font-size: 14px;
         margin-bottom: 20px;
       }
 
@@ -49,7 +82,7 @@
 
       .intro {
         max-width: 720px;
-        color: #aaa;
+        color: #4d5b50;
         font-family: Arial, sans-serif;
         font-size: 18px;
         line-height: 1.7;
@@ -64,10 +97,10 @@
       }
 
       .region-card {
-        border: 1px solid #333;
+        border: 1px solid #d9ddd1;
         border-radius: 14px;
         padding: 30px;
-        background: #181a19;
+        background: #fffdf8;
         cursor: pointer;
 
         transition:
@@ -76,9 +109,10 @@
       }
 
       .region-card:hover {
-        border-color: #555;
+        border-color: #aab9a8;
         transform: translateY(-3px);
       }
+      .region-card:focus-visible { outline: 3px solid #416d4b; outline-offset: 4px; }
 
       .region-card h2 {
         margin: 0 0 15px;
@@ -87,7 +121,7 @@
 
       .region-card p {
         margin: 0;
-        color: #aaa;
+        color: #4d5b50;
         font-family: Arial, sans-serif;
         line-height: 1.7;
       }
@@ -95,7 +129,7 @@
       .region-card .explore {
         display: inline-block;
         margin-top: 25px;
-        color: #9bb7ae;
+        color: #365f40;
         font-family: Arial, sans-serif;
         font-size: 14px;
       }
@@ -105,10 +139,10 @@
         gap: 18px;
         margin-top: 22px;
         padding-top: 18px;
-        border-top: 1px solid #292b2a;
-        color: #777;
+        border-top: 1px solid #d9ddd1;
+        color: #536254;
         font-family: Arial, sans-serif;
-        font-size: 12px;
+        font-size: 14px;
         flex-wrap: wrap;
       }
 
@@ -118,13 +152,13 @@
       }
 
       .region-stats strong {
-        color: #aaa;
+        color: #536254;
         font-weight: 600;
       }
 
       .region-path {
         margin-top: 50px;
-        color: #777;
+        color: #536254;
         font-family: Arial, sans-serif;
         font-size: 14px;
       }
@@ -132,29 +166,30 @@
       .region-back {
         display: inline-block;
         margin-top: 15px;
-        color: #888;
+        color: #536254;
         text-decoration: none;
         font-family: Arial, sans-serif;
         font-size: 14px;
       }
 
       .region-back:hover {
-        color: #eee;
+        color: #253229;
       }
 
       .region-back:focus-visible {
-        outline: 2px solid #9bb7ae;
+        outline: 2px solid #416d4b;
         outline-offset: 4px;
       }
 
       .region-path strong {
-        color: #aaa;
+        color: #536254;
         font-weight: normal;
       }
 
       .country-section,
       .author-section {
         margin-top: 70px;
+        scroll-margin-top: 105px;
       }
 
       .country-section h2,
@@ -165,22 +200,22 @@
 
       .country-card,
       .author-card {
-        border-top: 1px solid #333;
+        border-top: 1px solid #d9ddd1;
         padding: 25px 0;
       }
 
       .author-location {
         margin-top: 8px;
-        color: #777;
+        color: #536254;
         font-family: Arial, sans-serif;
-        font-size: 13px;
+        font-size: 14px;
       }
 
       .author-book-count {
         margin-top: 12px;
-        color: #666;
+        color: #536254;
         font-family: Arial, sans-serif;
-        font-size: 13px;
+        font-size: 14px;
       }
 
       .country-button,
@@ -188,7 +223,7 @@
         background: none;
         border: none;
         padding: 0;
-        color: #eee;
+        color: #253229;
         font-family: Georgia, serif;
         font-size: 27px;
         cursor: pointer;
@@ -197,11 +232,11 @@
 
       .country-button:hover,
       .author-button:hover {
-        color: #9bb7ae;
+        color: #365f40;
       }
 
       .country-description {
-        color: #888;
+        color: #536254;
         font-family: Arial, sans-serif;
         line-height: 1.6;
         margin: 10px 0 0;
@@ -209,20 +244,20 @@
 
       .country-stats {
         margin-top: 12px;
-        color: #666;
+        color: #536254;
         font-family: Arial, sans-serif;
-        font-size: 13px;
+        font-size: 14px;
       }
 
       .author-books {
         margin-top: 20px;
         padding-left: 25px;
-        border-left: 1px solid #333;
+        border-left: 1px solid #d9ddd1;
       }
 
       .book-link {
         display: block;
-        color: #aaa;
+        color: #4d5b50;
         text-decoration: none;
         font-family: Arial, sans-serif;
         font-size: 15px;
@@ -230,11 +265,11 @@
       }
 
       .book-link:hover {
-        color: #eee;
+        color: #253229;
       }
 
       .empty {
-        color: #888;
+        color: #536254;
         font-family: Arial, sans-serif;
       }
 
@@ -243,6 +278,8 @@
       }
 
       @media (max-width: 700px) {
+        .site-nav { align-items: flex-start; flex-direction: column; }
+        .site-nav-actions { flex-wrap: wrap; justify-content: flex-start; }
         main {
           padding: 60px 25px;
         }
@@ -260,7 +297,18 @@
 
   <body>
     <main>
-      <a href="/" class="back"> ← Back to Reader </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="site-brand" href="/" aria-label="Reader home">reader<span>.</span></a>
+        <div class="site-nav-actions">
+          <button type="button" onclick="goBack()">← Back</button>
+          <a href="/">Home</a>
+          <a href="/books#discover">Books</a>
+          <a href="/authors.html">Authors</a>
+          <a href="/regions.html" aria-current="page">Regions</a>
+          <a href="/login">Log in</a>
+          <a href="/signup">Create account</a>
+        </div>
+      </nav>
 
       <div class="label">Explore literature by place</div>
 
@@ -307,6 +355,30 @@
     </main>
 
     <script>
+      const browseContext = new URLSearchParams();
+      for (const key of ["genres", "moods", "q"]) {
+        const value = new URLSearchParams(location.search).get(key);
+        if (value) browseContext.set(key, value);
+      }
+
+      function withBrowseContext(path) {
+        const target = new URL(path, location.origin);
+        for (const [key, value] of browseContext) target.searchParams.set(key, value);
+        return `${target.pathname}${target.search}${target.hash}`;
+      }
+
+      document.querySelectorAll('a[href="/books#discover"], a[href="/authors.html"], a[href="/regions.html"]').forEach((link) => {
+        link.href = withBrowseContext(link.getAttribute("href"));
+      });
+
+      function goBack() {
+        if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
+          history.back();
+        } else {
+          location.href = withBrowseContext("/books#discover");
+        }
+      }
+
       const regionsContainer = document.getElementById("regions");
 
       const countriesSection = document.getElementById("countries-section");
@@ -392,6 +464,9 @@
         <article
             class="region-card"
             data-region-id="${region.id}"
+            role="button"
+            tabindex="0"
+            aria-label="Explore ${escapeHtml(region.name)}"
         >
 
             <h2>
@@ -437,6 +512,11 @@
         document.querySelectorAll(".region-card").forEach((card) => {
           card.onclick = () => {
             showCountries(Number(card.dataset.regionId));
+          };
+          card.onkeydown = (event) => {
+            if (event.target !== card || !["Enter", " "].includes(event.key)) return;
+            event.preventDefault();
+            card.click();
           };
         });
       }
@@ -564,6 +644,12 @@
           return;
         }
 
+        const backToCountriesParams = new URLSearchParams(window.location.search);
+        backToCountriesParams.set("region", country.regionId);
+        backToCountriesParams.delete("country");
+        document.getElementById("back-to-countries").href =
+          `/regions.html?${backToCountriesParams.toString()}`;
+
         const countryAuthors = authors.filter(
           (author) => author.country && author.country.id === countryId,
         );
@@ -590,7 +676,7 @@
 
     <a
       class="author-button"
-      href="/author.html?id=${author.id}"
+      href="${escapeHtml(withBrowseContext(`/author.html?id=${author.id}`))}"
     >
       ${escapeHtml(author.name)}
     </a>
@@ -624,7 +710,7 @@
 
               <a
                 class="book-link"
-                href="/?book=${book.id}"
+                href="${escapeHtml(withBrowseContext(`/book/${book.id}`))}"
               >
                 ${escapeHtml(book.title)}
               </a>

@@ -1,0 +1,1100 @@
+{
+  "geography": [
+    {
+      "name": "Latin America",
+      "description": "Literatures shaped by Indigenous histories, colonial encounters, migration, political change, and many languages.",
+      "countries": [
+        {
+          "name": "Argentina",
+          "description": "A literary tradition known for cosmopolitan cities, gaucho writing, political fiction, and formal experimentation."
+        },
+        {
+          "name": "Brazil",
+          "description": "A multilingual literary culture shaped by Indigenous, African, Portuguese, and immigrant histories."
+        }
+      ]
+    },
+    {
+      "name": "Asia",
+      "description": "Literatures spanning ancient court traditions, religious and philosophical writing, colonial histories, and modern languages.",
+      "countries": [
+        {
+          "name": "Japan",
+          "description": "A long literary tradition from court diaries and classical narrative to modern fiction and poetry."
+        },
+        {
+          "name": "India",
+          "description": "A multilingual literary landscape shaped by many regional traditions, religions, and histories."
+        },
+        {
+          "name": "Pakistan",
+          "description": "A literary culture shaped by Urdu, regional languages, Partition, and continuing exchanges across South Asia."
+        }
+      ]
+    },
+    {
+      "name": "Middle East & West Asia",
+      "description": "Literatures shaped by Arabic, Persian, Turkish, Hebrew, and other languages, with deep oral and written traditions.",
+      "countries": [
+        {
+          "name": "Egypt",
+          "description": "A major Arabic literary tradition where Cairo, social change, and modern history recur as powerful subjects."
+        }
+      ]
+    },
+    {
+      "name": "Africa",
+      "description": "A diverse continent of oral, written, multilingual, and postcolonial literary traditions.",
+      "countries": [
+        {
+          "name": "Nigeria",
+          "description": "A multilingual literary culture shaped by Igbo, Yoruba, Hausa, English, and many other traditions."
+        },
+        {
+          "name": "Senegal",
+          "description": "A West African literary culture shaped by Wolof, French, oral traditions, and debates about independence and social life."
+        },
+        {
+          "name": "Kenya",
+          "description": "A literary culture shaped by Gĩkũyũ and other languages, colonial rule, independence, and its aftermath."
+        }
+      ]
+    },
+    {
+      "name": "Oceania",
+      "description": "Literatures shaped by Indigenous nations, island cultures, settler histories, and Pacific exchanges.",
+      "countries": [
+        {
+          "name": "New Zealand",
+          "description": "A literary culture shaped by Māori and Pākehā traditions, Pacific connections, and distinctive local landscapes."
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "author": {
+        "name": "Alexandre Dumas",
+        "country": "France",
+        "region": "Europe",
+        "biography": "Alexandre Dumas was a French novelist and playwright whose adventure stories made history feel fast, physical, and gloriously readable.",
+        "literary_period": "19th-century Romanticism",
+        "literary_style": "Serial momentum, theatrical scenes, adventure, and vivid historical storytelling.",
+        "influences": "French history, Romantic drama, popular journalism, and collaborative theatre culture.",
+        "major_themes": "Justice, loyalty, reinvention, ambition, and the uses of history.",
+        "historical_context": "Dumas wrote during the growth of mass newspapers and serialized fiction in post-Revolutionary France.",
+        "why_they_matter": "His serial adventures helped establish the cliffhanger as a popular storytelling engine and remain among the most widely adapted historical novels.",
+        "where_to_start": "The Count of Monte Cristo for a long revenge adventure; The Three Musketeers for a swashbuckling ensemble."
+      },
+      "books": [
+        {
+          "title": "The Count of Monte Cristo",
+          "description": "After a young sailor is betrayed and imprisoned, an unexpected discovery gives him a new identity and a chance to reshape his life.",
+          "genres": [
+            "Adventure",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Fast-Paced",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A sweeping adventure about betrayal, imprisonment, reinvention, justice, and the cost of revenge.",
+            "story_behind": "Dumas developed the novel with collaborator Auguste Maquet and published it in serial form in 1844–46, making its revelations arrive in installments.",
+            "historical_context": "Its plot moves through the political upheavals of post-Napoleonic France and the Mediterranean world.",
+            "author_bio": "Alexandre Dumas was a French novelist and playwright renowned for serial adventures and historical drama.",
+            "atmosphere": "Gothic, lavish, suspenseful, and full of sudden reversals.",
+            "pacing": "Long and episodic, with frequent turns and revelations.",
+            "difficulty": "Approachable prose; long length and many characters ask for patience.",
+            "length": "Long; page count varies widely by translation and edition."
+          },
+          "themes": [
+            {
+              "theme": "Justice and revenge",
+              "description": "The novel asks whether punishment can repair harm or simply create new harm."
+            },
+            {
+              "theme": "Reinvention",
+              "description": "Names, wealth, and social position can be remade, but identity carries its past."
+            }
+          ]
+        },
+        {
+          "title": "The Three Musketeers",
+          "description": "A spirited young Gascon arrives in Paris and finds friendship, rivalry, and danger among the king’s musketeers.",
+          "genres": [
+            "Adventure",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Fast-Paced",
+            "Emotional"
+          ],
+          "content": {
+            "about": "An adventure of friendship, loyalty, political intrigue, and daring escapes.",
+            "story_behind": "Dumas and Auguste Maquet shaped the novel from historical material, then released it as a newspaper serial in 1844.",
+            "historical_context": "The story uses the court of Louis XIII as a stage for Romantic-era ideas about honor and political power.",
+            "author_bio": "Alexandre Dumas was a French novelist and playwright whose work often grew from historical sources and collaboration.",
+            "atmosphere": "Swashbuckling, comic, theatrical, and brisk.",
+            "pacing": "Fast, with episodic adventures and reversals.",
+            "difficulty": "Approachable; historical references can be unfamiliar.",
+            "length": "Medium to long, depending on translation."
+          },
+          "themes": [
+            {
+              "theme": "Friendship",
+              "description": "The famous group motto expresses loyalty tested by danger and competing obligations."
+            },
+            {
+              "theme": "Honor and power",
+              "description": "Personal ideals collide with the games and compromises of court politics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Louis-Ferdinand Céline",
+        "country": "France",
+        "region": "Europe",
+        "biography": "Louis-Ferdinand Céline was the pen name of French physician and novelist Louis Destouches, whose colloquial, broken rhythms changed modern French prose.",
+        "literary_period": "20th-century modernism",
+        "literary_style": "Colloquial speech, abrupt rhythms, satire, and a deliberately destabilized narrator.",
+        "influences": "His experience as a physician, the First World War, popular speech, and modern urban life.",
+        "major_themes": "War, poverty, alienation, bodily vulnerability, and moral compromise.",
+        "historical_context": "Céline’s literary innovation sits alongside a documented record of virulent antisemitism and support for collaborationist politics during the Nazi occupation.",
+        "why_they_matter": "His prose influenced modern fiction, while his antisemitic propaganda demands that literary achievement be read alongside political harm.",
+        "where_to_start": "Journey to the End of the Night, read with awareness of the author’s collaborationist and antisemitic record."
+      },
+      "books": [
+        {
+          "title": "Journey to the End of the Night",
+          "description": "A disillusioned narrator moves through war, colonial Africa, and American city life, finding no easy refuge from violence or exploitation.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A picaresque antiwar novel about alienation, poverty, colonial violence, and the struggle to keep going.",
+            "story_behind": "Céline drew on his wartime service and medical work, but the novel is not a straightforward memoir; its voice turns experience into a jagged, darkly comic fiction.",
+            "historical_context": "Published in 1932, the novel arrived amid debates about war, empire, class, and the limits of respectable literary language.",
+            "author_bio": "Céline was the pen name of French physician Louis Destouches, a major stylist whose politics were deeply compromised by antisemitism and collaborationism.",
+            "atmosphere": "Bleak, restless, satirical, and deliberately abrasive.",
+            "pacing": "Episodic, following the narrator across changing places and social worlds.",
+            "difficulty": "Moderate to challenging because of slang, voice, and translation choices.",
+            "length": "Long; length varies by translation."
+          },
+          "themes": [
+            {
+              "theme": "War and its aftermath",
+              "description": "The novel strips away heroic language to show fear, injury, and disillusionment."
+            },
+            {
+              "theme": "Class and empire",
+              "description": "Different settings expose linked systems of exploitation and contempt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Charles Dickens",
+        "country": "United Kingdom",
+        "region": "Europe",
+        "biography": "Charles Dickens was an English novelist, journalist, editor, and public reader whose characters and social settings became part of everyday language.",
+        "literary_period": "Victorian literature",
+        "literary_style": "Vivid characterization, social satire, memorable settings, humor, and moral urgency.",
+        "influences": "London life, journalism, popular theatre, childhood experience, and social reform debates.",
+        "major_themes": "Poverty, class, law, childhood, family, work, and the possibility of change.",
+        "historical_context": "Dickens wrote as industrial cities expanded and social reform became a central public debate in Victorian Britain.",
+        "why_they_matter": "He made serial fiction a mass reading event and gave memorable language to the cruelties and absurdities of Victorian institutions.",
+        "where_to_start": "Great Expectations for a compact coming-of-age novel; Bleak House for a sprawling portrait of law and society."
+      },
+      "books": [
+        {
+          "title": "Great Expectations",
+          "description": "A young orphan’s sudden rise in fortune draws him toward a new social world and forces him to reconsider what he values.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A coming-of-age story about ambition, class, loyalty, shame, and the stories people tell themselves.",
+            "story_behind": "Dickens wrote it as a weekly serial for his own magazine, All the Year Round, in 1860–61, changing his usual monthly format when the publication needed a success.",
+            "historical_context": "The novel’s social mobility plot reflects Victorian anxieties about class, respectability, work, and education.",
+            "author_bio": "Charles Dickens was an English novelist and journalist whose works appeared in popular installments.",
+            "atmosphere": "Gothic, comic, intimate, and full of atmosphere.",
+            "pacing": "Steady and suspenseful, with a narrator who revisits his own assumptions.",
+            "difficulty": "Approachable, with period language and social references.",
+            "length": "Medium to long; varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Ambition and class",
+              "description": "The novel tests whether money and status can deliver the identity Pip wants."
+            },
+            {
+              "theme": "Memory and self-judgment",
+              "description": "An older narrator weighs the assumptions he once mistook for truth."
+            }
+          ]
+        },
+        {
+          "title": "Bleak House",
+          "description": "A long-running inheritance lawsuit draws a wide cast of people into the orbit of an English court and its consequences.",
+          "genres": [
+            "Literary Fiction",
+            "Mystery"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A many-voiced novel about law, money, social responsibility, and people lost inside institutions.",
+            "story_behind": "Dickens published it in monthly installments in 1852–53, pairing a first-person account with a sweeping third-person narration.",
+            "historical_context": "The novel drew attention to the delays and human costs of the Court of Chancery and to urban poverty in Victorian London.",
+            "author_bio": "Charles Dickens was an English novelist, journalist, and editor.",
+            "atmosphere": "Foggy, satirical, compassionate, and at times ominous.",
+            "pacing": "Deliberate and layered, with multiple plotlines converging.",
+            "difficulty": "Moderate; its large cast rewards taking notes.",
+            "length": "Long."
+          },
+          "themes": [
+            {
+              "theme": "Institutional delay",
+              "description": "The lawsuit becomes a machine that consumes time, money, and lives."
+            },
+            {
+              "theme": "Public responsibility",
+              "description": "Private kindness and public neglect sit side by side throughout the novel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Jorge Luis Borges",
+        "country": "Argentina",
+        "region": "Latin America",
+        "biography": "Jorge Luis Borges was an Argentine poet, essayist, translator, and short-story writer whose compact fictions turn books, libraries, mirrors, and time into puzzles.",
+        "literary_period": "20th-century modernism",
+        "literary_style": "Philosophical short fiction, labyrinthine structures, invented scholarship, and precise prose.",
+        "influences": "Argentine literary life, English-language literature, philosophy, mythology, and the history of books.",
+        "major_themes": "Infinity, identity, memory, authorship, fate, and the limits of knowledge.",
+        "historical_context": "Borges wrote across a century of Argentine political change and became a major figure in international modernism.",
+        "why_they_matter": "His short fictions helped make speculative and philosophical ideas central to modern world literature.",
+        "where_to_start": "Ficciones or The Aleph; both gather short stories rather than conventional novels."
+      },
+      "books": [
+        {
+          "title": "The Aleph",
+          "description": "A writer’s grief and rivalry lead him to an astonishing point from which every place in the universe can be seen at once.",
+          "genres": [
+            "Literary Fiction",
+            "Fantasy"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "A collection of stories about infinity, memory, identity, and the unstable boundary between scholarship and invention.",
+            "story_behind": "The title story turns the Hebrew letter aleph into the name of a point containing all other points; Borges makes an abstract idea feel intimate and unsettling.",
+            "historical_context": "The collection was first published in Spanish in 1949 and expanded in a later edition.",
+            "author_bio": "Borges was an Argentine writer, translator, and librarian.",
+            "atmosphere": "Dreamlike, witty, exact, and quietly uncanny.",
+            "pacing": "Short, concentrated pieces that reward rereading.",
+            "difficulty": "Moderate; allusions and ideas are dense, but the stories are brief.",
+            "length": "Short-story collection; varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Infinity and limits",
+              "description": "The stories imagine impossible total knowledge and ask what it does to a human mind."
+            },
+            {
+              "theme": "Books and reality",
+              "description": "Texts can create worlds, distort evidence, and make fiction feel more authoritative than fact."
+            }
+          ]
+        },
+        {
+          "title": "Ficciones",
+          "description": "A set of compact fictions follows detectives, translators, librarians, and scholars into worlds where ideas behave like traps.",
+          "genres": [
+            "Literary Fiction",
+            "Fantasy"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "A landmark story collection where philosophical thought becomes suspense, fantasy, and literary play.",
+            "story_behind": "Borges presents some stories in the dress of reviews, citations, and scholarly summaries, deliberately blurring invented books with real literary criticism.",
+            "historical_context": "The collection joined two earlier Spanish-language volumes, published in 1941 and 1944, in its 1944 form.",
+            "author_bio": "Jorge Luis Borges was an Argentine writer known for short, intellectually adventurous fiction.",
+            "atmosphere": "Cerebral, playful, uncanny, and concise.",
+            "pacing": "Brief stories with ideas that keep unfolding after the final line.",
+            "difficulty": "Moderate to challenging because of references and nested concepts.",
+            "length": "Short-story collection."
+          },
+          "themes": [
+            {
+              "theme": "The maze",
+              "description": "Labyrinths become models for the choices, systems, and stories that confine people."
+            },
+            {
+              "theme": "Authorship and truth",
+              "description": "The stories make readers question who wrote a text and why its authority feels convincing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Murasaki Shikibu",
+        "country": "Japan",
+        "region": "Asia",
+        "biography": "Murasaki Shikibu was an eleventh-century Japanese court writer. The name by which she is known is a literary byname; her personal name is not recorded with certainty.",
+        "literary_period": "Heian period",
+        "literary_style": "Courtly narrative, psychological observation, poetry, and subtle attention to social ritual.",
+        "influences": "Heian court life, Chinese and Japanese poetry, and aristocratic literary culture.",
+        "major_themes": "Love, status, aging, memory, impermanence, and the limits placed on women at court.",
+        "historical_context": "She wrote in a period when Chinese was the principal formal written language for men, while women developed a rich vernacular writing culture in Japanese.",
+        "why_they_matter": "The Tale of Genji is among the earliest surviving long prose narratives and a foundational work of Japanese literature.",
+        "where_to_start": "The Tale of Genji, ideally in a translation with notes to explain its court world."
+      },
+      "books": [
+        {
+          "title": "The Tale of Genji",
+          "description": "A richly observed court world unfolds through the relationships, ambitions, and changing fortunes of Prince Genji and those around him.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Cozy"
+          ],
+          "content": {
+            "about": "A long court narrative about love, rank, family, artistic life, and impermanence in Heian Japan.",
+            "story_behind": "The work is traditionally attributed to Murasaki Shikibu. Its 54 chapters include roughly 800 poems woven into the prose, a striking blend of narrative and verse.",
+            "historical_context": "Written around the early eleventh century, it offers an imaginative portrait of aristocratic life in the Heian court.",
+            "author_bio": "Murasaki Shikibu was a Japanese court writer whose personal name and exact dates remain uncertain.",
+            "atmosphere": "Elegant, intimate, observant, and reflective.",
+            "pacing": "Slow and cumulative, with a large cast and generational reach.",
+            "difficulty": "Moderate to challenging; names and court customs need a good introduction.",
+            "length": "Very long; translation length varies."
+          },
+          "themes": [
+            {
+              "theme": "Impermanence",
+              "description": "Beauty and status are vivid partly because they cannot be held forever."
+            },
+            {
+              "theme": "Courtly life",
+              "description": "Love and private feeling are shaped by rank, etiquette, and political alliances."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Rabindranath Tagore",
+        "country": "India",
+        "region": "Asia",
+        "biography": "Rabindranath Tagore was a Bengali poet, novelist, composer, educator, and artist who wrote across forms and founded an experimental school at Santiniketan.",
+        "literary_period": "Bengal Renaissance and early 20th century",
+        "literary_style": "Lyrical prose and poetry, psychological realism, philosophical reflection, and social critique.",
+        "influences": "Bengali literary traditions, the Upanishads, music, rural Bengal, and international humanist thought.",
+        "major_themes": "Identity, nationalism, gender, education, spirituality, and the relationship between tradition and change.",
+        "historical_context": "Tagore wrote during colonial rule and the rise of anticolonial politics in Bengal and India.",
+        "why_they_matter": "He became the first non-European Nobel laureate in Literature and reshaped modern Bengali letters across poetry, fiction, music, and education.",
+        "where_to_start": "Gora for a social novel; Gitanjali for poetry in translation."
+      },
+      "books": [
+        {
+          "title": "Gora",
+          "description": "A young man’s fierce convictions are tested by questions of belonging, faith, and public life.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A novel of identity and conviction set amid debates about religion, reform, and belonging in colonial Bengal.",
+            "story_behind": "Tagore built the novel around a protagonist whose ideas about India are challenged by the realities of his own origin and relationships.",
+            "historical_context": "Published in 1910, it engages debates about reform, nationalism, and religious identity in colonial Bengal.",
+            "author_bio": "Rabindranath Tagore was a Bengali writer, composer, and educator.",
+            "atmosphere": "Intellectual, emotionally generous, and socially observant.",
+            "pacing": "Steady, driven by debates, relationships, and changing convictions.",
+            "difficulty": "Moderate; historical and religious context enriches the reading.",
+            "length": "Long; translation editions vary."
+          },
+          "themes": [
+            {
+              "theme": "Belonging and identity",
+              "description": "The novel tests identities built from ancestry, religion, and political conviction."
+            },
+            {
+              "theme": "Nationalism and humanity",
+              "description": "Love of country is weighed against the danger of excluding people from the nation."
+            }
+          ]
+        },
+        {
+          "title": "The Home and the World",
+          "description": "A marriage becomes the intimate setting for a wider conflict over political movements, loyalty, and personal freedom.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A novel about nationalism, desire, political persuasion, and the costs of treating people as symbols.",
+            "story_behind": "Tagore uses three alternating narrators to let readers hear competing accounts of the same political and domestic upheaval.",
+            "historical_context": "The novel responds to the Swadeshi movement and its boycott politics in Bengal after the 1905 partition of the province.",
+            "author_bio": "Tagore was a Bengali poet and novelist who questioned both colonial rule and coercive forms of nationalism.",
+            "atmosphere": "Lyrical, tense, and politically charged.",
+            "pacing": "Measured, shaped by shifting points of view.",
+            "difficulty": "Moderate; historical context helps clarify its political arguments.",
+            "length": "Medium; varies by translation."
+          },
+          "themes": [
+            {
+              "theme": "Political idealism",
+              "description": "The novel asks when a liberating cause begins to demand obedience."
+            },
+            {
+              "theme": "Private and public life",
+              "description": "The home becomes a testing ground for ideas that claim to remake the world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Clarice Lispector",
+        "country": "Brazil",
+        "region": "Latin America",
+        "biography": "Clarice Lispector was a Ukrainian-born Brazilian writer whose formally daring fiction follows consciousness, language, and the strangeness of ordinary life.",
+        "literary_period": "20th-century modernism",
+        "literary_style": "Interior monologue, philosophical intimacy, fragmented narration, and intense attention to everyday moments.",
+        "influences": "Brazilian modernism, Portuguese-language literary culture, philosophy, and the textures of daily life.",
+        "major_themes": "Identity, poverty, language, consciousness, gender, and the difficulty of representing another person.",
+        "historical_context": "Lispector arrived in Brazil as a child with her family and became one of the most distinctive voices in modern Brazilian literature.",
+        "why_they_matter": "Her fiction widened what a novel could do with thought, voice, and apparently ordinary events.",
+        "where_to_start": "The Hour of the Star for a short, unsettling novel; Near to the Wild Heart for her early experimental voice."
+      },
+      "books": [
+        {
+          "title": "The Hour of the Star",
+          "description": "A young typist from Brazil’s northeast tries to make a life in Rio de Janeiro, while a self-conscious narrator keeps interrupting to ask what it means to tell her story.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A short, formally daring novel about poverty, visibility, storytelling, and the ethics of looking at another person’s life.",
+            "story_behind": "Lispector’s final novel appeared in 1977 with thirteen alternate titles printed on its title page, making the book’s title itself part of its play with authorship.",
+            "historical_context": "The novel turns attention toward migration from Brazil’s northeast and the unequal social realities of urban life.",
+            "author_bio": "Clarice Lispector was a Ukrainian-born Brazilian writer known for psychologically intense fiction.",
+            "atmosphere": "Tender, strange, self-aware, and sharply observant.",
+            "pacing": "Brief, with a narrator who pauses and doubles back.",
+            "difficulty": "Moderate; its structure is experimental but the book is short.",
+            "length": "Short novel."
+          },
+          "themes": [
+            {
+              "theme": "Who gets seen",
+              "description": "The narrator’s attention exposes both the power and limits of telling another person’s story."
+            },
+            {
+              "theme": "Poverty and dignity",
+              "description": "The novel keeps its central character’s ordinary needs in view without reducing her to a symbol."
+            }
+          ]
+        },
+        {
+          "title": "Near to the Wild Heart",
+          "description": "Joana grows from childhood into adulthood with a fierce inner life that refuses to fit the expectations around her.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Emotional"
+          ],
+          "content": {
+            "about": "An experimental portrait of a young woman’s consciousness, desire, memory, and self-making.",
+            "story_behind": "Lispector’s first novel was published in 1943, when she was in her early twenties, and immediately drew attention for its unusual interior style.",
+            "historical_context": "The book appeared during a period of literary change in Brazil and challenged expectations for a debut novel by a young woman.",
+            "author_bio": "Clarice Lispector was a Ukrainian-born Brazilian novelist and journalist.",
+            "atmosphere": "Intimate, restless, and poetic.",
+            "pacing": "Associative rather than event-driven.",
+            "difficulty": "Moderate to challenging because it follows thought more than plot.",
+            "length": "Medium; varies by translation."
+          },
+          "themes": [
+            {
+              "theme": "The self in motion",
+              "description": "Joana’s identity changes as she tests the roles other people offer her."
+            },
+            {
+              "theme": "Freedom and consequence",
+              "description": "The novel explores freedom as an unsettling practice rather than a simple escape."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Naguib Mahfouz",
+        "country": "Egypt",
+        "region": "Middle East & West Asia",
+        "biography": "Naguib Mahfouz was an Egyptian novelist who made Cairo’s streets, homes, and political changes the material of a major modern Arabic fiction.",
+        "literary_period": "20th-century Arabic literature",
+        "literary_style": "Social realism, family sagas, allegory, and close observation of city life.",
+        "influences": "Cairo, Egyptian history, Arabic narrative traditions, and European realist fiction.",
+        "major_themes": "Family, class, faith, political change, generational conflict, and the search for meaning.",
+        "historical_context": "Mahfouz’s novels track Egypt through colonial rule, revolution, and the formation of a modern nation.",
+        "why_they_matter": "He became the first Arabic-language writer to receive the Nobel Prize in Literature and brought modern Arabic fiction to a worldwide readership.",
+        "where_to_start": "Palace Walk for a family saga; Midaq Alley for a more compact Cairo ensemble."
+      },
+      "books": [
+        {
+          "title": "Palace Walk",
+          "description": "Inside a Cairo household, a family’s routines and ambitions shift as the city and country approach political upheaval.",
+          "genres": [
+            "Literary Fiction",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Dark"
+          ],
+          "content": {
+            "about": "The opening novel of the Cairo Trilogy, following a merchant family through private tensions and public change.",
+            "story_behind": "The three-book cycle follows one family across generations; its title refers to Bayn al-Qasrayn, a real Cairo square rendered in English as Palace Walk.",
+            "historical_context": "The story begins in 1917, during British occupation and the First World War, before Egypt’s 1919 revolution.",
+            "author_bio": "Naguib Mahfouz was an Egyptian novelist and the first Arabic-language Nobel laureate in Literature.",
+            "atmosphere": "Domestic, bustling, observant, and politically charged.",
+            "pacing": "Patient and expansive, with a large family cast.",
+            "difficulty": "Moderate; the family relationships are clear, while cultural context adds depth.",
+            "length": "Long; translation editions vary."
+          },
+          "themes": [
+            {
+              "theme": "Family and authority",
+              "description": "The household is both a place of care and a system of power."
+            },
+            {
+              "theme": "Private lives in history",
+              "description": "Public events enter the home through everyday decisions and constraints."
+            }
+          ]
+        },
+        {
+          "title": "Midaq Alley",
+          "description": "A lively Cairo lane gathers shopkeepers, neighbors, and dreamers whose hopes are tested by the changes of the 1940s.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Dark"
+          ],
+          "content": {
+            "about": "An ensemble novel about ambition, community, poverty, and the pull of a changing city.",
+            "story_behind": "Mahfouz builds the story around one alley, using its small businesses and courtyards as a miniature social world.",
+            "historical_context": "The novel is set during the Second World War, when Cairo’s economy and social order were shifting rapidly.",
+            "author_bio": "Naguib Mahfouz was an Egyptian novelist whose work repeatedly returned to Cairo.",
+            "atmosphere": "Lively, intimate, comic, and at times severe.",
+            "pacing": "Ensemble-driven, moving between residents and their intersecting plans.",
+            "difficulty": "Approachable; the cast is broad but vividly drawn.",
+            "length": "Medium; varies by translation."
+          },
+          "themes": [
+            {
+              "theme": "Community and constraint",
+              "description": "The alley offers belonging while also narrowing the choices available to its residents."
+            },
+            {
+              "theme": "Modernity",
+              "description": "New opportunities arrive unevenly and reshape older expectations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Chinua Achebe",
+        "country": "Nigeria",
+        "region": "Africa",
+        "biography": "Chinua Achebe was a Nigerian novelist, essayist, and editor whose fiction placed Igbo life and thought at the center of world literature.",
+        "literary_period": "20th-century African literature",
+        "literary_style": "Clear, layered prose shaped by Igbo oral traditions, proverbs, and community perspectives.",
+        "influences": "Igbo storytelling and language, colonial education, Nigerian history, and the English novel.",
+        "major_themes": "Colonialism, cultural change, masculinity, language, community, and the power of narrative.",
+        "historical_context": "Achebe wrote through the end of colonial rule and the formation of independent Nigeria, including the Biafran War.",
+        "why_they_matter": "He challenged colonial narratives and helped establish modern African literature as a central field of world literature.",
+        "where_to_start": "Things Fall Apart, followed by No Longer at Ease and Arrow of God."
+      },
+      "books": [
+        {
+          "title": "Things Fall Apart",
+          "description": "A respected Igbo farmer builds his life around strength and tradition as colonial rule and Christian mission life begin to reshape his community.",
+          "genres": [
+            "Literary Fiction",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Dark"
+          ],
+          "content": {
+            "about": "A novel about community, cultural change, masculinity, and the disruptive force of colonialism.",
+            "story_behind": "Achebe wrote partly against colonial fiction that treated African societies as voiceless background; the novel gives Igbo language, proverbs, and social life narrative authority.",
+            "historical_context": "Set in late nineteenth-century Igbo country as British colonial power and Christian missions expand.",
+            "author_bio": "Chinua Achebe was a Nigerian novelist, essayist, and editor.",
+            "atmosphere": "Grounded, communal, lyrical, and increasingly tense.",
+            "pacing": "Measured, establishing community life before rapid social change.",
+            "difficulty": "Approachable, with cultural details that reward attentive reading.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Cultural change",
+              "description": "The novel shows how social worlds are changed from within and pressured from outside."
+            },
+            {
+              "theme": "Masculinity and vulnerability",
+              "description": "A rigid ideal of strength can leave people unable to respond to change."
+            }
+          ]
+        },
+        {
+          "title": "Arrow of God",
+          "description": "A priest, his family, and a village face the pressure of British rule and the changing authority of old institutions.",
+          "genres": [
+            "Literary Fiction",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A complex novel about religious authority, colonial administration, community, and the dangers of pride.",
+            "story_behind": "Achebe revisits the fictional Igbo world of his earlier novels but shifts focus to a spiritual leader whose authority is tested by competing powers.",
+            "historical_context": "The novel is set in colonial Nigeria in the early twentieth century, as British officials consolidate control.",
+            "author_bio": "Chinua Achebe was a Nigerian writer whose novels center African perspectives and histories.",
+            "atmosphere": "Ritual-rich, politically tense, and tragic.",
+            "pacing": "Gradual, as several kinds of authority come into conflict.",
+            "difficulty": "Moderate; names and ritual contexts benefit from a glossary.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Authority and belief",
+              "description": "Religious and political power both depend on trust, interpretation, and community."
+            },
+            {
+              "theme": "Pride and unintended outcomes",
+              "description": "The novel explores how certainty can produce consequences its holders cannot control."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Mariama Bâ",
+        "country": "Senegal",
+        "region": "Africa",
+        "biography": "Mariama Bâ was a Senegalese teacher, novelist, and advocate for women’s education whose fiction made women’s everyday lives central literary subjects.",
+        "literary_period": "Post-independence African literature",
+        "literary_style": "Epistolary narration, intimate realism, and direct social observation.",
+        "influences": "Senegalese oral traditions, teaching, public debates about education, and women’s lives.",
+        "major_themes": "Marriage, friendship, grief, education, religion, and women’s choices in a changing society.",
+        "historical_context": "Bâ wrote in post-independence Senegal, where French-language education and local social traditions shaped public and private life.",
+        "why_they_matter": "Her novels gave lasting force to women’s voices and helped make African women’s writing visible to international readers.",
+        "where_to_start": "So Long a Letter, then Scarlet Song."
+      },
+      "books": [
+        {
+          "title": "So Long a Letter",
+          "description": "During a period of mourning, a Senegalese teacher writes to an old friend about marriage, grief, friendship, and the choices available to women.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Dark"
+          ],
+          "content": {
+            "about": "An intimate novel about friendship, widowhood, education, faith, and gendered expectations.",
+            "story_behind": "Written as a long letter, the novel draws on the epistolary form to make private reflection carry a public argument.",
+            "historical_context": "The story reflects the social debates of post-independence Senegal, including polygamy, women’s education, and changing ideas of marriage.",
+            "author_bio": "Mariama Bâ was a Senegalese teacher, novelist, and women’s rights advocate.",
+            "atmosphere": "Reflective, candid, tender, and quietly defiant.",
+            "pacing": "Measured and conversational, shaped by memory and reflection.",
+            "difficulty": "Approachable; cultural context adds nuance.",
+            "length": "Short novel."
+          },
+          "themes": [
+            {
+              "theme": "Friendship and solidarity",
+              "description": "A letter becomes a space where one woman can speak honestly to another."
+            },
+            {
+              "theme": "Marriage and agency",
+              "description": "The novel examines how social and religious norms shape women’s room to choose."
+            }
+          ]
+        },
+        {
+          "title": "Scarlet Song",
+          "description": "A Senegalese woman and a French man build a relationship across cultural expectations, but their shared future is harder than their courtship imagined.",
+          "genres": [
+            "Literary Fiction",
+            "Romance"
+          ],
+          "moods": [
+            "Emotional",
+            "Dark"
+          ],
+          "content": {
+            "about": "A novel about love, colonial inheritances, race, class, and the consequences of unequal expectations in marriage.",
+            "story_behind": "Bâ’s second novel turns intercultural romance into a study of how people carry social assumptions into intimate life.",
+            "historical_context": "The story belongs to a newly independent Senegal negotiating the afterlife of French colonial rule.",
+            "author_bio": "Mariama Bâ was a Senegalese novelist and educator.",
+            "atmosphere": "Passionate, socially alert, and increasingly painful.",
+            "pacing": "Steady, following a relationship through changing expectations.",
+            "difficulty": "Approachable; the social questions are more complex than the prose.",
+            "length": "Medium; varies by translation."
+          },
+          "themes": [
+            {
+              "theme": "Love and power",
+              "description": "Affection cannot erase the histories and inequalities shaping a relationship."
+            },
+            {
+              "theme": "Cultural expectations",
+              "description": "The novel asks who is asked to adapt and who gets to define normality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Ngũgĩ wa Thiong’o",
+        "country": "Kenya",
+        "region": "Africa",
+        "biography": "Ngũgĩ wa Thiong’o was a Kenyan novelist, playwright, and essayist who made language choice central to debates about literature and colonial power.",
+        "literary_period": "Postcolonial African literature",
+        "literary_style": "Political realism, satire, oral forms, and writing in Gĩkũyũ as well as English.",
+        "influences": "Gĩkũyũ language and oral tradition, Kenyan history, anti-colonial struggle, and community theatre.",
+        "major_themes": "Language, land, class, colonialism, resistance, and cultural memory.",
+        "historical_context": "His public writing and theatre challenged the Kenyan state; he was detained without trial in 1977 and later lived in exile.",
+        "why_they_matter": "He argued that language is part of cultural power and became one of the most influential advocates for African-language literature.",
+        "where_to_start": "A Grain of Wheat for independence-era Kenya; Devil on the Cross for a bold satire written in Gĩkũyũ."
+      },
+      "books": [
+        {
+          "title": "Devil on the Cross",
+          "description": "A young woman travels to a gathering where wealthy elites display the schemes they use to profit from ordinary people.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A satirical novel about exploitation, class, corruption, and the politics of language.",
+            "story_behind": "Ngũgĩ wrote the first draft in Gĩkũyũ while imprisoned without trial in 1978, using toilet paper as his writing material.",
+            "historical_context": "The novel reflects post-independence Kenya and the persistence of colonial economic structures.",
+            "author_bio": "Ngũgĩ wa Thiong’o was a Kenyan novelist and public intellectual who championed African-language writing.",
+            "atmosphere": "Carnivalesque, biting, and politically charged.",
+            "pacing": "Fast and episodic, with theatrical scenes and satirical turns.",
+            "difficulty": "Moderate; its allegory and Kenyan context reward a short introduction.",
+            "length": "Long; varies by translation."
+          },
+          "themes": [
+            {
+              "theme": "Language and power",
+              "description": "Writing in Gĩkũyũ was an artistic decision and a challenge to inherited literary hierarchies."
+            },
+            {
+              "theme": "Exploitation",
+              "description": "The novel turns economic abuse into grotesque public spectacle."
+            }
+          ]
+        },
+        {
+          "title": "A Grain of Wheat",
+          "description": "As Kenya approaches independence, a village prepares to celebrate while its residents carry memories of resistance, imprisonment, and betrayal.",
+          "genres": [
+            "Literary Fiction",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A braided narrative about anti-colonial struggle, loyalty, guilt, and the complicated meaning of freedom.",
+            "story_behind": "Ngũgĩ uses several characters’ memories to make the approach of independence feel personal, disputed, and morally difficult.",
+            "historical_context": "The novel is set around Kenya’s 1963 independence and remembers the Emergency and Mau Mau uprising.",
+            "author_bio": "Ngũgĩ wa Thiong’o was a Kenyan writer whose work examines colonialism and its legacies.",
+            "atmosphere": "Tense, reflective, and communal.",
+            "pacing": "Layered, moving between past and present.",
+            "difficulty": "Moderate; a little historical context helps.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Freedom and memory",
+              "description": "Independence does not erase the costs or contradictions of resistance."
+            },
+            {
+              "theme": "Guilt and responsibility",
+              "description": "Private choices are judged against the pressure of collective struggle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Toni Morrison",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Toni Morrison was an American novelist, editor, and essayist whose formally inventive fiction placed Black memory and experience at the center of national literature.",
+        "literary_period": "Late 20th-century American literature",
+        "literary_style": "Lyrical prose, nonlinear memory, polyphonic voices, folklore, and formal experimentation.",
+        "influences": "Black oral traditions, African American history, music, folklore, and her work as an editor.",
+        "major_themes": "Memory, slavery, family, community, race, love, and the costs of historical violence.",
+        "historical_context": "Morrison wrote against the erasure of Black lives from American literary and historical narratives.",
+        "why_they_matter": "She became the first Black woman to win the Nobel Prize in Literature and transformed the possibilities of the American novel.",
+        "where_to_start": "The Bluest Eye for her debut; Beloved for her major historical novel; Song of Solomon for a family quest."
+      },
+      "books": [
+        {
+          "title": "Beloved",
+          "description": "A formerly enslaved mother tries to build a life after emancipation, but the past remains present in her home and memory.",
+          "genres": [
+            "Literary Fiction",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A haunting novel about slavery’s afterlife, motherhood, memory, and the work of making a self after trauma.",
+            "story_behind": "Morrison drew inspiration from the documented story of Margaret Garner, an enslaved woman who escaped and was pursued under the Fugitive Slave Law.",
+            "historical_context": "The novel connects the Reconstruction-era setting to the continuing effects of slavery and the legal systems built to protect it.",
+            "author_bio": "Toni Morrison was an American novelist, editor, and Nobel laureate.",
+            "atmosphere": "Haunting, lyrical, intimate, and often devastating.",
+            "pacing": "Nonlinear, circling back through memory and testimony.",
+            "difficulty": "Moderate to challenging; the shifting structure is deliberate.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Memory and haunting",
+              "description": "The past acts as a living presence that cannot be dismissed by declaring it over."
+            },
+            {
+              "theme": "Motherhood under slavery",
+              "description": "The novel explores love and choice under a system designed to deny both."
+            }
+          ]
+        },
+        {
+          "title": "Song of Solomon",
+          "description": "A young man from a prosperous family begins a search that takes him into family history, community memory, and the stories that shaped his name.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A novel about family, identity, folklore, flight, and the stories people inherit.",
+            "story_behind": "Morrison drew on African American folklore and the symbolic power of names to shape a journey through several generations.",
+            "historical_context": "Published in 1977, it brought family history and Black oral traditions into a formally ambitious modern novel.",
+            "author_bio": "Toni Morrison was an American writer and editor whose fiction transformed American literature.",
+            "atmosphere": "Lyrical, searching, and richly communal.",
+            "pacing": "A gradual family mystery that opens into a quest.",
+            "difficulty": "Moderate; names and folklore reward attention.",
+            "length": "Long."
+          },
+          "themes": [
+            {
+              "theme": "Inheritance",
+              "description": "Family stories can bind people, but they can also offer routes toward freedom."
+            },
+            {
+              "theme": "Community and selfhood",
+              "description": "A person’s identity is shaped through relationships and shared memory."
+            }
+          ]
+        },
+        {
+          "title": "The Bluest Eye",
+          "description": "A Black girl in an Ohio town longs for the beauty ideal that surrounds her, while the adults and children around her struggle with their own wounds.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Morrison’s debut novel examines racism, beauty standards, childhood, and the violence of being taught to despise oneself.",
+            "story_behind": "Morrison later said the novel began with a question she had carried since childhood: what happens to a Black girl who longs for blue eyes?",
+            "historical_context": "Set in 1940s Ohio, the novel traces how racial hierarchy shapes intimate life and self-perception.",
+            "author_bio": "Toni Morrison was an American novelist, editor, and Nobel laureate.",
+            "atmosphere": "Tender, unsparing, and structurally experimental.",
+            "pacing": "Compact but layered, with sections that change voice and time.",
+            "difficulty": "Moderate; includes painful material and shifting narration.",
+            "length": "Short to medium."
+          },
+          "themes": [
+            {
+              "theme": "Beauty and racial hierarchy",
+              "description": "The novel shows how a narrow beauty ideal becomes a form of social violence."
+            },
+            {
+              "theme": "Childhood and harm",
+              "description": "Children absorb the stories and judgments created by adults and institutions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Saadat Hasan Manto",
+        "country": "Pakistan",
+        "region": "Asia",
+        "biography": "Saadat Hasan Manto was an Urdu short-story writer born in British India who moved to Lahore after Partition and wrote some of the starkest fiction about its human costs.",
+        "literary_period": "20th-century Urdu literature",
+        "literary_style": "Compressed realism, dark irony, direct speech, and refusal to sentimentalize violence.",
+        "influences": "Urdu storytelling, journalism, translation, Bombay film culture, and the upheaval of Partition.",
+        "major_themes": "Partition, displacement, sexuality, poverty, hypocrisy, and the violence hidden by public respectability.",
+        "historical_context": "Manto lived through the 1947 Partition and its mass displacement, and faced obscenity prosecutions in both colonial India and Pakistan.",
+        "why_they_matter": "His stories expose the absurdity and brutality of communal violence without turning suffering into spectacle.",
+        "where_to_start": "A collection that includes Toba Tek Singh, Thanda Gosht, and Khol Do."
+      },
+      "books": [
+        {
+          "title": "Selected Stories",
+          "description": "A range of Urdu stories follows people living through Partition, urban poverty, gendered violence, and the hypocrisies respectable society prefers to hide.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A short-story selection that captures Manto’s unsparing attention to people at the margins of public sympathy.",
+            "story_behind": "One of the best-known stories, Toba Tek Singh, grew from the absurd proposal to exchange mental asylum inmates between India and Pakistan after Partition.",
+            "historical_context": "Manto wrote before and after the 1947 Partition; the new borders reshaped his home, work, and subject matter.",
+            "author_bio": "Saadat Hasan Manto was an Urdu writer born in British India who later settled in Pakistan.",
+            "atmosphere": "Blunt, darkly comic, humane, and unsettling.",
+            "pacing": "Short, sharply focused stories with abrupt moral turns.",
+            "difficulty": "Approachable prose; the subject matter can be disturbing.",
+            "length": "Varies by anthology."
+          },
+          "themes": [
+            {
+              "theme": "Partition and absurdity",
+              "description": "Borders become both political facts and bewildering human puzzles."
+            },
+            {
+              "theme": "Respectability and hypocrisy",
+              "description": "Manto looks at the people society condemns and the systems it excuses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Keri Hulme",
+        "country": "New Zealand",
+        "region": "Oceania",
+        "biography": "Keri Hulme was a New Zealand novelist, poet, and short-story writer of Māori, English, and Orkney ancestry, associated with Kāi Tahu and the South Island.",
+        "literary_period": "Late 20th-century New Zealand literature",
+        "literary_style": "Mythic realism, Māori and Pākehā perspectives, local language, and a strong sense of landscape.",
+        "influences": "Kāi Tahu whakapapa, South Island coastal life, Māori storytelling, and New Zealand’s literary communities.",
+        "major_themes": "Belonging, kinship, trauma, community, language, and cultural inheritance.",
+        "historical_context": "Hulme wrote amid renewed public attention to Māori language, culture, and political rights in Aotearoa New Zealand.",
+        "why_they_matter": "Her debut novel became the first New Zealand novel and first debut to win the Booker Prize, bringing a distinctive local and Māori-inflected voice to a global readership.",
+        "where_to_start": "The Bone People, her only novel, followed by her poetry and short fiction."
+      },
+      "books": [
+        {
+          "title": "The Bone People",
+          "description": "A solitary artist, a reclusive man, and a young child form an unconventional household on New Zealand’s South Island, where affection and harm exist in uneasy proximity.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "An ambitious novel about chosen family, violence, isolation, healing, and Māori and Pākehā identities.",
+            "story_behind": "Hulme developed the novel over years; it first appeared through a small cooperative publisher before winning the Booker Prize in 1985.",
+            "historical_context": "Its setting and language are rooted in Aotearoa New Zealand, including Kāi Tahu associations and debates over cultural belonging.",
+            "author_bio": "Keri Hulme was a New Zealand writer of Māori, English, and Orkney ancestry.",
+            "atmosphere": "Mythic, raw, coastal, and emotionally demanding.",
+            "pacing": "Slow-building, with several viewpoints and long reflective passages.",
+            "difficulty": "Challenging; its structure, local language, and difficult material ask for patience.",
+            "length": "Long."
+          },
+          "themes": [
+            {
+              "theme": "Kinship and chosen family",
+              "description": "The novel asks what care can create and what harm it cannot simply erase."
+            },
+            {
+              "theme": "Cultural belonging",
+              "description": "Identity is shown as layered, contested, and connected to place."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

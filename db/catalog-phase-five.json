@@ -1,0 +1,724 @@
+{
+  "geography": [
+    {
+      "name": "Latin America",
+      "description": "Literatures shaped by Indigenous histories, colonial encounters, migration, political change, and many languages.",
+      "countries": [
+        {
+          "name": "Cuba",
+          "description": "A literary culture shaped by independence struggles, revolution, exile, music, and sharp experiments in Spanish-language form."
+        },
+        {
+          "name": "Dominican Republic",
+          "description": "A literary tradition shaped by dictatorship, migration, rural life, and the lasting ties between island and diaspora."
+        },
+        {
+          "name": "Jamaica",
+          "description": "A literary culture rich in Creole speech, performance, migration, and writing across the Caribbean and its diaspora."
+        },
+        {
+          "name": "Haiti",
+          "description": "A literary tradition shaped by revolution, colonial legacies, rural community, dictatorship, and diaspora."
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "author": {
+        "name": "José Martí",
+        "country": "Cuba",
+        "region": "Latin America",
+        "biography": "José Martí was a Cuban poet, essayist, journalist, and revolutionary who became a central figure in the struggle for Cuban independence.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Modernismo, musical lyric poetry, civic writing, and compressed imagery.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "Martí joined literary innovation to political commitment and remains a foundational voice in Cuban and Latin American writing.",
+        "why_they_matter": "Martí joined literary innovation to political commitment and remains a foundational voice in Cuban and Latin American writing.",
+        "where_to_start": "Ismaelillo for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "Ismaelillo",
+          "description": "A father addresses his young son through poems that transform childhood into a source of wonder, tenderness, and imaginative freedom.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A compact, formally fresh collection in which Martí’s paternal affection becomes a daring poetic experiment.",
+            "story_behind": "Published in 1882, it is often treated as an early landmark of Spanish American modernismo.",
+            "historical_context": "Published in 1882, it is often treated as an early landmark of Spanish American modernismo.",
+            "author_bio": "José Martí was a Cuban poet, essayist, journalist, and revolutionary who became a central figure in the struggle for Cuban independence.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        },
+        {
+          "title": "Versos sencillos",
+          "description": "Short, musical poems move through memory, love, nature, exile, and the poet’s hopes for Cuba.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Martí’s deceptively direct verse gathers personal feeling and public ideals into memorable images.",
+            "story_behind": "Published in 1891, the collection’s “Guantanamera” poem later helped inspire the famous song.",
+            "historical_context": "Published in 1891, the collection’s “Guantanamera” poem later helped inspire the famous song.",
+            "author_bio": "José Martí was a Cuban poet, essayist, journalist, and revolutionary who became a central figure in the struggle for Cuban independence.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Alejo Carpentier",
+        "country": "Cuba",
+        "region": "Latin America",
+        "biography": "Alejo Carpentier was a Cuban novelist, musicologist, and journalist whose work explored the collision of European and Caribbean histories.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Baroque language, historical imagination, music, and the marvelous in everyday reality.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "Carpentier helped define modern Latin American fiction and gave influential language to the region’s distinctive historical imagination.",
+        "why_they_matter": "Carpentier helped define modern Latin American fiction and gave influential language to the region’s distinctive historical imagination.",
+        "where_to_start": "The Kingdom of This World for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "The Kingdom of This World",
+          "description": "A Haitian cook moves through revolution, political upheaval, and changing regimes in a novel that finds the extraordinary within Caribbean history.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A compact historical novel about revolution, enslavement, and the struggle over who gets to rule.",
+            "story_behind": "Published in 1949, the novel’s prologue helped introduce Carpentier’s influential idea of the “marvelous real.”",
+            "historical_context": "Published in 1949, the novel’s prologue helped introduce Carpentier’s influential idea of the “marvelous real.”",
+            "author_bio": "Alejo Carpentier was a Cuban novelist, musicologist, and journalist whose work explored the collision of European and Caribbean histories.",
+            "atmosphere": "Tense, searching, and emotionally direct.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        },
+        {
+          "title": "The Lost Steps",
+          "description": "A composer leaves a modern city for a journey through the landscapes and histories of Latin America, searching for an origin story for music and civilization.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Fast-Paced"
+          ],
+          "content": {
+            "about": "A philosophical travel novel about art, time, modernity, and the temptation to begin again.",
+            "story_behind": "Carpentier’s musicological interests shape the novel’s search for music’s origins and its layered sense of historical time.",
+            "historical_context": "Carpentier’s musicological interests shape the novel’s search for music’s origins and its layered sense of historical time.",
+            "author_bio": "Alejo Carpentier was a Cuban novelist, musicologist, and journalist whose work explored the collision of European and Caribbean histories.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "José Lezama Lima",
+        "country": "Cuba",
+        "region": "Latin America",
+        "biography": "José Lezama Lima was a Cuban poet, essayist, and novelist whose dense, image-rich writing became one of the most distinctive voices in Spanish-language literature.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Neobaroque imagery, erudition, allusion, and sensuous, associative prose.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "Lezama’s ambitious style expanded the possibilities of the Latin American novel and became a touchstone for later experimental writers.",
+        "why_they_matter": "Lezama’s ambitious style expanded the possibilities of the Latin American novel and became a touchstone for later experimental writers.",
+        "where_to_start": "Paradiso for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "Paradiso",
+          "description": "A young Cuban man’s intellectual and sensual coming of age unfolds through family history, friendship, art, and philosophical conversation.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "An expansive, challenging novel about how a self and an artistic imagination take shape.",
+            "story_behind": "Paradiso was published in 1966 and became known for its dense prose and open treatment of sexuality.",
+            "historical_context": "Paradiso was published in 1966 and became known for its dense prose and open treatment of sexuality.",
+            "author_bio": "José Lezama Lima was a Cuban poet, essayist, and novelist whose dense, image-rich writing became one of the most distinctive voices in Spanish-language literature.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Guillermo Cabrera Infante",
+        "country": "Cuba",
+        "region": "Latin America",
+        "biography": "Guillermo Cabrera Infante was a Cuban novelist, essayist, and film critic who turned Havana’s speech, jokes, and nightlife into linguistic play.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Puns, sound, wordplay, shifting voices, and experiments with spoken Cuban Spanish.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "He made language itself the subject and engine of fiction, giving Havana an exuberant, polyphonic literary form.",
+        "why_they_matter": "He made language itself the subject and engine of fiction, giving Havana an exuberant, polyphonic literary form.",
+        "where_to_start": "Three Trapped Tigers for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "Three Trapped Tigers",
+          "description": "A lively chorus of night owls, performers, and friends roam Havana’s clubs and streets in a novel built from jokes, stories, and talk.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Fast-Paced",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A playful, formally restless portrait of Havana whose real protagonist may be the sound of its language.",
+            "story_behind": "The novel’s wordplay can shift in translation; the original Spanish title is itself a verbal game.",
+            "historical_context": "The novel’s wordplay can shift in translation; the original Spanish title is itself a verbal game.",
+            "author_bio": "Guillermo Cabrera Infante was a Cuban novelist, essayist, and film critic who turned Havana’s speech, jokes, and nightlife into linguistic play.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Juan Bosch",
+        "country": "Dominican Republic",
+        "region": "Latin America",
+        "biography": "Juan Bosch was a Dominican short-story writer, essayist, and political leader whose fiction drew on rural life and social inequality.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Economical storytelling, oral cadence, moral clarity, and close observation of rural communities.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "Bosch helped establish the modern Dominican short story and brought the lives of ordinary people into the center of national literature.",
+        "why_they_matter": "Bosch helped establish the modern Dominican short story and brought the lives of ordinary people into the center of national literature.",
+        "where_to_start": "Stories for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "Stories",
+          "description": "A selection of Bosch’s short fiction follows rural workers, families, and outsiders facing poverty, injustice, and difficult moral choices.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Bosch’s concise stories turn local lives into clear-eyed portraits of power and vulnerability.",
+            "story_behind": "Bosch’s stories helped shape the modern Dominican short-story tradition.",
+            "historical_context": "Bosch’s stories helped shape the modern Dominican short-story tradition.",
+            "author_bio": "Juan Bosch was a Dominican short-story writer, essayist, and political leader whose fiction drew on rural life and social inequality.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        },
+        {
+          "title": "The Mañosa",
+          "description": "A family’s experience of political violence and rural upheaval comes into focus through a child’s perspective.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Bosch’s novel examines how civil conflict enters ordinary homes and reshapes childhood.",
+            "story_behind": "The novel draws on the instability and armed conflicts that marked early twentieth-century Dominican history.",
+            "historical_context": "The novel draws on the instability and armed conflicts that marked early twentieth-century Dominican history.",
+            "author_bio": "Juan Bosch was a Dominican short-story writer, essayist, and political leader whose fiction drew on rural life and social inequality.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Junot Díaz",
+        "country": "Dominican Republic",
+        "region": "Latin America",
+        "biography": "Junot Díaz is a Dominican American writer whose fiction explores migration, family, masculinity, and the afterlives of dictatorship.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Fast shifts between English and Spanish, pop-culture references, intimate narration, and direct address.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "Díaz made immigrant and diasporic experience central to contemporary American fiction while connecting family stories to Dominican history.",
+        "why_they_matter": "Díaz made immigrant and diasporic experience central to contemporary American fiction while connecting family stories to Dominican history.",
+        "where_to_start": "The Brief Wondrous Life of Oscar Wao for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "The Brief Wondrous Life of Oscar Wao",
+          "description": "An awkward, book-loving young man in New Jersey searches for love while his family’s history reaches back to the Dominican Republic under Trujillo.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Fast-Paced"
+          ],
+          "content": {
+            "about": "A funny, heartbreaking family saga that mixes romance, science fiction, and the brutal history of dictatorship.",
+            "story_behind": "The novel’s footnotes make historical context part of the narrative voice, not a detached appendix.",
+            "historical_context": "The novel’s footnotes make historical context part of the narrative voice, not a detached appendix.",
+            "author_bio": "Junot Díaz is a Dominican American writer whose fiction explores migration, family, masculinity, and the afterlives of dictatorship.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Claude McKay",
+        "country": "Jamaica",
+        "region": "Latin America",
+        "biography": "Claude McKay was a Jamaican poet and novelist, a key Harlem Renaissance writer whose work challenged racism and celebrated Black life across the Caribbean and the diaspora.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Sonnet form, Jamaican vernacular, social realism, and transnational Black perspectives.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "McKay carried Jamaican voices into international modern literature and helped shape the Harlem Renaissance.",
+        "why_they_matter": "McKay carried Jamaican voices into international modern literature and helped shape the Harlem Renaissance.",
+        "where_to_start": "Home to Harlem for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "Home to Harlem",
+          "description": "A Jamaican veteran returns to New York and moves through Harlem’s nightlife, labor, friendship, and racial politics.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Fast-Paced"
+          ],
+          "content": {
+            "about": "A vivid novel of Black urban life that resists respectability and insists on pleasure, community, and complexity.",
+            "story_behind": "Published in 1928, the novel became a bestseller and a landmark of the Harlem Renaissance.",
+            "historical_context": "Published in 1928, the novel became a bestseller and a landmark of the Harlem Renaissance.",
+            "author_bio": "Claude McKay was a Jamaican poet and novelist, a key Harlem Renaissance writer whose work challenged racism and celebrated Black life across the Caribbean and the diaspora.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        },
+        {
+          "title": "Banjo",
+          "description": "Black sailors, drifters, and workers gather around a beachside life in Marseille, building a community outside conventional borders.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Fast-Paced",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A novel about mobility, race, labor, and the dream of a shared Black international culture.",
+            "story_behind": "McKay subtitled the book “A Story without a Plot,” a playful declaration of its wandering, episodic form.",
+            "historical_context": "McKay subtitled the book “A Story without a Plot,” a playful declaration of its wandering, episodic form.",
+            "author_bio": "Claude McKay was a Jamaican poet and novelist, a key Harlem Renaissance writer whose work challenged racism and celebrated Black life across the Caribbean and the diaspora.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Marlon James",
+        "country": "Jamaica",
+        "region": "Latin America",
+        "biography": "Marlon James is a Jamaican novelist whose formally ambitious fiction revisits Caribbean history, violence, faith, and memory.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Polyphonic narration, shifting registers, genre play, and unflinching historical violence.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "James brought a formally daring Caribbean historical novel to a global audience and won the Booker Prize.",
+        "why_they_matter": "James brought a formally daring Caribbean historical novel to a global audience and won the Booker Prize.",
+        "where_to_start": "A Brief History of Seven Killings for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "A Brief History of Seven Killings",
+          "description": "In Kingston in 1976, gunmen, gang leaders, politicians, and an international music scene converge around an attempted attack on a famous singer.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Fast-Paced"
+          ],
+          "content": {
+            "about": "A sprawling, many-voiced novel about violence, politics, music, and the long reach of one night.",
+            "story_behind": "The novel’s historical spark is the 1976 attempted assassination of Bob Marley.",
+            "historical_context": "The novel’s historical spark is the 1976 attempted assassination of Bob Marley.",
+            "author_bio": "Marlon James is a Jamaican novelist whose formally ambitious fiction revisits Caribbean history, violence, faith, and memory.",
+            "atmosphere": "Tense, searching, and emotionally direct.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Louise Bennett-Coverley",
+        "country": "Jamaica",
+        "region": "Latin America",
+        "biography": "Louise Bennett-Coverley, known as Miss Lou, was a Jamaican poet, performer, folklorist, and broadcaster who championed Jamaican Creole as a literary language.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Comic performance, oral storytelling, Jamaican Creole, and social satire.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "She helped legitimize Jamaican Creole in poetry and public culture, making local speech a source of literary pride.",
+        "why_they_matter": "She helped legitimize Jamaican Creole in poetry and public culture, making local speech a source of literary pride.",
+        "where_to_start": "Selected Poems for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "Selected Poems",
+          "description": "A selection of Bennett’s poems gives voice to everyday Jamaicans through humor, performance, and sharp social observation in Creole.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Cozy",
+            "Emotional"
+          ],
+          "content": {
+            "about": "An inviting entry into a poet who made the rhythms of Jamaican speech central to literature.",
+            "story_behind": "Bennett’s performance tradition is part of the poetry: the sound and timing of the Creole matter.",
+            "historical_context": "Bennett’s performance tradition is part of the poetry: the sound and timing of the Creole matter.",
+            "author_bio": "Louise Bennett-Coverley, known as Miss Lou, was a Jamaican poet, performer, folklorist, and broadcaster who championed Jamaican Creole as a literary language.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Jacques Roumain",
+        "country": "Haiti",
+        "region": "Latin America",
+        "biography": "Jacques Roumain was a Haitian novelist, poet, political activist, and ethnologist whose work joined social criticism with a deep respect for Haitian rural life.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Social realism, lyrical compression, political commitment, and attention to peasant communities.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "Roumain helped establish a modern Haitian literature grounded in local language, history, and the lives of working people.",
+        "why_they_matter": "Roumain helped establish a modern Haitian literature grounded in local language, history, and the lives of working people.",
+        "where_to_start": "Masters of the Dew for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "Masters of the Dew",
+          "description": "A returning migrant finds his rural Haitian community divided by drought and conflict, and searches for a way to restore water and trust.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A deeply human novel about cooperation, land, love, and the possibility of collective change.",
+            "story_behind": "Written amid occupation and political struggle, the novel links social change to practical cooperation.",
+            "historical_context": "Written amid occupation and political struggle, the novel links social change to practical cooperation.",
+            "author_bio": "Jacques Roumain was a Haitian novelist, poet, political activist, and ethnologist whose work joined social criticism with a deep respect for Haitian rural life.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Marie Vieux-Chauvet",
+        "country": "Haiti",
+        "region": "Latin America",
+        "biography": "Marie Vieux-Chauvet was a Haitian novelist, playwright, and short-story writer whose fiction confronted class, gender, and state violence.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Psychological realism, political allegory, intimate family conflict, and unsparing social observation.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "Her writing exposed the terror of dictatorship and the pressures placed on women, making her a major voice in Haitian literature.",
+        "why_they_matter": "Her writing exposed the terror of dictatorship and the pressures placed on women, making her a major voice in Haitian literature.",
+        "where_to_start": "Love, Anger, Madness for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "Love, Anger, Madness",
+          "description": "Three linked stories follow Haitian women and families living under social constraint and the growing violence of dictatorship.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A powerful trilogy about private life under public terror, told through three distinct emotional lenses.",
+            "story_behind": "The book’s publication brought real danger for the author and her family under the Duvalier regime.",
+            "historical_context": "The book’s publication brought real danger for the author and her family under the Duvalier regime.",
+            "author_bio": "Marie Vieux-Chauvet was a Haitian novelist, playwright, and short-story writer whose fiction confronted class, gender, and state violence.",
+            "atmosphere": "Tense, searching, and emotionally direct.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Émile Ollivier",
+        "country": "Haiti",
+        "region": "Latin America",
+        "biography": "Émile Ollivier was a Haitian-born Quebec novelist and educator whose fiction explored exile, memory, migration, and the afterlives of political violence.",
+        "literary_period": "20th-century literature",
+        "literary_style": "Layered narration, migration, memory, and links between Haiti and the diaspora.",
+        "influences": "Caribbean history, language, oral culture, and the social worlds of the author’s home and diaspora.",
+        "major_themes": "History, memory, identity, power, and community.",
+        "historical_context": "Ollivier became a major voice in Haitian and Quebec literature, writing about displacement without reducing it to a single story.",
+        "why_they_matter": "Ollivier became a major voice in Haitian and Quebec literature, writing about displacement without reducing it to a single story.",
+        "where_to_start": "Passages for an entry point into the author’s distinctive voice."
+      },
+      "books": [
+        {
+          "title": "Passages",
+          "description": "A Haitian migrant’s journey to Quebec opens into a story of exile, memory, and the uneasy work of making a home.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Ollivier’s novel follows how migration reshapes a person’s ties to language, family, and place.",
+            "story_behind": "Ollivier’s fiction repeatedly follows people negotiating exile and the remembered homeland.",
+            "historical_context": "Ollivier’s fiction repeatedly follows people negotiating exile and the remembered homeland.",
+            "author_bio": "Émile Ollivier was a Haitian-born Quebec novelist and educator whose fiction explored exile, memory, migration, and the afterlives of political violence.",
+            "atmosphere": "Vivid, intimate, and alive to voice.",
+            "pacing": "Character- and voice-led; each section builds the book’s wider social picture.",
+            "difficulty": "Approachable to moderate; historical references add depth.",
+            "length": "Novel / collection as listed."
+          },
+          "themes": [
+            {
+              "theme": "Memory and identity",
+              "description": "Personal lives carry the marks of history and belonging."
+            },
+            {
+              "theme": "Power and community",
+              "description": "The book asks who has agency and what people owe one another."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

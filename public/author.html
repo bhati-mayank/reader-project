@@ -9,53 +9,59 @@
     <title>Author — Reader</title>
 
     <style>
+      @view-transition { navigation: auto; }
+      @keyframes route-fade-in { from { opacity: 0; } to { opacity: 1; } }
+      ::view-transition-new(root) { animation: route-fade-in 180ms ease-out both; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } ::view-transition-new(root) { animation: none; } }
+
       body {
         margin: 0;
-        background: #111;
-        color: #eee;
-        font-family: Georgia, serif;
+        background: #f4f2e9;
+        color: #253229;
+        font: 16px/1.65 Georgia, serif;
       }
 
       main {
-        max-width: 1100px;
+        width: min(1120px, 92%);
         margin: auto;
-        padding: 100px 40px;
+        padding: 24px 0 88px;
       }
 
       .label {
         letter-spacing: 4px;
         text-transform: uppercase;
-        color: #9bb7ae;
-        font-size: 12px;
+        color: #416d4b;
+        font-size: 14px;
         margin-bottom: 20px;
       }
 
       h1 {
-        font-size: 72px;
+        font-size: clamp(42px, 7vw, 68px);
         margin: 0 0 15px;
         line-height: 1.05;
       }
 
       .location {
-        color: #aaa;
+        color: #4d5b50;
         font-size: 18px;
-        margin-bottom: 70px;
+        margin-bottom: 8px;
       }
 
       section {
-        border-top: 1px solid #333;
+        border-top: 1px solid #d9ddd1;
         padding: 60px 0;
       }
 
       h2 {
-        font-size: 42px;
+        font-size: clamp(30px, 4vw, 40px);
         margin-bottom: 25px;
+        line-height: 1.15;
       }
 
       p {
         max-width: 800px;
         line-height: 1.8;
-        color: #aaa;
+        color: #4d5b50;
         font-family: Arial, sans-serif;
         font-size: 17px;
       }
@@ -68,10 +74,10 @@
       }
 
       .book {
-        border: 1px solid #333;
+        border: 1px solid #d9ddd1;
         padding: 25px;
         border-radius: 12px;
-        background: #181a19;
+        background: #fffdf8;
       }
 
       .book h3 {
@@ -80,7 +86,7 @@
       }
 
       .book a {
-        color: #eee;
+        color: #253229;
         text-decoration: none;
       }
 
@@ -95,21 +101,21 @@
       }
 
       .book:hover {
-        border-color: #555;
+        border-color: #aab9a8;
         transform: translateY(-2px);
       }
 
       .book a:focus-visible,
       .back:focus-visible {
-        outline: 2px solid #9bb7ae;
+        outline: 2px solid #416d4b;
         outline-offset: 4px;
       }
 
       .book-count {
         margin-top: -10px;
         margin-bottom: 30px;
-        color: #777;
-        font-size: 14px;
+        color: #536254;
+        font-size: 15px;
       }
 
       .book-meta {
@@ -120,34 +126,64 @@
       }
 
       .book-tag {
-        border: 1px solid #444;
+        border: 1px solid #d1d8cb;
         border-radius: 20px;
         padding: 6px 10px;
         font-family: Arial, sans-serif;
-        font-size: 12px;
-        color: #aaa;
+        font-size: 14px;
+        color: #4d5b50;
       }
 
       .back {
         display: inline-block;
         margin-bottom: 50px;
-        color: #aaa;
+        color: #4d5b50;
         text-decoration: none;
         font-family: Arial, sans-serif;
       }
 
       .author-nav {
+        position: sticky;
+        top: 0;
+        z-index: 10;
         display: flex;
         align-items: center;
-        gap: 10px;
-        margin-bottom: 50px;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 12px 0 16px;
+        margin-bottom: 28px;
+        border-bottom: 1px solid #d8dacf;
+        background: rgba(244, 242, 233, 0.96);
+        backdrop-filter: blur(12px);
         font-family: Arial, sans-serif;
-        color: #666;
+        color: #536254;
       }
 
-      .author-nav .back {
-        margin-bottom: 0;
+      .author-nav .site-brand {
+        color: #253229;
+        text-decoration: none;
+        font: 30px Georgia, serif;
+        letter-spacing: -1px;
       }
+
+      .author-nav .site-brand span { color: #416d4b; }
+      .author-nav .site-nav-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+      .author-nav a,
+      .author-nav button {
+        color: #34483a;
+        background: #fffdf8;
+        border: 1px solid #cfd5c9;
+        border-radius: 999px;
+        min-height: 44px;
+        padding: 8px 13px;
+        font: 15px Arial, sans-serif;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .author-nav a:hover, .author-nav button:hover { border-color: #416d4b; background: #edf3e9; color: #253229; }
+      .author-nav a:focus-visible, .author-nav button:focus-visible { outline: 2px solid #416d4b; outline-offset: 3px; }
+      .author-nav [aria-current="page"] { background: #e5eddf; color: #2f5739; border-color: #a9bba7; }
+      .author-nav a[href="/signup"] { background: #355e40; color: #fff; border-color: #355e40; }
 
       .profile-grid {
         display: grid;
@@ -158,10 +194,10 @@
       }
 
       .profile-card {
-        border: 1px solid #333;
+        border: 1px solid #d9ddd1;
         border-radius: 12px;
         padding: 25px;
-        background: #181a19;
+        background: #fffdf8;
       }
 
       .profile-card h3 {
@@ -174,11 +210,26 @@
         font-size: 15px;
       }
 
+      .origin-line { margin: 12px 0 34px; color: #4d5b50; font: 16px/1.6 Arial, sans-serif; }
+      .life-note, .fun-fact { border: 1px solid #d9ddd1; border-radius: 12px; padding: 22px; background: #fffdf8; }
+      .life-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 14px; margin-top: 22px; }
+      .life-note h3 { margin: 0 0 8px; font-size: 21px; }
+      .life-note p, .fun-fact p { margin: 0; font-size: 16px; line-height: 1.7; }
+      .fun-fact { background: #edf1e8; }
+      .fact-source { display: inline-block; margin-top: 12px; color: #355e40; font: 700 14px Arial, sans-serif; text-underline-offset: 3px; }
+      .location-link { color: #355e40; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .crumbs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 30px; color: #536254; font: 14px Arial, sans-serif; }
+      .crumbs a { color: #355e40; text-underline-offset: 3px; }
+      .fact-kind { display: inline-block; margin-bottom: 9px; color: #536254; font: 800 12px Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+      .signature-term { max-width: 800px; padding: 20px 22px; border-left: 4px solid #71906d; border-radius: 0 12px 12px 0; background: #e8eee5; }
+      .signature-term strong { display: block; margin-bottom: 5px; color: #253229; font: 700 17px Arial, sans-serif; }
+      .signature-term p { margin: 0; font-size: 15px; }
+
       .start-box {
-        border: 1px solid #333;
+        border: 1px solid #d9ddd1;
         border-radius: 14px;
         padding: 30px;
-        background: #181a19;
+        background: #fffdf8;
         margin-top: 30px;
       }
 
@@ -188,7 +239,7 @@
       }
 
       .start-box a {
-        color: #eee;
+        color: #253229;
         text-decoration: none;
       }
 
@@ -197,16 +248,16 @@
       }
 
       @media (max-width: 700px) {
-        main {
-          padding: 60px 25px;
-        }
+        .author-nav { align-items: flex-start; flex-direction: column; }
+        .author-nav .site-nav-actions { flex-wrap: wrap; justify-content: flex-start; }
+        main { width: 92%; padding: 18px 0 64px; }
 
         h1 {
-          font-size: 48px;
+          font-size: clamp(38px, 12vw, 48px);
         }
 
         h2 {
-          font-size: 34px;
+          font-size: 31px;
         }
 
         .author-nav {
@@ -225,46 +276,58 @@
           padding: 22px;
         }
 
-        .location {
-          margin-bottom: 50px;
-        }
+        section { padding: 38px 0; }
+        .origin-line { margin-bottom: 28px; }
 
-        .location-link {
-          color: #aaa;
-          text-decoration: none;
-        }
-
-        .location-link:hover {
-          color: #9bb7ae;
-          text-decoration: underline;
-        }
-
-        .location-link:focus-visible {
-          outline: 2px solid #9bb7ae;
-          outline-offset: 4px;
-        }
       }
+      a:focus-visible, button:focus-visible { outline: 3px solid #416d4b; outline-offset: 3px; }
+      @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
     </style>
   </head>
 
   <body>
     <main>
       <div class="author-nav">
-        <a href="/" class="back"> ← Back to Reader </a>
-
-        <span> / </span>
-
-        <a href="/regions.html" class="back"> Regions </a>
-
-        <span> / </span>
-
-        <span>Author</span>
+        <a class="site-brand" href="/" aria-label="Reader home">reader<span>.</span></a>
+        <div class="site-nav-actions">
+          <button type="button" onclick="goBack()">← Back</button>
+          <a href="/">Home</a>
+          <a href="/books#discover">Books</a>
+          <a href="/authors.html" aria-current="page">Authors</a>
+          <a href="/regions.html">Regions</a>
+          <a href="/login">Log in</a>
+          <a href="/signup">Create account</a>
+        </div>
       </div>
 
       <div id="author-page">Loading author...</div>
     </main>
 
     <script>
+      const browseContext = new URLSearchParams();
+      for (const key of ["genres", "moods", "q"]) {
+        const value = new URLSearchParams(location.search).get(key);
+        if (value) browseContext.set(key, value);
+      }
+
+      function withBrowseContext(path) {
+        const target = new URL(path, location.origin);
+        for (const [key, value] of browseContext) target.searchParams.set(key, value);
+        return `${target.pathname}${target.search}${target.hash}`;
+      }
+
+      document.querySelectorAll('a[href="/books#discover"], a[href="/authors.html"], a[href="/regions.html"]').forEach((link) => {
+        link.href = withBrowseContext(link.getAttribute("href"));
+      });
+
+      function goBack() {
+        if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
+          history.back();
+        } else {
+          location.href = withBrowseContext("/books#discover");
+        }
+      }
+
       async function loadAuthor() {
         const authorPage = document.getElementById("author-page");
 
@@ -298,6 +361,8 @@
           const location = [author.country?.name, author.region?.name].filter(
             Boolean,
           );
+          const authorFacts = Array.isArray(author.profile?.funFacts) ? author.profile.funFacts : [];
+          const signatureTerm = author.profile?.signatureTerm;
 
           authorPage.innerHTML = `
 
@@ -306,10 +371,11 @@
            AUTHOR INTRO
       ========================== -->
 
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="${escapeHtml(withBrowseContext("/authors.html"))}">Authors</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(author.name)}</span></nav>
+
       <div class="label">
         The person behind the books
       </div>
-
 
       <h1>
         ${escapeHtml(author.name)}
@@ -325,7 +391,7 @@
                   if (index === 1 && author.region?.id) {
                     return `
       <a
-        href="/regions.html?region=${author.region.id}"
+        href="${escapeHtml(withBrowseContext(`/regions.html?region=${author.region.id}`))}"
         class="location-link"
       >
         ${escapeHtml(place)}
@@ -345,12 +411,14 @@
 
       </div>
 
+      ${author.profile?.born ? `<p class="origin-line">${escapeHtml(author.profile.born)}</p>` : ""}
+
 
       <!-- =========================
            ABOUT THE AUTHOR
       ========================== -->
 
-      <section>
+      ${author.profile?.biography || author.profile?.historicalContext ? `<section>
 
         <div class="label">
           The author
@@ -360,11 +428,7 @@
           About ${escapeHtml(author.name)}
         </h2>
 
-        <p>
-          ${escapeHtml(
-            author.profile?.biography || "Author information will appear here.",
-          )}
-        </p>
+          ${author.profile?.biography ? `<p>${escapeHtml(author.profile.biography)}</p>` : ""}
 
 
         ${
@@ -377,14 +441,26 @@
             : ""
         }
 
-      </section>
+      </section>` : ""}
+
+      ${author.profile?.lifeNote || authorFacts.length ? `
+      <section>
+        <div class="label">The life behind the work</div>
+        <h2>Where it all begins</h2>
+        <div class="life-grid">
+          ${author.profile?.lifeNote ? `<article class="life-note"><h3>Life &amp; times</h3><p>${escapeHtml(author.profile.lifeNote)}</p></article>` : ""}
+          ${authorFacts.map((fact, index) => { const item = typeof fact === "string" ? { text: fact } : fact; const source = item.source || author.profile?.factSources?.[index]; return `<article class="fun-fact">${item.kind ? `<span class="fact-kind">${escapeHtml(item.kind)}</span>` : ""}<p>${escapeHtml(item.text || "")}</p>${source?.url ? `<a class="fact-source" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(source.label || "Read more")} ↗</a>` : ""}</article>`; }).join("")}
+        </div>
+      </section>` : ""}
+
+      ${signatureTerm?.term ? `<section><div class="label">A word from their world</div><h2>What does “${escapeHtml(signatureTerm.term)}” mean?</h2><div class="signature-term"><strong>${escapeHtml(signatureTerm.summary || "")}</strong><p>${escapeHtml(signatureTerm.text || "")}</p>${signatureTerm.source?.url ? `<a class="fact-source" href="${escapeHtml(signatureTerm.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(signatureTerm.source.label || "Read more")} ↗</a>` : ""}</div></section>` : ""}
 
 
       <!-- =========================
            WRITING PROFILE
       ========================== -->
 
-      <section>
+      ${author.profile?.literaryPeriod || author.profile?.literaryStyle || author.profile?.influences ? `<section>
 
         <div class="label">
           The writing
@@ -398,7 +474,7 @@
         <div class="profile-grid">
 
 
-          <div class="profile-card">
+          ${author.profile?.literaryPeriod ? `<div class="profile-card">
 
             <h3>
               Literary period
@@ -406,15 +482,14 @@
 
             <p>
               ${escapeHtml(
-                author.profile?.literaryPeriod ||
-                  "Information will appear here.",
+                author.profile.literaryPeriod,
               )}
             </p>
 
-          </div>
+          </div>` : ""}
 
 
-          <div class="profile-card">
+          ${author.profile?.literaryStyle ? `<div class="profile-card">
 
             <h3>
               Literary style
@@ -422,15 +497,14 @@
 
             <p>
               ${escapeHtml(
-                author.profile?.literaryStyle ||
-                  "Information will appear here.",
+                author.profile.literaryStyle,
               )}
             </p>
 
-          </div>
+          </div>` : ""}
 
 
-          <div class="profile-card">
+          ${author.profile?.influences ? `<div class="profile-card">
 
             <h3>
               Influences
@@ -438,22 +512,22 @@
 
             <p>
               ${escapeHtml(
-                author.profile?.influences || "Information will appear here.",
+                author.profile.influences,
               )}
             </p>
 
-          </div>
+          </div>` : ""}
 
         </div>
 
-      </section>
+      </section>` : ""}
 
 
       <!-- =========================
            THEMES
       ========================== -->
 
-      <section>
+      ${author.profile?.majorThemes ? `<section>
 
         <div class="label">
           Beneath the books
@@ -465,18 +539,18 @@
 
         <p>
           ${escapeHtml(
-            author.profile?.majorThemes || "Major themes will appear here.",
+            author.profile.majorThemes,
           )}
         </p>
 
-      </section>
+      </section>` : ""}
 
 
       <!-- =========================
            WHY THEY MATTER
       ========================== -->
 
-      <section>
+      ${author.profile?.whyTheyMatter || author.profile?.influenceNote ? `<section>
 
         <div class="label">
           Their place in literature
@@ -488,19 +562,18 @@
 
         <p>
           ${escapeHtml(
-            author.profile?.whyTheyMatter ||
-              "Why this author remains important will appear here.",
+            author.profile?.whyTheyMatter || author.profile.influenceNote,
           )}
         </p>
 
-      </section>
+      </section>` : ""}
 
 
       <!-- =========================
            WHERE TO START
       ========================== -->
 
-      <section>
+      ${author.profile?.whereToStart ? `<section>
 
         <div class="label">
           Begin here
@@ -515,14 +588,13 @@
 
           <p>
             ${escapeHtml(
-              author.profile?.whereToStart ||
-                "A starting guide will appear here.",
+              author.profile.whereToStart,
             )}
           </p>
 
         </div>
 
-      </section>
+      </section>` : ""}
 
 
       <!-- =========================
@@ -559,7 +631,7 @@
                     <h3>
 
                       <a
-                        href="/?book=${book.id}"
+                        href="${escapeHtml(withBrowseContext(`/book/${book.id}`))}"
                       >
                         ${escapeHtml(book.title)}
                       </a>
