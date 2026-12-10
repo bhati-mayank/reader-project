@@ -6,17 +6,26 @@
       {
         "kind": "A birthday by tradition",
         "text": "The baptism is recorded on 26 April 1564, but no birth date is known. April 23 became the traditional birthday because baptisms commonly followed birth by a few days; it also matches the accepted date of his death.",
-        "source": { "label": "Shakespeare Birthplace Trust", "url": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/when-was-shakespeare-born/" }
+        "source": {
+          "label": "Shakespeare Birthplace Trust",
+          "url": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/when-was-shakespeare-born/"
+        }
       },
       {
         "kind": "Stratford beginnings",
         "text": "His father John was a leatherworker specializing in gloves. Shakespeare probably attended Stratford’s grammar school, where pupils studied Latin classics intensely; the school record itself has not survived.",
-        "source": { "label": "Folger Shakespeare Library", "url": "https://www.folger.edu/explore/shakespeares-life/" }
+        "source": {
+          "label": "Folger Shakespeare Library",
+          "url": "https://www.folger.edu/explore/shakespeares-life/"
+        }
       },
       {
         "kind": "Actor and company shareholder",
         "text": "He was not only a playwright: Shakespeare acted and held a financial stake in the playing company that became the King’s Men, tying his writing to the practical world of repertory theatre.",
-        "source": { "label": "Royal Shakespeare Company", "url": "https://www.rsc.org.uk/shakespeares-life-and-times/" }
+        "source": {
+          "label": "Royal Shakespeare Company",
+          "url": "https://www.rsc.org.uk/shakespeares-life-and-times/"
+        }
       }
     ],
     "influenceNote": "Shakespeare transformed chronicles, classical stories, and older plays into drama driven by language and conflicted characters. His works still shape how English speakers talk about love, power, jealousy, and ambition.",
@@ -33,17 +42,26 @@
       {
         "kind": "A poem dictated, not written by hand",
         "text": "Milton was totally blind by the time he devoted himself to Paradise Lost, Paradise Regained, and Samson Agonistes; he dictated the poems to others.",
-        "source": { "label": "Westminster Abbey", "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/john-milton" }
+        "source": {
+          "label": "Westminster Abbey",
+          "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/john-milton"
+        }
       },
       {
         "kind": "Poet and political polemicist",
         "text": "Milton supported the Commonwealth and served as Latin Secretary to its Council. His prose writings argued about political and religious power alongside his poetry.",
-        "source": { "label": "Westminster Abbey", "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/john-milton" }
+        "source": {
+          "label": "Westminster Abbey",
+          "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/john-milton"
+        }
       },
       {
         "kind": "A long apprenticeship",
         "text": "After Cambridge, Milton spent about six years in independent study, preparing himself for a life as a poet rather than immediately taking a conventional job.",
-        "source": { "label": "Academy of American Poets", "url": "https://poets.org/poet/john-milton" }
+        "source": {
+          "label": "Academy of American Poets",
+          "url": "https://poets.org/poet/john-milton"
+        }
       }
     ],
     "influenceNote": "Milton made blank verse carry the scale and complexity of epic. Paradise Lost became a landmark in English poetry, while his political prose made him a consequential public voice in the conflicts of his century.",
@@ -3161,23 +3179,41 @@
       {
         "kind": "A reprieve staged as an execution",
         "text": "Dostoevsky and fellow prisoners stood before a firing squad in December 1849 and believed they were about to die. The sentence had been commuted, but the reprieve was announced only after the mock execution had begun.",
-        "source": { "label": "History: the reprieve", "url": "https://www.history.com/this-day-in-history/december-22/dostoevsky-reprieved-at-last-minute" }
+        "source": {
+          "label": "History: the reprieve",
+          "url": "https://www.history.com/this-day-in-history/december-22/dostoevsky-reprieved-at-last-minute"
+        }
       },
       {
         "kind": "Siberia changed the subject of his fiction",
         "text": "After four years in a Siberian hard-labor camp, Dostoevsky spent additional years in compulsory military service and exile. His later writing repeatedly returns to prison, guilt, punishment, and the struggle to believe in human change.",
-        "source": { "label": "Project Gutenberg Canada biography", "url": "https://gutenberg.ca/authors-preview-ca/fyodor-dostoyevsky/" }
+        "source": {
+          "label": "Project Gutenberg Canada biography",
+          "url": "https://gutenberg.ca/authors-preview-ca/fyodor-dostoyevsky/"
+        }
       },
       {
         "kind": "The near-death experience enters The Idiot",
         "text": "In The Idiot, Prince Myshkin describes the final moments of a man awaiting execution. The scene draws on Dostoevsky’s own experience of a staged firing squad, though the novel transforms it into a meditation on time, fear, and consciousness.",
-        "source": { "label": "Project Gutenberg, The Idiot", "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm" }
+        "source": {
+          "label": "Project Gutenberg, The Idiot",
+          "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
+        }
       }
     ],
     "factSources": [
-      { "label": "History: the reprieve", "url": "https://www.history.com/this-day-in-history/december-22/dostoevsky-reprieved-at-last-minute" },
-      { "label": "Project Gutenberg Canada biography", "url": "https://gutenberg.ca/authors-preview-ca/fyodor-dostoyevsky/" },
-      { "label": "Project Gutenberg, The Idiot", "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm" }
+      {
+        "label": "History: the reprieve",
+        "url": "https://www.history.com/this-day-in-history/december-22/dostoevsky-reprieved-at-last-minute"
+      },
+      {
+        "label": "Project Gutenberg Canada biography",
+        "url": "https://gutenberg.ca/authors-preview-ca/fyodor-dostoyevsky/"
+      },
+      {
+        "label": "Project Gutenberg, The Idiot",
+        "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
+      }
     ],
     "influenceNote": "Dostoevsky made philosophical conflict feel like lived drama: characters argue about freedom, faith, money, shame, and violence while acting under real psychological pressure. His novels helped shape modern psychological fiction and existential thought.",
     "signatureTerm": {
@@ -3193,23 +3229,41 @@
       {
         "kind": "A school poet with a long afterlife",
         "text": "At the Lyceum for noble youths, Pushkin wrote poetry and absorbed French literature and Russian neoclassical verse. He later became an unusually wide-ranging writer, from lyrics and plays to the verse novel and historical prose.",
-        "source": { "label": "Poetry Foundation, Alexander Pushkin", "url": "https://www.poetryfoundation.org/poets/alexander-pushkin" }
+        "source": {
+          "label": "Poetry Foundation, Alexander Pushkin",
+          "url": "https://www.poetryfoundation.org/poets/alexander-pushkin"
+        }
       },
       {
         "kind": "Political poems followed him",
         "text": "Some of Pushkin’s early poems criticizing autocracy circulated without publication. Their later discovery among Decembrist belongings contributed to the scrutiny and exile that shaped his writing life.",
-        "source": { "label": "Poetry Foundation, Alexander Pushkin", "url": "https://www.poetryfoundation.org/poets/alexander-pushkin" }
+        "source": {
+          "label": "Poetry Foundation, Alexander Pushkin",
+          "url": "https://www.poetryfoundation.org/poets/alexander-pushkin"
+        }
       },
       {
         "kind": "A duel, and disputed motives",
         "text": "Pushkin was fatally wounded in a pistol duel with Georges d’Anthès in 1837. The affair became entangled in rumors about his wife; the surviving record and later accounts do not make every motive certain, so the rumor should not be repeated as settled fact.",
-        "source": { "label": "University of Pennsylvania, Russian and East European Studies", "url": "https://rees.sas.upenn.edu/node/511" }
+        "source": {
+          "label": "University of Pennsylvania, Russian and East European Studies",
+          "url": "https://rees.sas.upenn.edu/node/511"
+        }
       }
     ],
     "factSources": [
-      { "label": "Poetry Foundation, Alexander Pushkin", "url": "https://www.poetryfoundation.org/poets/alexander-pushkin" },
-      { "label": "University of Pennsylvania, Russian and East European Studies", "url": "https://rees.sas.upenn.edu/node/511" },
-      { "label": "Cambridge Companion to Pushkin", "url": "https://www.cambridge.org/core/books/cambridge-companion-to-pushkin/46DA1B7D41541FC713CBA51EC8378936/listing" }
+      {
+        "label": "Poetry Foundation, Alexander Pushkin",
+        "url": "https://www.poetryfoundation.org/poets/alexander-pushkin"
+      },
+      {
+        "label": "University of Pennsylvania, Russian and East European Studies",
+        "url": "https://rees.sas.upenn.edu/node/511"
+      },
+      {
+        "label": "Cambridge Companion to Pushkin",
+        "url": "https://www.cambridge.org/core/books/cambridge-companion-to-pushkin/46DA1B7D41541FC713CBA51EC8378936/listing"
+      }
     ],
     "influenceNote": "Pushkin helped shape modern Russian literary language and became a point of return for generations of Russian writers. His work joins formal invention to irony, social observation, and an openness that resists easy moral conclusions.",
     "signatureTerm": {
@@ -3225,22 +3279,37 @@
       {
         "kind": "He destroyed his first book himself",
         "text": "After his narrative poem Hans Kuechelgarten received harsh reviews, Gogol bought back and burned the remaining copies. He moved on to stories rooted in Ukrainian folklore, which brought him early recognition.",
-        "source": { "label": "Encyclopedia of Ukraine, Nikolai Gogol", "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm" }
+        "source": {
+          "label": "Encyclopedia of Ukraine, Nikolai Gogol",
+          "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm"
+        }
       },
       {
         "kind": "A clerk’s eye for office life",
         "text": "Gogol worked as a minor civil servant in St Petersburg. His Petersburg stories turn the routines of official rank and copying into comic, sometimes uncanny encounters with people treated as almost invisible.",
-        "source": { "label": "Encyclopedia of Ukraine, Nikolai Gogol", "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm" }
+        "source": {
+          "label": "Encyclopedia of Ukraine, Nikolai Gogol",
+          "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm"
+        }
       },
       {
         "kind": "The second part survives only in fragments",
         "text": "Gogol burned a manuscript of the second part of Dead Souls during his final illness. A small portion was found after his death and published, but the larger work he planned was never completed; accounts of why he burned it vary.",
-        "source": { "label": "Encyclopedia.com, Nikolai Vasilyevich Gogol", "url": "https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/nikolai-vasilyevich-gogol" }
+        "source": {
+          "label": "Encyclopedia.com, Nikolai Vasilyevich Gogol",
+          "url": "https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/nikolai-vasilyevich-gogol"
+        }
       }
     ],
     "factSources": [
-      { "label": "Encyclopedia of Ukraine, Nikolai Gogol", "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm" },
-      { "label": "Encyclopedia.com, Nikolai Vasilyevich Gogol", "url": "https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/nikolai-vasilyevich-gogol" }
+      {
+        "label": "Encyclopedia of Ukraine, Nikolai Gogol",
+        "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm"
+      },
+      {
+        "label": "Encyclopedia.com, Nikolai Vasilyevich Gogol",
+        "url": "https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/nikolai-vasilyevich-gogol"
+      }
     ],
     "influenceNote": "Gogol joined comic precision to the fantastic and grotesque, making ordinary institutions feel unstable and strange. His formal experiments shaped later Russian-language fiction, while his Ukrainian origins and the Ukrainian elements in his writing remain central to how his work is read.",
     "signatureTerm": {
@@ -3256,23 +3325,41 @@
       {
         "kind": "A Russian writer with a European readership",
         "text": "Turgenev became one of the first Russian novelists to gain a broad readership in Western Europe, helping introduce European audiences to Russian fiction.",
-        "source": { "label": "Penguin Random House, Ivan Turgenev", "url": "https://www.penguinrandomhouse.com/authors/31556/ivan-turgenev/" }
+        "source": {
+          "label": "Penguin Random House, Ivan Turgenev",
+          "url": "https://www.penguinrandomhouse.com/authors/31556/ivan-turgenev/"
+        }
       },
       {
         "kind": "A personal thread in First Love",
         "text": "Turgenev's 1904 English edition preface calls First Love an actual fact from his own life. Scholars have connected its family setting to biographical circumstances, but the novella is still a crafted work of fiction rather than a documentary account.",
-        "source": { "label": "Project Gutenberg, First Love, Isabel F. Hapgood translation and 1904 preface", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" }
+        "source": {
+          "label": "Project Gutenberg, First Love, Isabel F. Hapgood translation and 1904 preface",
+          "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html"
+        }
       },
       {
         "kind": "A lifelong subject: serfdom",
         "text": "His Sketches from a Hunter's Album (also published as A Sportsman's Sketches) brought village life and the human costs of serfdom into Russian literary discussion. The work's political effects are debated, so it is safer to describe its influence than to claim it single-handedly caused reform.",
-        "source": { "label": "Encyclopaedia Britannica, Ivan Turgenev", "url": "https://www.britannica.com/biography/Ivan-Sergeyevich-Turgenev" }
+        "source": {
+          "label": "Encyclopaedia Britannica, Ivan Turgenev",
+          "url": "https://www.britannica.com/biography/Ivan-Sergeyevich-Turgenev"
+        }
       }
     ],
     "factSources": [
-      { "label": "Penguin Random House, Ivan Turgenev", "url": "https://www.penguinrandomhouse.com/authors/31556/ivan-turgenev/" },
-      { "label": "Project Gutenberg, First Love, Isabel F. Hapgood translation and 1904 preface", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" },
-      { "label": "Encyclopaedia Britannica, Ivan Turgenev", "url": "https://www.britannica.com/biography/Ivan-Sergeyevich-Turgenev" }
+      {
+        "label": "Penguin Random House, Ivan Turgenev",
+        "url": "https://www.penguinrandomhouse.com/authors/31556/ivan-turgenev/"
+      },
+      {
+        "label": "Project Gutenberg, First Love, Isabel F. Hapgood translation and 1904 preface",
+        "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html"
+      },
+      {
+        "label": "Encyclopaedia Britannica, Ivan Turgenev",
+        "url": "https://www.britannica.com/biography/Ivan-Sergeyevich-Turgenev"
+      }
     ],
     "influenceNote": "Turgenev helped establish the Russian novel as a major European form. His novels are especially valued for giving competing generations and political temperaments room to speak, and for the subtlety with which historical change enters ordinary relationships.",
     "signatureTerm": {
@@ -3288,24 +3375,45 @@
       {
         "kind": "A doctor who kept seeing patients",
         "text": "Chekhov continued medical practice alongside his writing and described medicine as his lawful wife and literature as his mistress. The familiar line comes from his correspondence and is usually translated; wording varies by edition.",
-        "source": { "label": "Royal Society of Medicine, Medicine and Literature exhibition booklet", "url": "https://www.rsm.ac.uk/media/5477833/exhibition_booklet_medandlit.pdf#page=12" }
+        "source": {
+          "label": "Royal Society of Medicine, Medicine and Literature exhibition booklet",
+          "url": "https://www.rsm.ac.uk/media/5477833/exhibition_booklet_medandlit.pdf#page=12"
+        }
       },
       {
         "kind": "A journey to Sakhalin",
         "text": "In 1890 Chekhov made a demanding journey to the Russian penal colony on Sakhalin, recording information about residents and conditions. His book The Island of Sakhalin grew from that investigation and sits at the intersection of travel writing, social observation, and documentary work.",
-        "source": { "label": "Cambridge, 'Mania Sakhalinosa: an episode in the life of Dr Anton Chekhov'", "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/84018477D5CC52D35D4713C742B0A2A1/S0025727300051000a.pdf/mania-sakhalinosa-an-episode-in-the-life-of-dr-anton-chekhov.pdf#page=1" }
+        "source": {
+          "label": "Cambridge, 'Mania Sakhalinosa: an episode in the life of Dr Anton Chekhov'",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/84018477D5CC52D35D4713C742B0A2A1/S0025727300051000a.pdf/mania-sakhalinosa-an-episode-in-the-life-of-dr-anton-chekhov.pdf#page=1"
+        }
       },
       {
         "kind": "The Seagull found its stage",
         "text": "The Seagull's first production in St Petersburg in 1896 was a notorious failure. The Moscow Art Theatre's 1898 production became a turning point for the play and for the theatre, whose emblem is a seagull.",
-        "source": { "label": "Moscow Art Theatre, history", "url": "https://www.art.theatre.ru/english/history/" }
+        "source": {
+          "label": "Moscow Art Theatre, history",
+          "url": "https://www.art.theatre.ru/english/history/"
+        }
       }
     ],
     "factSources": [
-      { "label": "Cambridge Companion to Chekhov, biographical essay", "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-chekhov/dr-chekhov-a-biographical-essay-29-january-186015-july-1904/B185157C0C4770F3A238875E53FD925E" },
-      { "label": "Royal Society of Medicine, Medicine and Literature exhibition booklet", "url": "https://www.rsm.ac.uk/media/5477833/exhibition_booklet_medandlit.pdf#page=12" },
-      { "label": "Cambridge, 'Mania Sakhalinosa: an episode in the life of Dr Anton Chekhov'", "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/84018477D5CC52D35D4713C742B0A2A1/S0025727300051000a.pdf/mania-sakhalinosa-an-episode-in-the-life-of-dr-anton-chekhov.pdf#page=1" },
-      { "label": "Moscow Art Theatre, history", "url": "https://www.art.theatre.ru/english/history/" }
+      {
+        "label": "Cambridge Companion to Chekhov, biographical essay",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-chekhov/dr-chekhov-a-biographical-essay-29-january-186015-july-1904/B185157C0C4770F3A238875E53FD925E"
+      },
+      {
+        "label": "Royal Society of Medicine, Medicine and Literature exhibition booklet",
+        "url": "https://www.rsm.ac.uk/media/5477833/exhibition_booklet_medandlit.pdf#page=12"
+      },
+      {
+        "label": "Cambridge, 'Mania Sakhalinosa: an episode in the life of Dr Anton Chekhov'",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/84018477D5CC52D35D4713C742B0A2A1/S0025727300051000a.pdf/mania-sakhalinosa-an-episode-in-the-life-of-dr-anton-chekhov.pdf#page=1"
+      },
+      {
+        "label": "Moscow Art Theatre, history",
+        "url": "https://www.art.theatre.ru/english/history/"
+      }
     ],
     "influenceNote": "Chekhov transformed both the short story and modern drama. His stories build meaning through selection and implication, while his plays use pauses, ensemble scenes, and mixed comic and painful tones to make unspoken tensions part of the action.",
     "signatureTerm": {
@@ -3321,24 +3429,45 @@
       {
         "kind": "A doctor before he became a full-time writer",
         "text": "Bulgakov graduated from Kyiv's medical faculty in 1916 and worked as a doctor through wartime and civil-war upheaval. Those experiences informed the medical stories later collected as A Young Doctor's Notebook.",
-        "source": { "label": "Encyclopedia of Modern Ukraine, Mikhail Bulgakov", "url": "https://esu.com.ua/article-37877" }
+        "source": {
+          "label": "Encyclopedia of Modern Ukraine, Mikhail Bulgakov",
+          "url": "https://esu.com.ua/article-37877"
+        }
       },
       {
         "kind": "A novel revised for more than a decade",
         "text": "He worked on The Master and Margarita from 1928 to 1940. It was first published in a censored form in 1966–67, long after his death; complete publication followed later.",
-        "source": { "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography", "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5" }
+        "source": {
+          "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography",
+          "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5"
+        }
       },
       {
         "kind": "The White Guard remembers Kyiv through a family home",
         "text": "The Turbin family novel draws on Bulgakov's own experience of Kyiv in the civil-war years. Scholarship describes the city itself as a central presence, at once a place of beauty and refuge and a landscape of violence.",
-        "source": { "label": "SIC Journal, translation study of The White Guard", "url": "https://www.sic-journal.org/Article/Index/596" }
+        "source": {
+          "label": "SIC Journal, translation study of The White Guard",
+          "url": "https://www.sic-journal.org/Article/Index/596"
+        }
       }
     ],
     "factSources": [
-      { "label": "Encyclopedia of Modern Ukraine, Mikhail Bulgakov", "url": "https://esu.com.ua/article-37877" },
-      { "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography", "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5" },
-      { "label": "Routledge Encyclopedia of Modernism, Mikhail Bulgakov", "url": "https://www.rem.routledge.com/articles/bulgakov-mikhail-afanasevich-1891-1940" },
-      { "label": "SIC Journal, translation study of The White Guard", "url": "https://www.sic-journal.org/Article/Index/596" }
+      {
+        "label": "Encyclopedia of Modern Ukraine, Mikhail Bulgakov",
+        "url": "https://esu.com.ua/article-37877"
+      },
+      {
+        "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography",
+        "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5"
+      },
+      {
+        "label": "Routledge Encyclopedia of Modernism, Mikhail Bulgakov",
+        "url": "https://www.rem.routledge.com/articles/bulgakov-mikhail-afanasevich-1891-1940"
+      },
+      {
+        "label": "SIC Journal, translation study of The White Guard",
+        "url": "https://www.sic-journal.org/Article/Index/596"
+      }
     ],
     "influenceNote": "Bulgakov became a major figure in twentieth-century Russian-language literature through the posthumous circulation of works that Soviet censorship had constrained. His fiction combines political satire, fantasy, grotesque comedy, and moral seriousness; his writing about Kyiv also calls for attention to the city's Ukrainian setting and to the limits of his own political viewpoint.",
     "signatureTerm": {
@@ -3354,23 +3483,41 @@
       {
         "kind": "A novelist who traveled with a naval expedition",
         "text": "Goncharov sailed with a Russian mission to Japan in 1852–54 and later published a multi-volume account, The Frigate Pallas. The voyage is a striking counterpoint to his best-known fictional character, who rarely wants to leave home.",
-        "source": { "label": "Encyclopedia.com, Ivan Goncharov Alexandrovich", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan-alexandrovich" }
+        "source": {
+          "label": "Encyclopedia.com, Ivan Goncharov Alexandrovich",
+          "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan-alexandrovich"
+        }
       },
       {
         "kind": "Oblomov entered the language of criticism",
         "text": "The novel inspired the term oblomovshchina, often rendered as “Oblomovism,” in debates about inertia and the Russian landed class. The critical label is one influential reading, not the only meaning of the novel or its hero.",
-        "source": { "label": "Cambridge University Press, Dobroliubov's Critique of Oblomov", "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/dobroliubovs-critique-of-oblomov-polemics-and-psychology/937200892BF3D2FBD9810C146A8DAE81" }
+        "source": {
+          "label": "Cambridge University Press, Dobroliubov's Critique of Oblomov",
+          "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/dobroliubovs-critique-of-oblomov-polemics-and-psychology/937200892BF3D2FBD9810C146A8DAE81"
+        }
       },
       {
         "kind": "Three novels trace a changing society",
         "text": "Goncharov's major novels—A Common Story (also translated as An Ordinary Story), Oblomov, and The Precipice—appeared across more than two decades. Oblomov is the work that secured his lasting literary reputation.",
-        "source": { "label": "Encyclopedia.com, Ivan Goncharov", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan" }
+        "source": {
+          "label": "Encyclopedia.com, Ivan Goncharov",
+          "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan"
+        }
       }
     ],
     "factSources": [
-      { "label": "Encyclopedia.com, Ivan Goncharov", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan" },
-      { "label": "Encyclopedia.com, Ivan Goncharov Alexandrovich", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan-alexandrovich" },
-      { "label": "Cambridge University Press, Dobroliubov's Critique of Oblomov", "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/dobroliubovs-critique-of-oblomov-polemics-and-psychology/937200892BF3D2FBD9810C146A8DAE81" }
+      {
+        "label": "Encyclopedia.com, Ivan Goncharov",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan"
+      },
+      {
+        "label": "Encyclopedia.com, Ivan Goncharov Alexandrovich",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan-alexandrovich"
+      },
+      {
+        "label": "Cambridge University Press, Dobroliubov's Critique of Oblomov",
+        "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/dobroliubovs-critique-of-oblomov-polemics-and-psychology/937200892BF3D2FBD9810C146A8DAE81"
+      }
     ],
     "influenceNote": "Goncharov's realism made domestic routine and hesitation central literary subjects. Oblomov became a touchstone for Russian social criticism and a character readers continue to approach with both irony and compassion.",
     "signatureTerm": {
@@ -3386,24 +3533,45 @@
       {
         "kind": "His Nobel Prize recognized the Don epic",
         "text": "The 1965 Nobel Prize in Literature cited the artistic power and integrity of Sholokhov’s epic of the Don. And Quiet Flows the Don follows a young Don Cossack and his community through world war, revolution, and civil war.",
-        "source": { "label": "Nobel Prize in Literature 1965, award citation and presentation", "url": "https://www.nobelprize.org/prizes/literature/1965/summary/" }
+        "source": {
+          "label": "Nobel Prize in Literature 1965, award citation and presentation",
+          "url": "https://www.nobelprize.org/prizes/literature/1965/summary/"
+        }
       },
       {
         "kind": "An authorship dispute, not a settled plagiarism fact",
         "text": "Critics have accused Sholokhov of taking the novel from another writer, often naming Fyodor Kryukov. A 2020 peer-reviewed study using two stylometric methods found Kryukov’s writing distinct from the novel and Sholokhov’s writing closer to it. That study addresses one kind of textual evidence; it does not make the entire scholarly debate disappear.",
-        "source": { "label": "Iosifian and Vlasov, Digital Scholarship in the Humanities, 'And Quiet Flows the Don: the Sholokhov-Kryukov authorship debate'", "url": "https://academic.oup.com/dsh/article-abstract/35/2/307/5418557" }
+        "source": {
+          "label": "Iosifian and Vlasov, Digital Scholarship in the Humanities, 'And Quiet Flows the Don: the Sholokhov-Kryukov authorship debate'",
+          "url": "https://academic.oup.com/dsh/article-abstract/35/2/307/5418557"
+        }
       },
       {
         "kind": "Regional speech is part of the novel’s form",
         "text": "The Don Cossack setting is carried not only by plot but by local speech and vocabulary. The Gorky Institute of World Literature’s manuscript studies document Sholokhov’s revisions and his use of Don dialect elements in the early books.",
-        "source": { "label": "Gorky Institute of World Literature, study of Sholokhov’s manuscripts", "url": "https://ed-imli.ru/index.php/en/1490-about-m-a-sholokhov-s-work-on-the-style-of-the-1st-and-2nd-books-of-and-quiet-flows-the-don-based-on-manuscripts" }
+        "source": {
+          "label": "Gorky Institute of World Literature, study of Sholokhov’s manuscripts",
+          "url": "https://ed-imli.ru/index.php/en/1490-about-m-a-sholokhov-s-work-on-the-style-of-the-1st-and-2nd-books-of-and-quiet-flows-the-don-based-on-manuscripts"
+        }
       }
     ],
     "factSources": [
-      { "label": "Nobel Prize in Literature 1965", "url": "https://www.nobelprize.org/prizes/literature/1965/summary/" },
-      { "label": "State M.A. Sholokhov Museum-Reserve, biography", "url": "https://eng.sholokhov.ru/sholokhov/biography/" },
-      { "label": "Iosifian and Vlasov, Digital Scholarship in the Humanities", "url": "https://academic.oup.com/dsh/article-abstract/35/2/307/5418557" },
-      { "label": "Gorky Institute of World Literature, manuscript study", "url": "https://ed-imli.ru/index.php/en/1490-about-m-a-sholokhov-s-work-on-the-style-of-the-1st-and-2nd-books-of-and-quiet-flows-the-don-based-on-manuscripts" }
+      {
+        "label": "Nobel Prize in Literature 1965",
+        "url": "https://www.nobelprize.org/prizes/literature/1965/summary/"
+      },
+      {
+        "label": "State M.A. Sholokhov Museum-Reserve, biography",
+        "url": "https://eng.sholokhov.ru/sholokhov/biography/"
+      },
+      {
+        "label": "Iosifian and Vlasov, Digital Scholarship in the Humanities",
+        "url": "https://academic.oup.com/dsh/article-abstract/35/2/307/5418557"
+      },
+      {
+        "label": "Gorky Institute of World Literature, manuscript study",
+        "url": "https://ed-imli.ru/index.php/en/1490-about-m-a-sholokhov-s-work-on-the-style-of-the-1st-and-2nd-books-of-and-quiet-flows-the-don-based-on-manuscripts"
+      }
     ],
     "influenceNote": "Sholokhov’s Don writing gives regional Cossack life an epic and linguistically textured place in twentieth-century Russian literature. His work has been honored internationally and has also drawn sustained scrutiny over the relation between local experience, state culture, and authorship.",
     "signatureTerm": {
@@ -3419,24 +3587,45 @@
       {
         "kind": "Music was his first serious pursuit",
         "text": "Before establishing himself as a poet, Pasternak studied music and composition for several years. His writing retained an ear for rhythm and sound that readers often notice in both his verse and prose.",
-        "source": { "label": "Poetry Foundation, Boris Pasternak", "url": "https://www.poetryfoundation.org/poets/boris-pasternak" }
+        "source": {
+          "label": "Poetry Foundation, Boris Pasternak",
+          "url": "https://www.poetryfoundation.org/poets/boris-pasternak"
+        }
       },
       {
         "kind": "He became a major translator",
         "text": "Pasternak’s Russian versions of Shakespeare’s plays and Goethe’s Faust became important works in their own right, providing income as well as a major literary practice during periods when original writing was restricted.",
-        "source": { "label": "YIVO Encyclopedia, Boris Leonidovich Pasternak", "url": "https://encyclopedia.yivo.org/article.aspx/Pasternak_Boris_Leonidovich" }
+        "source": {
+          "label": "YIVO Encyclopedia, Boris Leonidovich Pasternak",
+          "url": "https://encyclopedia.yivo.org/article.aspx/Pasternak_Boris_Leonidovich"
+        }
       },
       {
         "kind": "A Nobel Prize he was pressured to decline",
         "text": "Pasternak was awarded the 1958 Nobel Prize in Literature, then faced an official campaign and pressure from Soviet authorities to renounce it. His son Yevgeny accepted the medal on his behalf in 1989.",
-        "source": { "label": "Penguin Random House, Boris Pasternak", "url": "https://www.penguinrandomhouse.com/authors/23300/boris-pasternak/" }
+        "source": {
+          "label": "Penguin Random House, Boris Pasternak",
+          "url": "https://www.penguinrandomhouse.com/authors/23300/boris-pasternak/"
+        }
       }
     ],
     "factSources": [
-      { "label": "Poetry Foundation, Boris Pasternak", "url": "https://www.poetryfoundation.org/poets/boris-pasternak" },
-      { "label": "YIVO Encyclopedia, Boris Leonidovich Pasternak", "url": "https://encyclopedia.yivo.org/article.aspx/Pasternak_Boris_Leonidovich" },
-      { "label": "Penguin Random House, Boris Pasternak", "url": "https://www.penguinrandomhouse.com/authors/23300/boris-pasternak/" },
-      { "label": "The Pasternak Trust, chronology", "url": "https://pasternak-trust.org/boris/boris-chronology/" }
+      {
+        "label": "Poetry Foundation, Boris Pasternak",
+        "url": "https://www.poetryfoundation.org/poets/boris-pasternak"
+      },
+      {
+        "label": "YIVO Encyclopedia, Boris Leonidovich Pasternak",
+        "url": "https://encyclopedia.yivo.org/article.aspx/Pasternak_Boris_Leonidovich"
+      },
+      {
+        "label": "Penguin Random House, Boris Pasternak",
+        "url": "https://www.penguinrandomhouse.com/authors/23300/boris-pasternak/"
+      },
+      {
+        "label": "The Pasternak Trust, chronology",
+        "url": "https://pasternak-trust.org/boris/boris-chronology/"
+      }
     ],
     "influenceNote": "Pasternak’s poetry helped renew Russian lyric writing after the Revolution, while his translations brought Shakespeare and Goethe to Russian readers. Doctor Zhivago joins poetic perception to a morally complex account of history, and its publication became a defining conflict between individual literary work and state control.",
     "signatureTerm": {
@@ -3452,29 +3641,257 @@
       {
         "kind": "A novelist who worked across two literary languages",
         "text": "Nabokov wrote early novels in Russian, later became internationally known for English-language fiction, and translated his own work between the languages. Before his American career he published Russian writing under the pseudonym Sirin.",
-        "source": { "label": "Penguin Random House, Vladimir Nabokov", "url": "https://www.penguinrandomhouse.com/authors/21729/vladimir-nabokov/" }
+        "source": {
+          "label": "Penguin Random House, Vladimir Nabokov",
+          "url": "https://www.penguinrandomhouse.com/authors/21729/vladimir-nabokov/"
+        }
       },
       {
         "kind": "A working lepidopterist",
         "text": "Nabokov collected and studied butterflies throughout his life, published taxonomic research, and worked in the Harvard Museum of Comparative Zoology’s butterfly collection before his Cornell years. His scientific observations and literary attention to pattern often invite comparison, though one should not treat his fiction as disguised scientific notes.",
-        "source": { "label": "Cornell University Library, The Life of a Lepidopterist", "url": "https://exhibits.library.cornell.edu/nabokovs-net/feature/the-life-of-a-lepidopterist" }
+        "source": {
+          "label": "Cornell University Library, The Life of a Lepidopterist",
+          "url": "https://exhibits.library.cornell.edu/nabokovs-net/feature/the-life-of-a-lepidopterist"
+        }
       },
       {
         "kind": "Exile shaped his route into English",
         "text": "After leaving Russia, Nabokov lived in several European cities before escaping France in 1940. He began to gain broad recognition as an English-language novelist in the United States, while remaining deeply engaged with Russian literature and translation.",
-        "source": { "label": "Library of Congress, 'Nabokov Revealed'", "url": "https://www.loc.gov/loc/lcib/09078/nabokov.html" }
+        "source": {
+          "label": "Library of Congress, 'Nabokov Revealed'",
+          "url": "https://www.loc.gov/loc/lcib/09078/nabokov.html"
+        }
       }
     ],
     "factSources": [
-      { "label": "Library of Congress, 'Nabokov Revealed'", "url": "https://www.loc.gov/loc/lcib/09078/nabokov.html" },
-      { "label": "Penguin Random House, Vladimir Nabokov", "url": "https://www.penguinrandomhouse.com/authors/21729/vladimir-nabokov/" },
-      { "label": "Cornell University Library, The Life of a Lepidopterist", "url": "https://exhibits.library.cornell.edu/nabokovs-net/feature/the-life-of-a-lepidopterist" }
+      {
+        "label": "Library of Congress, 'Nabokov Revealed'",
+        "url": "https://www.loc.gov/loc/lcib/09078/nabokov.html"
+      },
+      {
+        "label": "Penguin Random House, Vladimir Nabokov",
+        "url": "https://www.penguinrandomhouse.com/authors/21729/vladimir-nabokov/"
+      },
+      {
+        "label": "Cornell University Library, The Life of a Lepidopterist",
+        "url": "https://exhibits.library.cornell.edu/nabokovs-net/feature/the-life-of-a-lepidopterist"
+      }
     ],
     "influenceNote": "Nabokov made linguistic play, formal design, and unreliable narration central to the reading experience. His work crosses Russian and English literary histories, and his scientific career shows a second, disciplined form of attention to pattern and detail.",
     "signatureTerm": {
       "term": "Nabokovian unreliable narration",
       "summary": "A narrator whose verbal skill can obscure gaps, distortions, and ethical blind spots.",
       "text": "The term describes how a Nabokov narrator may charm or misdirect readers while the structure of the work gives clues to what that narrator leaves out. It is a critical description, not an author-defined rule."
+    }
+  },
+  "Aleksandr Solzhenitsyn": {
+    "born": "Born 11 December 1918 in Kislovodsk, Russia · died 3 August 2008 near Moscow.",
+    "lifeNote": "A mathematics student who served as a Soviet artillery officer in the Second World War, Solzhenitsyn was arrested in 1945 after private letters criticized Stalin. He spent eight years in labor camps and then internal exile; those experiences informed his fiction and nonfiction. One Day in the Life of Ivan Denisovich appeared in the Soviet journal Novy Mir in 1962, during a brief period of publication that ended with renewed censorship. He received the 1970 Nobel Prize in Literature and was expelled from the Soviet Union in 1974.",
+    "funFacts": [
+      {
+        "kind": "A camp day brought into print",
+        "text": "The publication of One Day in the Life of Ivan Denisovich in 1962 made a Soviet labor-camp story available to a mass readership inside the USSR during Khrushchev’s thaw.",
+        "source": {
+          "label": "Aleksandr Solzhenitsyn Center, Biography",
+          "url": "https://www.solzhenitsyncenter.org/his-life-overview/biography"
+        }
+      },
+      {
+        "kind": "History assembled from testimony",
+        "text": "The Gulag Archipelago combines the author’s experience with other prisoners’ accounts and documentary research. Solzhenitsyn called the work an experiment in literary investigation; it is a literary historical work, not a neutral statistical census.",
+        "source": {
+          "label": "Nobel Prize, Aleksandr Solzhenitsyn facts",
+          "url": "https://www.nobelprize.org/prizes/literature/1970/solzhenitsyn/facts/"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Aleksandr Solzhenitsyn Center, Biography",
+        "url": "https://www.solzhenitsyncenter.org/his-life-overview/biography"
+      },
+      {
+        "label": "Nobel Prize, Aleksandr Solzhenitsyn facts",
+        "url": "https://www.nobelprize.org/prizes/literature/1970/solzhenitsyn/facts/"
+      }
+    ],
+    "influenceNote": "Solzhenitsyn joined novelistic craft to witness and historical argument, making Soviet imprisonment central to international debate. His books remain influential testimony and polemic; their claims should be read with attention to genre, evidence, and edition.",
+    "signatureTerm": {
+      "term": "Literary investigation",
+      "summary": "A narrative form that joins documentary materials to literary narration.",
+      "text": "Solzhenitsyn used this phrase for The Gulag Archipelago, whose author-described form combines testimony and historical inquiry."
+    }
+  },
+  "Andrei Platonov": {
+    "born": "Born Andrei Klimentov in 1899 in Voronezh · died 5 January 1951 in Moscow.",
+    "lifeNote": "Raised in a large railway-worker family, Platonov worked from a young age and trained as an electrical technician. After the Revolution he became an engineer specializing in land reclamation and electrification, work that took him through rural regions undergoing rapid transformation. He wrote fiction alongside this practical work. His distinctive prose and unsparing treatment of collectivization left major works such as The Foundation Pit unpublished in his lifetime; later readers have recognized him as one of the most original Soviet-era prose writers.",
+    "funFacts": [
+      {
+        "kind": "An engineer who wrote about engineering dreams",
+        "text": "Platonov worked on electrification and land-reclamation projects, giving his fiction close contact with the material ambitions of Soviet modernization.",
+        "source": {
+          "label": "Andrei Platonov, A Companion to The Foundation Pit, chapter 1",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781618116970-001/html"
+        }
+      },
+      {
+        "kind": "A title that carries two meanings",
+        "text": "The Russian title Kotlovan means an excavation or foundation pit. The English wording can also suggest an underworld or hell, an echo that suits the novel’s bleak, darkly comic vision; that added resonance belongs to English, not a literal extra meaning in Russian.",
+        "source": {
+          "label": "A Companion to Andrei Platonov’s The Foundation Pit",
+          "url": "https://www.jstor.org/stable/j.ctt1zxsjhv"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "A Companion to Andrei Platonov’s The Foundation Pit",
+        "url": "https://www.jstor.org/stable/j.ctt1zxsjhv"
+      },
+      {
+        "label": "Andrei Platonov, A Companion, chapter 1",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781618116970-001/html"
+      },
+      {
+        "label": "Library of Congress, Platonov excerpt",
+        "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/66/57/2019666657/2019666657.pdf"
+      }
+    ],
+    "influenceNote": "Platonov’s technically trained eye and compassion for ordinary people meet in language that is deliberately strange: slogans, philosophical questions, and material hardship collide. His work is now central to accounts of Soviet modernism and the literary limits of utopian promise.",
+    "signatureTerm": {
+      "term": "Defamiliarizing Soviet prose",
+      "summary": "A critical description of Platonov’s estranging, often idiosyncratic language.",
+      "text": "This label describes the effect of his prose, not a term coined by Platonov himself."
+    }
+  },
+  "Mikhail Lermontov": {
+    "born": "Born 15 October 1814 in Moscow · died 27 July 1841 in a duel at Pyatigorsk, aged 26.",
+    "lifeNote": "Lermontov was a poet, playwright, and novelist of Russia’s Romantic era. After his poem on Pushkin’s death brought him into conflict with the authorities, he was sent to the Caucasus, a landscape that became important in his writing. He died in a duel at 26. A Hero of Our Time (1840) is often regarded as a landmark early Russian psychological novel: its fragmented, nonchronological arrangement gradually builds a portrait of the charismatic but destructive Pechorin.",
+    "funFacts": [
+      {
+        "kind": "A portrait assembled out of order",
+        "text": "A Hero of Our Time first introduces Pechorin through other people’s accounts, then presents his journal; the sequence of narration is not the sequence of events.",
+        "source": {
+          "label": "Project Gutenberg, A Hero of Our Time, translated by J. H. Wisdom and Marr Murray",
+          "url": "https://www.gutenberg.org/files/913/913-h/913-h.htm"
+        }
+      },
+      {
+        "kind": "A short life, lasting literary afterlife",
+        "text": "Lermontov died in a duel at age 26, yet his novel helped establish the psychologically probing antihero later associated with the “superfluous man” in Russian literature.",
+        "source": {
+          "label": "Poetry Foundation, Mikhail Lermontov",
+          "url": "https://www.poetryfoundation.org/poets/mikhail-lermontov"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Poetry Foundation, Mikhail Lermontov",
+        "url": "https://www.poetryfoundation.org/poets/mikhail-lermontov"
+      },
+      {
+        "label": "Northwestern University Press, A Hero of Our Time",
+        "url": "https://nupress.northwestern.edu/9780810133525/a-hero-of-our-time/"
+      },
+      {
+        "label": "Project Gutenberg, A Hero of Our Time",
+        "url": "https://www.gutenberg.org/files/913/913-h/913-h.htm"
+      }
+    ],
+    "influenceNote": "Lermontov made the self-conscious, alienated antihero a lasting presence in Russian fiction. His handling of narrative order and moral ambiguity helped shape the psychological novel and set a major precedent for later Russian prose.",
+    "signatureTerm": {
+      "term": "Superfluous man",
+      "summary": "A Russian literary type: intelligent and socially privileged, yet unable or unwilling to turn ability into constructive action.",
+      "text": "Pechorin is commonly read as an early example of the type; it is a later critical category, not the novel’s own label."
+    }
+  },
+  "Varlam Shalamov": {
+    "born": "Born 18 June 1907 in Vologda · died 17 January 1982 in Moscow.",
+    "lifeNote": "Shalamov was arrested in 1929 for distributing a text associated with Lenin’s Testament and again in 1937, after which he was sent to Kolyma in the Soviet Far East. He spent roughly fifteen years in camps, surviving forced labor, hunger, and illness; after release he worked as a paramedic and returned to writing. Kolyma Tales, written over many years, transforms camp experience into compressed fiction whose spare form resists easy consolation. Its publication in Russia came largely after his death.",
+    "funFacts": [
+      {
+        "kind": "Fifteen years in the camps",
+        "text": "Shalamov was arrested more than once and spent about fifteen years moving through Soviet labor camps, including Kolyma. His own experience is a central source for the stories, which are literary works rather than transcripts.",
+        "source": {
+          "label": "New York Review of Books, Varlam Shalamov biography",
+          "url": "https://www.nybooks.com/contributors/varlam-shalamov/"
+        }
+      },
+      {
+        "kind": "Document, story, or both?",
+        "text": "Scholars have debated how to describe Kolyma Tales: the stories draw on lived camp experience but use deliberate literary construction. Shalamov’s austere storytelling asks readers to confront that boundary instead of treating fiction as a simple deposition.",
+        "source": {
+          "label": "Slavic Review, “Take It as a Fairy Tale”: Varlam Shalamov as a Storyteller",
+          "url": "https://www.cambridge.org/core/journals/slavic-review/article/take-it-as-a-fairy-tale-varlam-shalamov-as-a-storyteller/B9BA774A836A5B55649935557793792F"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "New York Review of Books, Varlam Shalamov biography",
+        "url": "https://www.nybooks.com/contributors/varlam-shalamov/"
+      },
+      {
+        "label": "Shalamov.ru, Biography",
+        "url": "https://shalamov.ru/en/biography/"
+      },
+      {
+        "label": "Slavic Review, “Take It as a Fairy Tale”",
+        "url": "https://www.cambridge.org/core/journals/slavic-review/article/take-it-as-a-fairy-tale-varlam-shalamov-as-a-storyteller/B9BA774A836A5B55649935557793792F"
+      },
+      {
+        "label": "New York Review Books, Kolyma Stories",
+        "url": "https://www.nyrb.com/products/kolyma-stories"
+      }
+    ],
+    "influenceNote": "Shalamov’s fiction is among the most consequential literary responses to the Gulag. Its unsentimental compression and refusal of redemptive uplift distinguish it from narratives that turn survival into triumph.",
+    "signatureTerm": {
+      "term": "Kolyma prose",
+      "summary": "A critical shorthand for Shalamov’s terse, unsentimental camp storytelling.",
+      "text": "The label points to a distinctive literary method, not a genre name Shalamov formally established."
+    }
+  },
+  "Vasily Grossman": {
+    "born": "Born 12 December 1905 in Berdychiv, then in the Russian Empire (now Ukraine) · died 14 September 1964 in Moscow.",
+    "lifeNote": "Grossman trained as a chemical engineer before becoming a writer and journalist. During the Second World War he reported for the Red Army newspaper Krasnaya Zvezda, covering major battles including Stalingrad and the liberation of Treblinka. His Jewish mother was murdered during the Nazi occupation of Berdychiv, a loss that deepened his attention to antisemitic persecution. Soviet authorities seized the manuscript of Life and Fate in 1961; the novel was published abroad after his death and became a major work of twentieth-century historical fiction.",
+    "funFacts": [
+      {
+        "kind": "A war correspondent at Stalingrad and Treblinka",
+        "text": "Grossman’s frontline reporting brought him to major battle sites and to Treblinka after its liberation. His eyewitness journalism informed the moral and historical scale of his later fiction.",
+        "source": {
+          "label": "The New Yorker, “How the Soviet Literary Establishment Censored Vasily Grossman”",
+          "url": "https://www.newyorker.com/books/page-turner/how-the-soviet-literary-establishment-censored-vasily-grossman"
+        }
+      },
+      {
+        "kind": "A manuscript the state tried to contain",
+        "text": "After Grossman submitted Life and Fate in 1960, Soviet security services confiscated copies and related materials in 1961. The book’s later circulation abroad was posthumous.",
+        "source": {
+          "label": "The New Yorker, “How the Soviet Literary Establishment Censored Vasily Grossman”",
+          "url": "https://www.newyorker.com/books/page-turner/how-the-soviet-literary-establishment-censored-vasily-grossman"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "The New Yorker, “How the Soviet Literary Establishment Censored Vasily Grossman”",
+        "url": "https://www.newyorker.com/books/page-turner/how-the-soviet-literary-establishment-censored-vasily-grossman"
+      },
+      {
+        "label": "The Guardian, Life and Fate review/history",
+        "url": "https://www.theguardian.com/books/2010/may/09/life-fate-vasily-grossman"
+      },
+      {
+        "label": "SAGE, “Introduction”",
+        "url": "https://journals.sagepub.com/doi/10.1177/0047244113501746"
+      }
+    ],
+    "influenceNote": "Grossman brought the scale of the Eastern Front and the intimate lives of civilians and soldiers into one moral panorama. Life and Fate is especially significant for examining how state terror, antisemitism, and individual decency shape life under both Nazi and Soviet rule without reducing the histories to sameness.",
+    "signatureTerm": {
+      "term": "Moral panorama",
+      "summary": "A broad historical novel that tests large political systems against individual lives and choices.",
+      "text": "A useful critical description of Life and Fate’s method, not a phrase Grossman coined."
     }
   }
 }

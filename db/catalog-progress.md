@@ -4,14 +4,14 @@ This tracker counts the catalog loaded from `catalog-phase-one.json` through `ca
 
 ## Current coverage
 
-Updated after batch 5, 10 December 2026:
+Updated after batch 6, 10 December 2026:
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 200 / 640 catalog entries | 440 generic |
+| Specific seed descriptions | 207 / 640 catalog entries | 433 generic |
 | Book synopsis records | 640 / 640 catalog entries | 0 missing |
-| Sourced book quotations | 138 / 640 catalog entries | 502 missing |
-| Supplemental author profiles | 114 / 427 catalog authors | 313 missing |
+| Sourced book quotations | 139 / 640 catalog entries | 501 missing |
+| Supplemental author profiles | 119 / 427 catalog authors | 308 missing |
 
 There are 619 distinct book titles across 640 catalog entries. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
 
@@ -56,6 +56,14 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 - Added title context for *Pale Fire* and *Lolita*, and a contextual note for *And Quiet Flows the Don*’s authorship debate.
 - Sources include the Library of Congress, Cornell University, the Poetry Foundation, Project and publisher excerpts, and peer-reviewed scholarship.
 
+### Batch 6 — Solzhenitsyn, Platonov, Lermontov, Shalamov, and Grossman
+
+- Replaced generic descriptions and themes for *The Gulag Archipelago*, *One Day in the Life of Ivan Denisovich*, *The Foundation Pit*, *Soul*, *A Hero of Our Time*, *Kolyma Tales*, and *Life and Fate*.
+- Added five researched author profiles covering imprisonment and publication history, Platonov’s engineering work and unusual prose, Lermontov’s early death and narrative design, Shalamov’s camp experience and literary method, and Grossman’s war reporting and censorship.
+- Added verified translated opening line from J. H. Wisdom and Marr Murray’s *A Hero of Our Time*, attributed to the frame narrator. Other quotations remain absent pending named-edition checks.
+- Added title context for *The Foundation Pit*, *Soul*, *Kolyma Tales*, and *Life and Fate*. Described *The Gulag Archipelago* as literary historical investigation rather than a statistical census.
+- Sources include the Solzhenitsyn Center, Nobel Prize, Library of Congress, De Gruyter, Poetry Foundation, Northwestern University Press, Project Gutenberg, Shalamov.ru, New York Review of Books, Cambridge University Press, and *The New Yorker*.
+
 ## Editorial rules
 
 - Keep summaries spoiler-free and specific to the work.
@@ -66,4 +74,4 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 
 ## Next batch
 
-Continue through the remaining underwritten Russian author section, prioritizing specific descriptions, verified quotations, and biographical profiles backed by reliable references. Review Aleksandr Solzhenitsyn, Andrei Platonov, Mikhail Lermontov, Varlam Shalamov, and Vasily Grossman next.
+Continue with the French and European author sections, prioritizing specific descriptions, verified quotations, and biographical profiles backed by reliable references. Review Molière, Voltaire, Stendhal, Honoré de Balzac, and Victor Hugo next.

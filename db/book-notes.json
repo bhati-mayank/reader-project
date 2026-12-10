@@ -1122,76 +1122,10 @@
     ]
   },
   "The Idiot": {
-    "synopsis": "Prince Myshkin returns to Russia after treatment for epilepsy and steps into a world of money, status, and romantic rivalry. His candor and compassion unsettle the people around him, whose ideas of goodness are less simple than they first appear.",
-    "quote": {
-      "text": "Towards the end of November, during a thaw, at nine o’clock one morning, a train on the Warsaw and Petersburg railway was approaching the latter city at full speed.",
-      "attribution": "Opening sentence, translated by Eva Martin",
-      "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
-      }
-    },
-    "titleNote": {
-      "text": "The title names how society reads Prince Myshkin: as an “idiot” because his sincerity and generosity look out of place in a calculating world. The novel keeps testing whether that judgment says more about him or about everyone else.",
-      "source": {
-        "label": "Project Gutenberg edition",
-        "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
-      }
-    },
-    "notes": [
-      {
-        "label": "A Russian “positive beauty”",
-        "text": "Dostoevsky described his ambition as portraying a thoroughly beautiful human being. Myshkin embodies that experiment, but the novel refuses to make goodness a magic cure for social cruelty.",
-        "source": {
-          "label": "Project Gutenberg edition",
-          "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
-        }
-      },
-      {
-        "label": "The book begins on a train",
-        "text": "Myshkin and the volatile Rogozhin meet in a third-class railway carriage returning to St Petersburg. Their first conversation plants the contrast between the prince’s openness and Rogozhin’s intensity.",
-        "source": {
-          "label": "Project Gutenberg, Part I, chapter I",
-          "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
-        }
-      }
-    ]
+    "synopsis": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia."
   },
   "Resurrection": {
-    "synopsis": "When Prince Dmitri Nekhlyudov recognizes Katusha Maslova among the defendants in a criminal trial, he sees how his past choices helped shape her present. His attempt to make amends becomes a journey through courts, prisons, privilege, and the possibility of moral change.",
-    "quote": {
-      "text": "Though hundreds of thousands had done their very best to disfigure the small piece of land on which they were crowded together, still spring was spring, even in the town.",
-      "attribution": "Opening chapter, translated by Louise Maude",
-      "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm"
-      }
-    },
-    "titleNote": {
-      "text": "“Resurrection” points toward the novel’s spiritual question: whether people and societies can awaken from habits that make injustice seem ordinary. Tolstoy sets that possibility against the prison system and the routines of respectable life.",
-      "source": {
-        "label": "Project Gutenberg edition",
-        "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm"
-      }
-    },
-    "notes": [
-      {
-        "label": "A novel built around a courtroom error",
-        "text": "The story’s moral crisis begins with a jury’s mistaken verdict. Nekhlyudov recognizes the accused woman as someone he wronged years earlier, turning a legal failure into a reckoning with his own responsibility.",
-        "source": {
-          "label": "Project Gutenberg, Book I",
-          "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm"
-        }
-      },
-      {
-        "label": "Tolstoy’s final novel",
-        "text": "Published in 1899, Resurrection was Tolstoy’s last novel. Its attack on courts, prisons, property, and institutional religion draws on the author’s late ethical and political concerns.",
-        "source": {
-          "label": "Project Gutenberg edition",
-          "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm"
-        }
-      }
-    ]
+    "synopsis": "A widely read work by Leo Tolstoy, bringing characters into contact with the history, social pressures, and imagination of Russia."
   },
   "The Hour of the Star": {
     "synopsis": "A young typist from Brazil’s northeast tries to make a life in Rio de Janeiro, while a self-conscious narrator keeps interrupting to ask what it means to tell her story.",
@@ -5662,41 +5596,146 @@
     ]
   },
   "Eugene Onegin (Alexander Pushkin)": {
-    "synopsis": "A widely read work by Alexander Pushkin, bringing characters into contact with the history, social pressures, and imagination of Russia."
-  },
-  "The Captain's Daughter (Alexander Pushkin)": {
-    "synopsis": "A young nobleman is sent to serve at a remote frontier fortress, where he falls in love just as the Pugachev rebellion reaches the region. His loyalties are tested by a war that makes private honor dangerous.",
-    "quote": {
-      "text": "Take care of your honor from a young age.",
-      "attribution": "Opening epigraph · translated from a Russian proverb",
-      "source": { "label": "Fluentech, Russian text and translation", "url": "https://fluentech.org/en/russian/books/captains-daughter" }
+    "synopsis": "A witty verse novel follows the bored aristocrat Eugene Onegin, the earnest Tatyana, and the consequences of a rejection that comes too late to be simple. Its narrator keeps interrupting the romance with portraits of Russian social life and reflections on art, friendship, and time.",
+    "titleNote": {
+      "text": "The title gives the story to its aloof hero, but the book’s voice belongs just as much to its narrator, who keeps stepping beyond Onegin’s plot. Pushkin called it a novel in verse; its fourteen-line Onegin stanza lets social observation and romantic drama share the same form.",
+      "source": {
+        "label": "Cambridge Companion to Pushkin",
+        "url": "https://www.cambridge.org/core/books/cambridge-companion-to-pushkin/46DA1B7D41541FC713CBA51EC8378936/listing"
+      }
     },
-    "notes": [{
-      "label": "The novel begins with a proverb",
-      "text": "Before the story starts, Pushkin places a Russian proverb about preserving honor in youth. It works like a small compass for a story where loyalty and survival repeatedly pull in different directions.",
-      "source": { "label": "Fluentech, Russian text and translation", "url": "https://fluentech.org/en/russian/books/captains-daughter" }
-    }]
-  },
-  "Dead Souls (Nikolai Gogol)": {
-    "synopsis": "A widely read work by Nikolai Gogol, bringing characters into contact with the history, social pressures, and imagination of Russia."
-  },
-  "The Overcoat (Nikolai Gogol)": {
-    "synopsis": "Akaky Akakievich is a low-ranking clerk whose days are spent copying documents. When his threadbare coat can no longer protect him from the St. Petersburg winter, the effort to replace it gives his small life an unexpected center.",
     "quote": {
-      "text": "In the department of ... but I had better not mention in what department.",
-      "attribution": "Opening line · English translations vary",
-      "source": { "label": "Public-domain English text, translation unspecified", "url": "https://classicslaunch.org/works/gogol-the-overcoat/read/" }
+      "text": "My uncle’s goodness is extreme,",
+      "attribution": "Opening line · translated by Henry Spalding (1881)",
+      "source": {
+        "label": "Project Gutenberg, Eugene Oneguine, trans. Henry Spalding",
+        "url": "https://www.gutenberg.org/cache/epub/23997/pg23997-images.html"
+      }
     },
     "notes": [
       {
-        "label": "The narrator refuses to name the office",
-        "text": "The story opens by withholding the department’s name, then jokes that government officials are too sensitive to identify. That hesitation is part of Gogol’s comedy—and a pointed way to make the bureaucracy feel everywhere at once.",
-        "source": { "label": "Public-domain English text, translation unspecified", "url": "https://classicslaunch.org/works/gogol-the-overcoat/read/" }
+        "label": "A novel readers received in installments",
+        "text": "Pushkin published the cantos separately over several years; the first complete one-volume edition appeared in 1833. Readers could follow the work as it grew, much as the narrator’s digressions make the act of composition part of the experience.",
+        "source": {
+          "label": "Library of Congress, report on early editions",
+          "url": "https://tile.loc.gov/storage-services/service/gdc/scd0002/0007/00072432551/00072432551.pdf#page=245"
+        }
       },
       {
-        "label": "A famous line that may never have been said",
-        "text": "“We all came out from under Gogol’s Overcoat” is often attributed to Dostoevsky as praise for Gogol’s influence. The attribution is apocryphal: scholars repeat it as a legend about Russian literature, not a verified quotation from Dostoevsky.",
-        "source": { "label": "Cambridge University Press excerpt", "url": "https://assets.cambridge.org/97811070/01947/excerpt/9781107001947_excerpt.pdf" }
+        "label": "A stanza built for this novel",
+        "text": "Most of the poem uses a fourteen-line form now called the Onegin stanza, with a fixed rhyme pattern. It gives Pushkin room for a compact scene, a turn of thought, and a comic aside within a single unit.",
+        "source": {
+          "label": "Cambridge Companion to Pushkin",
+          "url": "https://www.cambridge.org/core/books/cambridge-companion-to-pushkin/46DA1B7D41541FC713CBA51EC8378936/listing"
+        }
+      }
+    ]
+  },
+  "The Captain's Daughter (Alexander Pushkin)": {
+    "synopsis": "Young officer Pyotr Grinyov is posted to a remote fortress, where his attachment to the captain’s daughter Maria develops as the Pugachev uprising engulfs the region. His memoir-like account asks what honor requires when loyalty, survival, and compassion pull apart.",
+    "titleNote": {
+      "text": "The captain’s daughter is Maria Ivanovna Mironova, whose courage and judgment give the title its moral center. Pushkin places her alongside Grinyov’s account of the rebellion, so the private story of a young couple runs through a national crisis.",
+      "source": {
+        "label": "Project Gutenberg, The Prose Tales of Alexander Pushkin, trans. T. Keane",
+        "url": "https://www.gutenberg.org/cache/epub/55219/pg55219-images.html"
+      }
+    },
+    "quote": {
+      "text": "Take care of your coat while it is new, and of your honour while it is young.",
+      "attribution": "Grinyov’s father quoting a proverb · translated by T. Keane (1916)",
+      "source": {
+        "label": "Project Gutenberg, The Prose Tales of Alexander Pushkin, trans. T. Keane",
+        "url": "https://www.gutenberg.org/cache/epub/55219/pg55219-images.html"
+      }
+    },
+    "notes": [
+      {
+        "label": "Pushkin researched the rebellion on the road",
+        "text": "Before writing the novel, Pushkin travelled through the Volga and Ural regions and consulted archival records and eyewitness testimony about the Pugachev Rebellion. The fictional memoir sits beside his separate historical study of the uprising.",
+        "source": {
+          "label": "RUDN Journal of Polylinguality and Transcultural Practices",
+          "url": "https://journals.rudn.ru/polylinguality/article/view/24077/en_US"
+        }
+      },
+      {
+        "label": "The epigraph sets the story’s test",
+        "text": "The proverb about guarding one’s honor in youth is not just a motto: the novel repeatedly puts Grinyov’s inherited principles under pressure, especially when the rebellion makes simple obedience impossible.",
+        "source": {
+          "label": "RUDN Journal of Polylinguality and Transcultural Practices",
+          "url": "https://journals.rudn.ru/polylinguality/article/view/24077/en_US"
+        }
+      }
+    ]
+  },
+  "Dead Souls (Nikolai Gogol)": {
+    "synopsis": "A smooth-talking visitor named Chichikov travels from estate to estate proposing an odd transaction: buying the names of serfs who have died but remain on official rolls. The scheme opens into a comic, unsettling portrait of ambition and provincial society.",
+    "titleNote": {
+      "text": "“Souls” refers to the male serfs counted in imperial tax censuses. Because a dead man could remain on the rolls until the next revision, Chichikov sees a way to trade names that are legally present but no longer alive. The title turns a bureaucratic category into a moral question.",
+      "source": {
+        "label": "Project Gutenberg, Dead Souls, trans. D. J. Hogarth",
+        "url": "https://www.gutenberg.org/files/1081/1081-h/1081-h.htm"
+      }
+    },
+    "quote": {
+      "text": "To the door of an inn in the provincial town of N. there drew up a smart britchka—",
+      "attribution": "Opening line · translated by D. J. Hogarth",
+      "source": {
+        "label": "Project Gutenberg, Dead Souls, trans. D. J. Hogarth",
+        "url": "https://www.gutenberg.org/files/1081/1081-h/1081-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "A census loophole becomes a whole social map",
+        "text": "The dead serfs are valuable on paper because taxation and property records were updated periodically, not continuously. Chichikov’s plan sends him through a gallery of landowners whose reactions reveal more than the transaction itself.",
+        "source": {
+          "label": "Project Gutenberg, Dead Souls, trans. D. J. Hogarth",
+          "url": "https://www.gutenberg.org/files/1081/1081-h/1081-h.htm"
+        }
+      },
+      {
+        "label": "The planned work was never completed",
+        "text": "Gogol completed and published the first part in 1842, intending a larger work. He burned a manuscript of the second part shortly before his death; surviving fragments do not make the novel a completed trilogy.",
+        "source": {
+          "label": "Encyclopedia of Ukraine, Nikolai Gogol",
+          "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm"
+        }
+      }
+    ]
+  },
+  "The Overcoat (Nikolai Gogol)": {
+    "synopsis": "Akaky Akakievich, a low-ranking clerk in St Petersburg, lives for the quiet routine of copying documents. When his worn coat can no longer be mended, saving for a replacement becomes a fragile source of hope—and a test of how little his society values him.",
+    "titleNote": {
+      "text": "The original Russian title, Shinel, names the garment that gives Akaky warmth, status, and a brief chance to belong. English editions have also called the story The Cloak or The Mantle; each title points to an ordinary object that becomes the center of an extraordinary life.",
+      "source": {
+        "label": "Project Gutenberg, The Mantle and Other Stories, trans. Claud Field",
+        "url": "https://www.gutenberg.org/cache/epub/36238/pg36238-images.html"
+      }
+    },
+    "quote": {
+      "text": "Do leave me alone! Why do you always want to disturb me at work?",
+      "attribution": "Akaky Akakievich · translated by Claud Field",
+      "source": {
+        "label": "Project Gutenberg, The Mantle and Other Stories, trans. Claud Field",
+        "url": "https://www.gutenberg.org/cache/epub/36238/pg36238-images.html"
+      }
+    },
+    "notes": [
+      {
+        "label": "The narrator makes bureaucracy the joke",
+        "text": "Gogol’s narrator says it is safer not to name Akaky’s department because officials are so easily offended. The mock caution puts institutional vanity onstage before the clerk himself appears.",
+        "source": {
+          "label": "Project Gutenberg, The Mantle and Other Stories, trans. Claud Field",
+          "url": "https://www.gutenberg.org/cache/epub/36238/pg36238-images.html"
+        }
+      },
+      {
+        "label": "The famous Dostoevsky line is unverified",
+        "text": "The saying “We all came out from under Gogol’s Overcoat” is often credited to Dostoevsky, but no reliable primary source establishes that he said it. It is best treated as a later legend about Gogol’s influence, not a confirmed quotation.",
+        "source": {
+          "label": "Cambridge University Press excerpt on the attribution",
+          "url": "https://assets.cambridge.org/97811070/01947/excerpt/9781107001947_excerpt.pdf"
+        }
       }
     ]
   },
@@ -5705,211 +5744,694 @@
     "quote": {
       "text": "Well, Piotr, not in sight yet?",
       "attribution": "Constance Garnett translation, opening line",
-      "source": { "label": "Project Gutenberg text, titled Fathers and Children", "url": "https://www.gutenberg.org/files/30723/30723-h/30723-h.htm" }
+      "source": {
+        "label": "Project Gutenberg text, titled Fathers and Children",
+        "url": "https://www.gutenberg.org/files/30723/30723-h/30723-h.htm"
+      }
     },
     "titleNote": {
       "text": "The title’s English wording varies. The Constance Garnett edition hosted by Project Gutenberg is titled Fathers and Children; the book is more commonly known in English as Fathers and Sons. The original Russian word deti means children, so the alternate title makes the generational conflict feel broader than a father–son pair.",
-      "source": { "label": "Project Gutenberg, Constance Garnett edition", "url": "https://www.gutenberg.org/files/30723/30723-h/30723-h.htm" }
+      "source": {
+        "label": "Project Gutenberg, Constance Garnett edition",
+        "url": "https://www.gutenberg.org/files/30723/30723-h/30723-h.htm"
+      }
     },
-    "notes": [{
-      "label": "It angered both sides of the debate",
-      "text": "When the novel appeared, Russian radicals read Bazarov as a caricature, while conservatives feared the book glorified nihilism. Turgenev’s attempt to portray the new generation without turning it into either hero or villain pleased neither camp.",
-      "source": { "label": "Project Gutenberg edition’s contemporary critical notes", "url": "https://www.gutenberg.org/files/30723/30723-h/30723-h.htm" }
-    }]
+    "notes": [
+      {
+        "label": "It angered both sides of the debate",
+        "text": "When the novel appeared, Russian radicals read Bazarov as a caricature, while conservatives feared the book glorified nihilism. Turgenev’s attempt to portray the new generation without turning it into either hero or villain pleased neither camp.",
+        "source": {
+          "label": "Project Gutenberg edition’s contemporary critical notes",
+          "url": "https://www.gutenberg.org/files/30723/30723-h/30723-h.htm"
+        }
+      }
+    ]
   },
   "First Love (Ivan Turgenev)": {
-    "synopsis": "A widely read work by Ivan Turgenev, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "At sixteen, Vladimir becomes infatuated with Zinaida, a magnetic young woman whose circle of admirers gathers at a neighboring villa. As he tries to understand her moods and choices, his first love becomes a painful education in desire and family life.",
+    "titleNote": {
+      "text": "The novella opens at a dinner where three men are asked to tell the history of their first love. Vladimir Petrovich chooses to read from a notebook, turning the title into a story about how adult memory reshapes a youthful experience.",
+      "source": {
+        "label": "Project Gutenberg, First Love, trans. Isabel F. Hapgood",
+        "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html"
+      }
+    },
+    "quote": {
+      "text": "I was sixteen years old at the time.",
+      "attribution": "Vladimir Petrovich begins his notebook · translated by Isabel F. Hapgood (1904)",
+      "source": {
+        "label": "Project Gutenberg, First Love, trans. Isabel F. Hapgood",
+        "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html"
+      }
+    },
+    "notes": [
+      {
+        "label": "The narrator writes himself a younger self",
+        "text": "The story is framed as a notebook read aloud to friends years later. That structure keeps two perspectives in play: the intensity of Vladimir at sixteen and the older narrator’s knowledge of what the boy could not yet understand.",
+        "source": {
+          "label": "Project Gutenberg, First Love, trans. Isabel F. Hapgood",
+          "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html"
+        }
+      },
+      {
+        "label": "Autobiographical, by the author’s own account—with a caveat",
+        "text": "The 1904 English edition’s preface says Turgenev described the story as drawn from an actual event in his life, but immediately cautions that such claims need biographical evidence. It is safer to call the novella partly autobiographical by the author’s account than to treat every scene as documented fact.",
+        "source": {
+          "label": "Project Gutenberg, First Love, preface to the Hapgood edition",
+          "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html"
+        }
+      }
+    ]
   },
   "The Brothers Karamazov (Fyodor Dostoevsky)": {
     "synopsis": "The Karamazov family gathers around an aging father whose appetites and cruelty have poisoned the lives of his sons. Their clashing beliefs about faith, freedom, and responsibility make a family crisis feel like a trial of the whole world.",
     "quote": {
       "text": "Alexey Fyodorovitch Karamazov was the third son",
       "attribution": "Constance Garnett translation, opening sentence",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/28054/28054-h/28054-h.htm" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://www.gutenberg.org/files/28054/28054-h/28054-h.htm"
+      }
     },
-    "notes": [{
-      "label": "The narrator starts with a family history",
-      "text": "The opening tells us Alyosha is the third son, then steps back to explain the father and the family’s past. The novel frames its spiritual and moral questions through an entire family, not a lone hero.",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/28054/28054-h/28054-h.htm" }
-    }]
+    "notes": [
+      {
+        "label": "The narrator starts with a family history",
+        "text": "The opening tells us Alyosha is the third son, then steps back to explain the father and the family’s past. The novel frames its spiritual and moral questions through an entire family, not a lone hero.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://www.gutenberg.org/files/28054/28054-h/28054-h.htm"
+        }
+      }
+    ]
   },
   "Crime and Punishment (Fyodor Dostoevsky)": {
     "synopsis": "In the heat of a St. Petersburg summer, an impoverished former student moves through the city with a plan he cannot stop turning over. The novel follows the act, its psychological aftermath, and the uneasy question of what justice means.",
     "quote": {
       "text": "On an exceptionally hot evening early in July",
       "attribution": "Constance Garnett translation, opening line",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/2554/2554-h/2554-h.htm" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://www.gutenberg.org/files/2554/2554-h/2554-h.htm"
+      }
     },
-    "notes": [{
-      "label": "The city’s heat is part of the pressure",
-      "text": "The book opens with a young man leaving a cramped garret on a sweltering July evening. Dostoevsky makes the city’s physical discomfort echo the protagonist’s strained, isolated state of mind.",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/2554/2554-h/2554-h.htm" }
-    }]
+    "notes": [
+      {
+        "label": "The city’s heat is part of the pressure",
+        "text": "The book opens with a young man leaving a cramped garret on a sweltering July evening. Dostoevsky makes the city’s physical discomfort echo the protagonist’s strained, isolated state of mind.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://www.gutenberg.org/files/2554/2554-h/2554-h.htm"
+        }
+      }
+    ]
   },
   "The Idiot (Fyodor Dostoevsky)": {
     "synopsis": "Prince Myshkin returns to Russia after treatment for epilepsy and steps into a world of money, status, and romantic rivalry. His candor and compassion unsettle the people around him, whose ideas of goodness are less simple than they first appear.",
     "quote": {
       "text": "Towards the end of November, during a thaw, at nine o’clock one morning, a train on the Warsaw and Petersburg railway was approaching the latter city at full speed.",
       "attribution": "Opening sentence, translated by Eva Martin",
-      "source": { "label": "Project Gutenberg", "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm" }
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
+      }
     },
     "titleNote": {
       "text": "The title names how society reads Prince Myshkin: as an “idiot” because his sincerity and generosity look out of place in a calculating world. The novel keeps testing whether that judgment says more about him or about everyone else.",
-      "source": { "label": "Project Gutenberg edition", "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm" }
+      "source": {
+        "label": "Project Gutenberg edition",
+        "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
+      }
     },
     "notes": [
       {
         "label": "A Russian “positive beauty”",
         "text": "Dostoevsky described his ambition as portraying a thoroughly beautiful human being. Myshkin embodies that experiment, but the novel refuses to make goodness a magic cure for social cruelty.",
-        "source": { "label": "Project Gutenberg edition", "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm" }
+        "source": {
+          "label": "Project Gutenberg edition",
+          "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
+        }
       },
       {
         "label": "The book begins on a train",
         "text": "Myshkin and the volatile Rogozhin meet in a third-class railway carriage returning to St Petersburg. Their first conversation plants the contrast between the prince’s openness and Rogozhin’s intensity.",
-        "source": { "label": "Project Gutenberg, Part I, chapter I", "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm" }
+        "source": {
+          "label": "Project Gutenberg, Part I, chapter I",
+          "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
+        }
       }
     ]
   },
   "Demons (Fyodor Dostoevsky)": {
     "synopsis": "In a provincial Russian town, the return of the magnetic Nikolai Stavrogin draws a circle of idealists, opportunists, and revolutionaries into increasingly dangerous schemes. As political agitation spreads, the novel examines how borrowed ideas, private resentments, and the desire for power can unsettle a whole community.",
-    "titleNote": { "text": "The Russian title Besy has appeared in English as Demons, The Devils, and The Possessed. Each version stresses a different shade of the title’s spiritual and political metaphor; no single English title captures every resonance.", "source": { "label": "Project Gutenberg, The Possessed, trans. Constance Garnett", "url": "https://www.gutenberg.org/cache/epub/8117/pg8117-images.html" } },
-    "quote": { "text": "Demons have bewitched our horses, / Led us in the wilds astray.", "attribution": "Alexander Pushkin epigraph · translated by Constance Garnett (1916)", "source": { "label": "Project Gutenberg, The Possessed, trans. Constance Garnett", "url": "https://www.gutenberg.org/cache/epub/8117/pg8117-images.html" } },
+    "titleNote": {
+      "text": "The Russian title Besy has appeared in English as Demons, The Devils, and The Possessed. Each version stresses a different shade of the title’s spiritual and political metaphor; no single English title captures every resonance.",
+      "source": {
+        "label": "Project Gutenberg, The Possessed, trans. Constance Garnett",
+        "url": "https://www.gutenberg.org/cache/epub/8117/pg8117-images.html"
+      }
+    },
+    "quote": {
+      "text": "Demons have bewitched our horses, / Led us in the wilds astray.",
+      "attribution": "Alexander Pushkin epigraph · translated by Constance Garnett (1916)",
+      "source": {
+        "label": "Project Gutenberg, The Possessed, trans. Constance Garnett",
+        "url": "https://www.gutenberg.org/cache/epub/8117/pg8117-images.html"
+      }
+    },
     "notes": [
-      { "label": "A political novel with a fictional town", "text": "Dostoevsky drew on contemporary revolutionary politics, including the 1869 Nechaev affair, but reshaped his material into a fictional provincial community and a broader moral inquiry. The novel appeared in serial form in 1871–72.", "source": { "label": "Los Angeles Times, 'Demons? Devils? The Possessed?'", "url": "https://www.latimes.com/archives/la-xpm-1994-10-16-bk-50750-story.html" } },
-      { "label": "Check edition contents", "text": "Older English editions can differ in what material they include. The cited Project Gutenberg text is Constance Garnett’s 1916 translation and carries the Pushkin and Gospel epigraphs used here.", "source": { "label": "Project Gutenberg, The Possessed, trans. Constance Garnett", "url": "https://www.gutenberg.org/cache/epub/8117/pg8117-images.html" } }
+      {
+        "label": "A political novel with a fictional town",
+        "text": "Dostoevsky drew on contemporary revolutionary politics, including the 1869 Nechaev affair, but reshaped his material into a fictional provincial community and a broader moral inquiry. The novel appeared in serial form in 1871–72.",
+        "source": {
+          "label": "Los Angeles Times, 'Demons? Devils? The Possessed?'",
+          "url": "https://www.latimes.com/archives/la-xpm-1994-10-16-bk-50750-story.html"
+        }
+      },
+      {
+        "label": "Check edition contents",
+        "text": "Older English editions can differ in what material they include. The cited Project Gutenberg text is Constance Garnett’s 1916 translation and carries the Pushkin and Gospel epigraphs used here.",
+        "source": {
+          "label": "Project Gutenberg, The Possessed, trans. Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/8117/pg8117-images.html"
+        }
+      }
     ]
   },
   "War and Peace (Leo Tolstoy)": {
     "synopsis": "Several Russian families face love, inheritance, military service, and political upheaval as Napoleon’s wars approach and reshape their lives. Private decisions and public history keep colliding across a wide cast of characters.",
     "titleNote": {
       "text": "A common claim says the Russian title could mean “War and the World,” since modern Russian mir can mean either peace or world. That reading is misleading as a literal title: the pre-1918 spellings distinguished the two words, although modern readers may still hear a wider resonance.",
-      "source": { "label": "The Russian World: The Birth of a Mythologeme", "url": "https://epublications.vu.lt/object/elaba%3A190732936/190732936.pdf#page=4" }
+      "source": {
+        "label": "The Russian World: The Birth of a Mythologeme",
+        "url": "https://epublications.vu.lt/object/elaba%3A190732936/190732936.pdf#page=4"
+      }
     },
     "quote": {
       "text": "Well, Prince, so Genoa and Lucca are now just family estates",
       "attribution": "Constance Garnett translation, opening line",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html"
+      }
     },
-    "notes": [{
-      "label": "A salon opens the epic",
-      "text": "Tolstoy begins not on a battlefield but at a St. Petersburg reception in 1805, where aristocrats argue about Napoleon. The novel’s scale starts in conversation, then widens until private lives and continental history become inseparable.",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html" }
-    }, {
-      "label": "A title myth worth qualifying",
-      "text": "After Russian spelling reform made the words for “peace” and “world” look alike, readers sometimes recast Tolstoy’s title as War and the World. The earlier spellings were distinct, so this is not the title’s literal meaning; any broader resonance belongs to interpretation.",
-      "source": { "label": "The Russian World: The Birth of a Mythologeme", "url": "https://epublications.vu.lt/object/elaba%3A190732936/190732936.pdf#page=4" }
-    }]
+    "notes": [
+      {
+        "label": "A salon opens the epic",
+        "text": "Tolstoy begins not on a battlefield but at a St. Petersburg reception in 1805, where aristocrats argue about Napoleon. The novel’s scale starts in conversation, then widens until private lives and continental history become inseparable.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html"
+        }
+      },
+      {
+        "label": "A title myth worth qualifying",
+        "text": "After Russian spelling reform made the words for “peace” and “world” look alike, readers sometimes recast Tolstoy’s title as War and the World. The earlier spellings were distinct, so this is not the title’s literal meaning; any broader resonance belongs to interpretation.",
+        "source": {
+          "label": "The Russian World: The Birth of a Mythologeme",
+          "url": "https://epublications.vu.lt/object/elaba%3A190732936/190732936.pdf#page=4"
+        }
+      }
+    ]
   },
   "Resurrection (Leo Tolstoy)": {
     "synopsis": "When Prince Dmitri Nekhlyudov recognizes Katusha Maslova among the defendants in a criminal trial, he sees how his past choices helped shape her present. His attempt to make amends becomes a journey through courts, prisons, privilege, and the possibility of moral change.",
     "quote": {
       "text": "Though hundreds of thousands had done their very best to disfigure the small piece of land on which they were crowded together, still spring was spring, even in the town.",
       "attribution": "Opening chapter, translated by Louise Maude",
-      "source": { "label": "Project Gutenberg", "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm" }
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm"
+      }
     },
     "titleNote": {
       "text": "“Resurrection” points toward the novel’s spiritual question: whether people and societies can awaken from habits that make injustice seem ordinary. Tolstoy sets that possibility against the prison system and the routines of respectable life.",
-      "source": { "label": "Project Gutenberg edition", "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm" }
+      "source": {
+        "label": "Project Gutenberg edition",
+        "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm"
+      }
     },
     "notes": [
       {
         "label": "A novel built around a courtroom error",
         "text": "The story’s moral crisis begins with a jury’s mistaken verdict. Nekhlyudov recognizes the accused woman as someone he wronged years earlier, turning a legal failure into a reckoning with his own responsibility.",
-        "source": { "label": "Project Gutenberg, Book I", "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm" }
+        "source": {
+          "label": "Project Gutenberg, Book I",
+          "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm"
+        }
       },
       {
         "label": "Tolstoy’s final novel",
         "text": "Published in 1899, Resurrection was Tolstoy’s last novel. Its attack on courts, prisons, property, and institutional religion draws on the author’s late ethical and political concerns.",
-        "source": { "label": "Project Gutenberg edition", "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm" }
+        "source": {
+          "label": "Project Gutenberg edition",
+          "url": "https://www.gutenberg.org/files/1938/1938-h/1938-h.htm"
+        }
       }
     ]
   },
   "Selected Stories (Anton Chekhov)": {
-    "synopsis": "A widely read work by Anton Chekhov, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "A selection of Chekhov’s short fiction, often built around ordinary people whose hopes, work, illness, and relationships resist neat conclusions. The exact stories depend on the edition.",
+    "titleNote": {
+      "text": "Selected Stories is an anthology title, not one fixed table of contents. Until a specific edition and translator are identified, an edition-specific quotation and list of included stories remain unverified."
+    }
   },
   "The Cherry Orchard (Anton Chekhov)": {
-    "synopsis": "A widely read work by Anton Chekhov, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "Lyubov Ranevskaya returns to her family estate as debt threatens the house and its famous cherry orchard. Her brother, daughters, and the practical merchant Lopakhin all see a different future in the same place, where private memories meet a changing social order.",
+    "titleNote": {
+      "text": "The cherry orchard is both a real part of the estate and the place where the family has stored its memories. The title lets one landscape hold several competing ideas of value: inheritance, beauty, livelihood, and land that could be sold or remade.",
+      "source": {
+        "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West",
+        "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm"
+      }
+    },
+    "quote": {
+      "text": "If there’s anything interesting or remarkable in the whole province, it’s this cherry orchard of ours.",
+      "attribution": "Lyubov Ranevskaya · translated by Julius West (1916)",
+      "source": {
+        "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West",
+        "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "Chekhov called it a comedy",
+        "text": "The play’s title page calls it “a comedy in four acts.” That label sits beside a story about debt and the loss of a home, helping explain why productions often hold laughter and grief together.",
+        "source": {
+          "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West",
+          "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm"
+        }
+      },
+      {
+        "label": "A family history meets a business plan",
+        "text": "Lopakhin proposes dividing the estate into building lots for summer villas. Ranevskaya sees the orchard as the most beautiful thing in the province; their disagreement gives the play’s economic change a personal, visible shape.",
+        "source": {
+          "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West",
+          "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm"
+        }
+      }
+    ]
   },
   "Three Sisters (Anton Chekhov)": {
-    "synopsis": "A widely read work by Anton Chekhov, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "Olga, Masha, and Irina live in a provincial garrison town and keep imagining a return to Moscow, where they believe a fuller life is waiting. Around them, work, marriage, military change, and time make that shared hope harder to act on.",
+    "titleNote": {
+      "text": "The title names Olga, Masha, and Irina as a group, even though their temperaments and futures differ. Chekhov builds the play around the sisters’ shared wish for Moscow and the separate lives unfolding around it.",
+      "source": {
+        "label": "Project Gutenberg, Three Sisters, trans. Julius West",
+        "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm"
+      }
+    },
+    "quote": {
+      "text": "If only we could know, if only we could know!",
+      "attribution": "Olga, near the end · translated by Julius West (1916)",
+      "source": {
+        "label": "Project Gutenberg, Three Sisters, trans. Julius West",
+        "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "Moscow is a refrain, not just a destination",
+        "text": "The sisters’ repeated wish to go to Moscow gathers their hopes for work, independence, and a meaningful future. The play lets that refrain persist while daily responsibilities and the lives of people around them keep changing.",
+        "source": {
+          "label": "Project Gutenberg, Three Sisters, trans. Julius West",
+          "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm"
+        }
+      },
+      {
+        "label": "The play’s first translators set the stage in English",
+        "text": "Julius West’s early English version is one of the public-domain translations readers still encounter. Later translations make different choices about the sisters’ speech and the play’s rhythm, so quotations should always name the version used.",
+        "source": {
+          "label": "Project Gutenberg, Plays by Anton Chekhov, Second Series",
+          "url": "https://www.gutenberg.org/cache/epub/7986/pg7986-images.html"
+        }
+      }
+    ]
   },
   "The Master and Margarita (Mikhail Bulgakov)": {
     "synopsis": "In 1930s Moscow, a mysterious foreign visitor and his retinue unsettle the city’s literary and bureaucratic worlds. Interwoven with this satire are the story of the Master and Margarita’s devotion to him, and a narrative about Pontius Pilate; their strands meet through questions of fear, art, and conscience.",
-    "titleNote": { "text": "The title joins the two figures at the center of the novel’s love story, though their relationship shares the book with the visiting Woland and the Master’s account of Pontius Pilate. The novel’s braided structure is part of its meaning.", "source": { "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography", "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5" } },
+    "titleNote": {
+      "text": "The title joins the two figures at the center of the novel’s love story, though their relationship shares the book with the visiting Woland and the Master’s account of Pontius Pilate. The novel’s braided structure is part of its meaning.",
+      "source": {
+        "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography",
+        "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5"
+      }
+    },
     "notes": [
-      { "label": "A manuscript written under censorship", "text": "Bulgakov worked on the novel from 1928 until his death in 1940. A censored version appeared in the Soviet journal Moskva in 1966–67, more than twenty-five years after his death; complete-text publication followed later.", "source": { "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography", "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5" } },
-      { "label": "Quotation depends on translation", "text": "No quotation is included here because the catalog does not identify a specific English edition or translation. The novel has multiple English versions, so wording should be checked against the edition before adding a quote.", "source": { "label": "University of Rochester, Three Percent translation comparison", "url": "https://www.rochester.edu/College/translation/threepercent/2007/09/12/the-master-margarita/" } }
+      {
+        "label": "A manuscript written under censorship",
+        "text": "Bulgakov worked on the novel from 1928 until his death in 1940. A censored version appeared in the Soviet journal Moskva in 1966–67, more than twenty-five years after his death; complete-text publication followed later.",
+        "source": {
+          "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography",
+          "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5"
+        }
+      },
+      {
+        "label": "Quotation depends on translation",
+        "text": "No quotation is included here because the catalog does not identify a specific English edition or translation. The novel has multiple English versions, so wording should be checked against the edition before adding a quote.",
+        "source": {
+          "label": "University of Rochester, Three Percent translation comparison",
+          "url": "https://www.rochester.edu/College/translation/threepercent/2007/09/12/the-master-margarita/"
+        }
+      }
     ]
   },
   "The White Guard (Mikhail Bulgakov)": {
     "synopsis": "In Kyiv during the winter of 1918, the Turbin family tries to preserve a home and a sense of continuity as armies and governments change around them. Their private grief and loyalties unfold inside a city caught in the Russian Civil War and Ukraine’s struggle for independence.",
-    "titleNote": { "text": "The title refers to the White movement, but the novel’s focus is the Turbin household and the city around it. Kyiv is rendered as “the City” in the narrative, a place of beauty and refuge as well as upheaval and violence.", "source": { "label": "SIC Journal, 'Is Apocalyptic Kiev Still Apocalyptic Kiev in English Translations of The White Guard?'", "url": "https://www.sic-journal.org/Article/Index/596" } },
+    "titleNote": {
+      "text": "The title refers to the White movement, but the novel’s focus is the Turbin household and the city around it. Kyiv is rendered as “the City” in the narrative, a place of beauty and refuge as well as upheaval and violence.",
+      "source": {
+        "label": "SIC Journal, 'Is Apocalyptic Kiev Still Apocalyptic Kiev in English Translations of The White Guard?'",
+        "url": "https://www.sic-journal.org/Article/Index/596"
+      }
+    },
     "notes": [
-      { "label": "A semi-autobiographical Kyiv novel", "text": "The Turbin family story draws on Bulgakov’s personal experience of Kyiv during the revolution and civil-war years, but remains a shaped work of fiction. A modern complete English edition is translated by Marian Schwartz.", "source": { "label": "Yale University Press, White Guard, trans. Marian Schwartz", "url": "https://yalebooks.co.uk/book/9780300148190/white-guard/" } },
-      { "label": "Quotation held pending edition check", "text": "No quotation is included until wording can be checked in a named English edition. This novel has several English translations with documented differences in how its biblical allusions and city imagery are rendered.", "source": { "label": "SIC Journal, translation comparison", "url": "https://www.sic-journal.org/Article/Index/596" } }
+      {
+        "label": "A semi-autobiographical Kyiv novel",
+        "text": "The Turbin family story draws on Bulgakov’s personal experience of Kyiv during the revolution and civil-war years, but remains a shaped work of fiction. A modern complete English edition is translated by Marian Schwartz.",
+        "source": {
+          "label": "Yale University Press, White Guard, trans. Marian Schwartz",
+          "url": "https://yalebooks.co.uk/book/9780300148190/white-guard/"
+        }
+      },
+      {
+        "label": "Quotation held pending edition check",
+        "text": "No quotation is included until wording can be checked in a named English edition. This novel has several English translations with documented differences in how its biblical allusions and city imagery are rendered.",
+        "source": {
+          "label": "SIC Journal, translation comparison",
+          "url": "https://www.sic-journal.org/Article/Index/596"
+        }
+      }
     ]
   },
   "Oblomov (Ivan Goncharov)": {
     "synopsis": "Ilya Oblomov spends much of his life in bed, postponing decisions about his estate and future. When his energetic friend Stoltz tries to draw him into the world—and Olga awakens the possibility of change—the novel asks what lies behind his inertia and whether a life of comfort can also be a refuge from a society in motion.",
-    "titleNote": { "text": "The title takes the surname of its central character. “Oblomovism,” a critical term that grew from the novel’s reception, names the lethargy associated with him, though readers and critics have also emphasized his warmth and the novel’s sympathy toward him.", "source": { "label": "Encyclopedia.com, Ivan Goncharov", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan" } },
-    "quote": { "text": "Rather, it represented his normal condition.", "attribution": "Narrator describing Oblomov’s habit of lying in bed · translated by C. J. Hogarth (1915)", "source": { "label": "Project Gutenberg, Oblomov, trans. C. J. Hogarth", "url": "https://www.gutenberg.org/cache/epub/54700/pg54700-images.html" } },
+    "titleNote": {
+      "text": "The title takes the surname of its central character. “Oblomovism,” a critical term that grew from the novel’s reception, names the lethargy associated with him, though readers and critics have also emphasized his warmth and the novel’s sympathy toward him.",
+      "source": {
+        "label": "Encyclopedia.com, Ivan Goncharov",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan"
+      }
+    },
+    "quote": {
+      "text": "Rather, it represented his normal condition.",
+      "attribution": "Narrator describing Oblomov’s habit of lying in bed · translated by C. J. Hogarth (1915)",
+      "source": {
+        "label": "Project Gutenberg, Oblomov, trans. C. J. Hogarth",
+        "url": "https://www.gutenberg.org/cache/epub/54700/pg54700-images.html"
+      }
+    },
     "notes": [
-      { "label": "A long novel with a famous critical afterlife", "text": "First published in 1859, Oblomov prompted the critic Nikolai Dobrolyubov’s influential essay “What Is Oblomovism?” The term became a way to debate social inertia, but it can flatten a novel that also invites affection for its complicated protagonist.", "source": { "label": "Cambridge University Press, Dobroliubov's Critique of Oblomov", "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/dobroliubovs-critique-of-oblomov-polemics-and-psychology/937200892BF3D2FBD9810C146A8DAE81" } },
-      { "label": "Check for abridgement", "text": "English editions differ, and some older translations are abridged. The cited Project Gutenberg text is C. J. Hogarth’s 1915 translation; readers comparing editions should check whether the full four-part novel is included.", "source": { "label": "Project Gutenberg, Oblomov, trans. C. J. Hogarth", "url": "https://www.gutenberg.org/cache/epub/54700/pg54700-images.html" } }
+      {
+        "label": "A long novel with a famous critical afterlife",
+        "text": "First published in 1859, Oblomov prompted the critic Nikolai Dobrolyubov’s influential essay “What Is Oblomovism?” The term became a way to debate social inertia, but it can flatten a novel that also invites affection for its complicated protagonist.",
+        "source": {
+          "label": "Cambridge University Press, Dobroliubov's Critique of Oblomov",
+          "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/dobroliubovs-critique-of-oblomov-polemics-and-psychology/937200892BF3D2FBD9810C146A8DAE81"
+        }
+      },
+      {
+        "label": "Check for abridgement",
+        "text": "English editions differ, and some older translations are abridged. The cited Project Gutenberg text is C. J. Hogarth’s 1915 translation; readers comparing editions should check whether the full four-part novel is included.",
+        "source": {
+          "label": "Project Gutenberg, Oblomov, trans. C. J. Hogarth",
+          "url": "https://www.gutenberg.org/cache/epub/54700/pg54700-images.html"
+        }
+      }
     ]
   },
   "And Quiet Flows the Don (Mikhail Sholokhov)": {
     "synopsis": "On the Don River, Grigory Melekhov and his family face a world transformed by the First World War, revolution, and civil war. The epic follows Don Cossack households through shifting loyalties and political violence, showing how history reaches the fields, villages, and people who must live with its consequences.",
-    "titleNote": { "text": "The title’s quiet river sets a steady natural landscape against the upheavals of war and revolution that cross the Don region. The river and Cossack community are both central to the novel’s scale and imagery.", "source": { "label": "Nobel Prize in Literature 1965, presentation of And Quiet Flows the Don", "url": "https://www.nobelprize.org/prizes/literature/1965/summary/" } },
+    "titleNote": {
+      "text": "The title’s quiet river sets a steady natural landscape against the upheavals of war and revolution that cross the Don region. The river and Cossack community are both central to the novel’s scale and imagery.",
+      "source": {
+        "label": "Nobel Prize in Literature 1965, presentation of And Quiet Flows the Don",
+        "url": "https://www.nobelprize.org/prizes/literature/1965/summary/"
+      }
+    },
     "notes": [
-      { "label": "Authorship allegations need context", "text": "Sholokhov has repeatedly been accused of plagiarism, with Fyodor Kryukov often named as an alternative author. A 2020 peer-reviewed stylometric study found Kryukov’s writing distinct from the novel and Sholokhov’s writing closer to it. This is evidence from one method, not a reason to erase the continuing debate or present the allegation as fact.", "source": { "label": "Iosifian and Vlasov, Digital Scholarship in the Humanities", "url": "https://academic.oup.com/dsh/article-abstract/35/2/307/5418557" } },
-      { "label": "Translation-specific quotation not yet verified", "text": "No quotation is included yet because the catalog does not identify a particular English translation and the full text has not been checked against a named edition. The four-part novel appears in English in editions with different translators and presentation.", "source": { "label": "Penguin Classics, And Quiet Flows the Don", "url": "https://www.penguin.co.uk/books/298848/and-quiet-flows-the-don-by-sholokhov-mikhail/9780241284414" } }
+      {
+        "label": "Authorship allegations need context",
+        "text": "Sholokhov has repeatedly been accused of plagiarism, with Fyodor Kryukov often named as an alternative author. A 2020 peer-reviewed stylometric study found Kryukov’s writing distinct from the novel and Sholokhov’s writing closer to it. This is evidence from one method, not a reason to erase the continuing debate or present the allegation as fact.",
+        "source": {
+          "label": "Iosifian and Vlasov, Digital Scholarship in the Humanities",
+          "url": "https://academic.oup.com/dsh/article-abstract/35/2/307/5418557"
+        }
+      },
+      {
+        "label": "Translation-specific quotation not yet verified",
+        "text": "No quotation is included yet because the catalog does not identify a particular English translation and the full text has not been checked against a named edition. The four-part novel appears in English in editions with different translators and presentation.",
+        "source": {
+          "label": "Penguin Classics, And Quiet Flows the Don",
+          "url": "https://www.penguin.co.uk/books/298848/and-quiet-flows-the-don-by-sholokhov-mikhail/9780241284414"
+        }
+      }
     ]
   },
   "Doctor Zhivago (Boris Pasternak)": {
     "synopsis": "Yuri Zhivago, a physician and poet, comes of age as revolution and civil war remake Russia. His encounters with Lara Antipova intertwine with the fates of their families and with his efforts to preserve a private moral and artistic life amid events beyond his control.",
-    "titleNote": { "text": "The title names Yuri Zhivago, the physician-poet whose life anchors the novel. His professional identity sits alongside his creative life: medicine, poetry, love, and historical witnessing all shape the book’s portrait of a person trying to remain whole.", "source": { "label": "Penguin Random House, Doctor Zhivago excerpt", "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780307934376" } },
-    "quote": { "text": "They walked and walked and sang ‘Memory Eternal,’", "attribution": "Opening sentence · translated by Richard Pevear and Larissa Volokhonsky (2010)", "source": { "label": "Penguin Random House, Doctor Zhivago excerpt", "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780307934376" } },
+    "titleNote": {
+      "text": "The title names Yuri Zhivago, the physician-poet whose life anchors the novel. His professional identity sits alongside his creative life: medicine, poetry, love, and historical witnessing all shape the book’s portrait of a person trying to remain whole.",
+      "source": {
+        "label": "Penguin Random House, Doctor Zhivago excerpt",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780307934376"
+      }
+    },
+    "quote": {
+      "text": "They walked and walked and sang ‘Memory Eternal,’",
+      "attribution": "Opening sentence · translated by Richard Pevear and Larissa Volokhonsky (2010)",
+      "source": {
+        "label": "Penguin Random House, Doctor Zhivago excerpt",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780307934376"
+      }
+    },
     "notes": [
-      { "label": "First published abroad", "text": "After Soviet publishers rejected the novel, Doctor Zhivago first appeared in Russian in Italy in 1957. Pasternak received the Nobel Prize in 1958 and was pressured to decline it; the novel was not published in the Soviet Union until 1988.", "source": { "label": "Poetry Foundation, Boris Pasternak", "url": "https://www.poetryfoundation.org/poets/boris-pasternak" } }
+      {
+        "label": "First published abroad",
+        "text": "After Soviet publishers rejected the novel, Doctor Zhivago first appeared in Russian in Italy in 1957. Pasternak received the Nobel Prize in 1958 and was pressured to decline it; the novel was not published in the Soviet Union until 1988.",
+        "source": {
+          "label": "Poetry Foundation, Boris Pasternak",
+          "url": "https://www.poetryfoundation.org/poets/boris-pasternak"
+        }
+      }
     ]
   },
   "Pale Fire (Vladimir Nabokov)": {
     "synopsis": "Pale Fire opens with the 999-line poem of John Shade, then gives readers the foreword, commentary, and index of his neighbor Charles Kinbote. As Kinbote interprets the poem, his own account of an exiled king and a faraway country threatens to take over the book, making authorship and interpretation inseparable.",
-    "titleNote": { "text": "The title is generally linked to Shakespeare’s Timon of Athens, where the moon is described as stealing its pale light from the sun. That image of reflected or borrowed light suits a novel built from a poem and another character’s commentary, though Nabokov’s allusions invite more than one reading.", "source": { "label": "The Nabokovian, study of Timon of Athens and Pale Fire", "url": "https://thenabokovian.org/nabokovian-back-issues/63-2009Fa" } },
+    "titleNote": {
+      "text": "The title is generally linked to Shakespeare’s Timon of Athens, where the moon is described as stealing its pale light from the sun. That image of reflected or borrowed light suits a novel built from a poem and another character’s commentary, though Nabokov’s allusions invite more than one reading.",
+      "source": {
+        "label": "The Nabokovian, study of Timon of Athens and Pale Fire",
+        "url": "https://thenabokovian.org/nabokovian-back-issues/63-2009Fa"
+      }
+    },
     "notes": [
-      { "label": "The apparatus is part of the novel", "text": "The book consists of a foreword, Shade’s poem in four cantos, Kinbote’s commentary, and an index. Reading back and forth between those sections is central to the work’s form.", "source": { "label": "Penguin Random House, Pale Fire excerpt", "url": "https://www.penguinrandomhouse.ca/books/119451/pale-fire-by-vladimir-nabokov-introduction-by-richard-rorty/9780679410775/excerpt" } },
-      { "label": "Quotation pending edition verification", "text": "No quotation is supplied until its wording can be verified against a named edition of the novel. The publisher sample available for this catalog entry does not expose the poem’s text for checking.", "source": { "label": "Penguin Random House, Pale Fire edition", "url": "https://www.penguinrandomhouse.ca/books/119451/pale-fire-by-vladimir-nabokov-introduction-by-richard-rorty/9780679410775" } }
+      {
+        "label": "The apparatus is part of the novel",
+        "text": "The book consists of a foreword, Shade’s poem in four cantos, Kinbote’s commentary, and an index. Reading back and forth between those sections is central to the work’s form.",
+        "source": {
+          "label": "Penguin Random House, Pale Fire excerpt",
+          "url": "https://www.penguinrandomhouse.ca/books/119451/pale-fire-by-vladimir-nabokov-introduction-by-richard-rorty/9780679410775/excerpt"
+        }
+      },
+      {
+        "label": "Quotation pending edition verification",
+        "text": "No quotation is supplied until its wording can be verified against a named edition of the novel. The publisher sample available for this catalog entry does not expose the poem’s text for checking.",
+        "source": {
+          "label": "Penguin Random House, Pale Fire edition",
+          "url": "https://www.penguinrandomhouse.ca/books/119451/pale-fire-by-vladimir-nabokov-introduction-by-richard-rorty/9780679410775"
+        }
+      }
     ]
   },
   "Lolita (Vladimir Nabokov)": {
     "synopsis": "In a disturbing first-person account, the cultivated Humbert Humbert tries to make his sexual abuse of twelve-year-old Dolores Haze sound like romance. Nabokov’s novel exposes the gap between Humbert’s polished self-justifications and the child’s vulnerability, forcing readers to question the story he wants them to believe.",
-    "titleNote": { "text": "“Lolita” is Humbert’s preferred pet name for Dolores Haze, the child he abuses. The title therefore carries the pressure of his attempt to replace her identity with his fantasy; readers should distinguish Dolores from Humbert’s self-serving version of her.", "source": { "label": "Miranda, study of the title character and unreliable narration", "url": "https://journals.openedition.org/miranda/pdf/323#page=15" } },
+    "titleNote": {
+      "text": "“Lolita” is Humbert’s preferred pet name for Dolores Haze, the child he abuses. The title therefore carries the pressure of his attempt to replace her identity with his fantasy; readers should distinguish Dolores from Humbert’s self-serving version of her.",
+      "source": {
+        "label": "Miranda, study of the title character and unreliable narration",
+        "url": "https://journals.openedition.org/miranda/pdf/323#page=15"
+      }
+    },
     "notes": [
-      { "label": "The narrator is not a neutral guide", "text": "Humbert is an unreliable narrator who tries to cast exploitation as romance. The novel’s portrayal of Dolores is filtered through his voice, so the reader must attend to the gaps and contradictions in his account rather than accept his labels.", "source": { "label": "Encyclopedia.com, Lolita", "url": "https://www.encyclopedia.com/literature-and-arts/performing-arts/film-and-television/lolita" } },
-      { "label": "Quotation held for a named edition", "text": "No quotation is included yet because this catalog entry does not identify an edition. A passage should be checked in a specific edition before being quoted, especially where the narrator’s framing can change how a line is read.", "source": { "label": "Penguin Random House, Lolita", "url": "https://www.penguinrandomhouse.com/books/119445/lolita-by-vladimir-nabokov-introduction-by-martin-amis/" } }
+      {
+        "label": "The narrator is not a neutral guide",
+        "text": "Humbert is an unreliable narrator who tries to cast exploitation as romance. The novel’s portrayal of Dolores is filtered through his voice, so the reader must attend to the gaps and contradictions in his account rather than accept his labels.",
+        "source": {
+          "label": "Encyclopedia.com, Lolita",
+          "url": "https://www.encyclopedia.com/literature-and-arts/performing-arts/film-and-television/lolita"
+        }
+      },
+      {
+        "label": "Quotation held for a named edition",
+        "text": "No quotation is included yet because this catalog entry does not identify an edition. A passage should be checked in a specific edition before being quoted, especially where the narrator’s framing can change how a line is read.",
+        "source": {
+          "label": "Penguin Random House, Lolita",
+          "url": "https://www.penguinrandomhouse.com/books/119445/lolita-by-vladimir-nabokov-introduction-by-martin-amis/"
+        }
+      }
     ]
   },
   "The Gulag Archipelago (Aleksandr Solzhenitsyn)": {
-    "synopsis": "A widely read work by Aleksandr Solzhenitsyn, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "A sweeping work of literary investigation that gathers the author’s prison experience, fellow prisoners’ testimony, and historical argument into a portrait of the Soviet camp system. It follows arrest, interrogation, transport, and forced labor to show how institutions reshape ordinary lives.",
+    "titleNote": {
+      "text": "“Archipelago” turns a network of separated camps into an imagined island chain across the Soviet map. Solzhenitsyn’s subtitle calls the work an experiment in literary investigation, signaling its mix of testimony, history, and literary construction.",
+      "source": {
+        "label": "Nobel Prize, Aleksandr Solzhenitsyn facts",
+        "url": "https://www.nobelprize.org/prizes/literature/1970/solzhenitsyn/facts/"
+      }
+    },
+    "notes": [
+      {
+        "label": "Form and evidence",
+        "text": "The work draws on personal experience and testimony gathered from other prisoners; it should be read as a literary historical investigation, not a statistical census.",
+        "source": {
+          "label": "Aleksandr Solzhenitsyn Center, Biography",
+          "url": "https://www.solzhenitsyncenter.org/his-life-overview/biography"
+        }
+      }
+    ],
+    "quotePending": "No quotation added: wording and page references vary across English translations and abridged editions; verify against a named edition before quoting."
   },
   "One Day in the Life of Ivan Denisovich (Aleksandr Solzhenitsyn)": {
-    "synopsis": "A widely read work by Aleksandr Solzhenitsyn, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "A single winter day in a Soviet labor camp follows Ivan Denisovich Shukhov through roll calls, work, cold, hunger, and small calculations of survival. The novel’s tight span makes dignity visible in routine choices rather than grand gestures.",
+    "titleNote": {
+      "text": "The deliberately narrow title sets the novel’s measure: one ordinary day, rendered with the detail of a whole camp world. It first appeared in the Soviet journal Novy Mir in 1962.",
+      "source": {
+        "label": "Aleksandr Solzhenitsyn Center, Biography",
+        "url": "https://www.solzhenitsyncenter.org/his-life-overview/biography"
+      }
+    },
+    "notes": [
+      {
+        "label": "Publication during the thaw",
+        "text": "The story was permitted to appear in 1962, an exceptional opening for direct representation of camp life in Soviet print.",
+        "source": {
+          "label": "Aleksandr Solzhenitsyn Center, Biography",
+          "url": "https://www.solzhenitsyncenter.org/his-life-overview/biography"
+        }
+      }
+    ],
+    "quotePending": "No quotation added: English translations differ; verify wording and page reference in a named edition."
   },
   "The Foundation Pit (Andrei Platonov)": {
-    "synopsis": "A widely read work by Andrei Platonov, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "A group of workers excavates a vast pit intended as the foundation for a future communal home. As plans expand and the countryside is remade through collectivization, Platonov’s characters struggle to connect promises of collective happiness with hunger, grief, and the stubborn needs of individual people.",
+    "titleNote": {
+      "text": "The Russian title Kotlovan means an excavation or foundation pit. In English, “pit” can also evoke an underworld, an added resonance rather than a literal second meaning in the Russian title.",
+      "source": {
+        "label": "A Companion to Andrei Platonov’s The Foundation Pit",
+        "url": "https://www.jstor.org/stable/j.ctt1zxsjhv"
+      }
+    },
+    "notes": [
+      {
+        "label": "Utopia under pressure",
+        "text": "The novel was written amid Stalin’s first Five-Year Plan and forced collectivization; its satirical and tragic vision makes the construction site a test of the utopian project.",
+        "source": {
+          "label": "A Companion to Andrei Platonov’s The Foundation Pit",
+          "url": "https://www.jstor.org/stable/j.ctt1zxsjhv"
+        }
+      }
+    ],
+    "quotePending": "No quotation added: Platonov’s deliberately unusual wording makes translation choice especially consequential; verify against a named edition."
   },
   "Soul (Andrei Platonov)": {
-    "synopsis": "A widely read work by Andrei Platonov, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "Nazar Chagataev, a young man educated in Moscow, returns to Central Asia to find his people scattered in a harsh desert landscape. His effort to help them survive and imagine a future becomes a searching story about care, hunger, belonging, and what a community needs in order to live.",
+    "titleNote": {
+      "text": "The Russian title Dzhan is a Turkmen word commonly translated as “soul.” The English title therefore foregrounds a meaning carried by the original title, rather than translating its sound.",
+      "source": {
+        "label": "Library of Congress, Platonov excerpt",
+        "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/66/57/2019666657/2019666657.pdf"
+      }
+    },
+    "notes": [
+      {
+        "label": "Modernization and belonging",
+        "text": "The novel stages Soviet modernization through a return to a Turkmen community and asks whether political plans can answer material deprivation and human need.",
+        "source": {
+          "label": "Cambridge Slavic Review, “Andrei Platonov: An Engineer of the Human Soul”",
+          "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/introduction-andrei-platonov-an-engineer-of-the-human-soul/8FB3F0EEB0C4E45C8488CFFA173214EE"
+        }
+      }
+    ],
+    "quotePending": "No quotation added: the English translation and edition in the catalog are unspecified; verify a passage in a named translation."
   },
   "A Hero of Our Time (Mikhail Lermontov)": {
-    "synopsis": "A widely read work by Mikhail Lermontov, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "A set of linked narratives gradually reveals Grigory Pechorin, an intelligent and restless officer whose charm and appetite for experience leave damage in their wake. By introducing him first through other narrators and later through his own journal, Lermontov turns plot order into a question about how people explain themselves.",
+    "titleNote": {
+      "text": "The title was provocative in 1840: it invites readers to ask whether Pechorin is an exemplary figure, a symptom of his age, or both. The novel’s rearranged chronology makes that judgment part of the reading.",
+      "source": {
+        "label": "Northwestern University Press, A Hero of Our Time",
+        "url": "https://nupress.northwestern.edu/9780810133525/a-hero-of-our-time/"
+      }
+    },
+    "quote": {
+      "text": "I was travelling post from Tiflis.",
+      "attribution": "The frame narrator, opening line; translated from the Russian by J. H. Wisdom and Marr Murray.",
+      "source": {
+        "label": "Project Gutenberg, A Hero of Our Time, translated by J. H. Wisdom and Marr Murray",
+        "url": "https://www.gutenberg.org/files/913/913-h/913-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "A Russian psychological novel",
+        "text": "Often described as an early modern Russian novel, it makes narrative structure central to the study of a morally ambiguous protagonist.",
+        "source": {
+          "label": "Northwestern University Press, A Hero of Our Time",
+          "url": "https://nupress.northwestern.edu/9780810133525/a-hero-of-our-time/"
+        }
+      }
+    ]
   },
   "Kolyma Tales (Varlam Shalamov)": {
-    "synopsis": "A widely read work by Varlam Shalamov, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "Across linked, often very short stories, Shalamov depicts prisoners and guards in the mines, barracks, and frozen settlements of Kolyma. The collection attends to hunger, cold, chance, and the limits of solidarity, refusing to turn survival into a simple story of triumph.",
+    "titleNote": {
+      "text": "Kolyma names the remote northeastern region where Shalamov spent years in the Soviet camp system. The English title Kolyma Stories is used for the New York Review Books edition; “Kolyma Tales” is also common in English catalogs.",
+      "source": {
+        "label": "New York Review Books, Kolyma Stories",
+        "url": "https://www.nyrb.com/products/kolyma-stories"
+      }
+    },
+    "notes": [
+      {
+        "label": "Lived experience shaped into fiction",
+        "text": "Shalamov spent fifteen years in camps. The stories draw on this experience but are carefully shaped literary works, not verbatim records.",
+        "source": {
+          "label": "New York Review of Books, Varlam Shalamov biography",
+          "url": "https://www.nybooks.com/contributors/varlam-shalamov/"
+        }
+      },
+      {
+        "label": "Translation and collection structure",
+        "text": "English editions differ in selection and arrangement. The NYRB edition presents the first volume of a two-volume complete authorized Russian text translation.",
+        "source": {
+          "label": "New York Review Books, Kolyma Stories",
+          "url": "https://www.nyrb.com/products/kolyma-stories"
+        }
+      }
+    ],
+    "quotePending": "No quotation added: collection selection and English translations vary by edition; verify against a specified translation."
   },
   "Life and Fate (Vasily Grossman)": {
-    "synopsis": "A widely read work by Vasily Grossman, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "Set chiefly around the Battle of Stalingrad, this large-scale novel follows the Shaposhnikov family and a wide circle of soldiers, scientists, prisoners, and civilians. Private loyalties and acts of kindness unfold under Nazi invasion and Soviet rule, as the book examines antisemitism, state violence, courage, and moral choice.",
+    "titleNote": {
+      "text": "The title pairs the contingencies that shape a life with the forces that seem to determine it. Grossman completed the novel in 1960; Soviet authorities seized the manuscript and copies in 1961, and it reached readers abroad only after his death.",
+      "source": {
+        "label": "The New Yorker, “How the Soviet Literary Establishment Censored Vasily Grossman”",
+        "url": "https://www.newyorker.com/books/page-turner/how-the-soviet-literary-establishment-censored-vasily-grossman"
+      }
+    },
+    "notes": [
+      {
+        "label": "A manuscript seized",
+        "text": "The confiscation of the manuscript and related materials delayed publication for decades. The novel’s comparisons between Nazi and Soviet systems arise within a broad account of distinct histories and individual lives.",
+        "source": {
+          "label": "The New Yorker, “How the Soviet Literary Establishment Censored Vasily Grossman”",
+          "url": "https://www.newyorker.com/books/page-turner/how-the-soviet-literary-establishment-censored-vasily-grossman"
+        }
+      }
+    ],
+    "quotePending": "No quotation added: translation wording differs; verify a page-specific quotation in a named edition."
   },
   "Tartuffe (Molière)": {
     "synopsis": "A widely read work by Molière, bringing characters into contact with the history, social pressures, and imagination of France."
@@ -5943,13 +6465,21 @@
     "quote": {
       "text": "In 1815, M. Charles-François-Bienvenu Myriel was Bishop",
       "attribution": "Charles Wilbour translation, opening sentence",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/135/135-h/135-h.htm" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://www.gutenberg.org/files/135/135-h/135-h.htm"
+      }
     },
-    "notes": [{
-      "label": "The story begins with the bishop, not Valjean",
-      "text": "Hugo opens on Bishop Myriel and devotes a full section to his character before Jean Valjean enters. That choice makes the novel’s concern with mercy concrete before it turns to the man whose life it will transform.",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/135/135-h/135-h.htm" }
-    }]
+    "notes": [
+      {
+        "label": "The story begins with the bishop, not Valjean",
+        "text": "Hugo opens on Bishop Myriel and devotes a full section to his character before Jean Valjean enters. That choice makes the novel’s concern with mercy concrete before it turns to the man whose life it will transform.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://www.gutenberg.org/files/135/135-h/135-h.htm"
+        }
+      }
+    ]
   },
   "The Hunchback of Notre-Dame (Victor Hugo)": {
     "synopsis": "A widely read work by Victor Hugo, bringing characters into contact with the history, social pressures, and imagination of France."
@@ -6031,13 +6561,21 @@
     "quote": {
       "text": "Who's there?",
       "attribution": "Opening exchange",
-      "source": { "label": "Project Gutenberg text", "url": "https://dev.gutenberg.org/files/27761/27761-h/27761-h.htm" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://dev.gutenberg.org/files/27761/27761-h/27761-h.htm"
+      }
     },
-    "notes": [{
-      "label": "The play opens with a challenge",
-      "text": "Before the audience knows what has happened at court, a sentry asks the simplest question in the play: “Who’s there?” Its first scene begins with uncertainty about identity and what can be trusted.",
-      "source": { "label": "Project Gutenberg text", "url": "https://dev.gutenberg.org/files/27761/27761-h/27761-h.htm" }
-    }]
+    "notes": [
+      {
+        "label": "The play opens with a challenge",
+        "text": "Before the audience knows what has happened at court, a sentry asks the simplest question in the play: “Who’s there?” Its first scene begins with uncertainty about identity and what can be trusted.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://dev.gutenberg.org/files/27761/27761-h/27761-h.htm"
+        }
+      }
+    ]
   },
   "King Lear (William Shakespeare)": {
     "synopsis": "A defining play by William Shakespeare, using conflict and performance to explore the pressures of its world."
@@ -6047,13 +6585,21 @@
     "quote": {
       "text": "Fair is foul, and foul is fair.",
       "attribution": "Act I, Scene I",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/cache/epub/1533/pg1533-images.html" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://www.gutenberg.org/cache/epub/1533/pg1533-images.html"
+      }
     },
-    "notes": [{
-      "label": "A contradiction sets the tone",
-      "text": "The witches’ first scene is brief, but its refrain—“Fair is foul, and foul is fair”—sets up a play in which appearances and moral judgments keep turning inside out.",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/cache/epub/1533/pg1533-images.html" }
-    }]
+    "notes": [
+      {
+        "label": "A contradiction sets the tone",
+        "text": "The witches’ first scene is brief, but its refrain—“Fair is foul, and foul is fair”—sets up a play in which appearances and moral judgments keep turning inside out.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://www.gutenberg.org/cache/epub/1533/pg1533-images.html"
+        }
+      }
+    ]
   },
   "The Tempest (William Shakespeare)": {
     "synopsis": "A defining play by William Shakespeare, using conflict and performance to explore the pressures of its world."
@@ -6063,78 +6609,126 @@
     "quote": {
       "text": "Of Man's first disobedience, and the fruit",
       "attribution": "Book I, opening line",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/cache/epub/20/pg20-images.html" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://www.gutenberg.org/cache/epub/20/pg20-images.html"
+      }
     },
-    "notes": [{
-      "label": "The title names the central loss",
-      "text": "Paradise Lost refers to Eden: the poem’s opening announces that it will tell how humanity’s disobedience led to expulsion, then asks what might restore the lost state.",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/cache/epub/20/pg20-images.html" }
-    }]
+    "notes": [
+      {
+        "label": "The title names the central loss",
+        "text": "Paradise Lost refers to Eden: the poem’s opening announces that it will tell how humanity’s disobedience led to expulsion, then asks what might restore the lost state.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://www.gutenberg.org/cache/epub/20/pg20-images.html"
+        }
+      }
+    ]
   },
   "Robinson Crusoe (Daniel Defoe)": {
     "synopsis": "Against his family’s wishes, Crusoe goes to sea. After a shipwreck leaves him alone on an island, the story follows the practical routines, inventions, fears, and hopes through which he tries to make a life there.",
     "quote": {
       "text": "I was born in the year 1632, in the city of York,",
       "attribution": "Opening sentence",
-      "source": { "label": "Project Gutenberg eBook", "url": "https://www.gutenberg.org/ebooks/521" }
+      "source": {
+        "label": "Project Gutenberg eBook",
+        "url": "https://www.gutenberg.org/ebooks/521"
+      }
     },
-    "notes": [{
-      "label": "It was marketed as a true account",
-      "text": "The first edition’s full title presented Crusoe’s adventures as if they were his own account. That documentary pose helped make a fictional survival story feel like a report from a real castaway.",
-      "source": { "label": "Project Gutenberg eBook", "url": "https://www.gutenberg.org/ebooks/521" }
-    }]
+    "notes": [
+      {
+        "label": "It was marketed as a true account",
+        "text": "The first edition’s full title presented Crusoe’s adventures as if they were his own account. That documentary pose helped make a fictional survival story feel like a report from a real castaway.",
+        "source": {
+          "label": "Project Gutenberg eBook",
+          "url": "https://www.gutenberg.org/ebooks/521"
+        }
+      }
+    ]
   },
   "Emma (Jane Austen)": {
     "synopsis": "Emma Woodhouse is clever, wealthy, and convinced she understands the people around her. Her attempts to arrange other lives become a comedy of misread signals, social rank, and growing self-knowledge.",
     "quote": {
       "text": "Emma Woodhouse, handsome, clever, and rich,",
       "attribution": "Opening sentence",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/158/158-h/158-h.htm" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://www.gutenberg.org/files/158/158-h/158-h.htm"
+      }
     },
-    "notes": [{
-      "label": "A heroine introduced through her advantages",
-      "text": "Austen opens by listing Emma’s advantages—money, looks, a comfortable home—before the story begins gently testing how well she understands herself and other people.",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/158/158-h/158-h.htm" }
-    }]
+    "notes": [
+      {
+        "label": "A heroine introduced through her advantages",
+        "text": "Austen opens by listing Emma’s advantages—money, looks, a comfortable home—before the story begins gently testing how well she understands herself and other people.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://www.gutenberg.org/files/158/158-h/158-h.htm"
+        }
+      }
+    ]
   },
   "David Copperfield": {
     "synopsis": "David looks back on a life shaped by childhood loss, harsh schools, precarious work, friendship, and ambition. Dickens lets the adult narrator revisit those experiences with both comic distance and lingering hurt.",
     "quote": {
       "text": "Whether I shall turn out to be the hero of my own life,",
       "attribution": "Chapter I, opening sentence",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/766/766-h/766-h.htm" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://www.gutenberg.org/files/766/766-h/766-h.htm"
+      }
     },
-    "notes": [{
-      "label": "Dickens frames it as a life being told",
-      "text": "The full title calls the novel “The Personal History and Experience of David Copperfield the Younger.” Its first-person opening makes the reader ask who gets to shape a life: its hero, or the people and circumstances around him.",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/766/766-h/766-h.htm" }
-    }]
+    "notes": [
+      {
+        "label": "Dickens frames it as a life being told",
+        "text": "The full title calls the novel “The Personal History and Experience of David Copperfield the Younger.” Its first-person opening makes the reader ask who gets to shape a life: its hero, or the people and circumstances around him.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://www.gutenberg.org/files/766/766-h/766-h.htm"
+        }
+      }
+    ]
   },
   "Jane Eyre (Charlotte Brontë)": {
     "synopsis": "Orphaned Jane grows up dependent on relatives and institutions that try to limit her. As she seeks work, love, and independence, she insists on being treated as a full moral and emotional equal.",
     "quote": {
       "text": "There was no possibility of taking a walk that day.",
       "attribution": "Chapter I, opening sentence",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/1260/1260-h/1260-h.htm" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://www.gutenberg.org/files/1260/1260-h/1260-h.htm"
+      }
     },
-    "notes": [{
-      "label": "The first sentence closes a door",
-      "text": "Jane’s story begins indoors, shut out from a walk and from the comfort enjoyed by her cousins. The weather and confinement set up a novel whose central question is how a girl without wealth or status can claim independence.",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/1260/1260-h/1260-h.htm" }
-    }]
+    "notes": [
+      {
+        "label": "The first sentence closes a door",
+        "text": "Jane’s story begins indoors, shut out from a walk and from the comfort enjoyed by her cousins. The weather and confinement set up a novel whose central question is how a girl without wealth or status can claim independence.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://www.gutenberg.org/files/1260/1260-h/1260-h.htm"
+        }
+      }
+    ]
   },
   "Middlemarch (George Eliot)": {
     "synopsis": "In the English town of Middlemarch, several households pursue marriage, work, reform, money, and purpose. Their private decisions cross, building a portrait of a whole community rather than a single heroine.",
     "quote": {
       "text": "Miss Brooke had that kind of beauty which seems to be thrown into relief by poor dress.",
       "attribution": "Opening sentence",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/145/145-h/145-h.htm" }
+      "source": {
+        "label": "Project Gutenberg text",
+        "url": "https://www.gutenberg.org/files/145/145-h/145-h.htm"
+      }
     },
-    "notes": [{
-      "label": "The novel begins with a person, then widens",
-      "text": "Its first chapter introduces Dorothea Brooke, but Middlemarch gradually gives the whole town room to matter: marriages, work, reform, money, and private ambition become connected parts of one social world.",
-      "source": { "label": "Project Gutenberg text", "url": "https://www.gutenberg.org/files/145/145-h/145-h.htm" }
-    }]
+    "notes": [
+      {
+        "label": "The novel begins with a person, then widens",
+        "text": "Its first chapter introduces Dorothea Brooke, but Middlemarch gradually gives the whole town room to matter: marriages, work, reform, money, and private ambition become connected parts of one social world.",
+        "source": {
+          "label": "Project Gutenberg text",
+          "url": "https://www.gutenberg.org/files/145/145-h/145-h.htm"
+        }
+      }
+    ]
   },
   "Tess of the d'Urbervilles (Thomas Hardy)": {
     "synopsis": "A widely read work by Thomas Hardy, bringing characters into contact with the history, social pressures, and imagination of England."
@@ -7366,16 +7960,10 @@
   "Crime and Punishment": {
     "synopsis": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia."
   },
-  "The Idiot": {
-    "synopsis": "A widely read work by Fyodor Dostoevsky, bringing characters into contact with the history, social pressures, and imagination of Russia."
-  },
   "Demons": {
     "synopsis": "In a provincial Russian town, the return of the magnetic Nikolai Stavrogin draws a circle of idealists, opportunists, and revolutionaries into increasingly dangerous schemes. As political agitation spreads, the novel examines how borrowed ideas, private resentments, and the desire for power can unsettle a whole community."
   },
   "War and Peace": {
-    "synopsis": "A widely read work by Leo Tolstoy, bringing characters into contact with the history, social pressures, and imagination of Russia."
-  },
-  "Resurrection": {
     "synopsis": "A widely read work by Leo Tolstoy, bringing characters into contact with the history, social pressures, and imagination of Russia."
   },
   "The Cherry Orchard": {
@@ -8953,179 +9541,5 @@
   },
   "The Dispossessed": {
     "synopsis": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States."
-  },
-  "Eugene Onegin (Alexander Pushkin)": {
-    "synopsis": "A witty verse novel follows the bored aristocrat Eugene Onegin, the earnest Tatyana, and the consequences of a rejection that comes too late to be simple. Its narrator keeps interrupting the romance with portraits of Russian social life and reflections on art, friendship, and time.",
-    "titleNote": {
-      "text": "The title gives the story to its aloof hero, but the book’s voice belongs just as much to its narrator, who keeps stepping beyond Onegin’s plot. Pushkin called it a novel in verse; its fourteen-line Onegin stanza lets social observation and romantic drama share the same form.",
-      "source": { "label": "Cambridge Companion to Pushkin", "url": "https://www.cambridge.org/core/books/cambridge-companion-to-pushkin/46DA1B7D41541FC713CBA51EC8378936/listing" }
-    },
-    "quote": {
-      "text": "My uncle’s goodness is extreme,",
-      "attribution": "Opening line · translated by Henry Spalding (1881)",
-      "source": { "label": "Project Gutenberg, Eugene Oneguine, trans. Henry Spalding", "url": "https://www.gutenberg.org/cache/epub/23997/pg23997-images.html" }
-    },
-    "notes": [
-      {
-        "label": "A novel readers received in installments",
-        "text": "Pushkin published the cantos separately over several years; the first complete one-volume edition appeared in 1833. Readers could follow the work as it grew, much as the narrator’s digressions make the act of composition part of the experience.",
-        "source": { "label": "Library of Congress, report on early editions", "url": "https://tile.loc.gov/storage-services/service/gdc/scd0002/0007/00072432551/00072432551.pdf#page=245" }
-      },
-      {
-        "label": "A stanza built for this novel",
-        "text": "Most of the poem uses a fourteen-line form now called the Onegin stanza, with a fixed rhyme pattern. It gives Pushkin room for a compact scene, a turn of thought, and a comic aside within a single unit.",
-        "source": { "label": "Cambridge Companion to Pushkin", "url": "https://www.cambridge.org/core/books/cambridge-companion-to-pushkin/46DA1B7D41541FC713CBA51EC8378936/listing" }
-      }
-    ]
-  },
-  "The Captain's Daughter (Alexander Pushkin)": {
-    "synopsis": "Young officer Pyotr Grinyov is posted to a remote fortress, where his attachment to the captain’s daughter Maria develops as the Pugachev uprising engulfs the region. His memoir-like account asks what honor requires when loyalty, survival, and compassion pull apart.",
-    "titleNote": {
-      "text": "The captain’s daughter is Maria Ivanovna Mironova, whose courage and judgment give the title its moral center. Pushkin places her alongside Grinyov’s account of the rebellion, so the private story of a young couple runs through a national crisis.",
-      "source": { "label": "Project Gutenberg, The Prose Tales of Alexander Pushkin, trans. T. Keane", "url": "https://www.gutenberg.org/cache/epub/55219/pg55219-images.html" }
-    },
-    "quote": {
-      "text": "Take care of your coat while it is new, and of your honour while it is young.",
-      "attribution": "Grinyov’s father quoting a proverb · translated by T. Keane (1916)",
-      "source": { "label": "Project Gutenberg, The Prose Tales of Alexander Pushkin, trans. T. Keane", "url": "https://www.gutenberg.org/cache/epub/55219/pg55219-images.html" }
-    },
-    "notes": [
-      {
-        "label": "Pushkin researched the rebellion on the road",
-        "text": "Before writing the novel, Pushkin travelled through the Volga and Ural regions and consulted archival records and eyewitness testimony about the Pugachev Rebellion. The fictional memoir sits beside his separate historical study of the uprising.",
-        "source": { "label": "RUDN Journal of Polylinguality and Transcultural Practices", "url": "https://journals.rudn.ru/polylinguality/article/view/24077/en_US" }
-      },
-      {
-        "label": "The epigraph sets the story’s test",
-        "text": "The proverb about guarding one’s honor in youth is not just a motto: the novel repeatedly puts Grinyov’s inherited principles under pressure, especially when the rebellion makes simple obedience impossible.",
-        "source": { "label": "RUDN Journal of Polylinguality and Transcultural Practices", "url": "https://journals.rudn.ru/polylinguality/article/view/24077/en_US" }
-      }
-    ]
-  },
-  "Dead Souls (Nikolai Gogol)": {
-    "synopsis": "A smooth-talking visitor named Chichikov travels from estate to estate proposing an odd transaction: buying the names of serfs who have died but remain on official rolls. The scheme opens into a comic, unsettling portrait of ambition and provincial society.",
-    "titleNote": {
-      "text": "“Souls” refers to the male serfs counted in imperial tax censuses. Because a dead man could remain on the rolls until the next revision, Chichikov sees a way to trade names that are legally present but no longer alive. The title turns a bureaucratic category into a moral question.",
-      "source": { "label": "Project Gutenberg, Dead Souls, trans. D. J. Hogarth", "url": "https://www.gutenberg.org/files/1081/1081-h/1081-h.htm" }
-    },
-    "quote": {
-      "text": "To the door of an inn in the provincial town of N. there drew up a smart britchka—",
-      "attribution": "Opening line · translated by D. J. Hogarth",
-      "source": { "label": "Project Gutenberg, Dead Souls, trans. D. J. Hogarth", "url": "https://www.gutenberg.org/files/1081/1081-h/1081-h.htm" }
-    },
-    "notes": [
-      {
-        "label": "A census loophole becomes a whole social map",
-        "text": "The dead serfs are valuable on paper because taxation and property records were updated periodically, not continuously. Chichikov’s plan sends him through a gallery of landowners whose reactions reveal more than the transaction itself.",
-        "source": { "label": "Project Gutenberg, Dead Souls, trans. D. J. Hogarth", "url": "https://www.gutenberg.org/files/1081/1081-h/1081-h.htm" }
-      },
-      {
-        "label": "The planned work was never completed",
-        "text": "Gogol completed and published the first part in 1842, intending a larger work. He burned a manuscript of the second part shortly before his death; surviving fragments do not make the novel a completed trilogy.",
-        "source": { "label": "Encyclopedia of Ukraine, Nikolai Gogol", "url": "https://www.encyclopediaofukraine.com/pages/G/O/GogolNikolai.htm" }
-      }
-    ]
-  },
-  "The Overcoat (Nikolai Gogol)": {
-    "synopsis": "Akaky Akakievich, a low-ranking clerk in St Petersburg, lives for the quiet routine of copying documents. When his worn coat can no longer be mended, saving for a replacement becomes a fragile source of hope—and a test of how little his society values him.",
-    "titleNote": {
-      "text": "The original Russian title, Shinel, names the garment that gives Akaky warmth, status, and a brief chance to belong. English editions have also called the story The Cloak or The Mantle; each title points to an ordinary object that becomes the center of an extraordinary life.",
-      "source": { "label": "Project Gutenberg, The Mantle and Other Stories, trans. Claud Field", "url": "https://www.gutenberg.org/cache/epub/36238/pg36238-images.html" }
-    },
-    "quote": {
-      "text": "Do leave me alone! Why do you always want to disturb me at work?",
-      "attribution": "Akaky Akakievich · translated by Claud Field",
-      "source": { "label": "Project Gutenberg, The Mantle and Other Stories, trans. Claud Field", "url": "https://www.gutenberg.org/cache/epub/36238/pg36238-images.html" }
-    },
-    "notes": [
-      {
-        "label": "The narrator makes bureaucracy the joke",
-        "text": "Gogol’s narrator says it is safer not to name Akaky’s department because officials are so easily offended. The mock caution puts institutional vanity onstage before the clerk himself appears.",
-        "source": { "label": "Project Gutenberg, The Mantle and Other Stories, trans. Claud Field", "url": "https://www.gutenberg.org/cache/epub/36238/pg36238-images.html" }
-      },
-      {
-        "label": "The famous Dostoevsky line is unverified",
-        "text": "The saying “We all came out from under Gogol’s Overcoat” is often credited to Dostoevsky, but no reliable primary source establishes that he said it. It is best treated as a later legend about Gogol’s influence, not a confirmed quotation.",
-        "source": { "label": "Cambridge University Press excerpt on the attribution", "url": "https://assets.cambridge.org/97811070/01947/excerpt/9781107001947_excerpt.pdf" }
-      }
-    ]
-  },
-  "First Love (Ivan Turgenev)": {
-    "synopsis": "At sixteen, Vladimir becomes infatuated with Zinaida, a magnetic young woman whose circle of admirers gathers at a neighboring villa. As he tries to understand her moods and choices, his first love becomes a painful education in desire and family life.",
-    "titleNote": {
-      "text": "The novella opens at a dinner where three men are asked to tell the history of their first love. Vladimir Petrovich chooses to read from a notebook, turning the title into a story about how adult memory reshapes a youthful experience.",
-      "source": { "label": "Project Gutenberg, First Love, trans. Isabel F. Hapgood", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" }
-    },
-    "quote": {
-      "text": "I was sixteen years old at the time.",
-      "attribution": "Vladimir Petrovich begins his notebook · translated by Isabel F. Hapgood (1904)",
-      "source": { "label": "Project Gutenberg, First Love, trans. Isabel F. Hapgood", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" }
-    },
-    "notes": [
-      {
-        "label": "The narrator writes himself a younger self",
-        "text": "The story is framed as a notebook read aloud to friends years later. That structure keeps two perspectives in play: the intensity of Vladimir at sixteen and the older narrator’s knowledge of what the boy could not yet understand.",
-        "source": { "label": "Project Gutenberg, First Love, trans. Isabel F. Hapgood", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" }
-      },
-      {
-        "label": "Autobiographical, by the author’s own account—with a caveat",
-        "text": "The 1904 English edition’s preface says Turgenev described the story as drawn from an actual event in his life, but immediately cautions that such claims need biographical evidence. It is safer to call the novella partly autobiographical by the author’s account than to treat every scene as documented fact.",
-        "source": { "label": "Project Gutenberg, First Love, preface to the Hapgood edition", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" }
-      }
-    ]
-  },
-  "Selected Stories (Anton Chekhov)": {
-    "synopsis": "A selection of Chekhov’s short fiction, often built around ordinary people whose hopes, work, illness, and relationships resist neat conclusions. The exact stories depend on the edition.",
-    "titleNote": {
-      "text": "Selected Stories is an anthology title, not one fixed table of contents. Until a specific edition and translator are identified, an edition-specific quotation and list of included stories remain unverified."
-    }
-  },
-  "The Cherry Orchard (Anton Chekhov)": {
-    "synopsis": "Lyubov Ranevskaya returns to her family estate as debt threatens the house and its famous cherry orchard. Her brother, daughters, and the practical merchant Lopakhin all see a different future in the same place, where private memories meet a changing social order.",
-    "titleNote": {
-      "text": "The cherry orchard is both a real part of the estate and the place where the family has stored its memories. The title lets one landscape hold several competing ideas of value: inheritance, beauty, livelihood, and land that could be sold or remade.",
-      "source": { "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
-    },
-    "quote": {
-      "text": "If there’s anything interesting or remarkable in the whole province, it’s this cherry orchard of ours.",
-      "attribution": "Lyubov Ranevskaya · translated by Julius West (1916)",
-      "source": { "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
-    },
-    "notes": [
-      {
-        "label": "Chekhov called it a comedy",
-        "text": "The play’s title page calls it “a comedy in four acts.” That label sits beside a story about debt and the loss of a home, helping explain why productions often hold laughter and grief together.",
-        "source": { "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
-      },
-      {
-        "label": "A family history meets a business plan",
-        "text": "Lopakhin proposes dividing the estate into building lots for summer villas. Ranevskaya sees the orchard as the most beautiful thing in the province; their disagreement gives the play’s economic change a personal, visible shape.",
-        "source": { "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
-      }
-    ]
-  },
-  "Three Sisters (Anton Chekhov)": {
-    "synopsis": "Olga, Masha, and Irina live in a provincial garrison town and keep imagining a return to Moscow, where they believe a fuller life is waiting. Around them, work, marriage, military change, and time make that shared hope harder to act on.",
-    "titleNote": {
-      "text": "The title names Olga, Masha, and Irina as a group, even though their temperaments and futures differ. Chekhov builds the play around the sisters’ shared wish for Moscow and the separate lives unfolding around it.",
-      "source": { "label": "Project Gutenberg, Three Sisters, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
-    },
-    "quote": {
-      "text": "If only we could know, if only we could know!",
-      "attribution": "Olga, near the end · translated by Julius West (1916)",
-      "source": { "label": "Project Gutenberg, Three Sisters, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
-    },
-    "notes": [
-      {
-        "label": "Moscow is a refrain, not just a destination",
-        "text": "The sisters’ repeated wish to go to Moscow gathers their hopes for work, independence, and a meaningful future. The play lets that refrain persist while daily responsibilities and the lives of people around them keep changing.",
-        "source": { "label": "Project Gutenberg, Three Sisters, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
-      },
-      {
-        "label": "The play’s first translators set the stage in English",
-        "text": "Julius West’s early English version is one of the public-domain translations readers still encounter. Later translations make different choices about the sisters’ speech and the play’s rhythm, so quotations should always name the version used.",
-        "source": { "label": "Project Gutenberg, Plays by Anton Chekhov, Second Series", "url": "https://www.gutenberg.org/cache/epub/7986/pg7986-images.html" }
-      }
-    ]
   }
 }

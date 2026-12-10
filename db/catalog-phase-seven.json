@@ -1868,19 +1868,19 @@
         "name": "Fyodor Dostoevsky",
         "country": "Russia",
         "region": "Europe",
-    "biography": "Fyodor Dostoevsky (1821–1881) was a Russian novelist whose work grew from urban poverty, political repression, Siberian imprisonment, and a searching engagement with faith and moral responsibility.",
-    "literary_period": "Nineteenth-century Russian realism and psychological fiction",
-    "literary_style": "Polyphonic, dramatic novels driven by clashing ideas, unreliable self-understanding, heightened emotion, and close psychological pressure.",
-    "influences": "Petersburg life, Orthodox Christianity, European political thought, prison and exile, and earlier Russian and European fiction.",
-    "major_themes": "Freedom and responsibility, faith and doubt, poverty, crime and punishment, suffering, family, and the possibility of moral change.",
-    "historical_context": "Dostoevsky wrote amid debates over reform, radical politics, and Russia’s relation to Europe. His own arrest, staged execution, and Siberian penal labor shaped his later attention to punishment, belief, and human dignity.",
-    "why_they_matter": "Dostoevsky made philosophical and religious conflicts into urgent human drama. His novels’ competing voices and extreme psychological situations helped shape modern psychological fiction and remain open to sharply different readings.",
+        "biography": "Fyodor Dostoevsky (1821–1881) was a Russian novelist whose work grew from urban poverty, political repression, Siberian imprisonment, and a searching engagement with faith and moral responsibility.",
+        "literary_period": "Nineteenth-century Russian realism and psychological fiction",
+        "literary_style": "Polyphonic, dramatic novels driven by clashing ideas, unreliable self-understanding, heightened emotion, and close psychological pressure.",
+        "influences": "Petersburg life, Orthodox Christianity, European political thought, prison and exile, and earlier Russian and European fiction.",
+        "major_themes": "Freedom and responsibility, faith and doubt, poverty, crime and punishment, suffering, family, and the possibility of moral change.",
+        "historical_context": "Dostoevsky wrote amid debates over reform, radical politics, and Russia’s relation to Europe. His own arrest, staged execution, and Siberian penal labor shaped his later attention to punishment, belief, and human dignity.",
+        "why_they_matter": "Dostoevsky made philosophical and religious conflicts into urgent human drama. His novels’ competing voices and extreme psychological situations helped shape modern psychological fiction and remain open to sharply different readings.",
         "where_to_start": "The Brothers Karamazov offers a starting point for encountering Fyodor Dostoevsky."
       },
       "books": [
         {
           "title": "The Brothers Karamazov",
-      "description": "The Karamazov brothers—intellectual Ivan, passionate Dmitri, and novice monk Alyosha—are drawn into the orbit of their grasping father, Fyodor Pavlovich. As a family dispute turns toward a crime, the novel tests competing ideas about faith, freedom, responsibility, and how people should live together.",
+          "description": "The Karamazov brothers—intellectual Ivan, passionate Dmitri, and novice monk Alyosha—are drawn into the orbit of their grasping father, Fyodor Pavlovich. As a family dispute turns toward a crime, the novel tests competing ideas about faith, freedom, responsibility, and how people should live together.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1888,28 +1888,28 @@
             "Emotional"
           ],
           "content": {
-        "about": "A family drama and philosophical novel in which a father’s murder brings the Karamazov brothers’ very different beliefs and desires into collision.",
-        "historical_context": "Published in 1880, the novel engages nineteenth-century debates about faith, rationalism, social responsibility, and moral freedom.",
-        "author_bio": "Fyodor Dostoevsky (1821–1881) was a Russian novelist whose fiction turns philosophical conflict into emotionally intense scenes and voices.",
-        "atmosphere": "Feverish, intimate, argumentative, and spiritually searching.",
-        "pacing": "A large family and courtroom narrative moves through confrontations, testimony, and long arguments.",
-        "difficulty": "Moderate to demanding; the cast is large and the ideas are debated from many sides.",
-        "length": "A very long novel; volume divisions and page counts vary by translation."
+            "about": "A family drama and philosophical novel in which a father’s murder brings the Karamazov brothers’ very different beliefs and desires into collision.",
+            "historical_context": "Published in 1880, the novel engages nineteenth-century debates about faith, rationalism, social responsibility, and moral freedom.",
+            "author_bio": "Fyodor Dostoevsky (1821–1881) was a Russian novelist whose fiction turns philosophical conflict into emotionally intense scenes and voices.",
+            "atmosphere": "Feverish, intimate, argumentative, and spiritually searching.",
+            "pacing": "A large family and courtroom narrative moves through confrontations, testimony, and long arguments.",
+            "difficulty": "Moderate to demanding; the cast is large and the ideas are debated from many sides.",
+            "length": "A very long novel; volume divisions and page counts vary by translation."
           },
           "themes": [
             {
-          "theme": "Faith and doubt",
-          "description": "The brothers’ arguments test religious faith against suffering, reason, and the demand for justice."
+              "theme": "Faith and doubt",
+              "description": "The brothers’ arguments test religious faith against suffering, reason, and the demand for justice."
             },
             {
-          "theme": "Freedom and responsibility",
-          "description": "The novel asks how far a person is answerable for the choices and harms of others."
+              "theme": "Freedom and responsibility",
+              "description": "The novel asks how far a person is answerable for the choices and harms of others."
             }
           ]
         },
         {
           "title": "Crime and Punishment",
-      "description": "Raskolnikov, an impoverished former student in St. Petersburg, convinces himself that an extraordinary person may step beyond ordinary moral rules. After a violent act, his theory collides with fear, illness, investigation, and his encounters with Sonia, whose compassion forces him to confront what he has done.",
+          "description": "Raskolnikov, an impoverished former student in St. Petersburg, convinces himself that an extraordinary person may step beyond ordinary moral rules. After a violent act, his theory collides with fear, illness, investigation, and his encounters with Sonia, whose compassion forces him to confront what he has done.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1917,28 +1917,28 @@
             "Dark"
           ],
           "content": {
-        "about": "A psychological crime novel about a theory of exceptionalism tested by guilt, investigation, poverty, and human connection.",
-        "historical_context": "Written amid nineteenth-century arguments about utilitarianism, radical ideas, and urban poverty, the novel places abstract theories inside the crowded streets of St. Petersburg.",
-        "author_bio": "Fyodor Dostoevsky (1821–1881) experienced imprisonment and Siberian exile, experiences that informed his sustained interest in punishment and moral change.",
-        "atmosphere": "Claustrophobic, feverish, and morally unsettled.",
-        "pacing": "A tightly focused sequence of encounters and investigations, often filtered through Raskolnikov’s unstable perceptions.",
-        "difficulty": "Approachable in plot, but psychologically intense and rich in religious and social questions.",
-        "length": "A full-length novel; chapter divisions and page counts vary by translation."
+            "about": "A psychological crime novel about a theory of exceptionalism tested by guilt, investigation, poverty, and human connection.",
+            "historical_context": "Written amid nineteenth-century arguments about utilitarianism, radical ideas, and urban poverty, the novel places abstract theories inside the crowded streets of St. Petersburg.",
+            "author_bio": "Fyodor Dostoevsky (1821–1881) experienced imprisonment and Siberian exile, experiences that informed his sustained interest in punishment and moral change.",
+            "atmosphere": "Claustrophobic, feverish, and morally unsettled.",
+            "pacing": "A tightly focused sequence of encounters and investigations, often filtered through Raskolnikov’s unstable perceptions.",
+            "difficulty": "Approachable in plot, but psychologically intense and rich in religious and social questions.",
+            "length": "A full-length novel; chapter divisions and page counts vary by translation."
           },
           "themes": [
             {
-          "theme": "Guilt and conscience",
-          "description": "Raskolnikov’s attempt to justify his crime gives way to the pressure of guilt and the possibility of accepting responsibility."
+              "theme": "Guilt and conscience",
+              "description": "Raskolnikov’s attempt to justify his crime gives way to the pressure of guilt and the possibility of accepting responsibility."
             },
             {
-          "theme": "Poverty and class",
-          "description": "The characters confront how material hardship shapes choices, dignity, and access to justice."
+              "theme": "Poverty and class",
+              "description": "The characters confront how material hardship shapes choices, dignity, and access to justice."
             }
           ]
         },
         {
           "title": "The Idiot",
-      "description": "Prince Myshkin returns to St. Petersburg after years of treatment abroad and enters a society organized around money, reputation, and romantic competition. His openness and compassion unsettle those around him, but the novel asks whether goodness can survive in a world that mistakes vulnerability for foolishness.",
+          "description": "Prince Myshkin returns to St. Petersburg after years of treatment abroad and enters a society organized around money, reputation, and romantic competition. His openness and compassion unsettle those around him, but the novel asks whether goodness can survive in a world that mistakes vulnerability for foolishness.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1946,28 +1946,28 @@
             "Emotional"
           ],
           "content": {
-        "about": "Dostoevsky’s attempt to imagine a radically good person, set amid a web of social ambition, love, and humiliation.",
-        "historical_context": "The novel engages the status-conscious world of the Russian aristocracy and Dostoevsky’s recurring inquiry into compassion, illness, and moral responsibility.",
-        "author_bio": "Fyodor Dostoevsky (1821–1881) drew on personal experience of epilepsy and a staged execution in scenes of vulnerability and psychological extremity.",
-        "atmosphere": "Tender, volatile, and often painfully ironic.",
-        "pacing": "An expansive social novel built from crowded gatherings, emotional reversals, and difficult conversations.",
-        "difficulty": "Moderate; its large cast and dense social relationships benefit from a character list.",
-        "length": "A long novel in four parts; page counts vary by translation."
+            "about": "Dostoevsky’s attempt to imagine a radically good person, set amid a web of social ambition, love, and humiliation.",
+            "historical_context": "The novel engages the status-conscious world of the Russian aristocracy and Dostoevsky’s recurring inquiry into compassion, illness, and moral responsibility.",
+            "author_bio": "Fyodor Dostoevsky (1821–1881) drew on personal experience of epilepsy and a staged execution in scenes of vulnerability and psychological extremity.",
+            "atmosphere": "Tender, volatile, and often painfully ironic.",
+            "pacing": "An expansive social novel built from crowded gatherings, emotional reversals, and difficult conversations.",
+            "difficulty": "Moderate; its large cast and dense social relationships benefit from a character list.",
+            "length": "A long novel in four parts; page counts vary by translation."
           },
           "themes": [
             {
-          "theme": "Compassion and society",
-          "description": "Myshkin’s openness exposes how quickly social circles turn kindness into weakness or spectacle."
+              "theme": "Compassion and society",
+              "description": "Myshkin’s openness exposes how quickly social circles turn kindness into weakness or spectacle."
             },
             {
-          "theme": "Love and possessiveness",
-          "description": "Romantic attachment becomes tangled with status, jealousy, and the wish to control another person’s future."
+              "theme": "Love and possessiveness",
+              "description": "Romantic attachment becomes tangled with status, jealousy, and the wish to control another person’s future."
             }
           ]
         },
         {
           "title": "Demons",
-      "description": "In a provincial Russian town, the return of the magnetic Nikolai Stavrogin draws a circle of idealists, opportunists, and revolutionaries into increasingly dangerous schemes. As political agitation spreads, the novel examines how borrowed ideas, private resentments, and the desire for power can unsettle an entire community.",
+          "description": "In a provincial Russian town, the return of the magnetic Nikolai Stavrogin draws a circle of idealists, opportunists, and revolutionaries into increasingly dangerous schemes. As political agitation spreads, the novel examines how borrowed ideas, private resentments, and the desire for power can unsettle an entire community.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1975,22 +1975,22 @@
             "Emotional"
           ],
           "content": {
-        "about": "A political novel about a provincial circle where personal rivalries, radical conspiracies, and spiritual disorientation grow entangled.",
-        "historical_context": "Dostoevsky drew on contemporary revolutionary politics, including the 1869 Nechaev affair, while transforming specific events into a broader inquiry into ideology and responsibility.",
-        "author_bio": "Fyodor Dostoevsky (1821–1881) combined political and religious debate with psychological fiction; the novel is also translated as The Possessed or The Devils.",
-        "atmosphere": "Satirical, unstable, and increasingly ominous.",
-        "pacing": "An initially social, narrator-led account accelerates into intersecting political and personal crises.",
-        "difficulty": "Demanding; political references, shifting narrators, and translation differences call for context.",
-        "length": "A long novel in three parts; some editions vary in notes or included material."
+            "about": "A political novel about a provincial circle where personal rivalries, radical conspiracies, and spiritual disorientation grow entangled.",
+            "historical_context": "Dostoevsky drew on contemporary revolutionary politics, including the 1869 Nechaev affair, while transforming specific events into a broader inquiry into ideology and responsibility.",
+            "author_bio": "Fyodor Dostoevsky (1821–1881) combined political and religious debate with psychological fiction; the novel is also translated as The Possessed or The Devils.",
+            "atmosphere": "Satirical, unstable, and increasingly ominous.",
+            "pacing": "An initially social, narrator-led account accelerates into intersecting political and personal crises.",
+            "difficulty": "Demanding; political references, shifting narrators, and translation differences call for context.",
+            "length": "A long novel in three parts; some editions vary in notes or included material."
           },
           "themes": [
             {
-          "theme": "Ideology and violence",
-          "description": "Political theories become dangerous as characters use them to excuse coercion and acts of violence."
+              "theme": "Ideology and violence",
+              "description": "Political theories become dangerous as characters use them to excuse coercion and acts of violence."
             },
             {
-          "theme": "Faith and disorientation",
-          "description": "The novel links political upheaval with a deeper loss of moral and spiritual bearings."
+              "theme": "Faith and disorientation",
+              "description": "The novel links political upheaval with a deeper loss of moral and spiritual bearings."
             }
           ]
         }
@@ -2001,19 +2001,19 @@
         "name": "Leo Tolstoy",
         "country": "Russia",
         "region": "Europe",
-    "biography": "Leo Tolstoy (1828–1910) was a Russian novelist, short-story writer, and moral thinker whose fiction ranges from intimate family life to the Napoleonic wars.",
-    "literary_period": "Nineteenth-century Russian realism",
-    "literary_style": "Panoramic realism, close psychological observation, large ensembles, and attention to the ordinary details through which history reaches private lives.",
-    "influences": "Aristocratic and rural Russian life, military service, Orthodox Christianity, moral philosophy, and the historical record of the Napoleonic era.",
-    "major_themes": "Family, history, war, conscience, social inequality, forgiveness, and the search for a meaningful life.",
-    "historical_context": "Tolstoy wrote across the transformation of nineteenth-century Russia, including the aftermath of serf emancipation and debates about religion, property, and social responsibility.",
-    "why_they_matter": "Tolstoy made large historical forces legible through individual lives while questioning the heroic explanations offered by official history. His fiction and later moral writings have had wide influence across literature and political thought.",
-    "where_to_start": "War and Peace for a vast ensemble set amid the Napoleonic campaigns; Resurrection for a later novel that directly challenges the justice system and social privilege."
+        "biography": "Leo Tolstoy (1828–1910) was a Russian novelist, short-story writer, and moral thinker whose fiction ranges from intimate family life to the Napoleonic wars.",
+        "literary_period": "Nineteenth-century Russian realism",
+        "literary_style": "Panoramic realism, close psychological observation, large ensembles, and attention to the ordinary details through which history reaches private lives.",
+        "influences": "Aristocratic and rural Russian life, military service, Orthodox Christianity, moral philosophy, and the historical record of the Napoleonic era.",
+        "major_themes": "Family, history, war, conscience, social inequality, forgiveness, and the search for a meaningful life.",
+        "historical_context": "Tolstoy wrote across the transformation of nineteenth-century Russia, including the aftermath of serf emancipation and debates about religion, property, and social responsibility.",
+        "why_they_matter": "Tolstoy made large historical forces legible through individual lives while questioning the heroic explanations offered by official history. His fiction and later moral writings have had wide influence across literature and political thought.",
+        "where_to_start": "War and Peace for a vast ensemble set amid the Napoleonic campaigns; Resurrection for a later novel that directly challenges the justice system and social privilege."
       },
       "books": [
         {
           "title": "War and Peace",
-      "description": "Across several Russian families, love, inheritance, military service, and ambition unfold as Napoleon’s campaigns reshape the country. Pierre Bezukhov, Prince Andrei Bolkonsky, and Natasha Rostova each search for a life of meaning, while the novel tests how much history is made by rulers and how much by ordinary people.",
+          "description": "Across several Russian families, love, inheritance, military service, and ambition unfold as Napoleon’s campaigns reshape the country. Pierre Bezukhov, Prince Andrei Bolkonsky, and Natasha Rostova each search for a life of meaning, while the novel tests how much history is made by rulers and how much by ordinary people.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2021,28 +2021,28 @@
             "Dark"
           ],
           "content": {
-        "about": "A historical and family novel that follows a broad cast through the Napoleonic wars and the private changes those campaigns bring.",
-        "historical_context": "The narrative begins in 1805 and reaches the French invasion of Russia in 1812. Tolstoy combines fictional families with historical figures and essays that question how history is explained.",
-        "author_bio": "Leo Tolstoy (1828–1910) was a Russian novelist whose experience as a soldier and observer of rural life informed his depictions of war and society.",
-        "atmosphere": "Intimate and expansive by turns, balancing salons, estates, battlefields, and family life.",
-        "pacing": "A broad multi-volume narrative alternates domestic storylines with campaigns and historical reflection.",
-        "difficulty": "Moderate to demanding; a large cast, French passages in some editions, and historical digressions reward a reading guide.",
-        "length": "An epic-length novel; volume divisions and page counts vary greatly by edition."
+            "about": "A historical and family novel that follows a broad cast through the Napoleonic wars and the private changes those campaigns bring.",
+            "historical_context": "The narrative begins in 1805 and reaches the French invasion of Russia in 1812. Tolstoy combines fictional families with historical figures and essays that question how history is explained.",
+            "author_bio": "Leo Tolstoy (1828–1910) was a Russian novelist whose experience as a soldier and observer of rural life informed his depictions of war and society.",
+            "atmosphere": "Intimate and expansive by turns, balancing salons, estates, battlefields, and family life.",
+            "pacing": "A broad multi-volume narrative alternates domestic storylines with campaigns and historical reflection.",
+            "difficulty": "Moderate to demanding; a large cast, French passages in some editions, and historical digressions reward a reading guide.",
+            "length": "An epic-length novel; volume divisions and page counts vary greatly by edition."
           },
           "themes": [
             {
-          "theme": "Family and historical change",
-          "description": "Intimate relationships shift as war and politics reshape the families’ expectations and social world."
+              "theme": "Family and historical change",
+              "description": "Intimate relationships shift as war and politics reshape the families’ expectations and social world."
             },
             {
-          "theme": "Agency and history",
-          "description": "Tolstoy questions whether leaders direct history or whether countless people shape events through ordinary actions."
+              "theme": "Agency and history",
+              "description": "Tolstoy questions whether leaders direct history or whether countless people shape events through ordinary actions."
             }
           ]
         },
         {
           "title": "Resurrection",
-      "description": "At a criminal trial, Prince Dmitri Nekhlyudov recognizes Katusha Maslova, a woman he wronged years earlier. His attempt to take responsibility for the harm he helped cause leads him through courts, prisons, and the wider inequalities of imperial Russian society, where personal repentance meets institutional injustice.",
+          "description": "At a criminal trial, Prince Dmitri Nekhlyudov recognizes Katusha Maslova, a woman he wronged years earlier. His attempt to take responsibility for the harm he helped cause leads him through courts, prisons, and the wider inequalities of imperial Russian society, where personal repentance meets institutional injustice.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2050,22 +2050,22 @@
             "Emotional"
           ],
           "content": {
-        "about": "A late Tolstoy novel that connects one man’s attempt at moral repair with a searching indictment of courts, prisons, and privilege.",
-        "historical_context": "Published in 1899, the novel reflects Tolstoy’s late ethical concerns and critiques of punitive justice, property, and class inequality in the Russian Empire.",
-        "author_bio": "Leo Tolstoy (1828–1910) wrote Resurrection during the period of his public turn toward religious and social critique.",
-        "atmosphere": "Sober and reform-minded, with moments of moral renewal amid institutional bleakness.",
-        "pacing": "A journey novel that moves from courtroom and prison settings toward Siberian exile and reflection.",
-        "difficulty": "Approachable, though the novel’s social criticism and period institutions benefit from context.",
-        "length": "A full-length novel; chapter divisions and page counts vary by translation."
+            "about": "A late Tolstoy novel that connects one man’s attempt at moral repair with a searching indictment of courts, prisons, and privilege.",
+            "historical_context": "Published in 1899, the novel reflects Tolstoy’s late ethical concerns and critiques of punitive justice, property, and class inequality in the Russian Empire.",
+            "author_bio": "Leo Tolstoy (1828–1910) wrote Resurrection during the period of his public turn toward religious and social critique.",
+            "atmosphere": "Sober and reform-minded, with moments of moral renewal amid institutional bleakness.",
+            "pacing": "A journey novel that moves from courtroom and prison settings toward Siberian exile and reflection.",
+            "difficulty": "Approachable, though the novel’s social criticism and period institutions benefit from context.",
+            "length": "A full-length novel; chapter divisions and page counts vary by translation."
           },
           "themes": [
             {
-          "theme": "Justice and law",
-          "description": "The trial and prison system reveal the distance between legal procedure and moral justice."
+              "theme": "Justice and law",
+              "description": "The trial and prison system reveal the distance between legal procedure and moral justice."
             },
             {
-          "theme": "Responsibility and renewal",
-          "description": "Nekhlyudov’s attempt to take responsibility asks whether personal change is possible inside unjust social structures."
+              "theme": "Responsibility and renewal",
+              "description": "Nekhlyudov’s attempt to take responsibility asks whether personal change is possible inside unjust social structures."
             }
           ]
         }
@@ -2473,19 +2473,19 @@
         "name": "Aleksandr Solzhenitsyn",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Aleksandr Solzhenitsyn is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Aleksandr Solzhenitsyn belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Aleksandr Solzhenitsyn belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "where_to_start": "The Gulag Archipelago offers a starting point for encountering Aleksandr Solzhenitsyn."
+        "biography": "Born 11 December 1918 in Kislovodsk, Russia · died 3 August 2008 near Moscow. A mathematics student who served as a Soviet artillery officer in the Second World War, Solzhenitsyn was arrested in 1945 after private letters criticized Stalin. He spent eight years in labor camps and then internal exile; those experiences informed his fiction and nonfiction. One Day in the Life of Ivan Denisovich appeared in the Soviet journal Novy Mir in 1962, during a brief period of publication that ended with renewed censorship. He received the 1970 Nobel Prize in Literature and was expelled from the Soviet Union in 1974.",
+        "literary_period": "Soviet literature of the mid-to-late twentieth century",
+        "literary_style": "Documentary-inflected narrative, moral argument, and close attention to institutional language",
+        "influences": "Russian realist traditions, Christian ethics, and lived experience of Soviet imprisonment",
+        "major_themes": "Witness, conscience, state power, imprisonment, truth, and moral responsibility",
+        "historical_context": "His work emerged from Soviet censorship and his own imprisonment; One Day appeared during the Khrushchev thaw, while later books circulated under renewed repression.",
+        "why_they_matter": "He made camp experience legible to readers at home and abroad, combining literary form with testimony and public argument.",
+        "where_to_start": "Start with One Day in the Life of Ivan Denisovich for a compact fictional day, then approach The Gulag Archipelago as a much larger literary-historical investigation."
       },
       "books": [
         {
           "title": "The Gulag Archipelago",
-          "description": "A widely read work by Aleksandr Solzhenitsyn, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "A sweeping work of literary investigation that gathers the author’s prison experience, fellow prisoners’ testimony, and historical argument into a portrait of the Soviet camp system. It follows arrest, interrogation, transport, and forced labor to show how institutions reshape ordinary lives.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2493,28 +2493,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Aleksandr Solzhenitsyn, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Aleksandr Solzhenitsyn wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Aleksandr Solzhenitsyn is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "A sweeping work of literary investigation that gathers the author’s prison experience, fellow prisoners’ testimony, and historical argument into a portrait of the Soviet camp system. It follows arrest, interrogation, transport, and forced labor to show how institutions reshape ordinary lives.",
+            "historical_context": "“Archipelago” turns a network of separated camps into an imagined island chain across the Soviet map. Solzhenitsyn’s subtitle calls the work an experiment in literary investigation, signaling its mix of testimony, history, and literary construction.",
+            "author_bio": "Born 11 December 1918 in Kislovodsk, Russia · died 3 August 2008 near Moscow. A mathematics student who served as a Soviet artillery officer in the Second World War, Solzhenitsyn was arrested in 1945 after private letters criticized Stalin. He spent eight years in labor camps and then internal exile; those experiences informed his fiction and nonfiction. One Day in the Life of Ivan Denisovich appeared in the Soviet journal Novy Mir in 1962, during a brief period of publication that ended with renewed censorship. He received the 1970 Nobel Prize in Literature and was expelled from the Soviet Union in 1974.",
+            "atmosphere": "Austere, prosecutorial, and expansive, with historical argument alongside individual testimony.",
+            "pacing": "Essayistic and cumulative, moving through testimony, history, and reflection.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Human lives under pressure",
+              "description": "The work draws on personal experience and testimony gathered from other prisoners; it should be read as a literary historical investigation, not a statistical census."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, power, and moral choice",
+              "description": "Aleksandr Solzhenitsyn connects private experience to public history without reducing the people in the story to symbols."
             }
           ]
         },
         {
           "title": "One Day in the Life of Ivan Denisovich",
-          "description": "A widely read work by Aleksandr Solzhenitsyn, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "A single winter day in a Soviet labor camp follows Ivan Denisovich Shukhov through roll calls, work, cold, hunger, and small calculations of survival. The novel’s tight span makes dignity visible in routine choices rather than grand gestures.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2522,22 +2522,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Aleksandr Solzhenitsyn, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Aleksandr Solzhenitsyn wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Aleksandr Solzhenitsyn is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "A single winter day in a Soviet labor camp follows Ivan Denisovich Shukhov through roll calls, work, cold, hunger, and small calculations of survival. The novel’s tight span makes dignity visible in routine choices rather than grand gestures.",
+            "historical_context": "The deliberately narrow title sets the novel’s measure: one ordinary day, rendered with the detail of a whole camp world. It first appeared in the Soviet journal Novy Mir in 1962.",
+            "author_bio": "Born 11 December 1918 in Kislovodsk, Russia · died 3 August 2008 near Moscow. A mathematics student who served as a Soviet artillery officer in the Second World War, Solzhenitsyn was arrested in 1945 after private letters criticized Stalin. He spent eight years in labor camps and then internal exile; those experiences informed his fiction and nonfiction. One Day in the Life of Ivan Denisovich appeared in the Soviet journal Novy Mir in 1962, during a brief period of publication that ended with renewed censorship. He received the 1970 Nobel Prize in Literature and was expelled from the Soviet Union in 1974.",
+            "atmosphere": "Restrained and closely observed; the harsh camp routine is punctuated by small, hard-won satisfactions.",
+            "pacing": "A steady daylong progression, attentive to routine and small changes in fortune.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Human lives under pressure",
+              "description": "The story was permitted to appear in 1962, an exceptional opening for direct representation of camp life in Soviet print."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, power, and moral choice",
+              "description": "Aleksandr Solzhenitsyn connects private experience to public history without reducing the people in the story to symbols."
             }
           ]
         }
@@ -2548,19 +2548,19 @@
         "name": "Andrei Platonov",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Andrei Platonov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Andrei Platonov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Andrei Platonov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "where_to_start": "The Foundation Pit offers a starting point for encountering Andrei Platonov."
+        "biography": "Born Andrei Klimentov in 1899 in Voronezh · died 5 January 1951 in Moscow. Raised in a large railway-worker family, Platonov worked from a young age and trained as an electrical technician. After the Revolution he became an engineer specializing in land reclamation and electrification, work that took him through rural regions undergoing rapid transformation. He wrote fiction alongside this practical work. His distinctive prose and unsparing treatment of collectivization left major works such as The Foundation Pit unpublished in his lifetime; later readers have recognized him as one of the most original Soviet-era prose writers.",
+        "literary_period": "Soviet modernism and prose of the 1920s–1940s",
+        "literary_style": "Strange, compressed diction; philosophical questions collide with slogans, technical vocabulary, and physical need",
+        "influences": "Engineering, land reclamation, revolutionary utopian thought, Russian prose, and the speech of ordinary workers",
+        "major_themes": "The promise and cost of modernization, poverty, labor, care, death, language, and the needs of the body",
+        "historical_context": "He wrote during rapid industrialization and collectivization; criticism and censorship kept major fiction from ordinary publication in his lifetime.",
+        "why_they_matter": "His singular language makes the gap between political abstraction and human need impossible to overlook.",
+        "where_to_start": "Begin with The Foundation Pit for his compressed political allegory, or Soul for a more journey-shaped story of return and care."
       },
       "books": [
         {
           "title": "The Foundation Pit",
-          "description": "A widely read work by Andrei Platonov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "A group of workers excavates a vast pit intended as the foundation for a future communal home. As plans expand and the countryside is remade through collectivization, Platonov’s characters struggle to connect promises of collective happiness with hunger, grief, and the stubborn needs of individual people.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2568,28 +2568,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Andrei Platonov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Andrei Platonov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Andrei Platonov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "A group of workers excavates a vast pit intended as the foundation for a future communal home. As plans expand and the countryside is remade through collectivization, Platonov’s characters struggle to connect promises of collective happiness with hunger, grief, and the stubborn needs of individual people.",
+            "historical_context": "The Russian title Kotlovan means an excavation or foundation pit. In English, “pit” can also evoke an underworld, an added resonance rather than a literal second meaning in the Russian title.",
+            "author_bio": "Born Andrei Klimentov in 1899 in Voronezh · died 5 January 1951 in Moscow. Raised in a large railway-worker family, Platonov worked from a young age and trained as an electrical technician. After the Revolution he became an engineer specializing in land reclamation and electrification, work that took him through rural regions undergoing rapid transformation. He wrote fiction alongside this practical work. His distinctive prose and unsparing treatment of collectivization left major works such as The Foundation Pit unpublished in his lifetime; later readers have recognized him as one of the most original Soviet-era prose writers.",
+            "atmosphere": "Bleakly comic and dreamlike, where abstract plans meet physical hardship.",
+            "pacing": "Episodic and meditative, with deliberately odd turns in thought and speech.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Human lives under pressure",
+              "description": "The novel was written amid Stalin’s first Five-Year Plan and forced collectivization; its satirical and tragic vision makes the construction site a test of the utopian project."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, power, and moral choice",
+              "description": "Andrei Platonov connects private experience to public history without reducing the people in the story to symbols."
             }
           ]
         },
         {
           "title": "Soul",
-          "description": "A widely read work by Andrei Platonov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Nazar Chagataev, a young man educated in Moscow, returns to Central Asia to find his people scattered in a harsh desert landscape. His effort to help them survive and imagine a future becomes a searching story about care, hunger, belonging, and what a community needs in order to live.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2597,22 +2597,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Andrei Platonov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Andrei Platonov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Andrei Platonov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Nazar Chagataev, a young man educated in Moscow, returns to Central Asia to find his people scattered in a harsh desert landscape. His effort to help them survive and imagine a future becomes a searching story about care, hunger, belonging, and what a community needs in order to live.",
+            "historical_context": "The Russian title Dzhan is a Turkmen word commonly translated as “soul.” The English title therefore foregrounds a meaning carried by the original title, rather than translating its sound.",
+            "author_bio": "Born Andrei Klimentov in 1899 in Voronezh · died 5 January 1951 in Moscow. Raised in a large railway-worker family, Platonov worked from a young age and trained as an electrical technician. After the Revolution he became an engineer specializing in land reclamation and electrification, work that took him through rural regions undergoing rapid transformation. He wrote fiction alongside this practical work. His distinctive prose and unsparing treatment of collectivization left major works such as The Foundation Pit unpublished in his lifetime; later readers have recognized him as one of the most original Soviet-era prose writers.",
+            "atmosphere": "A searching desert journey with tenderness, deprivation, and philosophical uncertainty.",
+            "pacing": "A journey narrative punctuated by reflective pauses and encounters.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "care",
+              "description": "The novel stages Soviet modernization through a return to a Turkmen community and asks whether political plans can answer material deprivation and human need."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, power, and moral choice",
+              "description": "Andrei Platonov connects private experience to public history without reducing the people in the story to symbols."
             }
           ]
         }
@@ -2623,19 +2623,19 @@
         "name": "Mikhail Lermontov",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Mikhail Lermontov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Mikhail Lermontov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Mikhail Lermontov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "where_to_start": "A Hero of Our Time offers a starting point for encountering Mikhail Lermontov."
+        "biography": "Born 15 October 1814 in Moscow · died 27 July 1841 in a duel at Pyatigorsk, aged 26. Lermontov was a poet, playwright, and novelist of Russia’s Romantic era. After his poem on Pushkin’s death brought him into conflict with the authorities, he was sent to the Caucasus, a landscape that became important in his writing. He died in a duel at 26. A Hero of Our Time (1840) is often regarded as a landmark early Russian psychological novel: its fragmented, nonchronological arrangement gradually builds a portrait of the charismatic but destructive Pechorin.",
+        "literary_period": "Russian Romanticism and early nineteenth-century prose",
+        "literary_style": "Lyrical landscape, psychological portraiture, irony, and deliberately reordered narration",
+        "influences": "Romantic poetry and prose, Caucasian settings, and the Russian debate about the alienated “superfluous man”",
+        "major_themes": "Self-knowledge, boredom, power, desire, fate, and the damage charismatic people inflict",
+        "historical_context": "A Hero of Our Time appeared in 1840, amid debates about Romantic individualism and Russia’s changing society.",
+        "why_they_matter": "He helped move Russian prose toward the psychological novel and gave later writers a durable model of the alienated antihero.",
+        "where_to_start": "Start with A Hero of Our Time, noticing how the frame stories and journal reorder the events."
       },
       "books": [
         {
           "title": "A Hero of Our Time",
-          "description": "A widely read work by Mikhail Lermontov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "A set of linked narratives gradually reveals Grigory Pechorin, an intelligent and restless officer whose charm and appetite for experience leave damage in their wake. By introducing him first through other narrators and later through his own journal, Lermontov turns plot order into a question about how people explain themselves.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2643,22 +2643,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Mikhail Lermontov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Mikhail Lermontov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Mikhail Lermontov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "A set of linked narratives gradually reveals Grigory Pechorin, an intelligent and restless officer whose charm and appetite for experience leave damage in their wake. By introducing him first through other narrators and later through his own journal, Lermontov turns plot order into a question about how people explain themselves.",
+            "historical_context": "The title was provocative in 1840: it invites readers to ask whether Pechorin is an exemplary figure, a symptom of his age, or both. The novel’s rearranged chronology makes that judgment part of the reading.",
+            "author_bio": "Born 15 October 1814 in Moscow · died 27 July 1841 in a duel at Pyatigorsk, aged 26. Lermontov was a poet, playwright, and novelist of Russia’s Romantic era. After his poem on Pushkin’s death brought him into conflict with the authorities, he was sent to the Caucasus, a landscape that became important in his writing. He died in a duel at 26. A Hero of Our Time (1840) is often regarded as a landmark early Russian psychological novel: its fragmented, nonchronological arrangement gradually builds a portrait of the charismatic but destructive Pechorin.",
+            "atmosphere": "Lyrical and ironic, moving between Caucasian landscapes and a coolly self-observing inner voice.",
+            "pacing": "Fragmented by design; its reordered episodes reward attention to point of view.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "how people explain themselves",
+              "description": "Often described as an early modern Russian novel, it makes narrative structure central to the study of a morally ambiguous protagonist."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, power, and moral choice",
+              "description": "Mikhail Lermontov connects private experience to public history without reducing the people in the story to symbols."
             }
           ]
         }
@@ -2669,19 +2669,19 @@
         "name": "Varlam Shalamov",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Varlam Shalamov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Varlam Shalamov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Varlam Shalamov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "where_to_start": "Kolyma Tales offers a starting point for encountering Varlam Shalamov."
+        "biography": "Born 18 June 1907 in Vologda · died 17 January 1982 in Moscow. Shalamov was arrested in 1929 for distributing a text associated with Lenin’s Testament and again in 1937, after which he was sent to Kolyma in the Soviet Far East. He spent roughly fifteen years in camps, surviving forced labor, hunger, and illness; after release he worked as a paramedic and returned to writing. Kolyma Tales, written over many years, transforms camp experience into compressed fiction whose spare form resists easy consolation. Its publication in Russia came largely after his death.",
+        "literary_period": "Soviet literature after the 1930s purges",
+        "literary_style": "Terse, unsentimental short fiction shaped by bodily detail, abrupt turns, and distrust of easy moral uplift",
+        "influences": "Russian short-story traditions and the author’s direct experience of the labor-camp system",
+        "major_themes": "Hunger, cold, forced labor, chance, moral limits, memory, and the fragility of solidarity",
+        "historical_context": "His stories address the Soviet camp system from an author who spent fifteen years in camps; much of the work circulated privately or abroad before publication at home.",
+        "why_they_matter": "Kolyma Tales is a central literary witness to the Gulag and a radical challenge to stories that make suffering redemptive.",
+        "where_to_start": "Read Kolyma Tales slowly, as linked short stories; editions differ in selection and arrangement."
       },
       "books": [
         {
           "title": "Kolyma Tales",
-          "description": "A widely read work by Varlam Shalamov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Across linked, often very short stories, Shalamov depicts prisoners and guards in the mines, barracks, and frozen settlements of Kolyma. The collection attends to hunger, cold, chance, and the limits of solidarity, refusing to turn survival into a simple story of triumph.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2689,22 +2689,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Varlam Shalamov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Varlam Shalamov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Varlam Shalamov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Across linked, often very short stories, Shalamov depicts prisoners and guards in the mines, barracks, and frozen settlements of Kolyma. The collection attends to hunger, cold, chance, and the limits of solidarity, refusing to turn survival into a simple story of triumph.",
+            "historical_context": "Kolyma names the remote northeastern region where Shalamov spent years in the Soviet camp system. The English title Kolyma Stories is used for the New York Review Books edition; “Kolyma Tales” is also common in English catalogs.",
+            "author_bio": "Born 18 June 1907 in Vologda · died 17 January 1982 in Moscow. Shalamov was arrested in 1929 for distributing a text associated with Lenin’s Testament and again in 1937, after which he was sent to Kolyma in the Soviet Far East. He spent roughly fifteen years in camps, surviving forced labor, hunger, and illness; after release he worked as a paramedic and returned to writing. Kolyma Tales, written over many years, transforms camp experience into compressed fiction whose spare form resists easy consolation. Its publication in Russia came largely after his death.",
+            "atmosphere": "Spare, severe, and unsentimental; the natural world offers little comfort.",
+            "pacing": "Best read in short sittings; many pieces are brief and sharply self-contained.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Human lives under pressure",
+              "description": "Shalamov spent fifteen years in camps. The stories draw on this experience but are carefully shaped literary works, not verbatim records."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, power, and moral choice",
+              "description": "Varlam Shalamov connects private experience to public history without reducing the people in the story to symbols."
             }
           ]
         }
@@ -2715,19 +2715,19 @@
         "name": "Vasily Grossman",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Vasily Grossman is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Vasily Grossman belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Vasily Grossman belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "where_to_start": "Life and Fate offers a starting point for encountering Vasily Grossman."
+        "biography": "Born 12 December 1905 in Berdychiv, then in the Russian Empire (now Ukraine) · died 14 September 1964 in Moscow. Grossman trained as a chemical engineer before becoming a writer and journalist. During the Second World War he reported for the Red Army newspaper Krasnaya Zvezda, covering major battles including Stalingrad and the liberation of Treblinka. His Jewish mother was murdered during the Nazi occupation of Berdychiv, a loss that deepened his attention to antisemitic persecution. Soviet authorities seized the manuscript of Life and Fate in 1961; the novel was published abroad after his death and became a major work of twentieth-century historical fiction.",
+        "literary_period": "Soviet prose of the Second World War and postwar period",
+        "literary_style": "Expansive social panorama, reportorial detail, and close attention to private moral choice",
+        "influences": "Russian realist fiction, journalism, the Eastern Front, and the author’s experience as a Jewish Soviet citizen",
+        "major_themes": "War, antisemitism, state violence, family, freedom, decency, and moral choice",
+        "historical_context": "A war correspondent at Stalingrad and Treblinka, Grossman completed Life and Fate in 1960; the state seized the manuscript in 1961.",
+        "why_they_matter": "His fiction connects the intimate lives of ordinary people to the scale of total war and totalitarian power.",
+        "where_to_start": "Start with Life and Fate when ready for a long, multi-strand novel centered on Stalingrad and the Shaposhnikov family."
       },
       "books": [
         {
           "title": "Life and Fate",
-          "description": "A widely read work by Vasily Grossman, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Set chiefly around the Battle of Stalingrad, this large-scale novel follows the Shaposhnikov family and a wide circle of soldiers, scientists, prisoners, and civilians. Private loyalties and acts of kindness unfold under Nazi invasion and Soviet rule, as the book examines antisemitism, state violence, courage, and moral choice.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2735,22 +2735,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Vasily Grossman, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Vasily Grossman wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Vasily Grossman is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Set chiefly around the Battle of Stalingrad, this large-scale novel follows the Shaposhnikov family and a wide circle of soldiers, scientists, prisoners, and civilians. Private loyalties and acts of kindness unfold under Nazi invasion and Soviet rule, as the book examines antisemitism, state violence, courage, and moral choice.",
+            "historical_context": "The title pairs the contingencies that shape a life with the forces that seem to determine it. Grossman completed the novel in 1960; Soviet authorities seized the manuscript and copies in 1961, and it reached readers abroad only after his death.",
+            "author_bio": "Born 12 December 1905 in Berdychiv, then in the Russian Empire (now Ukraine) · died 14 September 1964 in Moscow. Grossman trained as a chemical engineer before becoming a writer and journalist. During the Second World War he reported for the Red Army newspaper Krasnaya Zvezda, covering major battles including Stalingrad and the liberation of Treblinka. His Jewish mother was murdered during the Nazi occupation of Berdychiv, a loss that deepened his attention to antisemitic persecution. Soviet authorities seized the manuscript of Life and Fate in 1961; the novel was published abroad after his death and became a major work of twentieth-century historical fiction.",
+            "atmosphere": "A broad, humane wartime panorama shifting between domestic intimacy and historical catastrophe.",
+            "pacing": "Deliberate and wide-ranging, with many characters and interwoven settings.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Human lives under pressure",
+              "description": "The confiscation of the manuscript and related materials delayed publication for decades. The novel’s comparisons between Nazi and Soviet systems arise within a broad account of distinct histories and individual lives."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, power, and moral choice",
+              "description": "Vasily Grossman connects private experience to public history without reducing the people in the story to symbols."
             }
           ]
         }
