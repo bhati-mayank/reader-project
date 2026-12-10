@@ -3248,5 +3248,70 @@
       "summary": "A comic distortion that makes ordinary social life uncanny.",
       "text": "The label is an informal description of Gogol’s mixture of precise everyday detail, absurdity, and the fantastic. It names a recurring effect in his writing, not a movement he founded."
     }
+  },
+  "Ivan Turgenev": {
+    "born": "Born 9 November 1818 in Oryol, Russian Empire · died 3 September 1883 in Bougival, France.",
+    "lifeNote": "Turgenev grew up on his family's estate, where he witnessed the hierarchy of serfdom that became a lasting subject of his writing. He studied in Moscow, St Petersburg, and Berlin, and spent much of his adult life in Western Europe. His fiction often places private choices inside larger generational and social change, while resisting simple verdicts on either side of a political divide.",
+    "funFacts": [
+      {
+        "kind": "A Russian writer with a European readership",
+        "text": "Turgenev became one of the first Russian novelists to gain a broad readership in Western Europe, helping introduce European audiences to Russian fiction.",
+        "source": { "label": "Penguin Random House, Ivan Turgenev", "url": "https://www.penguinrandomhouse.com/authors/31556/ivan-turgenev/" }
+      },
+      {
+        "kind": "A personal thread in First Love",
+        "text": "Turgenev's 1904 English edition preface calls First Love an actual fact from his own life. Scholars have connected its family setting to biographical circumstances, but the novella is still a crafted work of fiction rather than a documentary account.",
+        "source": { "label": "Project Gutenberg, First Love, Isabel F. Hapgood translation and 1904 preface", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" }
+      },
+      {
+        "kind": "A lifelong subject: serfdom",
+        "text": "His Sketches from a Hunter's Album (also published as A Sportsman's Sketches) brought village life and the human costs of serfdom into Russian literary discussion. The work's political effects are debated, so it is safer to describe its influence than to claim it single-handedly caused reform.",
+        "source": { "label": "Encyclopaedia Britannica, Ivan Turgenev", "url": "https://www.britannica.com/biography/Ivan-Sergeyevich-Turgenev" }
+      }
+    ],
+    "factSources": [
+      { "label": "Penguin Random House, Ivan Turgenev", "url": "https://www.penguinrandomhouse.com/authors/31556/ivan-turgenev/" },
+      { "label": "Project Gutenberg, First Love, Isabel F. Hapgood translation and 1904 preface", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" },
+      { "label": "Encyclopaedia Britannica, Ivan Turgenev", "url": "https://www.britannica.com/biography/Ivan-Sergeyevich-Turgenev" }
+    ],
+    "influenceNote": "Turgenev helped establish the Russian novel as a major European form. His novels are especially valued for giving competing generations and political temperaments room to speak, and for the subtlety with which historical change enters ordinary relationships.",
+    "signatureTerm": {
+      "term": "The superfluous man",
+      "summary": "A gifted but socially ineffective figure in nineteenth-century Russian writing.",
+      "text": "Turgenev's novella The Diary of a Superfluous Man helped popularize this character type: an intelligent narrator who recognizes his own inability to act. The phrase later became a broader critical category, not a label Turgenev coined for all of his protagonists."
+    }
+  },
+  "Anton Chekhov": {
+    "born": "Born 29 January 1860 in Taganrog, Russian Empire · died 15 July 1904 in Badenweiler, Germany (New Style dates).",
+    "lifeNote": "Chekhov trained and worked as a physician while building a career in short fiction and drama. In 1890 he traveled across Siberia to Sakhalin Island, where he gathered testimony about the penal colony and later published a substantial account. His medical work, attention to ordinary lives, and refusal to force neat moral conclusions all inform his literary style.",
+    "funFacts": [
+      {
+        "kind": "A doctor who kept seeing patients",
+        "text": "Chekhov continued medical practice alongside his writing and described medicine as his lawful wife and literature as his mistress. The familiar line comes from his correspondence and is usually translated; wording varies by edition.",
+        "source": { "label": "Royal Society of Medicine, Medicine and Literature exhibition booklet", "url": "https://www.rsm.ac.uk/media/5477833/exhibition_booklet_medandlit.pdf#page=12" }
+      },
+      {
+        "kind": "A journey to Sakhalin",
+        "text": "In 1890 Chekhov made a demanding journey to the Russian penal colony on Sakhalin, recording information about residents and conditions. His book The Island of Sakhalin grew from that investigation and sits at the intersection of travel writing, social observation, and documentary work.",
+        "source": { "label": "Cambridge, 'Mania Sakhalinosa: an episode in the life of Dr Anton Chekhov'", "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/84018477D5CC52D35D4713C742B0A2A1/S0025727300051000a.pdf/mania-sakhalinosa-an-episode-in-the-life-of-dr-anton-chekhov.pdf#page=1" }
+      },
+      {
+        "kind": "The Seagull found its stage",
+        "text": "The Seagull's first production in St Petersburg in 1896 was a notorious failure. The Moscow Art Theatre's 1898 production became a turning point for the play and for the theatre, whose emblem is a seagull.",
+        "source": { "label": "Moscow Art Theatre, history", "url": "https://www.art.theatre.ru/english/history/" }
+      }
+    ],
+    "factSources": [
+      { "label": "Cambridge Companion to Chekhov, biographical essay", "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-chekhov/dr-chekhov-a-biographical-essay-29-january-186015-july-1904/B185157C0C4770F3A238875E53FD925E" },
+      { "label": "Royal Society of Medicine, Medicine and Literature exhibition booklet", "url": "https://www.rsm.ac.uk/media/5477833/exhibition_booklet_medandlit.pdf#page=12" },
+      { "label": "Cambridge, 'Mania Sakhalinosa: an episode in the life of Dr Anton Chekhov'", "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/84018477D5CC52D35D4713C742B0A2A1/S0025727300051000a.pdf/mania-sakhalinosa-an-episode-in-the-life-of-dr-anton-chekhov.pdf#page=1" },
+      { "label": "Moscow Art Theatre, history", "url": "https://www.art.theatre.ru/english/history/" }
+    ],
+    "influenceNote": "Chekhov transformed both the short story and modern drama. His stories build meaning through selection and implication, while his plays use pauses, ensemble scenes, and mixed comic and painful tones to make unspoken tensions part of the action.",
+    "signatureTerm": {
+      "term": "Chekhovian subtext",
+      "summary": "Meaning conveyed through what characters avoid saying as much as through their dialogue.",
+      "text": "The term describes a recurring effect in Chekhov's drama, where pauses, small actions, and everyday conversation carry unresolved conflict. It is a later critical shorthand, not a formal technique with a single definition."
+    }
   }
 }

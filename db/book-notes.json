@@ -8999,5 +8999,83 @@
         "source": { "label": "Cambridge University Press excerpt on the attribution", "url": "https://assets.cambridge.org/97811070/01947/excerpt/9781107001947_excerpt.pdf" }
       }
     ]
+  },
+  "First Love (Ivan Turgenev)": {
+    "synopsis": "At sixteen, Vladimir becomes infatuated with Zinaida, a magnetic young woman whose circle of admirers gathers at a neighboring villa. As he tries to understand her moods and choices, his first love becomes a painful education in desire and family life.",
+    "titleNote": {
+      "text": "The novella opens at a dinner where three men are asked to tell the history of their first love. Vladimir Petrovich chooses to read from a notebook, turning the title into a story about how adult memory reshapes a youthful experience.",
+      "source": { "label": "Project Gutenberg, First Love, trans. Isabel F. Hapgood", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" }
+    },
+    "quote": {
+      "text": "I was sixteen years old at the time.",
+      "attribution": "Vladimir Petrovich begins his notebook · translated by Isabel F. Hapgood (1904)",
+      "source": { "label": "Project Gutenberg, First Love, trans. Isabel F. Hapgood", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" }
+    },
+    "notes": [
+      {
+        "label": "The narrator writes himself a younger self",
+        "text": "The story is framed as a notebook read aloud to friends years later. That structure keeps two perspectives in play: the intensity of Vladimir at sixteen and the older narrator’s knowledge of what the boy could not yet understand.",
+        "source": { "label": "Project Gutenberg, First Love, trans. Isabel F. Hapgood", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" }
+      },
+      {
+        "label": "Autobiographical, by the author’s own account—with a caveat",
+        "text": "The 1904 English edition’s preface says Turgenev described the story as drawn from an actual event in his life, but immediately cautions that such claims need biographical evidence. It is safer to call the novella partly autobiographical by the author’s account than to treat every scene as documented fact.",
+        "source": { "label": "Project Gutenberg, First Love, preface to the Hapgood edition", "url": "https://www.gutenberg.org/cache/epub/56878/pg56878-images.html" }
+      }
+    ]
+  },
+  "Selected Stories (Anton Chekhov)": {
+    "synopsis": "A selection of Chekhov’s short fiction, often built around ordinary people whose hopes, work, illness, and relationships resist neat conclusions. The exact stories depend on the edition.",
+    "titleNote": {
+      "text": "Selected Stories is an anthology title, not one fixed table of contents. Until a specific edition and translator are identified, an edition-specific quotation and list of included stories remain unverified."
+    }
+  },
+  "The Cherry Orchard (Anton Chekhov)": {
+    "synopsis": "Lyubov Ranevskaya returns to her family estate as debt threatens the house and its famous cherry orchard. Her brother, daughters, and the practical merchant Lopakhin all see a different future in the same place, where private memories meet a changing social order.",
+    "titleNote": {
+      "text": "The cherry orchard is both a real part of the estate and the place where the family has stored its memories. The title lets one landscape hold several competing ideas of value: inheritance, beauty, livelihood, and land that could be sold or remade.",
+      "source": { "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
+    },
+    "quote": {
+      "text": "If there’s anything interesting or remarkable in the whole province, it’s this cherry orchard of ours.",
+      "attribution": "Lyubov Ranevskaya · translated by Julius West (1916)",
+      "source": { "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
+    },
+    "notes": [
+      {
+        "label": "Chekhov called it a comedy",
+        "text": "The play’s title page calls it “a comedy in four acts.” That label sits beside a story about debt and the loss of a home, helping explain why productions often hold laughter and grief together.",
+        "source": { "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
+      },
+      {
+        "label": "A family history meets a business plan",
+        "text": "Lopakhin proposes dividing the estate into building lots for summer villas. Ranevskaya sees the orchard as the most beautiful thing in the province; their disagreement gives the play’s economic change a personal, visible shape.",
+        "source": { "label": "Project Gutenberg, The Cherry Orchard, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
+      }
+    ]
+  },
+  "Three Sisters (Anton Chekhov)": {
+    "synopsis": "Olga, Masha, and Irina live in a provincial garrison town and keep imagining a return to Moscow, where they believe a fuller life is waiting. Around them, work, marriage, military change, and time make that shared hope harder to act on.",
+    "titleNote": {
+      "text": "The title names Olga, Masha, and Irina as a group, even though their temperaments and futures differ. Chekhov builds the play around the sisters’ shared wish for Moscow and the separate lives unfolding around it.",
+      "source": { "label": "Project Gutenberg, Three Sisters, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
+    },
+    "quote": {
+      "text": "If only we could know, if only we could know!",
+      "attribution": "Olga, near the end · translated by Julius West (1916)",
+      "source": { "label": "Project Gutenberg, Three Sisters, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
+    },
+    "notes": [
+      {
+        "label": "Moscow is a refrain, not just a destination",
+        "text": "The sisters’ repeated wish to go to Moscow gathers their hopes for work, independence, and a meaningful future. The play lets that refrain persist while daily responsibilities and the lives of people around them keep changing.",
+        "source": { "label": "Project Gutenberg, Three Sisters, trans. Julius West", "url": "https://www.gutenberg.org/files/7986/7986-h/7986-h.htm" }
+      },
+      {
+        "label": "The play’s first translators set the stage in English",
+        "text": "Julius West’s early English version is one of the public-domain translations readers still encounter. Later translations make different choices about the sisters’ speech and the play’s rhythm, so quotations should always name the version used.",
+        "source": { "label": "Project Gutenberg, Plays by Anton Chekhov, Second Series", "url": "https://www.gutenberg.org/cache/epub/7986/pg7986-images.html" }
+      }
+    ]
   }
 }

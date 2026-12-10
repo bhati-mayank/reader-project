@@ -1791,19 +1791,19 @@
         "name": "Ivan Turgenev",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Ivan Turgenev is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Ivan Turgenev belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Ivan Turgenev belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "where_to_start": "Fathers and Sons offers a starting point for encountering Ivan Turgenev."
+        "biography": "Ivan Turgenev (1818–1883) was a Russian novelist, playwright, and short-story writer who spent much of his later life in Western Europe. His fiction brought Russian social change and the lives of serfs and landowners to readers across Europe.",
+        "literary_period": "Nineteenth-century Russian realism",
+        "literary_style": "Measured, psychologically attentive prose; lyrical landscapes; and balanced portraits of people divided by generational and political change.",
+        "influences": "The country estate and its serf society, Russian debates over reform and European ideas, and the literary circles of Russia and France.",
+        "major_themes": "Generational change, serfdom and social responsibility, political ideals, love, memory, and the pull between inherited life and a possible future.",
+        "historical_context": "Turgenev wrote during debates over serfdom, reform, and the direction of Russian society. His novels give competing generations distinct voices rather than reducing them to simple positions in a political argument.",
+        "why_they_matter": "Turgenev helped bring Russian fiction to a broad European audience. His careful portraits of social types and generational conflict made novels such as Fathers and Sons both literary achievements and interventions in live public debates.",
+        "where_to_start": "Fathers and Sons for a clash between generations and ideas; First Love for an intimate story of memory, desire, and a young narrator’s changing view of his family."
       },
       "books": [
         {
           "title": "Fathers and Sons",
-          "description": "A widely read work by Ivan Turgenev, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Arkady returns to his family’s estate with his friend Bazarov, a fiercely independent young doctor who rejects much of what their elders value. Their encounters with family, love, and land expose the tensions between inherited loyalties and a new generation’s ideals.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1811,13 +1811,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Ivan Turgenev, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Ivan Turgenev wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Ivan Turgenev is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A novel about generational conflict, centered on the outspoken Bazarov and the people who are both drawn to and unsettled by him.",
+            "story_behind": "Turgenev built the novel around a new social type and a generational divide, but he gives both the young and old characters reasons to believe what they believe. The result resisted easy readings by both radical and conservative audiences.",
+            "historical_context": "Published in 1862 amid debate about reform and serfdom, the novel examines what follows when younger Russians challenge inherited authority and belief.",
+            "author_bio": "Ivan Turgenev (1818–1883) was a Russian novelist whose portraits of social change reached readers across Europe.",
+            "atmosphere": "Clear-eyed, intimate, and quietly unsettled by the possibility that no generation has the final answer.",
+            "pacing": "A social novel that moves between estates, conversations, and private turning points.",
+            "difficulty": "Approachable; brief notes can help with political terms and the competing ideas in the novel.",
+            "length": "Medium to long; varies by translation and edition."
           },
           "themes": [
             {
@@ -1832,7 +1833,7 @@
         },
         {
           "title": "First Love",
-          "description": "A widely read work by Ivan Turgenev, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "At sixteen, Vladimir becomes infatuated with Zinaida, a magnetic young woman whose circle of admirers gathers at a neighboring villa. As he tries to understand her moods and choices, his first love becomes a painful education in desire and family life.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1840,13 +1841,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Ivan Turgenev, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Ivan Turgenev wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Ivan Turgenev is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A reflective novella in which an adult narrator revisits the summer when adolescent fascination first gave way to a more complicated understanding of love.",
+            "story_behind": "The novella uses a frame story: men gathered at dinner are asked to recount their first loves, and Vladimir Petrovich chooses to read from a notebook. Turgenev’s 1904 English-edition preface reports his claim that the story drew on actual recollection, while cautioning that the autobiographical details need documentary support.",
+            "historical_context": "First published in 1860, the novella looks back on the world of a Russian landowning family through the limited understanding of a sixteen-year-old narrator.",
+            "author_bio": "Ivan Turgenev (1818–1883) was a Russian writer of novels and stories, known for attentive portraits of family, love, and social change.",
+            "atmosphere": "Summer-bright and intimate, with a note of retrospective sadness.",
+            "pacing": "A recollection told in linked scenes, with an adult voice looking back on youthful impressions.",
+            "difficulty": "Approachable; the social setting and period language vary across translations.",
+            "length": "Novella; length varies by translation and edition."
           },
           "themes": [
             {
@@ -2074,19 +2076,19 @@
         "name": "Anton Chekhov",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Anton Chekhov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Anton Chekhov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Anton Chekhov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "where_to_start": "Selected Stories offers a starting point for encountering Anton Chekhov."
+        "biography": "Anton Chekhov (1860–1904) was a Russian physician, short-story writer, and playwright. He practiced medicine alongside his writing and traveled to the penal colony on Sakhalin Island to document conditions there.",
+        "literary_period": "Late nineteenth-century Russian realism and modern drama",
+        "literary_style": "Economical dialogue, understated comedy, subtext, and scenes in which pauses, unfinished thoughts, and ordinary routines carry emotional weight.",
+        "influences": "Medical observation, provincial and urban Russian life, contemporary theatre, and the pressures of class, work, and family.",
+        "major_themes": "Hope and inertia, work and purpose, social change, unspoken desire, family, and the gap between what people imagine and what they do.",
+        "historical_context": "Chekhov wrote during a period of social change after the emancipation of the serfs. His characters live through institutions and habits that are changing unevenly, often without clear villains or simple solutions.",
+        "why_they_matter": "Chekhov helped reshape the short story and modern theatre through attentive observation rather than grand explanation. His plays make everyday talk, silence, and missed chances consequential, and remain central to performance around the world.",
+        "where_to_start": "The Cherry Orchard for a family estate caught between memory and economic change; Three Sisters for an ensemble whose hopes for another life keep meeting the present."
       },
       "books": [
         {
           "title": "Selected Stories",
-          "description": "A widely read work by Anton Chekhov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Across a wide selection of Chekhov’s short fiction, ordinary people face illness, work, loneliness, family duty, and hopes that rarely fit neatly into a single ending. The exact stories depend on the edition, but the collection offers a way to see how his quiet humor and close attention to daily life work in miniature.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2094,13 +2096,13 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Anton Chekhov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Anton Chekhov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Anton Chekhov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "An anthology title for Chekhov’s short fiction. Selection and translation vary by edition; this catalog entry is not tied to a single named volume.",
+            "historical_context": "Chekhov wrote short stories across late nineteenth-century Russia, often focusing on ordinary people and social change. The contents of any Selected Stories edition depend on its editor and translator.",
+            "author_bio": "Anton Chekhov (1860–1904) was a Russian physician and writer whose short stories helped shape modern fiction.",
+            "atmosphere": "Varies by selection; often humane, observant, comic, and quietly unsettling.",
+            "pacing": "Depends on the included stories; many turn on a brief encounter or a change in how a character sees ordinary life.",
+            "difficulty": "Generally approachable; the specific stories and translations vary by edition.",
+            "length": "Varies by anthology and edition."
           },
           "themes": [
             {
@@ -2115,7 +2117,7 @@
         },
         {
           "title": "The Cherry Orchard",
-          "description": "A widely read work by Anton Chekhov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Lyubov Ranevskaya returns to her family estate as debt threatens the house and its famous cherry orchard. Her brother, daughters, and the practical merchant Lopakhin all see a different future in the same place, where private memories meet a changing social order.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2123,13 +2125,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Anton Chekhov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Anton Chekhov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Anton Chekhov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A four-act play about the loss of an estate, where a family’s attachment to its orchard meets the clear arithmetic of debt and land.",
+            "story_behind": "Chekhov subtitled the play “a comedy in four acts,” though its characters face dispossession, aging, and the passing of a familiar world. That tension is part of why productions can make it feel comic, painful, or both.",
+            "historical_context": "Written as serfdom’s legacy and Russia’s social order continued to shift, the play contrasts inherited status with the rise of a merchant class and the conversion of land into a commodity.",
+            "author_bio": "Anton Chekhov (1860–1904) was a Russian doctor and playwright known for letting quiet dialogue and pauses carry emotional and social change.",
+            "atmosphere": "Wistful, funny, and increasingly strained as the family’s memories collide with practical decisions.",
+            "pacing": "An ensemble drama that moves through visits, conversations, and preparations around one looming deadline.",
+            "difficulty": "Approachable; stage directions and the large ensemble reward attention to what characters leave unsaid.",
+            "length": "Full-length play in four acts; translation and performance time vary."
           },
           "themes": [
             {
@@ -2144,7 +2147,7 @@
         },
         {
           "title": "Three Sisters",
-          "description": "A widely read work by Anton Chekhov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Olga, Masha, and Irina live in a provincial garrison town and keep imagining a return to Moscow, where they believe a fuller life is waiting. Around them, work, marriage, military change, and time make that shared hope harder to act on.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2152,13 +2155,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Anton Chekhov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Anton Chekhov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Anton Chekhov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A four-act ensemble play about three sisters whose repeated wish to reach Moscow becomes a measure of how hope and daily life pull against each other.",
+            "story_behind": "Chekhov gives the sisters a shared refrain—Moscow—while filling the stage with other characters whose conversations, interruptions, and small rituals complicate the idea of a single central plot.",
+            "historical_context": "The play reflects a changing Russia at the turn of the twentieth century, with the old garrison world losing its certainty and its characters unsure what kind of future can replace it.",
+            "author_bio": "Anton Chekhov (1860–1904) was a Russian physician and playwright whose modern drama makes silence and everyday speech part of the action.",
+            "atmosphere": "Longing, humorous, affectionate, and touched by unease.",
+            "pacing": "Four acts of ensemble conversation, with major changes often happening between scenes or offstage.",
+            "difficulty": "Approachable; a cast list helps readers follow the relationships and overlapping conversations.",
+            "length": "Full-length play in four acts; translation and performance time vary."
           },
           "themes": [
             {
