@@ -517,7 +517,7 @@
       "books": [
         {
           "title": "Trilce",
-          "description": "A landmark poetry collection by César Vallejo, bringing together the voice, images, and concerns of a major Peru writer.",
+          "description": "In this 1922 collection, Vallejo bends Spanish grammar, spelling, and punctuation into poems about time, memory, family, and vulnerability. The reader’s disorientation is part of the subject: the language itself strains against inherited ways of making sense.",
           "genres": [
             "Poetry"
           ],
@@ -547,7 +547,7 @@
         },
         {
           "title": "The Black Heralds",
-          "description": "A landmark poetry collection by César Vallejo, bringing together the voice, images, and concerns of a major Peru writer.",
+          "description": "Vallejo’s first collection moves among family affection, religious doubt, loneliness, and the shocks of ordinary suffering. Its title poem gives those inexplicable blows a memorable image, while the poems keep asking what faith and language can do in their aftermath.",
           "genres": [
             "Poetry"
           ],
@@ -594,7 +594,7 @@
       "books": [
         {
           "title": "The Word of the Mute",
-          "description": "A widely read work by Julio Ramón Ribeyro, bringing characters into contact with the history, social pressures, and imagination of Peru.",
+          "description": "This evolving collection gathers stories of people pushed to the edge of Peruvian social life: tenants, workers, children, and other figures whose private hopes rarely command public attention. Ribeyro’s restrained realism makes small reversals and humiliations carry lasting weight; contents vary across editions.",
           "genres": [
             "Literary Fiction"
           ],
@@ -641,7 +641,7 @@
       "books": [
         {
           "title": "Twenty Love Poems and a Song of Despair",
-          "description": "A landmark poetry collection by Pablo Neruda, bringing together the voice, images, and concerns of a major Chile writer.",
+          "description": "Across twenty poems and a concluding song, a youthful speaker moves through erotic desire, distance, memory, and loss. Natural images—night, wind, water, and landscape—are not scenery so much as the scale on which intimacy and heartbreak are felt.",
           "genres": [
             "Poetry"
           ],
@@ -671,7 +671,7 @@
         },
         {
           "title": "Canto General",
-          "description": "A landmark poetry collection by Pablo Neruda, bringing together the voice, images, and concerns of a major Chile writer.",
+          "description": "Neruda’s fifteen-part poetic history ranges across the American continent, from Indigenous landscapes and conquest to labor, political struggle, and exile. Its famous Machu Picchu sequence turns toward the unnamed builders of the stone city and asks whose lives monumental history leaves out.",
           "genres": [
             "Poetry"
           ],
@@ -718,7 +718,7 @@
       "books": [
         {
           "title": "Desolation",
-          "description": "A landmark poetry collection by Gabriela Mistral, bringing together the voice, images, and concerns of a major Chile writer.",
+          "description": "Mistral’s debut collection joins poetry and poetic prose in an emotionally wide-ranging book about desire, grief, motherhood, childhood, nature, and spiritual searching. Its intensity comes from a voice that can sound at once intimate, prayerful, and unsparing.",
           "genres": [
             "Poetry"
           ],
@@ -748,7 +748,7 @@
         },
         {
           "title": "Tala",
-          "description": "A landmark poetry collection by Gabriela Mistral, bringing together the voice, images, and concerns of a major Chile writer.",
+          "description": "Mistral’s 1938 collection is deliberately varied: thirteen sections move among grief, spiritual reflection, song, and sharply imagined voices. Its “América” poems engage Indigenous American presence and landscape, while the book’s many forms resist a single, settled portrait of the poet.",
           "genres": [
             "Poetry"
           ],
@@ -795,7 +795,7 @@
       "books": [
         {
           "title": "2666",
-          "description": "Four interlocking journeys lead toward a fictional Mexican border city and a series of unsolved murders.",
+          "description": "A circle of literary critics, a journalist, and others converge on Santa Teresa, a fictional Mexican border city where women have been murdered and the violence is barely acknowledged. Five linked sections move among literary obsession, power, and the difficulty of looking directly at atrocity.",
           "genres": [
             "Literary Fiction"
           ],
@@ -825,7 +825,7 @@
         },
         {
           "title": "The Savage Detectives",
-          "description": "Two young poets search for a vanished writer, in a sprawling novel assembled from many voices and decades.",
+          "description": "In 1970s Mexico City, young poets Arturo Belano and Ulises Lima set out to find a vanished writer. Their search becomes a sprawling, many-voiced account of literary ambition and exile, told through people whose lives cross theirs over decades and continents.",
           "genres": [
             "Literary Fiction"
           ],
@@ -855,7 +855,7 @@
         },
         {
           "title": "By Night in Chile",
-          "description": "A widely read work by Roberto Bolaño, bringing characters into contact with the history, social pressures, and imagination of Chile.",
+          "description": "On his deathbed, a Chilean priest delivers a single feverish defense of his life to a silent listener. His recollections of literary salons, church circles, and political upheaval expose the gap between cultivated taste and moral responsibility.",
           "genres": [
             "Literary Fiction"
           ],
@@ -902,7 +902,7 @@
       "books": [
         {
           "title": "The Obscene Bird of Night",
-          "description": "A widely read work by José Donoso, bringing characters into contact with the history, social pressures, and imagination of Chile.",
+          "description": "Humberto Peñaloza recounts a world centered on a decaying mansion whose residents and patrons seem to remake one another through stories, rituals, and fear. Donoso lets voices, bodies, identities, and timelines blur, turning the Gothic house into a form for class power and unstable reality.",
           "genres": [
             "Literary Fiction"
           ],
@@ -996,7 +996,7 @@
       "books": [
         {
           "title": "The Last Fog",
-          "description": "A widely read work by María Luisa Bombal, bringing characters into contact with the history, social pressures, and imagination of Chile.",
+          "description": "A young woman in an emotionally barren marriage recounts an encounter that may belong to memory, dream, or lived experience. Fog, erotic longing, and an unsettled first-person voice keep the boundary between inward fantasy and external reality deliberately uncertain.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1043,7 +1043,7 @@
       "books": [
         {
           "title": "The Shipyard",
-          "description": "A widely read work by Juan Carlos Onetti, bringing characters into contact with the history, social pressures, and imagination of Uruguay.",
+          "description": "Larsen returns to the invented city of Santa María and takes charge of a bankrupt shipyard whose grand plans are visibly collapsing. The rusting workplace becomes a stage for his attempt to make a life from a project everyone half-knows is a fiction.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1073,7 +1073,7 @@
         },
         {
           "title": "A Brief Life",
-          "description": "A widely read work by Juan Carlos Onetti, bringing characters into contact with the history, social pressures, and imagination of Uruguay.",
+          "description": "While coping with a failing marriage and uncertain work, Brausen begins inventing another life; the imagined story expands until it has its own inhabitants and geography. The novel folds one act of creation inside another and gives birth to Santa María, the city Onetti revisits in later books.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1120,7 +1120,7 @@
       "books": [
         {
           "title": "The Truce",
-          "description": "A widely read work by Mario Benedetti, bringing characters into contact with the history, social pressures, and imagination of Uruguay.",
+          "description": "In a diary that begins as he approaches retirement, widowed accountant Martín Santomé records the ordinary routines of work and family life. An unexpected new relationship interrupts his settled expectations and gives the novel its tender, provisional sense of reprieve.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1167,7 +1167,7 @@
       "books": [
         {
           "title": "The Flooded House",
-          "description": "A widely read work by Felisberto Hernández, bringing characters into contact with the history, social pressures, and imagination of Uruguay.",
+          "description": "A drifting narrator rows around a small island of plants and enters the strange, flooded world of Señora Margarita. Memory, suspicion, and dreamlike observation take the place of a conventional mystery, as household objects and rooms seem to acquire lives of their own.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1214,7 +1214,7 @@
       "books": [
         {
           "title": "I, the Supreme",
-          "description": "A widely read work by Augusto Roa Bastos, bringing characters into contact with the history, social pressures, and imagination of Paraguay.",
+          "description": "Roa Bastos stages a fictional dialogue between Paraguay’s nineteenth-century ruler Dr. Francia and his secretary, then lets forged documents, marginal notes, and competing voices unsettle who controls the historical record. The result is a darkly comic meditation on dictatorship and the power of language.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1244,7 +1244,7 @@
         },
         {
           "title": "Son of Man",
-          "description": "A widely read work by Augusto Roa Bastos, bringing characters into contact with the history, social pressures, and imagination of Paraguay.",
+          "description": "Nine linked stories and fragments follow Paraguayan lives across generations of upheaval, from the Francia dictatorship and the 1911 rebellion to the Chaco War. Recurring symbols connect otherwise separate voices, turning private endurance into a searching account of national history.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1291,7 +1291,7 @@
       "books": [
         {
           "title": "Men of Maize",
-          "description": "A widely read work by Miguel Ángel Asturias, bringing characters into contact with the history, social pressures, and imagination of Guatemala.",
+          "description": "Asturias fuses Indigenous Maya worldviews, myth, and shifting narrative voices in a novel about the clash between communities who regard maize as sacred and forces that treat land and crops as commodities. Its dreamlike form gives cultural memory and ecological loss equal weight.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1321,7 +1321,7 @@
         },
         {
           "title": "The President",
-          "description": "A widely read work by Miguel Ángel Asturias, bringing characters into contact with the history, social pressures, and imagination of Guatemala.",
+          "description": "In an unnamed capital ruled by an unseen President, surveillance, rumor, and arbitrary violence shape the choices of citizens drawn into the regime’s orbit. Multiple viewpoints assemble the dictator indirectly, making fear itself the novel’s organizing atmosphere.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1368,7 +1368,7 @@
       "books": [
         {
           "title": "Complete Works and Other Stories",
-          "description": "A widely read work by Augusto Monterroso, bringing characters into contact with the history, social pressures, and imagination of Guatemala.",
+          "description": "This English-language volume pairs two collections of Monterroso’s miniature fiction and essays, where fables, literary jokes, and surreal turns expose vanity in artistic and intellectual life. Its brevity is playful, but the humor often carries an unexpectedly humane edge.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1462,7 +1462,7 @@
       "books": [
         {
           "title": "País portátil",
-          "description": "A widely read work by Adriano González León, bringing characters into contact with the history, social pressures, and imagination of Venezuela.",
+          "description": "Andrés Barazarte’s movement through 1960s Caracas carries him through three interwoven layers: the immediate city, his recent political past, and the family history rooted in Trujillo. The fragmented structure makes private memory and Venezuela’s cycles of violence feel inseparable.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1509,7 +1509,7 @@
       "books": [
         {
           "title": "Raza de bronce",
-          "description": "A widely read work by Alcides Arguedas, bringing characters into contact with the history, social pressures, and imagination of Bolivia.",
+          "description": "Set around Lake Titicaca, this early Bolivian indigenista novel follows two Aymara young people whose hopes are constrained by the violence and exploitation of the hacienda system. Its landscape writing sits beside a stark account of colonial hierarchy; the title belongs to the period’s racialized vocabulary, not a neutral description of the people it depicts.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1556,7 +1556,7 @@
       "books": [
         {
           "title": "Felipe Delgado",
-          "description": "A widely read work by Jaime Sáenz, bringing characters into contact with the history, social pressures, and imagination of Bolivia.",
+          "description": "Across four parts, Felipe wanders through nighttime La Paz, pursuing a meaning that remains elusive as the city’s taverns, streets, and shadows become part of his inner life. Sáenz’s long novel turns the familiar capital into a setting for spiritual restlessness and estrangement.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3823,7 +3823,7 @@
       "books": [
         {
           "title": "Life: A User's Manual",
-          "description": "A widely read work by Georges Perec, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "On a June evening in 1975, Perec’s imaginary Paris apartment building becomes a map of its residents’ lives. Moving room by room, the novel gathers linked stories, objects, plans, and memories, including the long project of an Englishman who turns travel paintings into jigsaw puzzles. Its intricate structure makes the building itself feel like a puzzle assembled from human lives.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3886,19 +3886,19 @@
         "name": "Patrick Modiano",
         "country": "France",
         "region": "Europe",
-        "biography": "Patrick Modiano is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Patrick Modiano belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Patrick Modiano belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "Missing Person offers a starting point for encountering Patrick Modiano."
+        "biography": "Born 30 July 1945 in Boulogne-Billancourt, France. Modiano was born just after the Second World War to a French actress and an Italian Jewish father. His parents’ intermittent presence and the unsettled atmosphere of postwar Paris became recurring material in his fiction. He has written novels, screenplays, and children’s books, often returning to the Occupation and to people who are difficult to locate in the historical record. The Nobel Prize in Literature was awarded to him in 2014 for an art of memory that evokes human destinies and the world of the Occupation.",
+        "literary_period": "Contemporary French literature",
+        "literary_style": "Restrained, recursive narratives shaped by investigation, uncertainty, and remembered places",
+        "influences": "The Occupation, postwar Paris, crime fiction, and the gaps in family memory",
+        "major_themes": "Identity, memory, absence, displacement, and the unrecoverable past",
+        "historical_context": "His fiction returns to the German Occupation and its continuing effect on postwar identity and memory.",
+        "why_they_matter": "He made archival absence and uncertain personal history into central subjects of contemporary French fiction.",
+        "where_to_start": "Start with Missing Person for an identity mystery, or Dora Bruder for a documentary search rooted in a real life."
       },
       "books": [
         {
           "title": "Missing Person",
-          "description": "A widely read work by Patrick Modiano, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "A private detective wakes in Paris with no memory of his identity and tries to reconstruct a life from old addresses, documents, and people who may or may not recognize him. As the search reaches back toward the Occupation, Modiano makes memory feel less like a recovered archive than a trail that keeps breaking apart.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3906,28 +3906,28 @@
             "Dark"
           ],
           "content": {
-            "about": "A widely read work by Patrick Modiano, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Patrick Modiano wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Patrick Modiano is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "A private detective wakes in Paris with no memory of his identity and tries to reconstruct a life from old addresses, documents, and people who may or may not recognize him. As the search reaches back toward the Occupation, Modiano makes memory feel less like a recovered archive than a trail that keeps breaking apart.",
+            "historical_context": "The French title Rue des Boutiques Obscures (“Street of Dark Shops”) comes from a place associated with the detective’s uncertain past. The English title Missing Person emphasizes the search while shifting away from the original’s Parisian street-name imagery.",
+            "author_bio": "Born 30 July 1945 in Boulogne-Billancourt, France. Modiano was born just after the Second World War to a French actress and an Italian Jewish father. His parents’ intermittent presence and the unsettled atmosphere of postwar Paris became recurring material in his fiction. He has written novels, screenplays, and children’s books, often returning to the Occupation and to people who are difficult to locate in the historical record. The Nobel Prize in Literature was awarded to him in 2014 for an art of memory that evokes human destinies and the world of the Occupation.",
+            "atmosphere": "Noir and elusive, with a search for identity that continually opens new gaps.",
+            "pacing": "A gradual inquiry built from returns, associations, and incomplete clues.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory, identity, and history",
+              "description": "The French title Rue des Boutiques Obscures (“Street of Dark Shops”) comes from a place associated with the detective’s uncertain past. The English title Missing Person emphasizes the search while shifting away from the original’s Parisian street-name imagery."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power and moral responsibility",
+              "description": "Patrick Modiano places individual choices within social, political, or theological structures that shape their consequences."
             }
           ]
         },
         {
           "title": "Dora Bruder",
-          "description": "A widely read work by Patrick Modiano, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Modiano begins with a 1941 missing-person notice for fifteen-year-old Dora Bruder, then follows surviving records and Paris streets to trace her life during the Occupation. The book is both an investigation and a meditation on the limits of what can be known about someone erased by persecution.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3935,22 +3935,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Patrick Modiano, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Patrick Modiano wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Patrick Modiano is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Modiano begins with a 1941 missing-person notice for fifteen-year-old Dora Bruder, then follows surviving records and Paris streets to trace her life during the Occupation. The book is both an investigation and a meditation on the limits of what can be known about someone erased by persecution.",
+            "historical_context": "The book is structured around a real person and documentary traces. Modiano found only a few records of Dora, including her family’s missing-person notice and a deportation record; the gaps are acknowledged rather than filled with invented certainty.",
+            "author_bio": "Born 30 July 1945 in Boulogne-Billancourt, France. Modiano was born just after the Second World War to a French actress and an Italian Jewish father. His parents’ intermittent presence and the unsettled atmosphere of postwar Paris became recurring material in his fiction. He has written novels, screenplays, and children’s books, often returning to the Occupation and to people who are difficult to locate in the historical record. The Nobel Prize in Literature was awarded to him in 2014 for an art of memory that evokes human destinies and the world of the Occupation.",
+            "atmosphere": "Quiet, documentary, and elegiac, attentive to what the archive cannot say.",
+            "pacing": "An episodic investigation whose pauses and gaps are part of its method.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory, identity, and history",
+              "description": "The narrative’s restraint matters: Modiano does not pretend to know what Dora experienced during the days for which evidence is missing."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power and moral responsibility",
+              "description": "Patrick Modiano places individual choices within social, political, or theological structures that shape their consequences."
             }
           ]
         }
@@ -3961,19 +3961,19 @@
         "name": "Annie Ernaux",
         "country": "France",
         "region": "Europe",
-        "biography": "Annie Ernaux is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Annie Ernaux belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Annie Ernaux belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "The Years offers a starting point for encountering Annie Ernaux."
+        "biography": "Born Annie Duchesne on 1 September 1940 in Lillebonne, Normandy. Ernaux grew up in Yvetot, where her parents ran a café-grocery shop, and later became a teacher and writer. Her books transform experiences of class mobility, family, sexuality, shame, and memory into spare, often collective forms of life writing. A Man’s Place (La Place, 1983) recalls her father and the class distance between his world and her own education. The Years (Les Années, 2008) moves between personal memories and shared images of French life across decades. Ernaux received the 2022 Nobel Prize in Literature.",
+        "literary_period": "Contemporary French literature and life writing",
+        "literary_style": "Spare, controlled prose that moves between personal recollection and collective social history",
+        "influences": "Class experience, sociology, feminism, memory, and the French novel",
+        "major_themes": "Class, gender, shame, family, social mobility, memory, and time",
+        "historical_context": "Ernaux writes across postwar social change and draws attention to how education and class reshape family relationships.",
+        "why_they_matter": "She developed an influential form of autobiographical writing that makes private memory answer to collective history.",
+        "where_to_start": "Start with A Man’s Place for a concise family portrait, then The Years for a wider collective memoir."
       },
       "books": [
         {
           "title": "The Years",
-          "description": "A widely read work by Annie Ernaux, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Moving from the postwar years into the early twenty-first century, Ernaux assembles photographs, public events, slogans, songs, consumer objects, and remembered scenes into a collective life story. A singular “I” gives way to “we” and “she,” asking how individual memory is shaped by the language and images of an era.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3981,22 +3981,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Annie Ernaux, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Annie Ernaux wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Annie Ernaux is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Moving from the postwar years into the early twenty-first century, Ernaux assembles photographs, public events, slogans, songs, consumer objects, and remembered scenes into a collective life story. A singular “I” gives way to “we” and “she,” asking how individual memory is shaped by the language and images of an era.",
+            "historical_context": "The French title Les Années is simply “The Years,” but the book’s form treats time as collective: the reader encounters a life through shared images and phrases rather than a conventional first-person memoir.",
+            "author_bio": "Born Annie Duchesne on 1 September 1940 in Lillebonne, Normandy. Ernaux grew up in Yvetot, where her parents ran a café-grocery shop, and later became a teacher and writer. Her books transform experiences of class mobility, family, sexuality, shame, and memory into spare, often collective forms of life writing. A Man’s Place (La Place, 1983) recalls her father and the class distance between his world and her own education. The Years (Les Années, 2008) moves between personal memories and shared images of French life across decades. Ernaux received the 2022 Nobel Prize in Literature.",
+            "atmosphere": "Panoramic and associative, gathering social change through images and phrases.",
+            "pacing": "Moves in broad leaps across decades rather than through a conventional plot.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory, identity, and history",
+              "description": "The French title Les Années is simply “The Years,” but the book’s form treats time as collective: the reader encounters a life through shared images and phrases rather than a conventional first-person memoir."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power and moral responsibility",
+              "description": "Annie Ernaux places individual choices within social, political, or theological structures that shape their consequences."
             }
           ]
         },
@@ -4036,19 +4036,19 @@
         "name": "Geoffrey Chaucer",
         "country": "England",
         "region": "Europe",
-        "biography": "Geoffrey Chaucer is a England literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of England, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Geoffrey Chaucer belongs in a global reading map because these works show how literature from England has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Geoffrey Chaucer belongs in a global reading map because these works show how literature from England has shaped its language, memory, and public imagination.",
-        "where_to_start": "The Canterbury Tales offers a starting point for encountering Geoffrey Chaucer."
+        "biography": "Born around 1340 in London · died around 1400 in London. Chaucer worked in royal and diplomatic service as well as writing poetry, traveling in France and Italy and drawing on a wide range of literary traditions. His surviving records make his career unusually visible for a medieval writer, though many details of his life and the chronology of his works remain uncertain. The Canterbury Tales, written in Middle English in the late fourteenth century, remained unfinished at his death. Its pilgrims span social roles and voices, making the frame narrative a lively portrait of a changing English society.",
+        "literary_period": "Late medieval English literature",
+        "literary_style": "Varied narrative voices, satire, lively characterization, and a blend of courtly and popular forms",
+        "influences": "French and Italian literature, classical texts, court culture, and everyday social life",
+        "major_themes": "Class, gender, authority, storytelling, religion, and social performance",
+        "historical_context": "Chaucer wrote in the late fourteenth century, when English literature was developing amid French and Latin cultural influence.",
+        "why_they_matter": "He helped establish English as a literary language and created a frame narrative of enduring influence.",
+        "where_to_start": "Read the General Prologue first to meet the pilgrims and hear the range of Middle English voices."
       },
       "books": [
         {
           "title": "The Canterbury Tales",
-          "description": "A widely read work by Geoffrey Chaucer, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "A group of travelers on pilgrimage to Canterbury agree to tell stories along the way. Their tales range from comic fabliaux and romances to moral exempla, while the tellers’ voices, rivalries, and social positions create another story around the stories. Chaucer’s unfinished work gives a vivid cross-section of late medieval English life.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4056,22 +4056,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Geoffrey Chaucer, bringing characters into contact with the history, social pressures, and imagination of England.",
-            "historical_context": "The work reflects the literary and historical world in which Geoffrey Chaucer wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Geoffrey Chaucer is a England literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "A group of travelers on pilgrimage to Canterbury agree to tell stories along the way. Their tales range from comic fabliaux and romances to moral exempla, while the tellers’ voices, rivalries, and social positions create another story around the stories. Chaucer’s unfinished work gives a vivid cross-section of late medieval English life.",
+            "historical_context": "The pilgrimage to the shrine of Thomas Becket provides the frame for a varied collection of stories and voices. The poem survives in multiple manuscript arrangements and was left unfinished, so modern editions make editorial choices about order.",
+            "author_bio": "Born around 1340 in London · died around 1400 in London. Chaucer worked in royal and diplomatic service as well as writing poetry, traveling in France and Italy and drawing on a wide range of literary traditions. His surviving records make his career unusually visible for a medieval writer, though many details of his life and the chronology of his works remain uncertain. The Canterbury Tales, written in Middle English in the late fourteenth century, remained unfinished at his death. Its pilgrims span social roles and voices, making the frame narrative a lively portrait of a changing English society.",
+            "atmosphere": "Lively, varied, and socially observant, with comic and serious registers side by side.",
+            "pacing": "A sequence of tales framed by the pilgrims’ journey; the collection is unfinished.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory, identity, and history",
+              "description": "The pilgrimage to the shrine of Thomas Becket provides the frame for a varied collection of stories and voices. The poem survives in multiple manuscript arrangements and was left unfinished, so modern editions make editorial choices about order."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power and moral responsibility",
+              "description": "Geoffrey Chaucer places individual choices within social, political, or theological structures that shape their consequences."
             }
           ]
         }
@@ -4082,19 +4082,19 @@
         "name": "William Shakespeare",
         "country": "England",
         "region": "Europe",
-        "biography": "William Shakespeare is a England literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of England, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "William Shakespeare belongs in a global reading map because these works show how literature from England has shaped its language, memory, and public imagination.",
-        "why_they_matter": "William Shakespeare belongs in a global reading map because these works show how literature from England has shaped its language, memory, and public imagination.",
-        "where_to_start": "Hamlet offers a starting point for encountering William Shakespeare."
+        "biography": "Baptized 26 April 1564 in Stratford-upon-Avon · died 23 April 1616 in Stratford-upon-Avon. Shakespeare grew up in Stratford-upon-Avon and worked in London as an actor, playwright, and shareholder in a leading theatrical company. He became prosperous and well known in his lifetime, though the surviving record leaves gaps in his biography. His plays were written for performance in a commercial theater, where actors, staging, and audiences shaped their effects. Many plays appeared together in the 1623 First Folio, collected by fellow actors John Heminges and Henry Condell after his death.",
+        "literary_period": "Early modern English drama and poetry",
+        "literary_style": "Flexible blank verse, verbal invention, layered characterization, and theatrical awareness",
+        "influences": "Classical literature, English chronicle histories, popular theater, and contemporary performance",
+        "major_themes": "Power, family, love, ambition, grief, justice, illusion, and political legitimacy",
+        "historical_context": "Shakespeare wrote for the London stage during the Elizabethan and Jacobean eras; early printed versions of some plays differ substantially.",
+        "why_they_matter": "His plays transformed English drama and remain central to performance and literary study worldwide.",
+        "where_to_start": "Start with Hamlet for an inward revenge tragedy, Macbeth for compressed political horror, or The Tempest for a late romance."
       },
       "books": [
         {
           "title": "Hamlet",
-          "description": "A defining play by William Shakespeare, using conflict and performance to explore the pressures of its world.",
+          "description": "Prince Hamlet returns to the Danish court after his father’s death and encounters a command that changes his understanding of the family around him. As he tests what he has been told and how to act, the play joins a revenge plot to questions about grief, evidence, performance, and moral hesitation.",
           "genres": [
             "Drama"
           ],
@@ -4102,28 +4102,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A defining play by William Shakespeare, using conflict and performance to explore the pressures of its world.",
-            "historical_context": "The work reflects the literary and historical world in which William Shakespeare wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "William Shakespeare is a England literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Prince Hamlet returns to the Danish court after his father’s death and encounters a command that changes his understanding of the family around him. As he tests what he has been told and how to act, the play joins a revenge plot to questions about grief, evidence, performance, and moral hesitation.",
+            "historical_context": "Hamlet survives in three early printed versions—the 1603 First Quarto, 1604/05 Second Quarto, and 1623 First Folio—with meaningful differences. This quotation is from the Folger Shakespeare Library reading text.",
+            "author_bio": "Baptized 26 April 1564 in Stratford-upon-Avon · died 23 April 1616 in Stratford-upon-Avon. Shakespeare grew up in Stratford-upon-Avon and worked in London as an actor, playwright, and shareholder in a leading theatrical company. He became prosperous and well known in his lifetime, though the surviving record leaves gaps in his biography. His plays were written for performance in a commercial theater, where actors, staging, and audiences shaped their effects. Many plays appeared together in the 1623 First Folio, collected by fellow actors John Heminges and Henry Condell after his death.",
+            "atmosphere": "Introspective and tense, as grief and uncertainty become political danger.",
+            "pacing": "Measured and reflective, interrupted by sudden political and theatrical turns.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory, identity, and history",
+              "description": "Hamlet survives in three early printed versions—the 1603 First Quarto, 1604/05 Second Quarto, and 1623 First Folio—with meaningful differences. This quotation is from the Folger Shakespeare Library reading text."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power and moral responsibility",
+              "description": "William Shakespeare places individual choices within social, political, or theological structures that shape their consequences."
             }
           ]
         },
         {
           "title": "King Lear",
-          "description": "A defining play by William Shakespeare, using conflict and performance to explore the pressures of its world.",
+          "description": "An aging king divides his kingdom among his daughters according to their public declarations of love, setting a family crisis against a political one. As authority breaks apart, the play asks what justice and care mean when status, reason, and recognition fail.",
           "genres": [
             "Drama"
           ],
@@ -4131,28 +4131,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A defining play by William Shakespeare, using conflict and performance to explore the pressures of its world.",
-            "historical_context": "The work reflects the literary and historical world in which William Shakespeare wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "William Shakespeare is a England literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "An aging king divides his kingdom among his daughters according to their public declarations of love, setting a family crisis against a political one. As authority breaks apart, the play asks what justice and care mean when status, reason, and recognition fail.",
+            "historical_context": "King Lear exists in distinct Quarto and Folio versions, and modern editions differ in how they combine or separate them. This quotation follows the Folger Shakespeare Library reading text.",
+            "author_bio": "Baptized 26 April 1564 in Stratford-upon-Avon · died 23 April 1616 in Stratford-upon-Avon. Shakespeare grew up in Stratford-upon-Avon and worked in London as an actor, playwright, and shareholder in a leading theatrical company. He became prosperous and well known in his lifetime, though the surviving record leaves gaps in his biography. His plays were written for performance in a commercial theater, where actors, staging, and audiences shaped their effects. Many plays appeared together in the 1623 First Folio, collected by fellow actors John Heminges and Henry Condell after his death.",
+            "atmosphere": "Elemental and devastating, moving from public spectacle toward exposure and vulnerability.",
+            "pacing": "Builds from a public family decision into a wide-ranging tragedy of authority and exposure.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory, identity, and history",
+              "description": "King Lear exists in distinct Quarto and Folio versions, and modern editions differ in how they combine or separate them. This quotation follows the Folger Shakespeare Library reading text."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power and moral responsibility",
+              "description": "William Shakespeare places individual choices within social, political, or theological structures that shape their consequences."
             }
           ]
         },
         {
           "title": "Macbeth",
-          "description": "A defining play by William Shakespeare, using conflict and performance to explore the pressures of its world.",
+          "description": "After a prophecy suggests he will become king, Macbeth and Lady Macbeth turn ambition into action. Their rise brings fear, surveillance, and escalating violence, while Shakespeare makes the inner cost of power as central as the political struggle.",
           "genres": [
             "Drama"
           ],
@@ -4160,28 +4160,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A defining play by William Shakespeare, using conflict and performance to explore the pressures of its world.",
-            "historical_context": "The work reflects the literary and historical world in which William Shakespeare wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "William Shakespeare is a England literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "After a prophecy suggests he will become king, Macbeth and Lady Macbeth turn ambition into action. Their rise brings fear, surveillance, and escalating violence, while Shakespeare makes the inner cost of power as central as the political struggle.",
+            "historical_context": "The play draws on Holinshed’s Chronicles for its Scottish history but reshapes the material into a tight tragedy about ambition, legitimacy, and the consequences of violence.",
+            "author_bio": "Baptized 26 April 1564 in Stratford-upon-Avon · died 23 April 1616 in Stratford-upon-Avon. Shakespeare grew up in Stratford-upon-Avon and worked in London as an actor, playwright, and shareholder in a leading theatrical company. He became prosperous and well known in his lifetime, though the surviving record leaves gaps in his biography. His plays were written for performance in a commercial theater, where actors, staging, and audiences shaped their effects. Many plays appeared together in the 1623 First Folio, collected by fellow actors John Heminges and Henry Condell after his death.",
+            "atmosphere": "Dark, swift, and increasingly claustrophobic as ambition turns into fear.",
+            "pacing": "Compact and accelerating, with violence driving the action forward.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory, identity, and history",
+              "description": "The play draws on Holinshed’s Chronicles for its Scottish history but reshapes the material into a tight tragedy about ambition, legitimacy, and the consequences of violence."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power and moral responsibility",
+              "description": "William Shakespeare places individual choices within social, political, or theological structures that shape their consequences."
             }
           ]
         },
         {
           "title": "The Tempest",
-          "description": "A defining play by William Shakespeare, using conflict and performance to explore the pressures of its world.",
+          "description": "A shipwreck brings a royal party to an island where Prospero, its former ruler, lives with his daughter Miranda. He uses magic to arrange encounters that force old grievances into the open, while the play balances revenge, comic disorder, and the possibility of forgiveness.",
           "genres": [
             "Drama"
           ],
@@ -4189,22 +4189,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A defining play by William Shakespeare, using conflict and performance to explore the pressures of its world.",
-            "historical_context": "The work reflects the literary and historical world in which William Shakespeare wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "William Shakespeare is a England literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "A shipwreck brings a royal party to an island where Prospero, its former ruler, lives with his daughter Miranda. He uses magic to arrange encounters that force old grievances into the open, while the play balances revenge, comic disorder, and the possibility of forgiveness.",
+            "historical_context": "The Tempest is one of the few Shakespeare plays that survives in a single early printed text, the 1623 First Folio. Its island setting has invited many readings about power, colonization, and theatrical control; those readings are debates, not a single settled allegory.",
+            "author_bio": "Baptized 26 April 1564 in Stratford-upon-Avon · died 23 April 1616 in Stratford-upon-Avon. Shakespeare grew up in Stratford-upon-Avon and worked in London as an actor, playwright, and shareholder in a leading theatrical company. He became prosperous and well known in his lifetime, though the surviving record leaves gaps in his biography. His plays were written for performance in a commercial theater, where actors, staging, and audiences shaped their effects. Many plays appeared together in the 1623 First Folio, collected by fellow actors John Heminges and Henry Condell after his death.",
+            "atmosphere": "Dreamlike and theatrical, balancing wonder with questions of power and repair.",
+            "pacing": "A compact, carefully orchestrated sequence of encounters and revelations.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory, identity, and history",
+              "description": "The Tempest is one of the few Shakespeare plays that survives in a single early printed text, the 1623 First Folio. Its island setting has invited many readings about power, colonization, and theatrical control; those readings are debates, not a single settled allegory."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power and moral responsibility",
+              "description": "William Shakespeare places individual choices within social, political, or theological structures that shape their consequences."
             }
           ]
         }
@@ -4215,19 +4215,19 @@
         "name": "John Milton",
         "country": "England",
         "region": "Europe",
-        "biography": "John Milton is a England literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of England, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "John Milton belongs in a global reading map because these works show how literature from England has shaped its language, memory, and public imagination.",
-        "why_they_matter": "John Milton belongs in a global reading map because these works show how literature from England has shaped its language, memory, and public imagination.",
-        "where_to_start": "Paradise Lost offers a starting point for encountering John Milton."
+        "biography": "Born 9 December 1608 in London · died 8 November 1674 in London. Milton was educated at Cambridge and traveled in Italy before returning to England as the Civil Wars reshaped political life. He wrote prose defending political and religious causes and served the Commonwealth government as Latin Secretary. By the time he composed Paradise Lost after the Restoration, he was blind and dictated the poem to assistants and family members. The epic appeared in 1667 and was revised into twelve books in its 1674 edition.",
+        "literary_period": "Seventeenth-century English poetry and political writing",
+        "literary_style": "Learned, syntactically complex blank verse and elevated epic scale",
+        "influences": "Classical epic, the Bible, Renaissance humanism, and English political and religious debate",
+        "major_themes": "Freedom, obedience, authority, temptation, justice, mortality, and providence",
+        "historical_context": "Milton wrote through the English Civil Wars and Restoration; he composed Paradise Lost after becoming blind.",
+        "why_they_matter": "Paradise Lost reshaped the English epic and joined theological questions to political and literary form.",
+        "where_to_start": "Begin with Paradise Lost Book I, then continue through the epic with a reliable text and notes on its biblical and classical allusions."
       },
       "books": [
         {
           "title": "Paradise Lost",
-          "description": "A widely read work by John Milton, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "Milton retells the biblical Fall of humankind as a cosmic epic of rebellion, temptation, and loss. The poem moves between Heaven, Hell, and Eden, giving theological questions dramatic scale while asking how freedom, obedience, and responsibility can coexist.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4235,22 +4235,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by John Milton, bringing characters into contact with the history, social pressures, and imagination of England.",
-            "historical_context": "The work reflects the literary and historical world in which John Milton wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "John Milton is a England literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Milton retells the biblical Fall of humankind as a cosmic epic of rebellion, temptation, and loss. The poem moves between Heaven, Hell, and Eden, giving theological questions dramatic scale while asking how freedom, obedience, and responsibility can coexist.",
+            "historical_context": "Paradise Lost first appeared in ten books in 1667 and was reorganized into twelve books for the 1674 edition. Milton’s subtitle describes it as a poem about the first disobedience and the loss of Eden.",
+            "author_bio": "Born 9 December 1608 in London · died 8 November 1674 in London. Milton was educated at Cambridge and traveled in Italy before returning to England as the Civil Wars reshaped political life. He wrote prose defending political and religious causes and served the Commonwealth government as Latin Secretary. By the time he composed Paradise Lost after the Restoration, he was blind and dictated the poem to assistants and family members. The epic appeared in 1667 and was revised into twelve books in its 1674 edition.",
+            "atmosphere": "Elevated and argumentative, with cosmic scale and intricate poetic syntax.",
+            "pacing": "An expansive epic in twelve books; allusions and syntax invite slow reading.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Memory, identity, and history",
+              "description": "Paradise Lost first appeared in ten books in 1667 and was reorganized into twelve books for the 1674 edition. Milton’s subtitle describes it as a poem about the first disobedience and the loss of Eden."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Power and moral responsibility",
+              "description": "John Milton places individual choices within social, political, or theological structures that shape their consequences."
             }
           ]
         }
@@ -4273,7 +4273,7 @@
       "books": [
         {
           "title": "Robinson Crusoe",
-          "description": "A widely read work by Daniel Defoe, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "A young Englishman’s refusal of a settled life leads to shipwreck and decades of self-reliance on a remote island. Told as Crusoe’s own account, the novel mixes practical survival detail with questions of providence, labor, and the colonial assumptions of its age.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4319,7 +4319,7 @@
       "books": [
         {
           "title": "Emma",
-          "description": "A widely read work by Jane Austen, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "Comfortable in money and position, Emma Woodhouse treats matchmaking as an amusement and confidently interprets the lives around her. Austen’s close, ironic narration lets readers see how Emma’s flattering theories about other people can outpace what she actually knows.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4365,7 +4365,7 @@
       "books": [
         {
           "title": "David Copperfield",
-          "description": "A widely read work by Charles Dickens, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "David tells the story of his life from childhood into adulthood, moving through family loss, exploitative work, school, friendship, and the search for a vocation. Dickens balances comic characters and reversals with a sharp account of how money and status shape a child’s choices.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4411,7 +4411,7 @@
       "books": [
         {
           "title": "Jane Eyre",
-          "description": "An orphaned young woman seeks independence and belonging while working as a governess at Thornfield Hall.",
+          "description": "Orphaned Jane Eyre grows up under the control of unkind relatives and a harsh school before becoming governess at Thornfield Hall. Her growing attachment to its master tests the independence she has fought to build, in a first-person novel about conscience, class, gender, and the right to be treated as an equal.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4457,7 +4457,7 @@
       "books": [
         {
           "title": "Middlemarch",
-          "description": "A richly connected community of provincial lives, marriages, ambitions, and reforms unfolds in a changing English town.",
+          "description": "In the fictional English town of Middlemarch, Dorothea Brooke, Dr. Tertius Lydgate, and a wide circle of neighbors pursue marriage, vocation, reform, money, and recognition. Eliot interweaves their private choices into a whole community, creating a searching portrait of sympathy, ambition, and the limits people place on one another.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4503,7 +4503,7 @@
       "books": [
         {
           "title": "Tess of the d'Urbervilles",
-          "description": "A widely read work by Thomas Hardy, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "Tess Durbeyfield’s rural family sees a supposed aristocratic connection as a route to security, but class, gender, and unequal power shape what follows. Hardy sets her intimate story against the beauty and hardship of Wessex and challenges the moral judgments imposed on women.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4532,7 +4532,7 @@
         },
         {
           "title": "Jude the Obscure",
-          "description": "A widely read work by Thomas Hardy, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "Jude Fawley, a working-class boy drawn to learning, imagines a future at Christminster, Hardy’s fictional Oxford. As adult responsibilities and social rules narrow that ambition, the novel tests the costs of class barriers and restrictive ideas about education, marriage, and respectability.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4578,7 +4578,7 @@
       "books": [
         {
           "title": "To the Lighthouse",
-          "description": "A widely read work by Virginia Woolf, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "At a family’s summer house on the Isle of Skye, a promised trip to a nearby lighthouse becomes a point around which domestic hopes, friction, and memory gather. Woolf shifts between minds and across years, making changes in family life and the passage of time part of the novel’s form.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4607,7 +4607,7 @@
         },
         {
           "title": "Mrs Dalloway",
-          "description": "A widely read work by Virginia Woolf, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "On a single June day in postwar London, Clarissa Dalloway prepares to host an evening party while the city’s streets bring her into contact with memory, social expectation, and other lives. Woolf’s shifting point of view links Clarissa’s inward reflections with those of Septimus Smith, a veteran struggling after the war.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4636,7 +4636,7 @@
         },
         {
           "title": "The Waves",
-          "description": "A widely read work by Virginia Woolf, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "Six friends’ voices carry the novel from childhood toward old age, interrupted by brief passages tracing the sun’s movement across a day. Woolf’s most formally experimental novel lets interior speech, image, and rhythm do much of the work usually assigned to a conventional narrator.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4682,7 +4682,7 @@
       "books": [
         {
           "title": "Women in Love",
-          "description": "A widely read work by D. H. Lawrence, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "Sisters Ursula and Gudrun Brangwen encounter the school inspector Rupert Birkin and the industrialist Gerald Crich, whose relationships place the women’s ambitions alongside intense questions of intimacy, power, and independence. Lawrence sets these private negotiations amid a society unsettled by industrial wealth and the approach of war.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4711,7 +4711,7 @@
         },
         {
           "title": "Sons and Lovers",
-          "description": "A widely read work by D. H. Lawrence, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "Growing up in a Nottinghamshire mining family, Paul Morel is drawn into a close emotional bond with his mother while trying to form adult relationships of his own. Lawrence grounds the conflict in the physical world of colliery work and working-class family life, drawing on—but reshaping—his own early surroundings.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4757,7 +4757,7 @@
       "books": [
         {
           "title": "Howards End",
-          "description": "A widely read work by E. M. Forster, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "The lives of the intellectual Schlegel sisters, the wealthy Wilcox family, and clerk Leonard Bast intersect around questions of class, culture, and who gets to feel at home in England. The country house named in the title becomes a quiet center for a novel concerned with the divide between public power and personal connection.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4786,7 +4786,7 @@
         },
         {
           "title": "A Passage to India",
-          "description": "A widely read work by E. M. Forster, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "When Adela Quested and Mrs. Moore visit the fictional city of Chandrapore, their attempt to know India is shaped by the unequal structures of British rule. A disputed visit to the Marabar Caves strains friendships and exposes the distance between individual goodwill and colonial institutions.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4832,7 +4832,7 @@
       "books": [
         {
           "title": "Nineteen Eighty-Four",
-          "description": "A widely read work by George Orwell, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "In Airstrip One, Winston Smith works at the Ministry of Truth, revising the record to fit the Party’s changing account of reality. His private attempt to hold on to memory and independent thought unfolds under surveillance and coercion, in a novel that examines how political power reaches into language and belief.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4861,7 +4861,7 @@
         },
         {
           "title": "Animal Farm",
-          "description": "A widely read work by George Orwell, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "After the animals drive Mr Jones from Manor Farm, their effort to build a fairer society is reshaped by the pigs who take control. Orwell’s fable follows the revolution’s changing rules and promises, using a farmyard story to explore propaganda, political betrayal, and the concentration of power.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4907,7 +4907,7 @@
       "books": [
         {
           "title": "The Lord of the Rings",
-          "description": "A small fellowship sets out to destroy a powerful ring before its maker can reclaim it and dominate Middle-earth.",
+          "description": "When Frodo inherits a ring that Sauron is seeking, he leaves the Shire with a small fellowship charged with carrying it toward Mordor and destroying it. The journey ranges across Middle-earth and tests how friendship, courage, pity, and resistance hold up against the lure of power.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4953,7 +4953,7 @@
       "books": [
         {
           "title": "The Sea, the Sea",
-          "description": "A widely read work by Iris Murdoch, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "Retired theatre director Charles Arrowby settles in a remote coastal house and begins writing his memoirs, expecting solitude to give him command over his past. An unexpected reunion unsettles that self-image, while the sea and the people around him resist being made into parts of his private drama.",
           "genres": [
             "Literary Fiction"
           ],
@@ -4999,7 +4999,7 @@
       "books": [
         {
           "title": "A Clockwork Orange",
-          "description": "A widely read work by Anthony Burgess, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "Alex, a teenage narrator in a near-future city, recounts his gang’s violence and the state’s attempt to make him harmless through behavioral conditioning. Burgess’s invented slang, Nadsat, lets readers hear Alex’s world from inside while the novel weighs freedom, punishment, and the possibility of moral choice.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5045,7 +5045,7 @@
       "books": [
         {
           "title": "The Drowned World",
-          "description": "A widely read work by J. G. Ballard, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "In a future where rising temperatures have flooded much of the world, biologist Robert Kerans joins a small scientific team in a partly submerged London. As the landscape turns tropical and their mission grows less certain, Ballard makes ecological catastrophe a setting for questions about memory, adaptation, and the pull of deep time.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5074,7 +5074,7 @@
         },
         {
           "title": "Crash",
-          "description": "A widely read work by J. G. Ballard, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "After a serious car accident, a film producer named James Ballard becomes entangled with Vaughan, a former television scientist who studies and reenacts crashes. The novel turns the modern car and its engineered violence into an unsettling inquiry into technology, desire, celebrity, and the stories people build around injury.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5120,7 +5120,7 @@
       "books": [
         {
           "title": "Wolf Hall",
-          "description": "A widely read work by Hilary Mantel, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "Set in the court of Henry VIII, the novel follows Thomas Cromwell’s rise from a violent childhood into the center of English political life. Mantel filters the Reformation and the king’s effort to end his first marriage through Cromwell’s quick, watchful consciousness, giving familiar history the pace and uncertainty of lived experience.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5149,7 +5149,7 @@
         },
         {
           "title": "Bring Up the Bodies",
-          "description": "A widely read work by Hilary Mantel, bringing characters into contact with the history, social pressures, and imagination of England.",
+          "description": "In this sequel to Wolf Hall, Thomas Cromwell remains at the center of Henry VIII’s court as the king’s marriage and the question of succession become matters of state. Mantel follows the machinery of political favor and accusation through Cromwell’s perspective, where intimate knowledge and strategic calculation are hard to separate.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5195,7 +5195,7 @@
       "books": [
         {
           "title": "Selected Poems",
-          "description": "A landmark poetry collection by Robert Burns, bringing together the voice, images, and concerns of a major Scotland writer.",
+          "description": "Burns’s poems and songs move between love, work, friendship, satire, class, and Scottish identity, shifting between Scots and English. The exact contents depend on the edition, so this entry describes the poet’s range rather than implying a fixed anthology.",
           "genres": [
             "Poetry"
           ],
@@ -5241,7 +5241,7 @@
       "books": [
         {
           "title": "Ivanhoe",
-          "description": "A widely read work by Walter Scott, bringing characters into contact with the history, social pressures, and imagination of Scotland.",
+          "description": "In medieval England, the knight Wilfred of Ivanhoe returns from the Crusades to a kingdom divided by conflict between Norman rulers and Saxon subjects. Scott mixes tournaments, romance, and political struggle, while using the imagined past to examine the history and identity of his own era.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5287,7 +5287,7 @@
       "books": [
         {
           "title": "Treasure Island",
-          "description": "A widely read work by Robert Louis Stevenson, bringing characters into contact with the history, social pressures, and imagination of Scotland.",
+          "description": "When young Jim Hawkins comes into possession of a map, he joins a voyage in search of buried treasure. The expedition brings him into the company of Long John Silver, whose charm and shifting loyalties make the journey as much a test of judgment as an adventure at sea.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5316,7 +5316,7 @@
         },
         {
           "title": "Strange Case of Dr Jekyll and Mr Hyde",
-          "description": "A widely read work by Robert Louis Stevenson, bringing characters into contact with the history, social pressures, and imagination of Scotland.",
+          "description": "Lawyer Gabriel Utterson investigates the troubling connection between his respectable friend Dr Henry Jekyll and the violent Edward Hyde. Stevenson’s compact mystery gradually turns the puzzle into a study of divided identity, secrecy, and the costs of trying to separate parts of the self.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5362,7 +5362,7 @@
       "books": [
         {
           "title": "The Private Memoirs and Confessions of a Justified Sinner",
-          "description": "A personal account by James Hogg that turns memory and lived experience into a portrait of a changing world.",
+          "description": "An unnamed editor’s account of a Scottish family is followed by the supposed memoir of Robert Wringhim, whose strict religious beliefs lead him to view his actions as divinely justified. The two narratives conflict, leaving readers to weigh fanaticism, self-deception, and the possibility of a supernatural explanation.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5408,7 +5408,7 @@
       "books": [
         {
           "title": "The Prime of Miss Jean Brodie",
-          "description": "A widely read work by Muriel Spark, bringing characters into contact with the history, social pressures, and imagination of Scotland.",
+          "description": "In 1930s Edinburgh, charismatic teacher Jean Brodie selects a small group of pupils for an education shaped by her own tastes, romances, and political opinions. Spark’s shifting chronology and dry wit let readers see the girls’ memories alongside Brodie’s certainty, turning a school story into an inquiry into influence and loyalty.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5454,7 +5454,7 @@
       "books": [
         {
           "title": "How Late It Was, How Late",
-          "description": "A widely read work by James Kelman, bringing characters into contact with the history, social pressures, and imagination of Scotland.",
+          "description": "After a weekend he can barely remember, Glaswegian Sammy Samuels wakes in custody and discovers that he has been beaten and is blind. The novel follows his effort to make sense of what happened and navigate the systems that now govern his life, in a voice shaped by working-class Glasgow speech and an unbroken stream of thought.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5500,7 +5500,7 @@
       "books": [
         {
           "title": "Gulliver's Travels",
-          "description": "A widely read work by Jonathan Swift, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "Ship’s surgeon Lemuel Gulliver recounts voyages that carry him among tiny Lilliputians, giants in Brobdingnag, philosophers in Laputa, and rational horses in the land of the Houyhnhnms. Swift turns the travel narrative into a widening satire on politics, science, status, and human self-regard.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5546,7 +5546,7 @@
       "books": [
         {
           "title": "The Picture of Dorian Gray",
-          "description": "A widely read work by Oscar Wilde, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "When artist Basil Hallward paints the beautiful Dorian Gray, Dorian fears that age and experience will mark him while the portrait remains young. A wish gives that fear a disturbing form, and Wilde uses the Gothic premise to examine influence, beauty, art, pleasure, and responsibility.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5575,7 +5575,7 @@
         },
         {
           "title": "The Importance of Being Earnest",
-          "description": "A defining play by Oscar Wilde, using conflict and performance to explore the pressures of its world.",
+          "description": "In Wilde’s comedy, Jack Worthing and Algernon Moncrieff each invent an alternate identity to escape social duties, only to find that their deceptions entangle courtship, family history, and the judgment of formidable Lady Bracknell. The play’s polished wordplay punctures Victorian ideas of respectability and romantic seriousness.",
           "genres": [
             "Drama"
           ],
@@ -5621,7 +5621,7 @@
       "books": [
         {
           "title": "Ulysses",
-          "description": "A widely read work by James Joyce, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "On 16 June 1904, Leopold Bloom moves through Dublin’s streets while Stephen Dedalus searches for a place in the world; their paths eventually intersect. Joyce recasts the architecture of Homer’s Odyssey as one ordinary day, using radically different styles to make the city, its inhabitants, and their thoughts the novel’s epic scale.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5650,7 +5650,7 @@
         },
         {
           "title": "Dubliners",
-          "description": "A widely read work by James Joyce, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "These fifteen stories follow people at different ages and stations in Dublin, from childhood and adolescence to family life, public politics, and death. Their small encounters and missed chances build a portrait of a city shaped by habit, memory, social pressure, and moments of recognition.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5679,7 +5679,7 @@
         },
         {
           "title": "A Portrait of the Artist as a Young Man",
-          "description": "A widely read work by James Joyce, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "Stephen Dedalus grows from a child hearing family stories into a young man testing the claims of home, school, religion, and nation. Joyce lets the prose change with Stephen’s growing awareness, making the novel both a coming-of-age story and an experiment in how language shapes a self.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5708,7 +5708,7 @@
         },
         {
           "title": "Finnegans Wake",
-          "description": "A widely read work by James Joyce, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "Across a night of dreamlike transformations, the novel circles Humphrey Chimpden Earwicker, his family, and the shifting stories of Dublin and human history. Joyce’s multilingual wordplay, portmanteaus, and recurring patterns make sound and association carry meaning alongside plot.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5754,7 +5754,7 @@
       "books": [
         {
           "title": "The Tower",
-          "description": "A widely read work by W. B. Yeats, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "In this collection, Yeats writes from the medieval tower house he bought in County Galway, where age, desire, Irish history, and the life of the imagination meet. The poems move between intimate memory and public legend, in a late style that is at once argumentative, musical, and unsparing.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5783,7 +5783,7 @@
         },
         {
           "title": "Selected Poems",
-          "description": "A landmark poetry collection by W. B. Yeats, bringing together the voice, images, and concerns of a major Ireland writer.",
+          "description": "This selection follows Yeats’s changing poetic voice, from early poems shaped by Irish myth and dreamlike imagery to later work marked by political argument, history, aging, and formal compression. Contents and textual choices vary by editor, so the particular selection depends on the edition.",
           "genres": [
             "Poetry"
           ],
@@ -5829,7 +5829,7 @@
       "books": [
         {
           "title": "Waiting for Godot",
-          "description": "A defining play by Samuel Beckett, using conflict and performance to explore the pressures of its world.",
+          "description": "On a bare country road, Vladimir and Estragon pass the time together while waiting for someone called Godot. Their jokes, quarrels, routines, and brief encounters make the play’s small actions carry questions about time, companionship, uncertainty, and what it means to keep waiting.",
           "genres": [
             "Drama"
           ],
@@ -5858,7 +5858,7 @@
         },
         {
           "title": "Molloy",
-          "description": "A widely read work by Samuel Beckett, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "The novel begins with Molloy in a room, trying to explain how he arrived there, then shifts to Moran, a detective sent to find him. Their accounts loosen the boundaries between searcher and sought, memory and invention, as Beckett turns movement, bodily need, and narration into a darkly comic inquiry.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5887,7 +5887,7 @@
         },
         {
           "title": "The Unnamable",
-          "description": "A widely read work by Samuel Beckett, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "A voice speaks from an uncertain position, attempting to identify itself while generating and dismantling stories about figures it may or may not be. The novel pares narrative down to language, contradiction, and the pressure to continue speaking, making the reader share its unsettled search for a speaker.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5933,7 +5933,7 @@
       "books": [
         {
           "title": "At Swim-Two-Birds",
-          "description": "A widely read work by Flann O'Brien, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "An unnamed Dublin student spends his days in bed and writes a novel in which a writer invents characters who begin to resist their creator. The student’s manuscript, Irish legend, pub talk, and stories nested inside stories collide in a comic experiment about authorship, authority, and the unruly life of fiction.",
           "genres": [
             "Literary Fiction"
           ],
@@ -5979,7 +5979,7 @@
       "books": [
         {
           "title": "The Sea",
-          "description": "A widely read work by John Banville, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "After his wife’s death, art historian Max Morden returns to the seaside place where he spent a formative childhood summer. In the rhythms of recollection, the present-day retreat and the remembered holiday begin to overlap, as Banville explores grief, desire, memory, and the stories people tell about their own past.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6025,7 +6025,7 @@
       "books": [
         {
           "title": "Death of a Naturalist",
-          "description": "A widely read work by Seamus Heaney, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "Heaney’s first collection is rooted in rural County Derry: farm work, family memory, local speech, and the close observation of fields and creatures. Its childhood scenes can be sensuous and playful, but they also register how growing knowledge changes a person’s relation to the natural world.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6054,7 +6054,7 @@
         },
         {
           "title": "North",
-          "description": "A widely read work by Seamus Heaney, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "In this 1975 collection, Heaney turns to the archaeology and legends of northern Europe alongside the Irish landscape and the violence of the Troubles. The poems ask how a poet can inherit history and respond to contemporary conflict without reducing either to a simple political answer.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6100,7 +6100,7 @@
       "books": [
         {
           "title": "The Country Girls",
-          "description": "A widely read work by Edna O'Brien, bringing characters into contact with the history, social pressures, and imagination of Ireland.",
+          "description": "Caithleen Brady and her spirited friend Baba leave their rural Irish home for convent school and, later, Dublin, where friendship and first love meet the limits placed on young women. O’Brien’s intimate, sharply observant narration captures both the pull of escape and the attachments the girls carry with them.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6146,7 +6146,7 @@
       "books": [
         {
           "title": "Faust",
-          "description": "A widely read work by Johann Wolfgang von Goethe, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "Dissatisfied with the limits of book learning, the scholar Faust seeks a fuller experience of life and enters a dangerous bargain with Mephistopheles. Goethe’s verse drama ranges from private desire to myth, politics, and questions of human striving; its two parts reflect a work the author returned to across much of his career.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6175,7 +6175,7 @@
         },
         {
           "title": "The Sorrows of Young Werther",
-          "description": "A widely read work by Johann Wolfgang von Goethe, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "In a sequence of letters to his friend Wilhelm, the young Werther describes his delight in nature, his encounters with local society, and his growing love for Lotte, who is engaged to another man. Goethe makes the reader inhabit Werther’s intense, shifting perspective while also showing how class and social convention narrow his choices.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6221,7 +6221,7 @@
       "books": [
         {
           "title": "William Tell",
-          "description": "A widely read work by Friedrich Schiller, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "In Schiller’s play, Swiss communities living under Habsburg rule resist the governor Gessler’s authority, while the legendary marksman William Tell is drawn into the conflict. The drama combines family life, local alliances, and a growing freedom movement; it reshapes a national legend rather than offering verified medieval history.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6267,7 +6267,7 @@
       "books": [
         {
           "title": "The Magic Mountain",
-          "description": "A young man’s planned short visit to a Swiss sanatorium stretches into an absorbing encounter with illness, time, and ideas.",
+          "description": "Hans Castorp travels to a Swiss sanatorium intending to visit his cousin for three weeks, but the enclosed mountain community gradually changes his sense of time and of the world below. Through its patients’ arguments about politics, science, illness, love, and death, Mann turns a stay in a clinic into a broad portrait of prewar European ideas.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6296,7 +6296,7 @@
         },
         {
           "title": "Buddenbrooks",
-          "description": "A widely read work by Thomas Mann, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "Across several generations, the Buddenbrook family’s fortunes rise and shift in the mercantile city of Lübeck. Mann follows its members through business, marriage, education, and social change, building an intimate family story into a portrait of a German bourgeois world in transition.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6325,7 +6325,7 @@
         },
         {
           "title": "Death in Venice",
-          "description": "A widely read work by Thomas Mann, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "The disciplined writer Gustav von Aschenbach travels to Venice for a change of scene, where an encounter with a Polish boy unsettles his guarded habits and ideals of artistic control. As the city’s beauty and an unseen danger gather around him, Mann examines desire, aging, self-command, and the stories artists tell themselves.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6371,7 +6371,7 @@
       "books": [
         {
           "title": "Steppenwolf",
-          "description": "A widely read work by Hermann Hesse, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "Harry Haller, a solitary scholar who calls himself the Steppenwolf, keeps an editor’s account of his life beside his own unsettling notes. As his alienation from respectable bourgeois society deepens, the novel’s shifting voices and a mysterious “Magic Theater” challenge his belief that a person can be divided into only two selves.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6400,7 +6400,7 @@
         },
         {
           "title": "Siddhartha",
-          "description": "A widely read work by Hermann Hesse, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "In ancient India, Siddhartha leaves the secure world of his Brahmin upbringing to test competing paths to understanding, alongside his friend Govinda. He meets ascetic seekers, the Buddha, and people living an ordinary worldly life; Hesse’s novel asks what can be learned from experience that no teacher can simply hand down.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6429,7 +6429,7 @@
         },
         {
           "title": "The Glass Bead Game",
-          "description": "A widely read work by Hermann Hesse, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "In a distant future, the secluded intellectual province of Castalia devotes itself to scholarship and to the Glass Bead Game, an ambitious art of joining ideas from music, mathematics, and other fields. The novel follows Joseph Knecht’s education and growing unease with a life of learning protected from the wider world.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6475,7 +6475,7 @@
       "books": [
         {
           "title": "The Tin Drum",
-          "description": "A widely read work by Günter Grass, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "Oskar Matzerath tells his story from a hospital institution, beginning with his decision as a child to stop growing and the tin drum he uses to answer the adult world. Through his deliberately unreliable voice, grotesque comedy, and the city of Danzig, Grass turns a family story into a jagged reckoning with German history and memory.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6521,7 +6521,7 @@
       "books": [
         {
           "title": "The Lost Honour of Katharina Blum",
-          "description": "A widely read work by Heinrich Böll, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "After a chance encounter draws housekeeper Katharina Blum into a tabloid’s orbit, reporters turn fragments of her private life into a public story. Böll’s tightly framed account examines how sensational reporting, political suspicion, and violations of privacy can distort a person’s reputation and choices.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6567,7 +6567,7 @@
       "books": [
         {
           "title": "Austerlitz",
-          "description": "A widely read work by W. G. Sebald, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "An unnamed narrator meets Jacques Austerlitz, an architectural historian whose conversations range across Europe’s stations, fortresses, and institutions. As Austerlitz tries to understand his own past, Sebald’s image-rich, digressive narrative follows the fragile links between personal memory, displacement, and the histories that places preserve.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6596,7 +6596,7 @@
         },
         {
           "title": "The Rings of Saturn",
-          "description": "A widely read work by W. G. Sebald, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "After a walking tour through Suffolk, a first-person narrator lets the county’s coast, villages, and buildings open into stories of natural history, empire, literature, and loss. Part travel narrative and part meditation, the book follows the associations of a solitary walk rather than a conventional plot.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6642,7 +6642,7 @@
       "books": [
         {
           "title": "Berlin Alexanderplatz",
-          "description": "A widely read work by Alfred Döblin, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "Freshly released from prison in Weimar Berlin, Franz Biberkopf resolves to live honestly, but the city’s noise, temptations, and shifting alliances repeatedly test that promise. Döblin makes Berlin itself a force in the story, using street speech, headlines, advertisements, songs, and abrupt changes of voice to build a restless urban panorama.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6688,7 +6688,7 @@
       "books": [
         {
           "title": "Cassandra",
-          "description": "A widely read work by Christa Wolf, bringing characters into contact with the history, social pressures, and imagination of Germany.",
+          "description": "In the final hours before Troy falls, the prophet Cassandra looks back on the choices that have brought her to the city’s gates. Wolf retells the myth from the woman whose warnings are dismissed, using her inward monologue to examine war, power, patriarchy, and the pressure to speak honestly inside a compromised society.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6734,7 +6734,7 @@
       "books": [
         {
           "title": "The Man Without Qualities",
-          "description": "A widely read work by Robert Musil, bringing characters into contact with the history, social pressures, and imagination of Austria.",
+          "description": "In Vienna in 1913, mathematician and former soldier Ulrich is drawn into an official effort to plan a grand celebration for Emperor Franz Joseph’s approaching jubilee. As aristocrats, officials, and intellectuals debate the meaning of their age, Musil’s unfinished novel turns the committee into a sharp, comic lens on a society nearing the end of its imperial world.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6780,7 +6780,7 @@
       "books": [
         {
           "title": "Beware of Pity",
-          "description": "A widely read work by Stefan Zweig, bringing characters into contact with the history, social pressures, and imagination of Austria.",
+          "description": "At a military post on the eve of the First World War, young cavalry officer Anton Hofmiller makes a social mistake that draws him into the household of a wealthy family. His sympathy for Edith, the daughter who lives with a disability, gradually entangles him in questions of pride, responsibility, and the difference between compassion and pity.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6809,7 +6809,7 @@
         },
         {
           "title": "The World of Yesterday",
-          "description": "A personal account by Stefan Zweig that turns memory and lived experience into a portrait of a changing world.",
+          "description": "Writing in exile, Stefan Zweig recalls the secure, cosmopolitan Vienna of his youth and follows its transformation through war, political upheaval, and the collapse of the world he had known. The memoir joins a personal life story to a witness’s account of European culture and the forces that shattered it.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6855,7 +6855,7 @@
       "books": [
         {
           "title": "The Radetzky March",
-          "description": "A widely read work by Joseph Roth, bringing characters into contact with the history, social pressures, and imagination of Austria.",
+          "description": "Across three generations of the Trotta family, Roth traces the fortunes of an Austrian military household as the Habsburg Empire moves toward its end. The family’s private loyalties and inherited sense of duty make this intimate saga a portrait of a larger world losing its old certainties.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6901,7 +6901,7 @@
       "books": [
         {
           "title": "Malina",
-          "description": "A widely read work by Ingeborg Bachmann, bringing characters into contact with the history, social pressures, and imagination of Austria.",
+          "description": "In Vienna, an unnamed woman writer shares a life and apartment with Malina while remaining emotionally bound to Ivan. The novel moves among intimate dialogue, memory, dream, and interior monologue, testing the limits of language as it explores love, identity, gender, and the persistence of violence beneath ordinary life.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6947,7 +6947,7 @@
       "books": [
         {
           "title": "Correction",
-          "description": "A widely read work by Thomas Bernhard, bringing characters into contact with the history, social pressures, and imagination of Austria.",
+          "description": "After an illness, an unnamed narrator returns to Austria and begins sorting the papers left by his friend Roithamer, a brilliant scientist. The papers circle around Roithamer’s exacting architectural project—a cone built for his sister—and the relentless revisions through which he tried to make an idea perfect.",
           "genres": [
             "Literary Fiction"
           ],
@@ -6976,7 +6976,7 @@
         },
         {
           "title": "Extinction",
-          "description": "A widely read work by Thomas Bernhard, bringing characters into contact with the history, social pressures, and imagination of Austria.",
+          "description": "Living in Rome, Franz-Josef Murau writes about his upbringing at the family estate of Wolfsegg and the Austrian social world he has chosen to leave. When events draw him back, his account becomes a searching, often caustic examination of family inheritance, public memory, and the presence of Nazi history in postwar respectability.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7022,7 +7022,7 @@
       "books": [
         {
           "title": "The Piano Teacher",
-          "description": "A widely read work by Elfriede Jelinek, bringing characters into contact with the history, social pressures, and imagination of Austria.",
+          "description": "Erika Kohut teaches piano at the Vienna Conservatory and lives under the watchful control of her mother. Her guarded private life shifts when music student Walter Klemmer pursues her, and Jelinek uses their uneasy relationship to probe desire, humiliation, gendered power, and the discipline of artistic training.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7068,7 +7068,7 @@
       "books": [
         {
           "title": "The Divine Comedy",
-          "description": "A widely read work by Dante Alighieri, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "During a journey through the Christian afterlife, Dante the pilgrim passes through Hell and Purgatory under Virgil’s guidance, then travels through Paradise with Beatrice. Across its three canticles, the poem joins personal reckoning to a vast account of love, justice, politics, and the order of the universe.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7114,7 +7114,7 @@
       "books": [
         {
           "title": "The Decameron",
-          "description": "A widely read work by Giovanni Boccaccio, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "As plague devastates Florence, seven young women and three young men leave the city and spend ten days at a country villa telling stories. Their hundred tales range from clever schemes and mistaken identities to romance, generosity, and religious hypocrisy, while the frame gives the collection a changing picture of life under crisis.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7160,7 +7160,7 @@
       "books": [
         {
           "title": "The Prince",
-          "description": "A widely read work by Niccolò Machiavelli, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "Written for rulers navigating a fragmented and dangerous political landscape, Machiavelli’s short treatise examines how principalities are gained, held, and lost. Drawing on ancient examples and his own diplomatic experience, he asks what political action requires when a leader must contend with unstable fortune, rival powers, and human ambition.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7206,7 +7206,7 @@
       "books": [
         {
           "title": "The Betrothed",
-          "description": "A widely read work by Alessandro Manzoni, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "In seventeenth-century Lombardy, Renzo and Lucia hope to marry, but the local lord Don Rodrigo uses his power to obstruct them. Their struggle carries them through a society shaped by foreign rule, unequal justice, famine, and plague, while Manzoni follows both private endurance and the institutions that help or fail ordinary people.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7252,7 +7252,7 @@
       "books": [
         {
           "title": "Zeno's Conscience",
-          "description": "A widely read work by Italo Svevo, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "At his psychoanalyst’s urging, Zeno Cosini writes an account of his life that keeps exposing the gap between his explanations and his actions. His efforts to quit smoking, memories of his father, uneasy path to marriage, and role in a family business become episodes in a comic, self-questioning portrait of a man who cannot quite trust his own story.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7390,7 +7390,7 @@
       "books": [
         {
           "title": "Invisible Cities",
-          "description": "A widely read work by Italo Calvino, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "Marco Polo reports to Kublai Khan on fifty-five imagined cities, each rendered in a brief, luminous description. As their conversations return to themes such as memory, desire, signs, and exchange, the book turns the act of describing a place into a way of thinking about how people inhabit and remember cities.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7419,7 +7419,7 @@
         },
         {
           "title": "If on a winter's night a traveler",
-          "description": "A widely read work by Italo Calvino, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "You begin reading a new novel, only to find its text interrupted; searching for the rest draws you into the story of another reader and a succession of very different novel openings. Calvino makes the reader a character and turns the desire to finish a book into a playful investigation of storytelling, translation, publishing, and reading itself.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7448,7 +7448,7 @@
         },
         {
           "title": "Cosmicomics",
-          "description": "A widely read work by Italo Calvino, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "Across twelve fantastical stories, the ancient narrator Qfwfq recounts episodes sparked by scientific ideas about the universe’s origins and development. Calvino turns abstract questions about cosmic expansion, matter, evolution, and life into intimate, often comic encounters, mixing speculative science with fable and human feeling.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7523,7 +7523,7 @@
         },
         {
           "title": "Foucault's Pendulum",
-          "description": "A widely read work by Umberto Eco, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "Three Milanese publishing editors grow tired of manuscripts about secret societies and invent a conspiracy of their own, connecting scattered historical details into “the Plan.” What begins as a private game becomes harder to control, as the novel explores how pattern-making can turn speculation into conviction and danger.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7569,7 +7569,7 @@
       "books": [
         {
           "title": "If This Is a Man",
-          "description": "A widely read work by Primo Levi, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "In this memoir, chemist and writer Primo Levi reconstructs the eleven months he endured as a Jewish prisoner in Auschwitz, following his deportation from occupied Italy in 1944 through the camp’s final days. With exact, restrained prose, he records daily survival and examines the pressures the camp placed on human dignity, memory, and moral judgment.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7598,7 +7598,7 @@
         },
         {
           "title": "The Periodic Table",
-          "description": "A widely read work by Primo Levi, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "In twenty-one linked pieces named for chemical elements, Primo Levi moves between family history, the craft of chemistry, work under Fascism, and the experiences that shaped his life as a writer. Each element becomes a point of entry into a human story, making the collection at once memoir, literary portrait, and reflection on how matter can illuminate character and history.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7644,7 +7644,7 @@
       "books": [
         {
           "title": "History: A Novel",
-          "description": "A widely read work by Elsa Morante, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "In Rome during the Second World War and its aftermath, schoolteacher Ida Ramundo and her sons try to endure events shaped by occupation, hunger, and political violence. Morante places their intimate family story beside brief accounts of the era’s larger events, asking whose lives official histories record and whose suffering they overlook.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7690,7 +7690,7 @@
       "books": [
         {
           "title": "Family Lexicon",
-          "description": "A widely read work by Natalia Ginzburg, bringing characters into contact with the history, social pressures, and imagination of Italy.",
+          "description": "Through a family’s repeated sayings, arguments, habits, and jokes, Ginzburg reconstructs the household in which she grew up in Turin. The Levi family’s private language gives this autobiographical novel its form, carrying memories of ordinary domestic life alongside the political pressures and losses of Fascist Italy.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7857,7 +7857,7 @@
       "books": [
         {
           "title": "Fortunata and Jacinta",
-          "description": "A widely read work by Benito Pérez Galdós, bringing characters into contact with the history, social pressures, and imagination of Spain.",
+          "description": "In late nineteenth-century Madrid, the lives of Fortunata, a working-class woman, and Jacinta, the wife of a prosperous heir, become entangled through Juanito Santa Cruz. Galdós follows their unequal choices and the circles around them to build a vivid panorama of a city and society in the midst of change.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7903,7 +7903,7 @@
       "books": [
         {
           "title": "Mist",
-          "description": "A widely read work by Miguel de Unamuno, bringing characters into contact with the history, social pressures, and imagination of Spain.",
+          "description": "Augusto Pérez, a comfortable young man, finds his settled life unsettled by love and begins to question what it means to exist. As he seeks answers, Unamuno turns the novel toward its own making, blurring the boundary between a character’s life and the author who created him.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7932,7 +7932,7 @@
         },
         {
           "title": "Abel Sánchez",
-          "description": "A widely read work by Miguel de Unamuno, bringing characters into contact with the history, social pressures, and imagination of Spain.",
+          "description": "Unamuno reworks the Cain and Abel story as a modern study of envy. Through the lives of two men whose friendship and rivalry become inseparable, the novel asks how resentment shapes identity, family, and the stories people tell about themselves.",
           "genres": [
             "Literary Fiction"
           ],
@@ -7978,7 +7978,7 @@
       "books": [
         {
           "title": "The Family of Pascual Duarte",
-          "description": "A widely read work by Camilo José Cela, bringing characters into contact with the history, social pressures, and imagination of Spain.",
+          "description": "From his prison cell, Pascual Duarte recounts the poverty and violence that have shaped his life in rural Spain. Cela presents the account as a document left by a condemned man, creating a stark portrait of vulnerability, brutality, and the stories people use to explain themselves.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8024,7 +8024,7 @@
       "books": [
         {
           "title": "A Heart So White",
-          "description": "A widely read work by Javier Marías, bringing characters into contact with the history, social pressures, and imagination of Spain.",
+          "description": "After a newly married translator overhears a fragment of conversation in Havana, questions about his family’s past begin to unsettle the life he has chosen. Marías builds a novel of marriage, secrecy, and knowledge through a narrator whose patient, digressive reflections circle what people tell one another—and what they avoid saying.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8053,7 +8053,7 @@
         },
         {
           "title": "Your Face Tomorrow",
-          "description": "A widely read work by Javier Marías, bringing characters into contact with the history, social pressures, and imagination of Spain.",
+          "description": "In this three-part novel, Spanish academic Jacques Deza returns to Oxford and is drawn into a world of surveillance, espionage, and judgments about what people may do in the future. Marías turns the act of reading character into a meditation on uncertainty, loyalty, violence, and the limits of knowing another person.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8099,7 +8099,7 @@
       "books": [
         {
           "title": "Count Julian",
-          "description": "A widely read work by Juan Goytisolo, bringing characters into contact with the history, social pressures, and imagination of Spain.",
+          "description": "From exile in Tangier, an unnamed narrator launches a furious, hallucinatory assault on the myths and literary traditions of the Spain that expelled him. Goytisolo recasts the legend of Count Julian as a radical challenge to national identity, official history, and the language through which a country imagines itself.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8191,7 +8191,7 @@
       "books": [
         {
           "title": "The Maias",
-          "description": "A widely read work by Eça de Queirós, bringing characters into contact with the history, social pressures, and imagination of Portugal.",
+          "description": "Across three generations of the Maia family, Eça builds a portrait of Lisbon’s elite and the social habits that keep Portugal from changing. At its center, Carlos da Maia’s privileged life unfolds among family expectations, literary salons, and a society the novel observes with satirical precision.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8237,7 +8237,7 @@
       "books": [
         {
           "title": "The Book of Disquiet",
-          "description": "A widely read work by Fernando Pessoa, bringing characters into contact with the history, social pressures, and imagination of Portugal.",
+          "description": "A Lisbon bookkeeper’s inward life expands into a sequence of meditations on work, dreams, solitude, and the difficulty of being alive. Published after Pessoa’s death from an unfinished body of fragments, the book has no single settled narrative order, inviting readers to move through Bernardo Soares’s reflections as a private, open-ended journal.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8341,7 +8341,7 @@
         },
         {
           "title": "The Gospel According to Jesus Christ",
-          "description": "A widely read work by José Saramago, bringing characters into contact with the history, social pressures, and imagination of Portugal.",
+          "description": "Saramago retells the life of Jesus through the ordinary textures of family, work, fear, and desire. His novel treats sacred narrative as human experience, mixing tenderness, irony, and speculative imagination as it considers faith, power, and the costs of a destiny imposed on a young man.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8370,7 +8370,7 @@
         },
         {
           "title": "Baltasar and Blimunda",
-          "description": "A widely read work by José Saramago, bringing characters into contact with the history, social pressures, and imagination of Portugal.",
+          "description": "In eighteenth-century Portugal, a one-handed veteran and a woman who can see what others cannot become partners in a project that joins human ambition with impossible flight. Their story moves between the immense labor of building the Convent of Mafra and a priest’s dream of a flying machine, giving working people the center of a history usually told from the court.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8416,7 +8416,7 @@
       "books": [
         {
           "title": "The Land at the End of the World",
-          "description": "A widely read work by António Lobo Antunes, bringing characters into contact with the history, social pressures, and imagination of Portugal.",
+          "description": "A Portuguese army medic, haunted by his service in Angola, addresses a stranger through a night-long, feverish monologue. Childhood, marriage, combat, and return surface in jagged recollections, as Lobo Antunes shows how colonial war continues to occupy the mind long after a soldier has come home.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8508,7 +8508,7 @@
       "books": [
         {
           "title": "Pan Tadeusz",
-          "description": "A widely read work by Adam Mickiewicz, bringing characters into contact with the history, social pressures, and imagination of Poland.",
+          "description": "In the Lithuanian countryside of 1811–12, the return of young Tadeusz to his family estate draws him into old disputes, new affections, and the political hopes of a divided nation. Across twelve books of verse, Mickiewicz turns the routines and rivalries of the Polish-Lithuanian nobility into an expansive poem of home, memory, and national identity.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8554,7 +8554,7 @@
       "books": [
         {
           "title": "The Street of Crocodiles",
-          "description": "A widely read work by Bruno Schulz, bringing characters into contact with the history, social pressures, and imagination of Poland.",
+          "description": "In a provincial Galician town, a boy watches his eccentric father and the family’s everyday world slip into dream, myth, and transformation. Schulz’s linked stories turn shops, streets, weather, and household objects into portals to memory and imagination, creating a childhood landscape that feels both intimate and uncanny.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8600,7 +8600,7 @@
       "books": [
         {
           "title": "Ferdydurke",
-          "description": "A widely read work by Witold Gombrowicz, bringing characters into contact with the history, social pressures, and imagination of Poland.",
+          "description": "Thirty-year-old Józio is abruptly thrust back into school and made to perform the role of a boy, then moves through social worlds that keep forcing him into ready-made identities. Gombrowicz’s absurd, comic novel attacks the pressure to appear mature and respectable, asking how much of the self is shaped by other people’s expectations.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8646,7 +8646,7 @@
       "books": [
         {
           "title": "The Captive Mind",
-          "description": "A widely read work by Czesław Miłosz, bringing characters into contact with the history, social pressures, and imagination of Poland.",
+          "description": "Miłosz examines the pressures that lead intellectuals to accept and defend a totalitarian system, drawing on the lives of writers he knew in postwar Poland. Rather than treating political conformity as simple coercion, he traces its attractions, compromises, and costs in a searching account of belief, artistic freedom, and moral responsibility.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8738,7 +8738,7 @@
       "books": [
         {
           "title": "Solaris",
-          "description": "A widely read work by Stanisław Lem, bringing characters into contact with the history, social pressures, and imagination of Poland.",
+          "description": "Psychologist Kris Kelvin arrives at a research station orbiting Solaris, a planet whose vast ocean may be a living intelligence. As the scientists attempt to communicate with something radically unlike themselves, the station becomes a place where memory and human expectation complicate the search for knowledge.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8784,7 +8784,7 @@
       "books": [
         {
           "title": "Flights",
-          "description": "A widely read work by Olga Tokarczuk, bringing characters into contact with the history, social pressures, and imagination of Poland.",
+          "description": "Across a web of short narratives, observations, and reflections, an unnamed traveler considers what movement means in a world of airports, borders, bodies, and changing identities. Tokarczuk connects the freedom of travel with the vulnerabilities of human anatomy, shaping an essayistic novel whose fragments circle life, death, and the desire to keep moving.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8813,7 +8813,7 @@
         },
         {
           "title": "The Books of Jacob",
-          "description": "A widely read work by Olga Tokarczuk, bringing characters into contact with the history, social pressures, and imagination of Poland.",
+          "description": "Through the perspectives of contemporaries, Tokarczuk follows the rise of Jacob Frank, the eighteenth-century religious leader whose movement unsettled communities across Central Europe. The novel moves through a multilingual world of shifting belief and political change, asking how people seek certainty, transcendence, and belonging when old orders begin to fracture.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8934,7 +8934,7 @@
       "books": [
         {
           "title": "War with the Newts",
-          "description": "A widely read work by Karel Čapek, bringing characters into contact with the history, social pressures, and imagination of Czech Republic.",
+          "description": "A discovery off the coast leads humans to intelligent newts, first treated as useful labor and then drawn into a world shaped by trade, science, nationalism, and exploitation. Through reports, debates, and satire, Čapek follows how ordinary institutions respond to the extraordinary—and how self-interest can turn discovery into disaster.",
           "genres": [
             "Literary Fiction"
           ],
@@ -8980,7 +8980,7 @@
       "books": [
         {
           "title": "The Unbearable Lightness of Being",
-          "description": "A widely read work by Milan Kundera, bringing characters into contact with the history, social pressures, and imagination of Czech Republic.",
+          "description": "In the shadow of the 1968 Prague Spring and its aftermath, the lives of a surgeon, a photographer, and two people drawn into their orbit become a meditation on love, freedom, fidelity, and chance. Kundera moves between intimate choices and public history, testing what it means to live with the “lightness” of decisions that cannot be repeated.",
           "genres": [
             "Literary Fiction"
           ],
@@ -9009,7 +9009,7 @@
         },
         {
           "title": "The Book of Laughter and Forgetting",
-          "description": "A widely read work by Milan Kundera, bringing characters into contact with the history, social pressures, and imagination of Czech Republic.",
+          "description": "Seven linked narratives trace how private memory and public history are altered by power, exile, desire, and the impulse to erase the past. Kundera blends story with essayistic reflection, moving among characters and modes to ask what happens to a person—and a culture—when its memories can be edited or removed.",
           "genres": [
             "Literary Fiction"
           ],
@@ -9055,7 +9055,7 @@
       "books": [
         {
           "title": "I Served the King of England",
-          "description": "A widely read work by Bohumil Hrabal, bringing characters into contact with the history, social pressures, and imagination of Czech Republic.",
+          "description": "Ditie, an ambitious young waiter in Prague, measures success in money, status, and the grand hotels where he works. His rise and reversals unfold against the German invasion and the arrival of Communism, as Hrabal turns a picaresque career into a comic and quietly tragic portrait of a small life caught in sweeping history.",
           "genres": [
             "Literary Fiction"
           ],
@@ -9101,7 +9101,7 @@
       "books": [
         {
           "title": "The Good Soldier Švejk",
-          "description": "A widely read work by Jaroslav Hašek, bringing characters into contact with the history, social pressures, and imagination of Czech Republic.",
+          "description": "Called into the Austro-Hungarian army at the start of the First World War, the genial Švejk appears eager to obey while his literal-minded performance repeatedly tangles with military bureaucracy. Hašek’s unfinished comic novel turns the journey toward the front into a satire of authority, patriotism, and the absurd machinery of war.",
           "genres": [
             "Literary Fiction"
           ],
@@ -9176,7 +9176,7 @@
         },
         {
           "title": "Peer Gynt",
-          "description": "A widely read work by Henrik Ibsen, bringing characters into contact with the history, social pressures, and imagination of Norway.",
+          "description": "A gifted braggart leaves his mother and rural Norway behind for a life of escape, adventure, and reinvention. Ibsen’s five-act verse drama carries Peer from folk-tale mountains to distant cities and back, mixing comic fantasy with a searching question: after a lifetime of changing roles, what makes a person truly himself?",
           "genres": [
             "Literary Fiction"
           ],
@@ -9222,7 +9222,7 @@
       "books": [
         {
           "title": "Hunger",
-          "description": "A widely read work by Knut Hamsun, bringing characters into contact with the history, social pressures, and imagination of Norway.",
+          "description": "An unnamed young writer wanders Kristiania, trying to keep his dignity and his work alive as hunger pushes his thoughts between pride, generosity, invention, and collapse. Hamsun makes the city’s streets and small encounters part of an intensely close study of a mind under physical strain, turning the usual plot of a struggling artist into a modernist portrait of consciousness.",
           "genres": [
             "Literary Fiction"
           ],
@@ -9251,7 +9251,7 @@
         },
         {
           "title": "Growth of the Soil",
-          "description": "A widely read work by Knut Hamsun, bringing characters into contact with the history, social pressures, and imagination of Norway.",
+          "description": "Isak clears a homestead in northern Norway and, with Inger, builds a farm and family from the land. As other settlers arrive and modern commerce reaches the valley, the novel follows a community taking shape around labor, inheritance, ambition, and change. Its title points to the literal cultivation at the center of the story and to the slow expansion of a human settlement.",
           "genres": [
             "Literary Fiction"
           ],
@@ -9297,7 +9297,7 @@
       "books": [
         {
           "title": "Kristin Lavransdatter",
-          "description": "A widely read work by Sigrid Undset, bringing characters into contact with the history, social pressures, and imagination of Norway.",
+          "description": "Set in fourteenth-century Norway, this historical epic follows Kristin from childhood into adult life as her fierce attachment to her father, her love for the impulsive Erlend, and the obligations of marriage and family pull her in competing directions. Across a lifetime shaped by private choices and public upheaval, Undset renders medieval religious, social, and domestic life in unusually concrete detail.",
           "genres": [
             "Literary Fiction"
           ],
@@ -9343,7 +9343,7 @@
       "books": [
         {
           "title": "Septology",
-          "description": "A widely read work by Jon Fosse, bringing characters into contact with the history, social pressures, and imagination of Norway.",
+          "description": "An aging painter named Asle lives alone on Norway’s west coast, where his work, memories, faith, and ordinary encounters open into a long meditation on the life he has lived. In the city is another painter, also named Asle, whose existence seems to mirror and unsettle his own. The title names the novel’s seven linked parts, published across three volumes; Fosse binds them with repetition and a prose flow without full stops.",
           "genres": [
             "Literary Fiction"
           ],
@@ -9372,7 +9372,7 @@
         },
         {
           "title": "A New Name",
-          "description": "A widely read work by Jon Fosse, bringing characters into contact with the history, social pressures, and imagination of Norway.",
+          "description": "The closing volume of Jon Fosse’s Septology returns to the painter Asle, an aging widower on Norway’s west coast, and to the other Asle who appears to live a parallel life in the city. Through memory, friendship, art, and religious reflection, the book gathers the cycle’s recurring questions about identity and time into a final movement. Its subtitle, Septology VI–VII, identifies the last two of the sequence’s seven parts.",
           "genres": [
             "Literary Fiction"
           ],
