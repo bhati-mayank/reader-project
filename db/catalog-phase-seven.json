@@ -3165,19 +3165,19 @@
         "name": "Gustave Flaubert",
         "country": "France",
         "region": "Europe",
-        "biography": "Gustave Flaubert is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Gustave Flaubert belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Gustave Flaubert belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "Madame Bovary offers a starting point for encountering Gustave Flaubert."
+        "biography": "Born 12 December 1821 in Rouen · died 8 May 1880 in Croisset. Flaubert grew up in Rouen, where his father was a surgeon, and spent much of his adult life at the family property in Croisset. He worked slowly and obsessively at prose, revising to control rhythm and point of view. Madame Bovary appeared in serial form in 1856 and led to a trial on charges of offending public morality; Flaubert and his publisher were acquitted. Sentimental Education later turned his attention to a generation shaped by the Revolution of 1848 and the political disappointment that followed.",
+        "literary_period": "French realism and the nineteenth-century novel",
+        "literary_style": "Exacting prose, free indirect discourse, formal control, and irony",
+        "influences": "Classical style, contemporary social life, and close observation of language",
+        "major_themes": "Desire, boredom, self-deception, social ambition, political disappointment, and the limits of romantic idealism",
+        "historical_context": "Flaubert wrote in the aftermath of the 1848 Revolution; Madame Bovary’s 1857 trial made literary realism a public controversy.",
+        "why_they_matter": "He made prose style and narrative perspective central to the modern novel.",
+        "where_to_start": "Start with Madame Bovary for provincial desire and social satire; Sentimental Education expands toward politics and a generation’s lost hopes."
       },
       "books": [
         {
           "title": "Madame Bovary",
-          "description": "A widely read work by Gustave Flaubert, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Emma Bovary, raised on romantic fantasies and married to a provincial doctor, grows dissatisfied with the limits of domestic life. Her pursuit of beauty, luxury, and passionate feeling brings her into conflict with money and social reality. Flaubert’s precise, ironic narration keeps her longings vivid without making them a simple moral lesson.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3185,28 +3185,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Gustave Flaubert, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Gustave Flaubert wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Gustave Flaubert is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Emma Bovary, raised on romantic fantasies and married to a provincial doctor, grows dissatisfied with the limits of domestic life. Her pursuit of beauty, luxury, and passionate feeling brings her into conflict with money and social reality. Flaubert’s precise, ironic narration keeps her longings vivid without making them a simple moral lesson.",
+            "historical_context": "The subtitle “Provincial Manners” situates the novel in the everyday social world that Emma longs to escape. Its serial publication in 1856 led to a public trial over alleged immorality; Flaubert was acquitted.",
+            "author_bio": "Born 12 December 1821 in Rouen · died 8 May 1880 in Croisset. Flaubert grew up in Rouen, where his father was a surgeon, and spent much of his adult life at the family property in Croisset. He worked slowly and obsessively at prose, revising to control rhythm and point of view. Madame Bovary appeared in serial form in 1856 and led to a trial on charges of offending public morality; Flaubert and his publisher were acquitted. Sentimental Education later turned his attention to a generation shaped by the Revolution of 1848 and the political disappointment that followed.",
+            "atmosphere": "Coolly observant and socially precise, with flashes of comedy beneath the disappointments.",
+            "pacing": "Measured, with close attention to shifts in Emma’s expectations and circumstances.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Private experience under social pressure",
+              "description": "The novel’s irony often emerges from the gap between romantic clichés Emma has absorbed and the details of the life she actually inhabits."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, freedom, and moral judgment",
+              "description": "Gustave Flaubert connects inner life to the historical and social conditions that shape each work."
             }
           ]
         },
         {
           "title": "Sentimental Education",
-          "description": "A widely read work by Gustave Flaubert, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Frédéric Moreau returns to Paris with ambitions, money, and an intense attachment to Madame Arnoux, then drifts through love, friendship, and political upheaval. Flaubert sets his private disappointments against the Revolution of 1848, showing a generation whose desires and public events repeatedly fail to align.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3214,22 +3214,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Gustave Flaubert, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Gustave Flaubert wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Gustave Flaubert is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Frédéric Moreau returns to Paris with ambitions, money, and an intense attachment to Madame Arnoux, then drifts through love, friendship, and political upheaval. Flaubert sets his private disappointments against the Revolution of 1848, showing a generation whose desires and public events repeatedly fail to align.",
+            "historical_context": "The subtitle “History of a Young Man” points beyond an individual romance: the novel follows a generation coming of age around the upheavals of 1848 and the Second Republic.",
+            "author_bio": "Born 12 December 1821 in Rouen · died 8 May 1880 in Croisset. Flaubert grew up in Rouen, where his father was a surgeon, and spent much of his adult life at the family property in Croisset. He worked slowly and obsessively at prose, revising to control rhythm and point of view. Madame Bovary appeared in serial form in 1856 and led to a trial on charges of offending public morality; Flaubert and his publisher were acquitted. Sentimental Education later turned his attention to a generation shaped by the Revolution of 1848 and the political disappointment that followed.",
+            "atmosphere": "Reflective and ironic, framing private longing against a changing public world.",
+            "pacing": "Deliberate and episodic, echoing its protagonist’s drifting ambitions.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Private experience under social pressure",
+              "description": "The subtitle “History of a Young Man” points beyond an individual romance: the novel follows a generation coming of age around the upheavals of 1848 and the Second Republic."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, freedom, and moral judgment",
+              "description": "Gustave Flaubert connects inner life to the historical and social conditions that shape each work."
             }
           ]
         }
@@ -3240,19 +3240,19 @@
         "name": "Émile Zola",
         "country": "France",
         "region": "Europe",
-        "biography": "Émile Zola is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Émile Zola belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Émile Zola belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "Germinal offers a starting point for encountering Émile Zola."
+        "biography": "Born 2 April 1840 in Paris · died 29 September 1902 in Paris. Zola grew up in Aix-en-Provence after his father, an engineer, died when he was young. He worked in publishing and journalism before establishing himself as a novelist. The Rougon-Macquart cycle follows several branches of a family across the Second Empire and became a major project of French naturalism. Zola later intervened in the Dreyfus Affair: his open letter “J’accuse…!” (1898) attacked the handling of Alfred Dreyfus’s case, brought a libel conviction, and led Zola to live temporarily in England.",
+        "literary_period": "French naturalism and the late nineteenth-century novel",
+        "literary_style": "Research-heavy detail, social panorama, material conditions, and dramatic force",
+        "influences": "Scientific and medical writing of his era, journalism, working-class life, and the French realist novel",
+        "major_themes": "Labor, poverty, sexuality, class, family, social environment, and political injustice",
+        "historical_context": "The Rougon-Macquart cycle is set under the Second Empire; Zola later intervened publicly in the Dreyfus Affair.",
+        "why_they_matter": "He developed naturalism into a major literary method and showed how fiction could engage public injustice.",
+        "where_to_start": "Start with Germinal for labor and collective action, or Thérèse Raquin for an intense early study of character and consequence."
       },
       "books": [
         {
           "title": "Germinal",
-          "description": "A widely read work by Émile Zola, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Étienne Lantier arrives in a mining district and finds work underground, where low wages and dangerous conditions shape every part of family life. As hardship turns into collective protest, Zola follows miners, owners, and their dependents through a conflict over labor, survival, and power.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3260,28 +3260,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Émile Zola, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Émile Zola wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Émile Zola is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Étienne Lantier arrives in a mining district and finds work underground, where low wages and dangerous conditions shape every part of family life. As hardship turns into collective protest, Zola follows miners, owners, and their dependents through a conflict over labor, survival, and power.",
+            "historical_context": "“Germinal” is the name of a spring month in the French Revolutionary calendar, associated with germination. The title frames a story about conditions from which change may grow, without promising an easy or immediate victory.",
+            "author_bio": "Born 2 April 1840 in Paris · died 29 September 1902 in Paris. Zola grew up in Aix-en-Provence after his father, an engineer, died when he was young. He worked in publishing and journalism before establishing himself as a novelist. The Rougon-Macquart cycle follows several branches of a family across the Second Empire and became a major project of French naturalism. Zola later intervened in the Dreyfus Affair: his open letter “J’accuse…!” (1898) attacked the handling of Alfred Dreyfus’s case, brought a libel conviction, and led Zola to live temporarily in England.",
+            "atmosphere": "Harsh, physical, and increasingly collective as hardship turns toward protest.",
+            "pacing": "Builds steadily from daily labor and deprivation toward collective conflict.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Private experience under social pressure",
+              "description": "Germinal belongs to Zola’s Rougon-Macquart series, which traces different branches of a family across social settings under the Second Empire."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, freedom, and moral judgment",
+              "description": "Émile Zola connects inner life to the historical and social conditions that shape each work."
             }
           ]
         },
         {
           "title": "Nana",
-          "description": "A widely read work by Émile Zola, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Nana, a young performer from a poor background, becomes a celebrated courtesan whose relationships draw her into the world of wealthy men, spectacle, and status. Zola uses her rise to examine desire and consumption in Second Empire Paris, while showing how the social order shapes and exploits the people within it.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3289,28 +3289,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Émile Zola, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Émile Zola wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Émile Zola is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Nana, a young performer from a poor background, becomes a celebrated courtesan whose relationships draw her into the world of wealthy men, spectacle, and status. Zola uses her rise to examine desire and consumption in Second Empire Paris, while showing how the social order shapes and exploits the people within it.",
+            "historical_context": "Nana is part of the Rougon-Macquart cycle and follows a character first introduced in L’Assommoir. Read alongside that earlier novel, it extends the family saga from working-class Paris into elite entertainment and sexual commerce.",
+            "author_bio": "Born 2 April 1840 in Paris · died 29 September 1902 in Paris. Zola grew up in Aix-en-Provence after his father, an engineer, died when he was young. He worked in publishing and journalism before establishing himself as a novelist. The Rougon-Macquart cycle follows several branches of a family across the Second Empire and became a major project of French naturalism. Zola later intervened in the Dreyfus Affair: his open letter “J’accuse…!” (1898) attacked the handling of Alfred Dreyfus’s case, brought a libel conviction, and led Zola to live temporarily in England.",
+            "atmosphere": "Sensual and satirical, with spectacle and social power intertwined.",
+            "pacing": "Moves between scenes of public spectacle and private calculation.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Private experience under social pressure",
+              "description": "Nana is part of the Rougon-Macquart cycle and follows a character first introduced in L’Assommoir. Read alongside that earlier novel, it extends the family saga from working-class Paris into elite entertainment and sexual commerce."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, freedom, and moral judgment",
+              "description": "Émile Zola connects inner life to the historical and social conditions that shape each work."
             }
           ]
         },
         {
           "title": "Thérèse Raquin",
-          "description": "A widely read work by Émile Zola, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Thérèse, trapped in a constrained domestic life, and Laurent begin a secret affair that leads them toward a crime they believe will free them. Zola then follows the psychological and bodily consequences with the controlled intensity of an early naturalist experiment.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3318,22 +3318,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Émile Zola, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Émile Zola wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Émile Zola is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Thérèse, trapped in a constrained domestic life, and Laurent begin a secret affair that leads them toward a crime they believe will free them. Zola then follows the psychological and bodily consequences with the controlled intensity of an early naturalist experiment.",
+            "historical_context": "In the preface to the second edition, Zola defended the novel’s close attention to temperament and physical response; Thérèse Raquin became an early example in the development of his naturalist method.",
+            "author_bio": "Born 2 April 1840 in Paris · died 29 September 1902 in Paris. Zola grew up in Aix-en-Provence after his father, an engineer, died when he was young. He worked in publishing and journalism before establishing himself as a novelist. The Rougon-Macquart cycle follows several branches of a family across the Second Empire and became a major project of French naturalism. Zola later intervened in the Dreyfus Affair: his open letter “J’accuse…!” (1898) attacked the handling of Alfred Dreyfus’s case, brought a libel conviction, and led Zola to live temporarily in England.",
+            "atmosphere": "Close, oppressive, and psychologically intense.",
+            "pacing": "Compact and tightly focused, with pressure accumulating after the central crime.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Private experience under social pressure",
+              "description": "In the preface to the second edition, Zola defended the novel’s close attention to temperament and physical response; Thérèse Raquin became an early example in the development of his naturalist method."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, freedom, and moral judgment",
+              "description": "Émile Zola connects inner life to the historical and social conditions that shape each work."
             }
           ]
         }
@@ -3344,19 +3344,19 @@
         "name": "Marcel Proust",
         "country": "France",
         "region": "Europe",
-        "biography": "Marcel Proust is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Marcel Proust belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Marcel Proust belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "In Search of Lost Time offers a starting point for encountering Marcel Proust."
+        "biography": "Born 10 July 1871 in Auteuil, Paris · died 18 November 1922 in Paris. Proust grew up in a prosperous Parisian family; his father was a physician and his mother came from a cultured Jewish family. Childhood asthma and fragile health shaped his routines. After his parents died in 1905, he increasingly withdrew from public life and devoted himself to À la recherche du temps perdu, issued in seven volumes from 1913 to 1927, the last three posthumously. Its narrator studies memory, desire, art, social performance, and the ways time transforms experience.",
+        "literary_period": "French modernism, early twentieth century",
+        "literary_style": "Long, recursive sentences, shifting temporal layers, psychological observation, and social comedy",
+        "influences": "French literary and salon culture, music, painting, memory, and his own social world",
+        "major_themes": "Memory, time, desire, jealousy, art, social status, habit, and self-knowledge",
+        "historical_context": "The series spans the Belle Époque and the First World War era; the final volumes were prepared and published posthumously.",
+        "why_they_matter": "He transformed narrative time and psychological representation and became a defining modernist novelist.",
+        "where_to_start": "Begin with Swann’s Way, the first volume, then follow a reliable translation’s volume order through the full sequence."
       },
       "books": [
         {
           "title": "In Search of Lost Time",
-          "description": "A widely read work by Marcel Proust, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Across seven linked volumes, a first-person narrator revisits childhood, love, jealousy, art, and the salons of French society while trying to understand how experience becomes memory. The novel’s movement is associative rather than simply chronological: scenes and sensations return changed by time and knowledge.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3364,22 +3364,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Marcel Proust, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Marcel Proust wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Marcel Proust is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Across seven linked volumes, a first-person narrator revisits childhood, love, jealousy, art, and the salons of French society while trying to understand how experience becomes memory. The novel’s movement is associative rather than simply chronological: scenes and sensations return changed by time and knowledge.",
+            "historical_context": "The French title À la recherche du temps perdu can be rendered as “In Search of Lost Time”; the series first appeared in seven volumes from 1913 to 1927, with the final three published after Proust’s death. English titles and volume divisions vary by translation.",
+            "author_bio": "Born 10 July 1871 in Auteuil, Paris · died 18 November 1922 in Paris. Proust grew up in a prosperous Parisian family; his father was a physician and his mother came from a cultured Jewish family. Childhood asthma and fragile health shaped his routines. After his parents died in 1905, he increasingly withdrew from public life and devoted himself to À la recherche du temps perdu, issued in seven volumes from 1913 to 1927, the last three posthumously. Its narrator studies memory, desire, art, social performance, and the ways time transforms experience.",
+            "atmosphere": "Associative and richly reflective, moving from intimate sensation to a wide social panorama.",
+            "pacing": "Very expansive and recursive; the volumes reward sustained, unhurried reading.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Private experience under social pressure",
+              "description": "Swann’s Way begins with the narrator’s experience of sleep and memory before opening into childhood at Combray and the story of Swann’s love for Odette."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, freedom, and moral judgment",
+              "description": "Marcel Proust connects inner life to the historical and social conditions that shape each work."
             }
           ]
         }
@@ -3390,19 +3390,19 @@
         "name": "Albert Camus",
         "country": "France",
         "region": "Europe",
-        "biography": null,
-        "literary_period": null,
-        "literary_style": null,
-        "influences": null,
-        "major_themes": null,
-        "historical_context": null,
-        "why_they_matter": null,
-        "where_to_start": null
+        "biography": "Born 7 November 1913 in Mondovi, French Algeria (now Dréan, Algeria) · died 4 January 1960 in France. Camus grew up in a poor working-class family in French-ruled Algeria. His father died in the First World War, and his mother worked as a cleaner. A teacher helped him continue his education, but recurring tuberculosis disrupted his studies and career plans. He worked as a journalist in Algiers and later joined the French Resistance newspaper Combat. His fiction and essays explore absurdity, revolt, solidarity, and the limits of political violence; his writing about Algeria remains inseparable from the colonial setting and its inequalities.",
+        "literary_period": "Twentieth-century French-language literature and philosophy",
+        "literary_style": "Clear, restrained prose; moral dilemmas; and parables that test abstract claims against lived experience",
+        "influences": "Greek myth, French moralists, journalism, theater, Mediterranean life, and the political history of Algeria and France",
+        "major_themes": "Absurdity, revolt, solidarity, mortality, justice, colonialism, and the limits of violence",
+        "historical_context": "Camus was born in French Algeria and wrote during colonial rule, the Second World War, and the Algerian independence struggle; the historical setting matters to his work.",
+        "why_they_matter": "His writing linked philosophical inquiry with ethical and political questions, shaping postwar debates about freedom and solidarity.",
+        "where_to_start": "Start with The Plague for a collective crisis and moral response; read The Fall for a compact, unsettling monologue."
       },
       "books": [
         {
           "title": "The Plague",
-          "description": "A city is sealed off by an epidemic, and its residents face fear, isolation, and the moral demands of collective suffering.",
+          "description": "When rats begin dying in the streets of Oran and people fall ill, the city is quarantined. Dr. Rieux and a circle of residents respond in different ways to fear, isolation, and loss. Camus’s chronicle considers the work of solidarity under pressure and also invites readings about occupation and resistance.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3410,28 +3410,28 @@
             "Dark"
           ],
           "content": {
-            "about": "A city is sealed off by an epidemic, and its residents face fear, isolation, and the moral demands of collective suffering.",
-            "historical_context": "The work reflects the literary and historical world in which Albert Camus wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Albert Camus is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "When rats begin dying in the streets of Oran and people fall ill, the city is quarantined. Dr. Rieux and a circle of residents respond in different ways to fear, isolation, and loss. Camus’s chronicle considers the work of solidarity under pressure and also invites readings about occupation and resistance.",
+            "historical_context": "The novel is set in Oran, a city in French-ruled Algeria, and names no exact year beyond “194-”. Its epidemic can be read both as a literal public emergency and as an allegory of the Nazi occupation; the colonial setting also matters to how the city is represented.",
+            "author_bio": "Born 7 November 1913 in Mondovi, French Algeria (now Dréan, Algeria) · died 4 January 1960 in France. Camus grew up in a poor working-class family in French-ruled Algeria. His father died in the First World War, and his mother worked as a cleaner. A teacher helped him continue his education, but recurring tuberculosis disrupted his studies and career plans. He worked as a journalist in Algiers and later joined the French Resistance newspaper Combat. His fiction and essays explore absurdity, revolt, solidarity, and the limits of political violence; his writing about Algeria remains inseparable from the colonial setting and its inequalities.",
+            "atmosphere": "Restrained and humane, balancing procedural detail with moral urgency.",
+            "pacing": "Chronicle-like, progressing through the stages of the city’s emergency.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Private experience under social pressure",
+              "description": "Camus frames the novel as a record of an epidemic and follows the practical choices through which people either resist or accommodate a shared calamity."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, freedom, and moral judgment",
+              "description": "Albert Camus connects inner life to the historical and social conditions that shape each work."
             }
           ]
         },
         {
           "title": "The Fall",
-          "description": "A widely read work by Albert Camus, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "In an Amsterdam bar, former Parisian lawyer Jean-Baptiste Clamence tells a stranger the story of his former confidence and a moment that has unsettled his self-image. His monologue gradually turns the language of confession into an examination of judgment, guilt, and the desire to stand above others.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3439,22 +3439,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Albert Camus, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Albert Camus wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Albert Camus is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "In an Amsterdam bar, former Parisian lawyer Jean-Baptiste Clamence tells a stranger the story of his former confidence and a moment that has unsettled his self-image. His monologue gradually turns the language of confession into an examination of judgment, guilt, and the desire to stand above others.",
+            "historical_context": "The French title La Chute means “The Fall.” It suggests both a loss of moral standing and the act of passing judgment, central tensions in Clamence’s self-presentation.",
+            "author_bio": "Born 7 November 1913 in Mondovi, French Algeria (now Dréan, Algeria) · died 4 January 1960 in France. Camus grew up in a poor working-class family in French-ruled Algeria. His father died in the First World War, and his mother worked as a cleaner. A teacher helped him continue his education, but recurring tuberculosis disrupted his studies and career plans. He worked as a journalist in Algiers and later joined the French Resistance newspaper Combat. His fiction and essays explore absurdity, revolt, solidarity, and the limits of political violence; his writing about Algeria remains inseparable from the colonial setting and its inequalities.",
+            "atmosphere": "Intimate and claustrophobic, carried by a persuasive but unsettling voice.",
+            "pacing": "A continuous monologue whose turns in tone carry the narrative.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Private experience under social pressure",
+              "description": "The French title La Chute means “The Fall.” It suggests both a loss of moral standing and the act of passing judgment, central tensions in Clamence’s self-presentation."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, freedom, and moral judgment",
+              "description": "Albert Camus connects inner life to the historical and social conditions that shape each work."
             }
           ]
         }
@@ -3465,19 +3465,19 @@
         "name": "Jean-Paul Sartre",
         "country": "France",
         "region": "Europe",
-        "biography": "Jean-Paul Sartre is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of France, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Jean-Paul Sartre belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Jean-Paul Sartre belongs in a global reading map because these works show how literature from France has shaped its language, memory, and public imagination.",
-        "where_to_start": "Nausea offers a starting point for encountering Jean-Paul Sartre."
+        "biography": "Born 21 June 1905 in Paris · died 15 April 1980 in Paris. Sartre studied philosophy and became a teacher, novelist, dramatist, and public intellectual. Captured by German forces in 1940, he was held as a prisoner of war before returning to occupied Paris. His fiction and philosophy developed an account of freedom, responsibility, and the ways people evade choice. After the war he founded the journal Les Temps modernes with Simone de Beauvoir and others, engaged in political debates, and declined the 1964 Nobel Prize in Literature, explaining that he did not wish to be turned into an institution.",
+        "literary_period": "Twentieth-century French existentialism and postwar literature",
+        "literary_style": "Philosophical fiction, interior monologue, political drama, and argument about choice and responsibility",
+        "influences": "Phenomenology, Marxism, French philosophy, literature, and the political crises of occupied Europe",
+        "major_themes": "Freedom, responsibility, self-deception, class, political action, and the pressure of history",
+        "historical_context": "Sartre’s thought and fiction developed through the Occupation and postwar debates; he declined the 1964 Nobel Prize in Literature.",
+        "why_they_matter": "He made existentialist ideas a major public force and brought philosophy into the novel, theater, and civic argument.",
+        "where_to_start": "Start with Nausea for a focused novel of perception and existence; choose The Roads to Freedom for a wider social and historical canvas."
       },
       "books": [
         {
           "title": "Nausea",
-          "description": "A widely read work by Jean-Paul Sartre, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "In diary entries, historian Antoine Roquentin records a growing sense that ordinary objects and routines have become strange and excessive. As he tries to understand this disturbance, Sartre’s novel turns an inward crisis into a story about existence, freedom, and the search for meaning.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3485,28 +3485,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Jean-Paul Sartre, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Jean-Paul Sartre wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Jean-Paul Sartre is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "In diary entries, historian Antoine Roquentin records a growing sense that ordinary objects and routines have become strange and excessive. As he tries to understand this disturbance, Sartre’s novel turns an inward crisis into a story about existence, freedom, and the search for meaning.",
+            "historical_context": "The French title La Nausée names Roquentin’s bodily response to the contingency of existence. Sartre first planned a different title, Melancholia, before publication.",
+            "author_bio": "Born 21 June 1905 in Paris · died 15 April 1980 in Paris. Sartre studied philosophy and became a teacher, novelist, dramatist, and public intellectual. Captured by German forces in 1940, he was held as a prisoner of war before returning to occupied Paris. His fiction and philosophy developed an account of freedom, responsibility, and the ways people evade choice. After the war he founded the journal Les Temps modernes with Simone de Beauvoir and others, engaged in political debates, and declined the 1964 Nobel Prize in Literature, explaining that he did not wish to be turned into an institution.",
+            "atmosphere": "Unsettling and inward, turning ordinary places into sources of estrangement.",
+            "pacing": "Diary entries build gradually toward a changed understanding of experience.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Private experience under social pressure",
+              "description": "The French title La Nausée names Roquentin’s bodily response to the contingency of existence. Sartre first planned a different title, Melancholia, before publication."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, freedom, and moral judgment",
+              "description": "Jean-Paul Sartre connects inner life to the historical and social conditions that shape each work."
             }
           ]
         },
         {
           "title": "The Roads to Freedom",
-          "description": "A widely read work by Jean-Paul Sartre, bringing characters into contact with the history, social pressures, and imagination of France.",
+          "description": "Sartre’s unfinished novel sequence follows philosophy teacher Mathieu Delarue and a changing group of friends as private choices meet the political crises of late-1930s Europe and the fall of France in 1940. Across its linked volumes, the series asks what freedom means when history narrows people’s options.",
           "genres": [
             "Literary Fiction"
           ],
@@ -3514,22 +3514,22 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Jean-Paul Sartre, bringing characters into contact with the history, social pressures, and imagination of France.",
-            "historical_context": "The work reflects the literary and historical world in which Jean-Paul Sartre wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Jean-Paul Sartre is a France literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
+            "about": "Sartre’s unfinished novel sequence follows philosophy teacher Mathieu Delarue and a changing group of friends as private choices meet the political crises of late-1930s Europe and the fall of France in 1940. Across its linked volumes, the series asks what freedom means when history narrows people’s options.",
+            "historical_context": "Les Chemins de la liberté (“The Roads to Freedom”) is a three-volume sequence: The Age of Reason, The Reprieve, and Iron in the Soul. Sartre left a planned fourth volume unwritten.",
+            "author_bio": "Born 21 June 1905 in Paris · died 15 April 1980 in Paris. Sartre studied philosophy and became a teacher, novelist, dramatist, and public intellectual. Captured by German forces in 1940, he was held as a prisoner of war before returning to occupied Paris. His fiction and philosophy developed an account of freedom, responsibility, and the ways people evade choice. After the war he founded the journal Les Temps modernes with Simone de Beauvoir and others, engaged in political debates, and declined the 1964 Nobel Prize in Literature, explaining that he did not wish to be turned into an institution.",
+            "atmosphere": "Broad and politically alert, following several characters through mounting uncertainty.",
+            "pacing": "Multi-volume and wide-ranging, following intertwined personal and historical developments.",
             "difficulty": "Approachable to moderate; translation and historical context can add depth.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Private experience under social pressure",
+              "description": "Les Chemins de la liberté (“The Roads to Freedom”) is a three-volume sequence: The Age of Reason, The Reprieve, and Iron in the Soul. Sartre left a planned fourth volume unwritten."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Memory, freedom, and moral judgment",
+              "description": "Jean-Paul Sartre connects inner life to the historical and social conditions that shape each work."
             }
           ]
         }

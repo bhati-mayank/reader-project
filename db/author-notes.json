@@ -585,39 +585,45 @@
     "influenceNote": "Brontë’s only novel broke through the conventions of domestic fiction with layered narration, regional speech, and a troubling intensity that still resists tidy romantic readings."
   },
   "Albert Camus": {
-    "born": "Born 7 November 1913 in Mondovi, French Algeria (now Dréan, Algeria) · died 4 January 1960.",
-    "lifeNote": "Camus grew up poor in colonial Algeria, studied philosophy, and became a journalist. During the German occupation of France he worked with the Resistance newspaper Combat; his writing stayed alert to both political violence and the ordinary people caught inside it.",
+    "born": "Born 7 November 1913 in Mondovi, French Algeria (now Dréan, Algeria) · died 4 January 1960 in France.",
+    "lifeNote": "Camus grew up in a poor working-class family in French-ruled Algeria. His father died in the First World War, and his mother worked as a cleaner. A teacher helped him continue his education, but recurring tuberculosis disrupted his studies and career plans. He worked as a journalist in Algiers and later joined the French Resistance newspaper Combat. His fiction and essays explore absurdity, revolt, solidarity, and the limits of political violence; his writing about Algeria remains inseparable from the colonial setting and its inequalities.",
     "funFacts": [
       {
-        "kind": "A goalkeeper before the novels",
-        "text": "As a young man Camus played goalkeeper for the Racing Universitaire d’Alger. Tuberculosis forced him to stop playing competitively, but football remained a lifelong passion.",
+        "kind": "A newspaper voice in the Resistance",
+        "text": "During the German occupation Camus wrote for Combat, a clandestine Resistance newspaper that became a public daily after liberation.",
         "source": {
-          "label": "Nobel Prize biography",
-          "url": "https://www.nobelprize.org/prizes/literature/1957/camus/biographical/"
+          "label": "Internet Encyclopedia of Philosophy, Albert Camus",
+          "url": "https://iep.utm.edu/albert-camus/"
         }
       },
       {
-        "kind": "A newspaper in the Resistance",
-        "text": "Camus edited Combat, a clandestine newspaper during the occupation, then continued it openly after liberation. His editorials argued about justice, punishment, and what freedom should mean after war.",
+        "kind": "The Plague is set in Oran",
+        "text": "The novel’s unnamed-year epidemic closes the Algerian port city of Oran and turns ordinary routines into a test of shared responsibility. The story also carries an allegorical dimension connected to occupation and resistance.",
         "source": {
-          "label": "Nobel Prize biography",
-          "url": "https://www.nobelprize.org/prizes/literature/1957/camus/biographical/"
-        }
-      },
-      {
-        "kind": "A Nobel at 43",
-        "text": "Camus was 43 when the Nobel Prize in Literature was announced in 1957, among the youngest laureates at the time. His Nobel lecture returned to the writer’s responsibility to speak for people without a voice.",
-        "source": {
-          "label": "Nobel Prize biography",
-          "url": "https://www.nobelprize.org/prizes/literature/1957/camus/biographical/"
+          "label": "Stanford Encyclopedia of Philosophy, Albert Camus",
+          "url": "https://plato.stanford.edu/entries/camus/"
         }
       }
     ],
-    "influenceNote": "Camus made the absurd, moral responsibility, and resistance to injustice accessible through lucid fiction and essays. His Algerian background also keeps the colonial setting of his work in view.",
+    "factSources": [
+      {
+        "label": "Bibliothèque nationale de France, Centenary Albert Camus",
+        "url": "https://www.bnf.fr/sites/default/files/2019-07/biblio_albert_camus.pdf"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy, Albert Camus",
+        "url": "https://iep.utm.edu/albert-camus/"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy, Albert Camus",
+        "url": "https://plato.stanford.edu/entries/camus/"
+      }
+    ],
+    "influenceNote": "Camus’s account of the absurd and his defense of human solidarity became central to twentieth-century debates about ethics and political action. His position on colonial Algeria was complex and controversial; reading him well means keeping the setting and unequal colonial order in view.",
     "signatureTerm": {
-      "term": "Camusian absurdism",
-      "summary": "The clash between our hunger for meaning and an indifferent world.",
-      "text": "It does not simply mean “life is pointless.” Camus’s absurd begins in the tension between wanting clear answers and living in a world that does not supply them."
+      "term": "The absurd",
+      "summary": "The conflict between people’s search for meaning and a world that offers no final guarantee of it.",
+      "text": "Camus’s philosophical writing develops this problem and explores revolt and solidarity as responses; it is not simply a synonym for meaninglessness."
     }
   },
   "Aldous Huxley": {
@@ -4098,6 +4104,174 @@
       "term": "Hugo’s social epic",
       "summary": "A capacious novel joining individual destinies to historical and social forces.",
       "text": "A critical description of the scale and civic concerns of works such as Les Misérables."
+    }
+  },
+  "Gustave Flaubert": {
+    "born": "Born 12 December 1821 in Rouen · died 8 May 1880 in Croisset.",
+    "lifeNote": "Flaubert grew up in Rouen, where his father was a surgeon, and spent much of his adult life at the family property in Croisset. He worked slowly and obsessively at prose, revising to control rhythm and point of view. Madame Bovary appeared in serial form in 1856 and led to a trial on charges of offending public morality; Flaubert and his publisher were acquitted. Sentimental Education later turned his attention to a generation shaped by the Revolution of 1848 and the political disappointment that followed.",
+    "funFacts": [
+      {
+        "kind": "A novel went on trial",
+        "text": "The serial publication of Madame Bovary led to a 1857 trial over alleged immorality. The case made the novel’s style and representation part of the public controversy.",
+        "source": {
+          "label": "Encyclopaedia Britannica, Gustave Flaubert",
+          "url": "https://www.britannica.com/biography/Gustave-Flaubert"
+        }
+      },
+      {
+        "kind": "A revolution viewed through private longing",
+        "text": "Sentimental Education follows Frédéric Moreau through the 1848 Revolution, but keeps his personal longings and missed opportunities in tension with political events.",
+        "source": {
+          "label": "Yale Modernism Lab, Sentimental Education",
+          "url": "https://campuspress.yale.edu/modernismlab/sentimental-education/"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Encyclopaedia Britannica, Gustave Flaubert",
+        "url": "https://www.britannica.com/biography/Gustave-Flaubert"
+      },
+      {
+        "label": "Yale Modernism Lab, Sentimental Education",
+        "url": "https://campuspress.yale.edu/modernismlab/sentimental-education/"
+      },
+      {
+        "label": "Penguin Classics, Madame Bovary sample",
+        "url": "https://cdn.penguin.co.uk/dam-assets/books/9781784877460/9781784877460-sample.pdf"
+      }
+    ],
+    "influenceNote": "Flaubert made style and point of view central to the modern novel. His exacting prose and often ironic distance reshaped realism, while his work also helped prepare the way for naturalist and modernist fiction.",
+    "signatureTerm": {
+      "term": "Flaubertian irony",
+      "summary": "A narrative effect in which an author’s careful phrasing exposes clichés and self-deception without spelling out a verdict.",
+      "text": "A critical shorthand for the gap between characters’ language and the novel’s precise, often ironic framing."
+    }
+  },
+  "Émile Zola": {
+    "born": "Born 2 April 1840 in Paris · died 29 September 1902 in Paris.",
+    "lifeNote": "Zola grew up in Aix-en-Provence after his father, an engineer, died when he was young. He worked in publishing and journalism before establishing himself as a novelist. The Rougon-Macquart cycle follows several branches of a family across the Second Empire and became a major project of French naturalism. Zola later intervened in the Dreyfus Affair: his open letter “J’accuse…!” (1898) attacked the handling of Alfred Dreyfus’s case, brought a libel conviction, and led Zola to live temporarily in England.",
+    "funFacts": [
+      {
+        "kind": "A family cycle as social panorama",
+        "text": "The Rougon-Macquart novels follow related characters across different classes and settings under the Second Empire; Germinal and Nana are among the works in the cycle.",
+        "source": {
+          "label": "The Émile Zola Society, Biography",
+          "url": "https://www.emilezolasocietylondon.org.uk/about-zola/biography.html"
+        }
+      },
+      {
+        "kind": "A novelist entered a political trial",
+        "text": "Zola published “J’accuse…!” in 1898 to challenge the conviction of Alfred Dreyfus. He was prosecuted for libel and went into temporary exile in England.",
+        "source": {
+          "label": "The Émile Zola Society, Biography",
+          "url": "https://www.emilezolasocietylondon.org.uk/about-zola/biography.html"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "The Émile Zola Society, Biography",
+        "url": "https://www.emilezolasocietylondon.org.uk/about-zola/biography.html"
+      },
+      {
+        "label": "Cambridge History of French Literature, Naturalism",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-french-literature/naturalism/10EB09E7211C3AE908524A8D76F24CFA"
+      },
+      {
+        "label": "National Library of Israel, Émile Zola",
+        "url": "https://www.nli.org.il/en/a-topic/987007298135005171"
+      }
+    ],
+    "influenceNote": "Zola made naturalism a major literary movement, using detailed settings and social conditions to examine how environment and institutions shape lives. His public role in the Dreyfus Affair also made him a defining example of the writer acting in civic life.",
+    "signatureTerm": {
+      "term": "Naturalism",
+      "summary": "A literary approach that studies people in relation to heredity, environment, material conditions, and social forces.",
+      "text": "Zola developed and promoted naturalism as a literary method; it should not be mistaken for a claim that fiction is a scientific experiment in the strict sense."
+    }
+  },
+  "Marcel Proust": {
+    "born": "Born 10 July 1871 in Auteuil, Paris · died 18 November 1922 in Paris.",
+    "lifeNote": "Proust grew up in a prosperous Parisian family; his father was a physician and his mother came from a cultured Jewish family. Childhood asthma and fragile health shaped his routines. After his parents died in 1905, he increasingly withdrew from public life and devoted himself to À la recherche du temps perdu, issued in seven volumes from 1913 to 1927, the last three posthumously. Its narrator studies memory, desire, art, social performance, and the ways time transforms experience.",
+    "funFacts": [
+      {
+        "kind": "A seven-volume novel written in retreat",
+        "text": "In Search of Lost Time appeared in seven volumes between 1913 and 1927; Proust died before the final three volumes were published.",
+        "source": {
+          "label": "Penguin Random House, Remembrance of Things Past reader guide",
+          "url": "https://www.penguinrandomhouse.com/books/136236/remembrance-of-things-past-volume-i-by-marcel-proust-the-french-pleiade-edition-trans-by-ck-scott-moncrieff-and-terence-kilmartin/readers-guide/"
+        }
+      },
+      {
+        "kind": "The cork-lined room is documented",
+        "text": "Proust had cork lining installed in a bedroom where he worked in later years. The detail is factual, though it should not be allowed to reduce the novel to a simple autobiographical diary.",
+        "source": {
+          "label": "Cambridge University Press, Proust excerpt",
+          "url": "https://assets.cambridge.org/97805215/16433/excerpt/9780521516433_excerpt.pdf"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Penguin Random House, Remembrance of Things Past reader guide",
+        "url": "https://www.penguinrandomhouse.com/books/136236/remembrance-of-things-past-volume-i-by-marcel-proust-the-french-pleiade-edition-trans-by-ck-scott-moncrieff-and-terence-kilmartin/readers-guide/"
+      },
+      {
+        "label": "University of Illinois, Kolb-Proust Archive",
+        "url": "https://www.library.illinois.edu/rbx/kolbproust/proust/"
+      },
+      {
+        "label": "Cambridge University Press, Proust excerpt",
+        "url": "https://assets.cambridge.org/97805215/16433/excerpt/9780521516433_excerpt.pdf"
+      }
+    ],
+    "influenceNote": "Proust transformed the novel through recursive memory, shifts in perspective, and analysis of time, desire, art, and social life. In Search of Lost Time is a defining work of literary modernism and one of the most influential long novels in world literature.",
+    "signatureTerm": {
+      "term": "Involuntary memory",
+      "summary": "A memory recalled without deliberate effort, often triggered by a sensory experience.",
+      "text": "The term is strongly associated with Proust’s treatment of memory, especially the narrator’s taste-triggered recollection in Swann’s Way."
+    }
+  },
+  "Jean-Paul Sartre": {
+    "born": "Born 21 June 1905 in Paris · died 15 April 1980 in Paris.",
+    "lifeNote": "Sartre studied philosophy and became a teacher, novelist, dramatist, and public intellectual. Captured by German forces in 1940, he was held as a prisoner of war before returning to occupied Paris. His fiction and philosophy developed an account of freedom, responsibility, and the ways people evade choice. After the war he founded the journal Les Temps modernes with Simone de Beauvoir and others, engaged in political debates, and declined the 1964 Nobel Prize in Literature, explaining that he did not wish to be turned into an institution.",
+    "funFacts": [
+      {
+        "kind": "A novelist who declined the Nobel",
+        "text": "Sartre declined the 1964 Nobel Prize in Literature, consistent with his stated reluctance to accept official honors that could institutionalize a writer.",
+        "source": {
+          "label": "Nobel Prize, Jean-Paul Sartre facts",
+          "url": "https://www.nobelprize.org/prizes/literature/1964/sartre/facts/"
+        }
+      },
+      {
+        "kind": "A trilogy follows the approach of war",
+        "text": "The Roads to Freedom novels follow Mathieu Delarue and others from the late 1930s into the collapse of France in 1940, joining private decisions to public crisis.",
+        "source": {
+          "label": "Larousse Encyclopedia, Jean-Paul Sartre",
+          "url": "https://www.larousse.fr/encyclopedie/personnage/wd/143284"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Nobel Prize, Jean-Paul Sartre facts",
+        "url": "https://www.nobelprize.org/prizes/literature/1964/sartre/facts/"
+      },
+      {
+        "label": "Larousse Encyclopedia, Jean-Paul Sartre",
+        "url": "https://www.larousse.fr/encyclopedie/personnage/wd/143284"
+      },
+      {
+        "label": "Encyclopedia.com, Jean-Paul Sartre",
+        "url": "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/sartre-jean-paul-charles-aymard-0"
+      }
+    ],
+    "influenceNote": "Sartre became the most prominent public figure associated with existentialism, bringing questions of freedom and responsibility into novels, theatre, philosophy, and political debate. His political positions shifted over time and remain debated, so summaries should avoid flattening them into slogans.",
+    "signatureTerm": {
+      "term": "Bad faith",
+      "summary": "Self-deception through which people deny their freedom or responsibility by treating a role or circumstance as destiny.",
+      "text": "A central Sartrean concept in Being and Nothingness, useful for reading characters who evade their own choices."
     }
   }
 }

@@ -6616,34 +6616,175 @@
     ]
   },
   "Madame Bovary (Gustave Flaubert)": {
-    "synopsis": "A widely read work by Gustave Flaubert, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Emma Bovary, raised on romantic fantasies and married to a provincial doctor, grows dissatisfied with the limits of domestic life. Her pursuit of beauty, luxury, and passionate feeling brings her into conflict with money and social reality. Flaubert’s precise, ironic narration keeps her longings vivid without making them a simple moral lesson.",
+    "titleNote": {
+      "text": "The subtitle “Provincial Manners” situates the novel in the everyday social world that Emma longs to escape. Its serial publication in 1856 led to a public trial over alleged immorality; Flaubert was acquitted.",
+      "source": {
+        "label": "Encyclopaedia Britannica, Gustave Flaubert",
+        "url": "https://www.britannica.com/biography/Gustave-Flaubert"
+      }
+    },
+    "quote": {
+      "text": "We were in class when the head-master came in, followed by a “new fellow,” not wearing the school uniform, and a school servant carrying a large desk.",
+      "attribution": "Opening sentence; translated from the French by Eleanor Marx-Aveling.",
+      "source": {
+        "label": "Project Gutenberg, Madame Bovary, Eleanor Marx-Aveling translation",
+        "url": "https://www.gutenberg.org/cache/epub/2413/pg2413-images.html"
+      }
+    },
+    "notes": [
+      {
+        "label": "Precision and point of view",
+        "text": "The novel’s irony often emerges from the gap between romantic clichés Emma has absorbed and the details of the life she actually inhabits.",
+        "source": {
+          "label": "Penguin Classics, Madame Bovary sample",
+          "url": "https://cdn.penguin.co.uk/dam-assets/books/9781784877460/9781784877460-sample.pdf"
+        }
+      }
+    ]
   },
   "Sentimental Education (Gustave Flaubert)": {
-    "synopsis": "A widely read work by Gustave Flaubert, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Frédéric Moreau returns to Paris with ambitions, money, and an intense attachment to Madame Arnoux, then drifts through love, friendship, and political upheaval. Flaubert sets his private disappointments against the Revolution of 1848, showing a generation whose desires and public events repeatedly fail to align.",
+    "titleNote": {
+      "text": "The subtitle “History of a Young Man” points beyond an individual romance: the novel follows a generation coming of age around the upheavals of 1848 and the Second Republic.",
+      "source": {
+        "label": "Yale Modernism Lab, Sentimental Education",
+        "url": "https://campuspress.yale.edu/modernismlab/sentimental-education/"
+      }
+    },
+    "quotePending": "No quotation added: the catalog does not specify which of several English translations to quote."
   },
   "Germinal (Émile Zola)": {
-    "synopsis": "A widely read work by Émile Zola, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Étienne Lantier arrives in a mining district and finds work underground, where low wages and dangerous conditions shape every part of family life. As hardship turns into collective protest, Zola follows miners, owners, and their dependents through a conflict over labor, survival, and power.",
+    "titleNote": {
+      "text": "“Germinal” is the name of a spring month in the French Revolutionary calendar, associated with germination. The title frames a story about conditions from which change may grow, without promising an easy or immediate victory.",
+      "source": {
+        "label": "Oxford University Press, The Cambridge Companion to Zola",
+        "url": "https://api.pageplace.de/preview/DT0400.9780191560835_A23535312/preview-9780191560835_A23535312.pdf#page=8"
+      }
+    },
+    "notes": [
+      {
+        "label": "Part of a larger cycle",
+        "text": "Germinal belongs to Zola’s Rougon-Macquart series, which traces different branches of a family across social settings under the Second Empire.",
+        "source": {
+          "label": "The Émile Zola Society, Biography",
+          "url": "https://www.emilezolasocietylondon.org.uk/about-zola/biography.html"
+        }
+      }
+    ],
+    "quotePending": "No quotation added: verify a line in a named English translation; the catalog leaves its edition unspecified."
   },
   "Nana (Émile Zola)": {
-    "synopsis": "A widely read work by Émile Zola, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Nana, a young performer from a poor background, becomes a celebrated courtesan whose relationships draw her into the world of wealthy men, spectacle, and status. Zola uses her rise to examine desire and consumption in Second Empire Paris, while showing how the social order shapes and exploits the people within it.",
+    "titleNote": {
+      "text": "Nana is part of the Rougon-Macquart cycle and follows a character first introduced in L’Assommoir. Read alongside that earlier novel, it extends the family saga from working-class Paris into elite entertainment and sexual commerce.",
+      "source": {
+        "label": "The Émile Zola Society, Biography",
+        "url": "https://www.emilezolasocietylondon.org.uk/about-zola/biography.html"
+      }
+    },
+    "quotePending": "No quotation added: the catalog edition is unspecified; verify wording against a named translation."
   },
   "Thérèse Raquin (Émile Zola)": {
-    "synopsis": "A widely read work by Émile Zola, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Thérèse, trapped in a constrained domestic life, and Laurent begin a secret affair that leads them toward a crime they believe will free them. Zola then follows the psychological and bodily consequences with the controlled intensity of an early naturalist experiment.",
+    "titleNote": {
+      "text": "In the preface to the second edition, Zola defended the novel’s close attention to temperament and physical response; Thérèse Raquin became an early example in the development of his naturalist method.",
+      "source": {
+        "label": "Cambridge University Press, Naturalism",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-french-literature/naturalism/10EB09E7211C3AE908524A8D76F24CFA"
+      }
+    },
+    "quotePending": "No quotation added: translations vary and the catalog does not specify an edition."
   },
   "In Search of Lost Time (Marcel Proust)": {
-    "synopsis": "A widely read work by Marcel Proust, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Across seven linked volumes, a first-person narrator revisits childhood, love, jealousy, art, and the salons of French society while trying to understand how experience becomes memory. The novel’s movement is associative rather than simply chronological: scenes and sensations return changed by time and knowledge.",
+    "titleNote": {
+      "text": "The French title À la recherche du temps perdu can be rendered as “In Search of Lost Time”; the series first appeared in seven volumes from 1913 to 1927, with the final three published after Proust’s death. English titles and volume divisions vary by translation.",
+      "source": {
+        "label": "Penguin Random House, Remembrance of Things Past reader guide",
+        "url": "https://www.penguinrandomhouse.com/books/136236/remembrance-of-things-past-volume-i-by-marcel-proust-the-french-pleiade-edition-trans-by-ck-scott-moncrieff-and-terence-kilmartin/readers-guide/"
+      }
+    },
+    "quote": {
+      "text": "For a long time I used to go to bed early.",
+      "attribution": "Opening sentence of Swann’s Way; translated by C. K. Scott Moncrieff.",
+      "source": {
+        "label": "Project Gutenberg Australia, Swann’s Way",
+        "url": "https://gutenberg.net.au/ebooks03/0300511h.html"
+      }
+    },
+    "notes": [
+      {
+        "label": "The first volume is a threshold",
+        "text": "Swann’s Way begins with the narrator’s experience of sleep and memory before opening into childhood at Combray and the story of Swann’s love for Odette.",
+        "source": {
+          "label": "Yale University, Proust reading",
+          "url": "https://www.youtube.com/watch?v=B2wRl2PeUt8"
+        }
+      }
+    ]
   },
   "The Plague (Albert Camus)": {
-    "synopsis": "A widely read work by Albert Camus, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "When rats begin dying in the streets of Oran and people fall ill, the city is quarantined. Dr. Rieux and a circle of residents respond in different ways to fear, isolation, and loss. Camus’s chronicle considers the work of solidarity under pressure and also invites readings about occupation and resistance.",
+    "titleNote": {
+      "text": "The novel is set in Oran, a city in French-ruled Algeria, and names no exact year beyond “194-”. Its epidemic can be read both as a literal public emergency and as an allegory of the Nazi occupation; the colonial setting also matters to how the city is represented.",
+      "source": {
+        "label": "Stanford Encyclopedia of Philosophy, Albert Camus",
+        "url": "https://plato.stanford.edu/entries/camus/"
+      }
+    },
+    "quote": {
+      "text": "The unusual events described in this chronicle occurred in 194-, at Oran.",
+      "attribution": "Opening sentence; translated from the French by Stuart Gilbert.",
+      "source": {
+        "label": "University of Münster, Classic redivivus: Albert Camus, The Plague",
+        "url": "https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/schwerpunkte/epidemien/01_thema_zeit.shtml"
+      }
+    },
+    "notes": [
+      {
+        "label": "A chronicle of collective response",
+        "text": "Camus frames the novel as a record of an epidemic and follows the practical choices through which people either resist or accommodate a shared calamity.",
+        "source": {
+          "label": "Stanford Encyclopedia of Philosophy, Albert Camus",
+          "url": "https://plato.stanford.edu/entries/camus/"
+        }
+      }
+    ]
   },
   "The Fall (Albert Camus)": {
-    "synopsis": "A widely read work by Albert Camus, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "In an Amsterdam bar, former Parisian lawyer Jean-Baptiste Clamence tells a stranger the story of his former confidence and a moment that has unsettled his self-image. His monologue gradually turns the language of confession into an examination of judgment, guilt, and the desire to stand above others.",
+    "titleNote": {
+      "text": "The French title La Chute means “The Fall.” It suggests both a loss of moral standing and the act of passing judgment, central tensions in Clamence’s self-presentation.",
+      "source": {
+        "label": "Stanford Encyclopedia of Philosophy, Albert Camus",
+        "url": "https://plato.stanford.edu/entries/camus/"
+      }
+    },
+    "quotePending": "No quotation added: English translation and edition not specified; verify the wording before use."
   },
   "Nausea (Jean-Paul Sartre)": {
-    "synopsis": "A widely read work by Jean-Paul Sartre, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "In diary entries, historian Antoine Roquentin records a growing sense that ordinary objects and routines have become strange and excessive. As he tries to understand this disturbance, Sartre’s novel turns an inward crisis into a story about existence, freedom, and the search for meaning.",
+    "titleNote": {
+      "text": "The French title La Nausée names Roquentin’s bodily response to the contingency of existence. Sartre’s working manuscript was titled Melancholia, after Dürer’s engraving; the published title replaced it.",
+      "source": {
+        "label": "Bibliothèque nationale de France, La Nausée",
+        "url": "https://expositions.bnf.fr/sartre/reperes/oeuvres/nausee.htm"
+      }
+    },
+    "quotePending": "No quotation added: multiple English translations exist; verify against a named edition."
   },
   "The Roads to Freedom (Jean-Paul Sartre)": {
-    "synopsis": "A widely read work by Jean-Paul Sartre, bringing characters into contact with the history, social pressures, and imagination of France."
+    "synopsis": "Sartre’s unfinished novel sequence follows philosophy teacher Mathieu Delarue and a changing group of friends as private choices meet the political crises of late-1930s Europe and the fall of France in 1940. Across its linked volumes, the series asks what freedom means when history narrows people’s options.",
+    "titleNote": {
+      "text": "Les Chemins de la liberté (“The Roads to Freedom”) is a three-volume sequence: The Age of Reason, The Reprieve, and Iron in the Soul. Sartre left a planned fourth volume unwritten.",
+      "source": {
+        "label": "Larousse Encyclopedia, Jean-Paul Sartre",
+        "url": "https://www.larousse.fr/encyclopedie/personnage/wd/143284"
+      }
+    },
+    "quotePending": "No quotation added: this is a multi-volume sequence with several translation and edition choices."
   },
   "The Mandarins (Simone de Beauvoir)": {
     "synopsis": "A widely read work by Simone de Beauvoir, bringing characters into contact with the history, social pressures, and imagination of France."

@@ -4,14 +4,14 @@ This tracker counts the catalog loaded from `catalog-phase-one.json` through `ca
 
 ## Current coverage
 
-Updated after batch 7, 10 December 2026:
+Updated after batch 8, 10 December 2026:
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 218 / 640 catalog entries | 422 generic |
+| Specific seed descriptions | 227 / 640 catalog entries | 413 generic |
 | Book synopsis records | 640 / 640 catalog entries | 0 missing |
-| Sourced book quotations | 141 / 640 catalog entries | 499 missing |
-| Supplemental author profiles | 124 / 427 catalog authors | 303 missing |
+| Sourced book quotations | 144 / 640 catalog entries | 496 missing |
+| Supplemental author profiles | 128 / 427 catalog authors | 299 missing |
 
 There are 619 distinct book titles across 640 catalog entries. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
 
@@ -72,6 +72,14 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 - Distinguished *Notre-Dame de Paris* from its common English retitling, treated explanations of *The Red and the Black* title as debated, and avoided repeating the myth that Molière died onstage.
 - Sources include Château de Versailles, Théâtre Molière Sorbonne, Stanford Encyclopedia of Philosophy, Voltaire Foundation, Cambridge University Press, Sorbonne Université, Larousse, Académie française, State Library Victoria, and Project Gutenberg.
 
+### Batch 8 — Flaubert, Zola, Proust, Camus, and Sartre
+
+- Replaced generic descriptions and themes for ten novels, including *Madame Bovary*, *Sentimental Education*, *Germinal*, *Nana*, *Thérèse Raquin*, *In Search of Lost Time*, *The Plague*, *The Fall*, *Nausea*, and *The Roads to Freedom*.
+- Added four supplemental author profiles and refreshed catalog-facing biographies for all five authors, with attention to Flaubert’s trial, Zola’s naturalism and Dreyfus advocacy, Proust’s posthumously completed sequence, Camus’s Algerian and Resistance contexts, and Sartre’s wartime history and declined Nobel.
+- Added source-checked quotations from Eleanor Marx-Aveling’s *Madame Bovary*, C. K. Scott Moncrieff’s *Swann’s Way*, and Stuart Gilbert’s *The Plague*. Edition-specific quotations remain pending for the other works.
+- Treated *The Plague*’s allegory alongside its Algerian colonial setting, marked the symbolism of *The Red and the Black* as debated, and distinguished factual biographical context from simplified author-as-narrator readings.
+- Sources include Britannica, Yale Modernism Lab, Cambridge and Oxford University Press scholarship, the Émile Zola Society, the University of Illinois, BnF, the Internet and Stanford Encyclopedias of Philosophy, Larousse, Nobel Prize, Penguin Random House, and Project Gutenberg.
+
 ## Editorial rules
 
 - Keep summaries spoiler-free and specific to the work.
@@ -82,4 +90,4 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 
 ## Next batch
 
-Continue through the remaining underwritten European author sections, checking catalog coverage and prioritizing specific descriptions, verified quotations, and researched author profiles. Review Gustave Flaubert, Émile Zola, Marcel Proust, Albert Camus, and Jean-Paul Sartre next.
+Continue through the remaining underwritten European author sections, checking catalog coverage and prioritizing specific descriptions, verified quotations, and researched author profiles. Review Simone de Beauvoir, André Gide, Marguerite Yourcenar, Marguerite Duras, and Georges Perec next.
