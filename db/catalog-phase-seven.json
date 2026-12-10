@@ -2306,19 +2306,19 @@
         "name": "Mikhail Sholokhov",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Mikhail Sholokhov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Mikhail Sholokhov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Mikhail Sholokhov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
+        "biography": "Mikhail Sholokhov (1905–1984) was a Soviet Russian novelist from the Don region whose writing drew on Cossack life, regional speech, and the social upheaval of revolution and civil war.",
+        "literary_period": "Soviet-era Russian realism",
+        "literary_style": "Epic, polyphonic storytelling with regional language, detailed landscape, and close attention to how political change reaches families and communities.",
+        "influences": "Don Cossack culture, oral and regional traditions, Russian realism, and the political and military history of the early Soviet period.",
+        "major_themes": "War and home, community, loyalty, social transformation, violence, love, and the moral costs of political conflict.",
+        "historical_context": "Sholokhov wrote within Soviet literary institutions while portraying the Don region through a period of world war, revolution, and civil war. His career and his novel’s authorship have both been subjects of continuing scholarly debate.",
+        "why_they_matter": "And Quiet Flows the Don remains a major epic of Cossack society under historical pressure. Its regional voice and tragic treatment of war and social upheaval made Sholokhov a central, though contested, figure in twentieth-century literature.",
         "where_to_start": "And Quiet Flows the Don offers a starting point for encountering Mikhail Sholokhov."
       },
       "books": [
         {
           "title": "And Quiet Flows the Don",
-          "description": "A widely read work by Mikhail Sholokhov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "On the Don River, Grigory Melekhov and his family face a world transformed by the First World War, revolution, and civil war. The four-part epic follows Don Cossack households through shifting loyalties and political violence, showing how history reaches the fields, villages, and people who must live with its consequences.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2326,13 +2326,13 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Mikhail Sholokhov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Mikhail Sholokhov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Mikhail Sholokhov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A four-part historical epic that follows Don Cossack families through war, revolution, and civil conflict, with Grigory Melekhov at its center.",
+            "historical_context": "The novel moves from the First World War into the Russian Revolution and Civil War, portraying upheaval from the perspective of rural Don Cossack communities.",
+            "author_bio": "Mikhail Sholokhov (1905–1984) wrote about the Don region and received the 1965 Nobel Prize in Literature; scholarly debate about the novel’s authorship should be distinguished from established publication history.",
+            "atmosphere": "Lyrical and expansive, with pastoral life set against the violence and dislocation of war.",
+            "pacing": "A long ensemble narrative moves between intimate family events and broad military and political shifts.",
+            "difficulty": "Moderate to demanding; regional language, historical context, and a large cast benefit from a guide.",
+            "length": "A very long four-part cycle; translations and editions vary in pagination and presentation."
           },
           "themes": [
             {
@@ -2352,19 +2352,19 @@
         "name": "Boris Pasternak",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Boris Pasternak is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Boris Pasternak belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Boris Pasternak belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
+        "biography": "Boris Pasternak (1890–1960) was a Russian poet, translator, and novelist whose lyric language and moral independence shaped both his poetry and his only novel, Doctor Zhivago.",
+        "literary_period": "Twentieth-century Russian modernism and post-revolutionary literature",
+        "literary_style": "Associative, image-rich prose and poetry that move between private perception, natural detail, and the pressure of public events.",
+        "influences": "Music, philosophy, Russian poetry, Shakespeare and Goethe in translation, and the lived experience of revolution and Soviet cultural control.",
+        "major_themes": "Art and conscience, love, memory, nature, history, personal freedom, and the persistence of spiritual life.",
+        "historical_context": "Doctor Zhivago was rejected by Soviet publishers and first appeared in Italy in 1957. Pasternak received the Nobel Prize in 1958 but was pressured by Soviet authorities to decline it.",
+        "why_they_matter": "Pasternak’s lyric writing joined private consciousness to historical change without surrendering either to propaganda or abstraction. His poetry and Doctor Zhivago remain central works of Russian-language literature.",
         "where_to_start": "Doctor Zhivago offers a starting point for encountering Boris Pasternak."
       },
       "books": [
         {
           "title": "Doctor Zhivago",
-          "description": "A widely read work by Boris Pasternak, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Yuri Zhivago, a physician and poet, comes of age as revolution and civil war remake Russia. His encounters with Lara Antipova intertwine with the fates of their families and with his efforts to preserve a private moral and artistic life amid events beyond his control.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2372,13 +2372,13 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Boris Pasternak, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Boris Pasternak wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Boris Pasternak is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A lyrical novel about the physician-poet Yuri Zhivago and the private lives that endure through Russia’s revolutions and civil war.",
+            "historical_context": "The story crosses the 1905 revolutionary era and the upheavals of 1917 and the civil war. Soviet publishers rejected the manuscript; it first appeared in Italy in 1957.",
+            "author_bio": "Boris Pasternak (1890–1960), a celebrated poet and translator, wrote Doctor Zhivago amid Soviet restrictions on literary publication.",
+            "atmosphere": "Reflective and lyrical, attentive to landscapes and seasonal change even as political life becomes dangerous.",
+            "pacing": "A broad, episodic narrative follows family and personal relationships across years of upheaval.",
+            "difficulty": "Moderate to demanding; the cast is large and some editions include poetry and historical notes.",
+            "length": "A long novel; translations and editions vary in notes and pagination."
           },
           "themes": [
             {
@@ -2398,19 +2398,19 @@
         "name": "Vladimir Nabokov",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Vladimir Nabokov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Vladimir Nabokov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Vladimir Nabokov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
+        "biography": "Vladimir Nabokov (1899–1977) was a Russian-American novelist, poet, translator, and lepidopterist who wrote major works in both Russian and English.",
+        "literary_period": "Twentieth-century modernism and translingual literature",
+        "literary_style": "Formally inventive prose rich in wordplay, pattern, allusion, unreliable narration, and exact sensory detail.",
+        "influences": "Russian and European literature, multilingual exile, close study of natural history, and the possibilities of literary form.",
+        "major_themes": "Memory and loss, artistic creation, exile, identity, perception, desire, and the limits of storytelling.",
+        "historical_context": "Forced into exile after the Russian Revolution, Nabokov lived in Europe before fleeing Nazi-era France for the United States. He began to gain broad recognition as a novelist writing in English, while continuing to translate his Russian works.",
+        "why_they_matter": "Nabokov expanded what a novel could do with form, language, and unreliable narrators. His bilingual career and scientific work on butterflies make him a distinctive figure in both literary and cultural history.",
         "where_to_start": "Pale Fire offers a starting point for encountering Vladimir Nabokov."
       },
       "books": [
         {
           "title": "Pale Fire",
-          "description": "A widely read work by Vladimir Nabokov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Pale Fire opens with the 999-line poem of John Shade, then gives readers the foreword, commentary, and index of his neighbor Charles Kinbote. As Kinbote interprets the poem, his own account of an exiled king and a faraway country threatens to take over the book, making authorship and interpretation inseparable.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2418,13 +2418,13 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Vladimir Nabokov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Vladimir Nabokov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Vladimir Nabokov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A novel disguised as a literary edition: a poem by John Shade comes with a foreword, commentary, and index by Charles Kinbote.",
+            "historical_context": "Published in 1962 after Nabokov’s success with Lolita, Pale Fire reflects his interest in exile, multilingual play, and the unstable authority of an interpreter.",
+            "author_bio": "Vladimir Nabokov (1899–1977) was a Russian-American novelist and translator known for elaborate literary structures and precise verbal play.",
+            "atmosphere": "Playful, erudite, and increasingly disorienting as the commentary acquires its own momentum.",
+            "pacing": "Readers move between poem and apparatus; the index and cross-references are part of the narrative, not optional extras.",
+            "difficulty": "Demanding; the formal structure and nested narrators reward close, cross-referenced reading.",
+            "length": "A compact novel in an elaborate four-part format; pagination varies by edition."
           },
           "themes": [
             {
@@ -2439,7 +2439,7 @@
         },
         {
           "title": "Lolita",
-          "description": "A widely read work by Vladimir Nabokov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "In a disturbing first-person account, the cultivated Humbert Humbert tries to make his sexual abuse of twelve-year-old Dolores Haze sound like romance. Nabokov’s novel exposes the gap between Humbert’s polished self-justifications and the child’s vulnerability, forcing readers to question the story he wants them to believe.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2447,13 +2447,13 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Vladimir Nabokov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Vladimir Nabokov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Vladimir Nabokov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A novel of manipulation and unreliable narration that refuses the adult narrator’s attempt to romanticize his abuse of a child.",
+            "historical_context": "First published in 1955, Lolita became the subject of controversy and adaptation. The cultural shorthand around its title can obscure Dolores Haze’s identity and Humbert’s unreliability.",
+            "author_bio": "Vladimir Nabokov (1899–1977) wrote Lolita in English after a multilingual life shaped by revolution, exile, and migration.",
+            "atmosphere": "Elegant on the surface and deeply unsettling in the gap between the narrator’s rhetoric and the harm he describes.",
+            "pacing": "A confessional narrative whose digressions and verbal seductions are part of how Humbert tries to control the reader’s response.",
+            "difficulty": "Moderate; the prose is accessible, but its ethical and narratological demands call for careful reading.",
+            "length": "A full-length novel; introductions and annotations vary by edition."
           },
           "themes": [
             {

@@ -4,14 +4,14 @@ This tracker counts the catalog loaded from `catalog-phase-one.json` through `ca
 
 ## Current coverage
 
-Updated after batch 4, 10 December 2026:
+Updated after batch 5, 10 December 2026:
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 196 / 640 catalog entries | 444 generic |
+| Specific seed descriptions | 200 / 640 catalog entries | 440 generic |
 | Book synopsis records | 640 / 640 catalog entries | 0 missing |
-| Sourced book quotations | 137 / 640 catalog entries | 503 missing |
-| Supplemental author profiles | 111 / 427 catalog authors | 316 missing |
+| Sourced book quotations | 138 / 640 catalog entries | 502 missing |
+| Supplemental author profiles | 114 / 427 catalog authors | 313 missing |
 
 There are 619 distinct book titles across 640 catalog entries. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
 
@@ -48,6 +48,14 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 - Dostoevsky and Tolstoy already had supplemental author profiles; the catalog-facing biographies and reading routes now reflect their actual literary and historical context.
 - Sources include Project Gutenberg, Penguin Random House’s *War and Peace* reader guide, academic studies of Russian literature and translation, and university press scholarship.
 
+### Batch 5 — Sholokhov, Pasternak, and Nabokov
+
+- Replaced placeholder descriptions, author summaries, and generic themes for *And Quiet Flows the Don*, *Doctor Zhivago*, *Pale Fire*, and *Lolita*.
+- Added three sourced author profiles with specific life events and literary significance. Sholokhov’s authorship dispute is described as a debate; a peer-reviewed stylometric study is summarized with its limits rather than presenting plagiarism allegations as fact.
+- Added a short opening quotation from the Richard Pevear and Larissa Volokhonsky translation of *Doctor Zhivago*. Left quotations for the other three works absent pending edition-level verification and marked that status in the notes.
+- Added title context for *Pale Fire* and *Lolita*, and a contextual note for *And Quiet Flows the Don*’s authorship debate.
+- Sources include the Library of Congress, Cornell University, the Poetry Foundation, Project and publisher excerpts, and peer-reviewed scholarship.
+
 ## Editorial rules
 
 - Keep summaries spoiler-free and specific to the work.
@@ -58,4 +66,4 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 
 ## Next batch
 
-Continue through the underwritten Russian author section, prioritizing specific descriptions, verified short quotations, and biographical profiles backed by reliable references. Review Mikhail Sholokhov, Boris Pasternak, and Vladimir Nabokov next.
+Continue through the remaining underwritten Russian author section, prioritizing specific descriptions, verified quotations, and biographical profiles backed by reliable references. Review Aleksandr Solzhenitsyn, Andrei Platonov, Mikhail Lermontov, Varlam Shalamov, and Vasily Grossman next.

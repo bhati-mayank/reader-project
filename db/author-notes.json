@@ -3378,5 +3378,103 @@
       "summary": "A critical term for inertia associated with Goncharov's title character.",
       "text": "The term grew from the novel and its critical reception, especially Nikolai Dobrolyubov's essay. It can describe a social pattern, but it should not reduce the novel's humane and psychologically complex portrait to simple laziness."
     }
+  },
+  "Mikhail Sholokhov": {
+    "born": "Born 24 May 1905 in Kruzhilin, Don region, Russian Empire · died 21 February 1984 in Vyoshenskaya, Soviet Union.",
+    "lifeNote": "Sholokhov grew up in the Don region during a period of rapid political change. The First World War, revolution, and civil war shaped the landscape of his writing, especially And Quiet Flows the Don. He worked within Soviet cultural institutions and received major state and international honors, including the 1965 Nobel Prize in Literature. His legacy also includes a long-running authorship controversy around the Don novel; recent peer-reviewed stylometric work found Sholokhov’s writing closer to the novel than that of the often-named alternative, Fyodor Kryukov, while debate about interpretation and evidence remains part of its scholarship.",
+    "funFacts": [
+      {
+        "kind": "His Nobel Prize recognized the Don epic",
+        "text": "The 1965 Nobel Prize in Literature cited the artistic power and integrity of Sholokhov’s epic of the Don. And Quiet Flows the Don follows a young Don Cossack and his community through world war, revolution, and civil war.",
+        "source": { "label": "Nobel Prize in Literature 1965, award citation and presentation", "url": "https://www.nobelprize.org/prizes/literature/1965/summary/" }
+      },
+      {
+        "kind": "An authorship dispute, not a settled plagiarism fact",
+        "text": "Critics have accused Sholokhov of taking the novel from another writer, often naming Fyodor Kryukov. A 2020 peer-reviewed study using two stylometric methods found Kryukov’s writing distinct from the novel and Sholokhov’s writing closer to it. That study addresses one kind of textual evidence; it does not make the entire scholarly debate disappear.",
+        "source": { "label": "Iosifian and Vlasov, Digital Scholarship in the Humanities, 'And Quiet Flows the Don: the Sholokhov-Kryukov authorship debate'", "url": "https://academic.oup.com/dsh/article-abstract/35/2/307/5418557" }
+      },
+      {
+        "kind": "Regional speech is part of the novel’s form",
+        "text": "The Don Cossack setting is carried not only by plot but by local speech and vocabulary. The Gorky Institute of World Literature’s manuscript studies document Sholokhov’s revisions and his use of Don dialect elements in the early books.",
+        "source": { "label": "Gorky Institute of World Literature, study of Sholokhov’s manuscripts", "url": "https://ed-imli.ru/index.php/en/1490-about-m-a-sholokhov-s-work-on-the-style-of-the-1st-and-2nd-books-of-and-quiet-flows-the-don-based-on-manuscripts" }
+      }
+    ],
+    "factSources": [
+      { "label": "Nobel Prize in Literature 1965", "url": "https://www.nobelprize.org/prizes/literature/1965/summary/" },
+      { "label": "State M.A. Sholokhov Museum-Reserve, biography", "url": "https://eng.sholokhov.ru/sholokhov/biography/" },
+      { "label": "Iosifian and Vlasov, Digital Scholarship in the Humanities", "url": "https://academic.oup.com/dsh/article-abstract/35/2/307/5418557" },
+      { "label": "Gorky Institute of World Literature, manuscript study", "url": "https://ed-imli.ru/index.php/en/1490-about-m-a-sholokhov-s-work-on-the-style-of-the-1st-and-2nd-books-of-and-quiet-flows-the-don-based-on-manuscripts" }
+    ],
+    "influenceNote": "Sholokhov’s Don writing gives regional Cossack life an epic and linguistically textured place in twentieth-century Russian literature. His work has been honored internationally and has also drawn sustained scrutiny over the relation between local experience, state culture, and authorship.",
+    "signatureTerm": {
+      "term": "The Don epic",
+      "summary": "A broad historical narrative rooted in the Don Cossack region.",
+      "text": "The phrase is a descriptive label for the cycle’s scale and regional focus, not a genre Sholokhov formally defined. It centers the community and landscape alongside the individual characters."
+    }
+  },
+  "Boris Pasternak": {
+    "born": "Born 10 February 1890 in Moscow, Russian Empire · died 30 May 1960 in Peredelkino, Soviet Union.",
+    "lifeNote": "Pasternak grew up in an artistic Moscow household: his father was the painter Leonid Pasternak and his mother was a pianist. He studied music and philosophy before committing himself to poetry, and later became a celebrated translator of Shakespeare and Goethe. Doctor Zhivago was rejected by Soviet publishers and first appeared in Italy in 1957. The novel brought international acclaim and the 1958 Nobel Prize, but state pressure forced Pasternak to decline the award; he remained in the Soviet Union until his death.",
+    "funFacts": [
+      {
+        "kind": "Music was his first serious pursuit",
+        "text": "Before establishing himself as a poet, Pasternak studied music and composition for several years. His writing retained an ear for rhythm and sound that readers often notice in both his verse and prose.",
+        "source": { "label": "Poetry Foundation, Boris Pasternak", "url": "https://www.poetryfoundation.org/poets/boris-pasternak" }
+      },
+      {
+        "kind": "He became a major translator",
+        "text": "Pasternak’s Russian versions of Shakespeare’s plays and Goethe’s Faust became important works in their own right, providing income as well as a major literary practice during periods when original writing was restricted.",
+        "source": { "label": "YIVO Encyclopedia, Boris Leonidovich Pasternak", "url": "https://encyclopedia.yivo.org/article.aspx/Pasternak_Boris_Leonidovich" }
+      },
+      {
+        "kind": "A Nobel Prize he was pressured to decline",
+        "text": "Pasternak was awarded the 1958 Nobel Prize in Literature, then faced an official campaign and pressure from Soviet authorities to renounce it. His son Yevgeny accepted the medal on his behalf in 1989.",
+        "source": { "label": "Penguin Random House, Boris Pasternak", "url": "https://www.penguinrandomhouse.com/authors/23300/boris-pasternak/" }
+      }
+    ],
+    "factSources": [
+      { "label": "Poetry Foundation, Boris Pasternak", "url": "https://www.poetryfoundation.org/poets/boris-pasternak" },
+      { "label": "YIVO Encyclopedia, Boris Leonidovich Pasternak", "url": "https://encyclopedia.yivo.org/article.aspx/Pasternak_Boris_Leonidovich" },
+      { "label": "Penguin Random House, Boris Pasternak", "url": "https://www.penguinrandomhouse.com/authors/23300/boris-pasternak/" },
+      { "label": "The Pasternak Trust, chronology", "url": "https://pasternak-trust.org/boris/boris-chronology/" }
+    ],
+    "influenceNote": "Pasternak’s poetry helped renew Russian lyric writing after the Revolution, while his translations brought Shakespeare and Goethe to Russian readers. Doctor Zhivago joins poetic perception to a morally complex account of history, and its publication became a defining conflict between individual literary work and state control.",
+    "signatureTerm": {
+      "term": "Pasternak’s lyric prose",
+      "summary": "Prose shaped by a poet’s attention to image, rhythm, and perception.",
+      "text": "The phrase describes the sensory, associative quality readers often notice in Doctor Zhivago. It is a critical description of the style, not a formal category coined by Pasternak."
+    }
+  },
+  "Vladimir Nabokov": {
+    "born": "Born 22 April 1899 in St Petersburg, Russian Empire · died 2 July 1977 in Montreux, Switzerland.",
+    "lifeNote": "Nabokov’s family left Russia after the Revolution. He studied French and Russian literature at Cambridge, then lived in Berlin and Paris, writing in Russian under the name Sirin. In 1940 he and his family fled Nazi-occupied France for the United States, where he taught at Wellesley and Cornell and became a U.S. citizen. He later wrote major novels in English and was also a serious lepidopterist whose research contributed to the scientific study of butterflies.",
+    "funFacts": [
+      {
+        "kind": "A novelist who worked across two literary languages",
+        "text": "Nabokov wrote early novels in Russian, later became internationally known for English-language fiction, and translated his own work between the languages. Before his American career he published Russian writing under the pseudonym Sirin.",
+        "source": { "label": "Penguin Random House, Vladimir Nabokov", "url": "https://www.penguinrandomhouse.com/authors/21729/vladimir-nabokov/" }
+      },
+      {
+        "kind": "A working lepidopterist",
+        "text": "Nabokov collected and studied butterflies throughout his life, published taxonomic research, and worked in the Harvard Museum of Comparative Zoology’s butterfly collection before his Cornell years. His scientific observations and literary attention to pattern often invite comparison, though one should not treat his fiction as disguised scientific notes.",
+        "source": { "label": "Cornell University Library, The Life of a Lepidopterist", "url": "https://exhibits.library.cornell.edu/nabokovs-net/feature/the-life-of-a-lepidopterist" }
+      },
+      {
+        "kind": "Exile shaped his route into English",
+        "text": "After leaving Russia, Nabokov lived in several European cities before escaping France in 1940. He began to gain broad recognition as an English-language novelist in the United States, while remaining deeply engaged with Russian literature and translation.",
+        "source": { "label": "Library of Congress, 'Nabokov Revealed'", "url": "https://www.loc.gov/loc/lcib/09078/nabokov.html" }
+      }
+    ],
+    "factSources": [
+      { "label": "Library of Congress, 'Nabokov Revealed'", "url": "https://www.loc.gov/loc/lcib/09078/nabokov.html" },
+      { "label": "Penguin Random House, Vladimir Nabokov", "url": "https://www.penguinrandomhouse.com/authors/21729/vladimir-nabokov/" },
+      { "label": "Cornell University Library, The Life of a Lepidopterist", "url": "https://exhibits.library.cornell.edu/nabokovs-net/feature/the-life-of-a-lepidopterist" }
+    ],
+    "influenceNote": "Nabokov made linguistic play, formal design, and unreliable narration central to the reading experience. His work crosses Russian and English literary histories, and his scientific career shows a second, disciplined form of attention to pattern and detail.",
+    "signatureTerm": {
+      "term": "Nabokovian unreliable narration",
+      "summary": "A narrator whose verbal skill can obscure gaps, distortions, and ethical blind spots.",
+      "text": "The term describes how a Nabokov narrator may charm or misdirect readers while the structure of the work gives clues to what that narrator leaves out. It is a critical description, not an author-defined rule."
+    }
   }
 }
