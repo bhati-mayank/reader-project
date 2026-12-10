@@ -3313,5 +3313,70 @@
       "summary": "Meaning conveyed through what characters avoid saying as much as through their dialogue.",
       "text": "The term describes a recurring effect in Chekhov's drama, where pauses, small actions, and everyday conversation carry unresolved conflict. It is a later critical shorthand, not a formal technique with a single definition."
     }
+  },
+  "Mikhail Bulgakov": {
+    "born": "Born 15 May 1891 in Kyiv, then in the Russian Empire · died 10 March 1940 in Moscow.",
+    "lifeNote": "Bulgakov trained as a physician at Kyiv University and worked in hospitals and rural practice during the First World War and civil-war years. He moved to Moscow in 1921 and turned to journalism, fiction, and theatre. Many of his works were censored or withheld in his lifetime; he continued revising The Master and Margarita until shortly before his death. He wrote in Russian, and his Kyiv upbringing and the novel The White Guard make the city's contested history central to his literary legacy.",
+    "funFacts": [
+      {
+        "kind": "A doctor before he became a full-time writer",
+        "text": "Bulgakov graduated from Kyiv's medical faculty in 1916 and worked as a doctor through wartime and civil-war upheaval. Those experiences informed the medical stories later collected as A Young Doctor's Notebook.",
+        "source": { "label": "Encyclopedia of Modern Ukraine, Mikhail Bulgakov", "url": "https://esu.com.ua/article-37877" }
+      },
+      {
+        "kind": "A novel revised for more than a decade",
+        "text": "He worked on The Master and Margarita from 1928 to 1940. It was first published in a censored form in 1966–67, long after his death; complete publication followed later.",
+        "source": { "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography", "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5" }
+      },
+      {
+        "kind": "The White Guard remembers Kyiv through a family home",
+        "text": "The Turbin family novel draws on Bulgakov's own experience of Kyiv in the civil-war years. Scholarship describes the city itself as a central presence, at once a place of beauty and refuge and a landscape of violence.",
+        "source": { "label": "SIC Journal, translation study of The White Guard", "url": "https://www.sic-journal.org/Article/Index/596" }
+      }
+    ],
+    "factSources": [
+      { "label": "Encyclopedia of Modern Ukraine, Mikhail Bulgakov", "url": "https://esu.com.ua/article-37877" },
+      { "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography", "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5" },
+      { "label": "Routledge Encyclopedia of Modernism, Mikhail Bulgakov", "url": "https://www.rem.routledge.com/articles/bulgakov-mikhail-afanasevich-1891-1940" },
+      { "label": "SIC Journal, translation study of The White Guard", "url": "https://www.sic-journal.org/Article/Index/596" }
+    ],
+    "influenceNote": "Bulgakov became a major figure in twentieth-century Russian-language literature through the posthumous circulation of works that Soviet censorship had constrained. His fiction combines political satire, fantasy, grotesque comedy, and moral seriousness; his writing about Kyiv also calls for attention to the city's Ukrainian setting and to the limits of his own political viewpoint.",
+    "signatureTerm": {
+      "term": "Bulgakovian grotesque",
+      "summary": "A sharp comic distortion that exposes absurdity and moral pressure in ordinary life.",
+      "text": "This is a critical shorthand for Bulgakov's mixture of recognizable social detail, fantasy, and grotesque comedy, not a movement or method he formally named."
+    }
+  },
+  "Ivan Goncharov": {
+    "born": "Born 18 June 1812 in Simbirsk, Russian Empire · died 27 September 1891 in St Petersburg (New Style dates).",
+    "lifeNote": "Goncharov studied in Moscow and spent most of his working life in St Petersburg, first in government service and later as a censor. In 1852 he joined a Russian naval expedition to Japan as a secretary; his travel writing became The Frigate Pallas. He published three major novels, culminating in Oblomov, and wrote with close attention to the habits and inner life of the Russian gentry.",
+    "funFacts": [
+      {
+        "kind": "A novelist who traveled with a naval expedition",
+        "text": "Goncharov sailed with a Russian mission to Japan in 1852–54 and later published a multi-volume account, The Frigate Pallas. The voyage is a striking counterpoint to his best-known fictional character, who rarely wants to leave home.",
+        "source": { "label": "Encyclopedia.com, Ivan Goncharov Alexandrovich", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan-alexandrovich" }
+      },
+      {
+        "kind": "Oblomov entered the language of criticism",
+        "text": "The novel inspired the term oblomovshchina, often rendered as “Oblomovism,” in debates about inertia and the Russian landed class. The critical label is one influential reading, not the only meaning of the novel or its hero.",
+        "source": { "label": "Cambridge University Press, Dobroliubov's Critique of Oblomov", "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/dobroliubovs-critique-of-oblomov-polemics-and-psychology/937200892BF3D2FBD9810C146A8DAE81" }
+      },
+      {
+        "kind": "Three novels trace a changing society",
+        "text": "Goncharov's major novels—A Common Story (also translated as An Ordinary Story), Oblomov, and The Precipice—appeared across more than two decades. Oblomov is the work that secured his lasting literary reputation.",
+        "source": { "label": "Encyclopedia.com, Ivan Goncharov", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan" }
+      }
+    ],
+    "factSources": [
+      { "label": "Encyclopedia.com, Ivan Goncharov", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan" },
+      { "label": "Encyclopedia.com, Ivan Goncharov Alexandrovich", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan-alexandrovich" },
+      { "label": "Cambridge University Press, Dobroliubov's Critique of Oblomov", "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/dobroliubovs-critique-of-oblomov-polemics-and-psychology/937200892BF3D2FBD9810C146A8DAE81" }
+    ],
+    "influenceNote": "Goncharov's realism made domestic routine and hesitation central literary subjects. Oblomov became a touchstone for Russian social criticism and a character readers continue to approach with both irony and compassion.",
+    "signatureTerm": {
+      "term": "Oblomovism",
+      "summary": "A critical term for inertia associated with Goncharov's title character.",
+      "text": "The term grew from the novel and its critical reception, especially Nikolai Dobrolyubov's essay. It can describe a social pattern, but it should not reduce the novel's humane and psychologically complex portrait to simple laziness."
+    }
   }
 }

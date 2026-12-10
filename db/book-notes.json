@@ -5820,13 +5820,29 @@
     "synopsis": "A widely read work by Anton Chekhov, bringing characters into contact with the history, social pressures, and imagination of Russia."
   },
   "The Master and Margarita (Mikhail Bulgakov)": {
-    "synopsis": "A widely read work by Mikhail Bulgakov, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "In 1930s Moscow, a mysterious foreign visitor and his retinue unsettle the city’s literary and bureaucratic worlds. Interwoven with this satire are the story of the Master and Margarita’s devotion to him, and a narrative about Pontius Pilate; their strands meet through questions of fear, art, and conscience.",
+    "titleNote": { "text": "The title joins the two figures at the center of the novel’s love story, though their relationship shares the book with the visiting Woland and the Master’s account of Pontius Pilate. The novel’s braided structure is part of its meaning.", "source": { "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography", "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5" } },
+    "notes": [
+      { "label": "A manuscript written under censorship", "text": "Bulgakov worked on the novel from 1928 until his death in 1940. A censored version appeared in the Soviet journal Moskva in 1966–67, more than twenty-five years after his death; complete-text publication followed later.", "source": { "label": "Cambridge University Press, Mikhail Bulgakov: A Critical Biography", "url": "https://assets.cambridge.org/97805211/22467/excerpt/9780521122467_excerpt.pdf#page=5" } },
+      { "label": "Quotation depends on translation", "text": "No quotation is included here because the catalog does not identify a specific English edition or translation. The novel has multiple English versions, so wording should be checked against the edition before adding a quote.", "source": { "label": "University of Rochester, Three Percent translation comparison", "url": "https://www.rochester.edu/College/translation/threepercent/2007/09/12/the-master-margarita/" } }
+    ]
   },
   "The White Guard (Mikhail Bulgakov)": {
-    "synopsis": "A widely read work by Mikhail Bulgakov, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "In Kyiv during the winter of 1918, the Turbin family tries to preserve a home and a sense of continuity as armies and governments change around them. Their private grief and loyalties unfold inside a city caught in the Russian Civil War and Ukraine’s struggle for independence.",
+    "titleNote": { "text": "The title refers to the White movement, but the novel’s focus is the Turbin household and the city around it. Kyiv is rendered as “the City” in the narrative, a place of beauty and refuge as well as upheaval and violence.", "source": { "label": "SIC Journal, 'Is Apocalyptic Kiev Still Apocalyptic Kiev in English Translations of The White Guard?'", "url": "https://www.sic-journal.org/Article/Index/596" } },
+    "notes": [
+      { "label": "A semi-autobiographical Kyiv novel", "text": "The Turbin family story draws on Bulgakov’s personal experience of Kyiv during the revolution and civil-war years, but remains a shaped work of fiction. A modern complete English edition is translated by Marian Schwartz.", "source": { "label": "Yale University Press, White Guard, trans. Marian Schwartz", "url": "https://yalebooks.co.uk/book/9780300148190/white-guard/" } },
+      { "label": "Quotation held pending edition check", "text": "No quotation is included until wording can be checked in a named English edition. This novel has several English translations with documented differences in how its biblical allusions and city imagery are rendered.", "source": { "label": "SIC Journal, translation comparison", "url": "https://www.sic-journal.org/Article/Index/596" } }
+    ]
   },
   "Oblomov (Ivan Goncharov)": {
-    "synopsis": "A widely read work by Ivan Goncharov, bringing characters into contact with the history, social pressures, and imagination of Russia."
+    "synopsis": "Ilya Oblomov spends much of his life in bed, postponing decisions about his estate and future. When his energetic friend Stoltz tries to draw him into the world—and Olga awakens the possibility of change—the novel asks what lies behind his inertia and whether a life of comfort can also be a refuge from a society in motion.",
+    "titleNote": { "text": "The title takes the surname of its central character. “Oblomovism,” a critical term that grew from the novel’s reception, names the lethargy associated with him, though readers and critics have also emphasized his warmth and the novel’s sympathy toward him.", "source": { "label": "Encyclopedia.com, Ivan Goncharov", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/goncharov-ivan" } },
+    "quote": { "text": "Rather, it represented his normal condition.", "attribution": "Narrator describing Oblomov’s habit of lying in bed · translated by C. J. Hogarth (1915)", "source": { "label": "Project Gutenberg, Oblomov, trans. C. J. Hogarth", "url": "https://www.gutenberg.org/cache/epub/54700/pg54700-images.html" } },
+    "notes": [
+      { "label": "A long novel with a famous critical afterlife", "text": "First published in 1859, Oblomov prompted the critic Nikolai Dobrolyubov’s influential essay “What Is Oblomovism?” The term became a way to debate social inertia, but it can flatten a novel that also invites affection for its complicated protagonist.", "source": { "label": "Cambridge University Press, Dobroliubov's Critique of Oblomov", "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/dobroliubovs-critique-of-oblomov-polemics-and-psychology/937200892BF3D2FBD9810C146A8DAE81" } },
+      { "label": "Check for abridgement", "text": "English editions differ, and some older translations are abridged. The cited Project Gutenberg text is C. J. Hogarth’s 1915 translation; readers comparing editions should check whether the full four-part novel is included.", "source": { "label": "Project Gutenberg, Oblomov, trans. C. J. Hogarth", "url": "https://www.gutenberg.org/cache/epub/54700/pg54700-images.html" } }
+    ]
   },
   "And Quiet Flows the Don (Mikhail Sholokhov)": {
     "synopsis": "A widely read work by Mikhail Sholokhov, bringing characters into contact with the history, social pressures, and imagination of Russia."

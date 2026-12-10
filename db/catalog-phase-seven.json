@@ -2182,19 +2182,19 @@
         "name": "Mikhail Bulgakov",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Mikhail Bulgakov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Mikhail Bulgakov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Mikhail Bulgakov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
+        "biography": "Mikhail Bulgakov (1891–1940) was a Kyiv-born, Russian-language writer and physician whose novels and plays drew on medical work, the upheavals of revolution and civil war, and the pressures of Soviet censorship.",
+        "literary_period": "Early Soviet literature and modernist satire",
+        "literary_style": "A volatile blend of social realism, grotesque comedy, fantasy, satire, and the supernatural, often shifting between intimate domestic scenes and public absurdity.",
+        "influences": "His medical experience, Kyiv life, Russian literary satire, theatre, religious and classical allusion, and the political conditions of early Soviet culture.",
+        "major_themes": "Censorship and artistic freedom, moral choice, war and social upheaval, love, faith, bureaucratic absurdity, and the fragile shelter of home.",
+        "historical_context": "Bulgakov witnessed revolutionary and civil-war violence in Kyiv before moving to Moscow. His fiction and plays faced bans and censorship; The Master and Margarita was published in a censored serial form decades after his death.",
+        "why_they_matter": "Bulgakov’s comic imagination turns political pressure and everyday hypocrisy into imaginative, formally daring fiction. His work also preserves a vivid, contested literary memory of Kyiv and the Soviet capital through a writer formed by both places.",
         "where_to_start": "The Master and Margarita offers a starting point for encountering Mikhail Bulgakov."
       },
       "books": [
         {
           "title": "The Master and Margarita",
-          "description": "A widely read work by Mikhail Bulgakov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "In 1930s Moscow, the arrival of a mysterious foreign visitor and his retinue unsettles the city’s literary and bureaucratic worlds. Interwoven with that satire are a writer known as the Master, Margarita’s fierce devotion to him, and a story about Pontius Pilate—threads that meet through questions of fear, art, and conscience.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2202,28 +2202,29 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Mikhail Bulgakov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Mikhail Bulgakov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Mikhail Bulgakov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A satirical, fantastical novel that braids a supernatural visit to Moscow with a love story and a fictional account of Pontius Pilate.",
+            "story_behind": "Bulgakov worked on the novel from 1928 until his death in 1940. A heavily censored version appeared in a Soviet journal in 1966–67; the complete work reached readers later.",
+            "historical_context": "The novel’s Moscow chapters reflect the climate of surveillance, literary conformity, and bureaucratic privilege in which Bulgakov wrote, while its biblical-era chapters form a parallel moral narrative.",
+            "author_bio": "Mikhail Bulgakov (1891–1940) was a Kyiv-born Russian-language writer and former physician whose work repeatedly met Soviet censorship.",
+            "atmosphere": "Comic, uncanny, romantic, and at times unsettling, with abrupt shifts between registers.",
+            "pacing": "A braided narrative moves between Moscow, Margarita’s story, and the Pilate chapters; connections clarify gradually.",
+            "difficulty": "Moderate; translation choices, satire, and religious or literary allusions add layers.",
+            "length": "A long novel; page count and textual completeness vary by edition and translation."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Art and censorship",
+              "description": "The novel asks what artistic integrity can survive when institutions punish independent thought and reward conformity."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Love and moral courage",
+              "description": "Margarita’s loyalty and the Pilate narrative make private fidelity and the cost of fear part of the novel’s moral design."
             }
           ]
         },
         {
           "title": "The White Guard",
-          "description": "A widely read work by Mikhail Bulgakov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "In Kyiv during the winter of 1918, the Turbin family tries to preserve a home and a sense of continuity as armies and governments change around them. The siblings’ private grief and loyalties unfold inside a city caught in the Russian Civil War and Ukraine’s struggle for independence.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2231,22 +2232,23 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Mikhail Bulgakov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Mikhail Bulgakov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Mikhail Bulgakov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A semi-autobiographical novel following the Turbin siblings through a winter of political upheaval and violence in Kyiv.",
+            "story_behind": "The Turbin household draws on Bulgakov’s own Kyiv family home and his experience of the city during the civil-war years, though the novel remains a shaped work of fiction.",
+            "historical_context": "Set in December 1918, the novel depicts a city contested by changing forces after the Russian Revolution. It records a Russian-language writer’s attachment to Kyiv while its political viewpoint remains specific and historically contested.",
+            "author_bio": "Mikhail Bulgakov (1891–1940) was born and raised in Kyiv, trained as a doctor, and later worked as a writer and playwright in Moscow.",
+            "atmosphere": "A tender domestic interior under pressure from winter, rumor, and street violence.",
+            "pacing": "An ensemble family novel that alternates household scenes with rapidly shifting events outside.",
+            "difficulty": "Moderate; knowledge of the competing armies and political movements helps situate the events.",
+            "length": "A full-length novel; the text and notes differ by translation and edition."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Home under siege",
+              "description": "The Turbin home offers warmth and routine while the city outside is repeatedly remade by war."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Political upheaval and belonging",
+              "description": "The family's loyalties are tested by competing authorities and the collapse of familiar social certainties."
             }
           ]
         }
@@ -2257,19 +2259,19 @@
         "name": "Ivan Goncharov",
         "country": "Russia",
         "region": "Europe",
-        "biography": "Ivan Goncharov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "Character-driven fiction shaped by language, place, social change, and the pressures of history.",
-        "influences": "The languages, landscapes, histories, and social life of Russia, alongside wider literary traditions.",
-        "major_themes": "Memory, identity, belonging, social change, power, and the pressures of history.",
-        "historical_context": "Ivan Goncharov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
-        "why_they_matter": "Ivan Goncharov belongs in a global reading map because these works show how literature from Russia has shaped its language, memory, and public imagination.",
+        "biography": "Ivan Goncharov (1812–1891) was a Russian novelist whose fiction observed the changing values of the nineteenth-century gentry with both irony and sympathy.",
+        "literary_period": "Nineteenth-century Russian realism",
+        "literary_style": "Patient, ironic social observation; comedy emerges from habits, objects, conversation, and the gap between a character’s plans and actions.",
+        "influences": "The social world of the Russian landed gentry, realist fiction, and the institutions and aspirations of a changing imperial society.",
+        "major_themes": "Inertia and action, habit and change, class, domestic comfort, idealism, and the meaning of a purposeful life.",
+        "historical_context": "Goncharov wrote as serfdom and the old landed order faced growing pressure for reform. His novels examine that world through individual lives rather than a single political program.",
+        "why_they_matter": "Oblomov gave Russian criticism a lasting figure through whom to debate passivity, privilege, and humane sympathy. Goncharov’s work resists reducing that figure to a simple joke or diagnosis.",
         "where_to_start": "Oblomov offers a starting point for encountering Ivan Goncharov."
       },
       "books": [
         {
           "title": "Oblomov",
-          "description": "A widely read work by Ivan Goncharov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
+          "description": "Ilya Oblomov spends much of his life in bed, postponing decisions about his estate and future. When his energetic friend Stoltz tries to draw him into the world—and Olga awakens the possibility of change—the novel asks what lies behind his inertia and whether a life of comfort can also be a refuge from a society in motion.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2277,22 +2279,23 @@
             "Emotional"
           ],
           "content": {
-            "about": "A widely read work by Ivan Goncharov, bringing characters into contact with the history, social pressures, and imagination of Russia.",
-            "historical_context": "The work reflects the literary and historical world in which Ivan Goncharov wrote; edition, translation, and original-title details should be read with that context in mind.",
-            "author_bio": "Ivan Goncharov is a Russia literary voice represented here by works spanning the country’s major traditions and eras.",
-            "atmosphere": "Distinctive in voice and closely shaped by its people and setting.",
-            "pacing": "Led by voice, character, and the unfolding of the work’s central ideas.",
-            "difficulty": "Approachable to moderate; translation and historical context can add depth.",
-            "length": "Varies by edition."
+            "about": "A comic, psychologically attentive novel about Ilya Oblomov, a landowner whose difficulty acting becomes a question about habit, privilege, and the shape of a life.",
+            "story_behind": "The novel’s title gave critics a name—Oblomovism—for the social and personal inertia they saw in its hero. The term is useful, but the novel also invites readers to see Oblomov’s kindness and vulnerability.",
+            "historical_context": "Published in 1859, the novel looks at the landed gentry as Russia approached the emancipation of serfs. It places domestic routine and estate management within wider questions about whether inherited social roles still have a purpose.",
+            "author_bio": "Ivan Goncharov (1812–1891) was a Russian realist novelist whose major works include A Common Story, Oblomov, and The Precipice.",
+            "atmosphere": "Domestic, gently comic, contemplative, and touched by melancholy.",
+            "pacing": "Deliberate and observant; routines and delays matter as much as outward events.",
+            "difficulty": "Approachable, though social references and older translation styles can require patience.",
+            "length": "A long novel in four parts; page counts vary by translation and whether the text is abridged."
           },
           "themes": [
             {
-              "theme": "Memory and identity",
-              "description": "The work explores how people understand themselves through memory, language, and belonging."
+              "theme": "Inertia and change",
+              "description": "Oblomov’s routines make the possibility of change feel both desirable and exhausting."
             },
             {
-              "theme": "Power and society",
-              "description": "Personal lives meet the larger forces of history, class, culture, and social change."
+              "theme": "Comfort and responsibility",
+              "description": "The novel weighs the shelter of domestic comfort against obligations to work, relationships, and a changing estate."
             }
           ]
         }

@@ -4,14 +4,14 @@ This tracker counts the catalog loaded from `catalog-phase-one.json` through `ca
 
 ## Current coverage
 
-Updated after batch 2, 10 December 2026:
+Updated after batch 3, 10 December 2026:
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 187 / 640 catalog entries | 453 generic |
+| Specific seed descriptions | 190 / 640 catalog entries | 450 generic |
 | Book synopsis records | 640 / 640 catalog entries | 0 missing |
-| Sourced book quotations | 135 / 640 catalog entries | 505 missing |
-| Supplemental author profiles | 109 / 427 catalog authors | 318 missing |
+| Sourced book quotations | 136 / 640 catalog entries | 504 missing |
+| Supplemental author profiles | 111 / 427 catalog authors | 316 missing |
 
 There are 619 distinct book titles across 640 catalog entries. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
 
@@ -32,6 +32,14 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 - Qualified the autobiographical claim about *First Love* and distinguished later critical terms from labels coined by the authors.
 - Sources include Project Gutenberg, Penguin Random House, Encyclopaedia Britannica, Cambridge University Press, the Royal Society of Medicine, and the Moscow Art Theatre.
 
+### Batch 3 — Bulgakov and Goncharov
+
+- Replaced generic descriptions and strengthened work notes for *The Master and Margarita*, *The White Guard*, and *Oblomov*.
+- Added a source-checked quotation from C. J. Hogarth’s 1915 *Oblomov* translation. Left quotations for the two Bulgakov novels absent and explicitly noted that the catalog needs a named edition and translator before quoting.
+- Added researched profiles for Mikhail Bulgakov and Ivan Goncharov, including Bulgakov’s Kyiv background and censorship history, and Goncharov’s voyage to Japan and *Oblomov*’s critical reception.
+- Preserved the Kyiv setting and complex national/political context in Bulgakov’s profile and *The White Guard* description.
+- Sources include Cambridge University Press, Encyclopedia of Modern Ukraine, Yale University Press, a peer-reviewed translation study, Project Gutenberg, and Cambridge’s *Slavic Review*.
+
 ## Editorial rules
 
 - Keep summaries spoiler-free and specific to the work.
@@ -42,4 +50,4 @@ There are 619 distinct book titles across 640 catalog entries. Some titles occur
 
 ## Next batch
 
-Continue through the underwritten Russian author section, prioritizing specific descriptions, verified short quotations, and biographical profiles backed by reliable references. Review Mikhail Bulgakov and Ivan Goncharov next.
+Continue through the underwritten Russian author section, prioritizing specific descriptions, verified short quotations, and biographical profiles backed by reliable references. Review Fyodor Dostoevsky and Leo Tolstoy next.
