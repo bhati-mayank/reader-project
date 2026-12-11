@@ -1349,6 +1349,39 @@
       }
       .auth-switch a:hover { text-decoration: underline; }
       .auth-view[hidden] { display: none; }
+      .auth-provider {
+        display: block;
+        width: 100%;
+        margin: 6px 0 14px;
+        padding: 13px 14px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        color: var(--ink);
+        text-align: center;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .auth-divider {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: var(--muted);
+        font-size: 12px;
+        margin: 12px 0;
+      }
+      .auth-divider::before,
+      .auth-divider::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+      .auth-note { color: var(--muted); font-size: 12px; line-height: 1.5; }
+      .auth-link-button {
+        display: block;
+        padding: 8px 0;
+        background: transparent;
+        color: var(--green);
+        font-size: 14px;
+      }
+      .auth-subview { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+      .auth-subview[hidden] { display: none; }
+      .auth-provider-note { margin: 0 0 12px; }
       .auth-shell .nav { border-bottom-color: transparent; }
       .auth-shell .nav-links { display: none; }
       .auth-shell .nav-actions { display: flex; }
@@ -1388,7 +1421,9 @@
       }
 
       input[type="email"],
-      input[type="password"] {
+      input[type="password"],
+      input[type="tel"],
+      input[type="text"] {
         width: 100%;
 
         padding: 13px 14px;
@@ -2125,10 +2160,13 @@
                 A few thoughtful picks will make your recommendations yours.
               </div>
 
+              <a class="secondary auth-provider" href="/auth/google" role="button">Continue with Google</a>
+              <div class="auth-divider">or use email</div>
+
               <form id="signup">
                 <label for="signup-email">Email</label>
 
-                <input id="signup-email" type="email" autocomplete="email" placeholder="you@example.com" required />
+                <input id="signup-email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" required />
 
                 <label for="signup-password">Password</label>
 
@@ -2141,7 +2179,20 @@
                   required
                 />
 
+                <label for="signup-password-confirm">Confirm password</label>
+                <input id="signup-password-confirm" type="password" autocomplete="new-password" minlength="8" maxlength="256" placeholder="Enter your password again" required />
+
+                <label for="signup-phone">Phone for optional code sign-in</label>
+                <input id="signup-phone" type="tel" autocomplete="tel" placeholder="+14155552671" />
+                <p class="auth-note">Use international format. Phone sign-in requires SMS setup; Twilio trial accounts can only send to verified numbers.</p>
+
                 <button class="primary">Create account</button>
+              </form>
+
+              <form id="signup-phone-verify" class="auth-subview" hidden>
+                <label for="signup-phone-code">Phone verification code</label>
+                <input id="signup-phone-code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{4,10}" placeholder="Enter the code" />
+                <button class="secondary">Verify phone</button>
               </form>
               <p class="auth-switch">Already have an account? <a href="/login">Log in</a></p>
             </div>
@@ -2152,6 +2203,9 @@
               <h2>Log in</h2>
 
               <div class="card-description">Pick up where you left off in your reading journey.</div>
+
+              <a class="secondary auth-provider" href="/auth/google" role="button">Continue with Google</a>
+              <div class="auth-divider">or use email</div>
 
               <form id="login">
                 <label for="login-email">Email</label>
@@ -2164,12 +2218,88 @@
 
                 <button class="primary">Continue</button>
               </form>
+
+              <button id="show-forgot-password" class="auth-link-button" type="button">Forgot your password?</button>
+              <button id="show-resend-verification" class="auth-link-button" type="button">Resend verification email</button>
+              <button id="show-phone-login" class="auth-link-button" type="button">Sign in with phone code</button>
+              <button id="show-phone-enrollment" class="auth-link-button" type="button">Set up phone sign-in</button>
+
+              <form id="phone-login" class="auth-subview" hidden>
+                <label for="phone-login-number">Verified phone number</label>
+                <input id="phone-login-number" type="tel" autocomplete="tel" placeholder="+14155552671" />
+                <button id="send-phone-code" class="secondary" type="button">Send sign-in code</button>
+                <div id="phone-login-code-block" hidden>
+                  <label for="phone-login-code">Sign-in code</label>
+                  <input id="phone-login-code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{4,10}" placeholder="Enter the code" />
+                  <button id="verify-phone-login" class="primary" type="button">Continue</button>
+                </div>
+              </form>
+
+              <form id="phone-enrollment" class="auth-subview" hidden>
+                <p class="auth-note">Verify your email first. Enter your account password and a phone number you can receive SMS on.</p>
+                <label for="enroll-phone-email">Account email</label>
+                <input id="enroll-phone-email" type="email" autocomplete="email" placeholder="you@example.com" />
+                <label for="enroll-phone-password">Account password</label>
+                <input id="enroll-phone-password" type="password" autocomplete="current-password" />
+                <label for="enroll-phone-number">Phone number</label>
+                <input id="enroll-phone-number" type="tel" autocomplete="tel" placeholder="+14155552671" />
+                <button id="send-enrollment-code" class="secondary" type="button">Send verification code</button>
+                <div id="enrollment-code-block" hidden>
+                  <label for="enroll-phone-code">Verification code</label>
+                  <input id="enroll-phone-code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{4,10}" placeholder="Enter the code" />
+                  <button id="verify-enrollment-code" class="primary" type="button">Verify phone</button>
+                </div>
+              </form>
               <p class="auth-switch">New to Reader? <a href="/signup">Create an account</a></p>
+            </div>
+            </div>
+
+            <div id="forgot-view" class="auth-view" hidden>
+              <div class="card auth-card">
+                <h2>Reset your password</h2>
+                <div class="card-description">We’ll send a one-time reset link if there’s a verified account for that address.</div>
+                <form id="forgot-password">
+                  <label for="forgot-email">Email</label>
+                  <input id="forgot-email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" required />
+                  <button class="primary">Send reset link</button>
+                </form>
+                <p class="auth-switch"><a href="/login">Back to log in</a></p>
+              </div>
+            </div>
+
+            <div id="reset-view" class="auth-view" hidden>
+              <div class="card auth-card">
+                <h2>Choose a new password</h2>
+                <div class="card-description">Reset links expire after one hour and can only be used once.</div>
+                <form id="password-reset">
+                  <label for="reset-password-input">New password</label>
+                  <input id="reset-password-input" type="password" autocomplete="new-password" minlength="8" maxlength="256" required />
+                  <label for="reset-password-confirm">Confirm new password</label>
+                  <input id="reset-password-confirm" type="password" autocomplete="new-password" minlength="8" maxlength="256" required />
+                  <button class="primary">Update password</button>
+                </form>
+                <p class="auth-switch"><a href="/login">Back to log in</a></p>
+              </div>
+            </div>
+
+            <div id="verify-view" class="auth-view" hidden>
+              <div class="card auth-card">
+                <h2>Verify your email</h2>
+                <div class="card-description">Confirm that you want to verify the email address for your Reader account.</div>
+                <button id="confirm-email-verification" class="primary" type="button">Verify email address</button>
+                <p class="auth-note">Verification links expire after 24 hours and can only be used once.</p>
+                <form id="resend-verification">
+                  <label for="resend-email">Email</label>
+                  <input id="resend-email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" required />
+                  <button class="secondary">Send another verification link</button>
+                </form>
+                <p class="auth-switch"><a href="/login">Back to log in</a></p>
+              </div>
             </div>
             </div>
           </div>
 
-          <div id="auth-message" class="message"></div>
+          <div id="auth-message" class="message" role="status" aria-live="polite"></div>
       </main>
 
       <!-- =========================
@@ -2292,7 +2422,9 @@
         } catch {}
 
         if (!response.ok) {
-          throw new Error(data.error || "Something went wrong.");
+          const error = new Error(data.error || "Something went wrong.");
+          error.data = data;
+          throw error;
         }
 
         return data;
@@ -2317,6 +2449,23 @@
         element.textContent = text;
 
         element.className = "message " + (error ? "error" : "success");
+      }
+
+      function showAuthResult(result, isError = false) {
+        message(result?.message || result?.error || "", isError);
+        if (!result?.developmentLink) return;
+
+        try {
+          const link = new URL(result.developmentLink, window.location.origin);
+          if (link.origin !== window.location.origin) return;
+          const element = $("#auth-message");
+          const anchor = document.createElement("a");
+          anchor.href = link.href;
+          anchor.textContent = "Open local verification link";
+          anchor.style.display = "block";
+          anchor.style.marginTop = "8px";
+          element.append(document.createElement("br"), anchor);
+        } catch {}
       }
 
       function toast(text) {
@@ -3477,13 +3626,25 @@
 
       function showAuthPage() {
         $("#site-shell").classList.remove("catalog-shell");
-        const signup = window.location.pathname.replace(/\/+$/, "") === "/signup";
+        const routePath = window.location.pathname.replace(/\/+$/, "") || "/";
+        const signup = routePath === "/signup";
+        const forgot = routePath === "/forgot-password";
+        const reset = routePath === "/auth/reset-password";
+        const verify = routePath === "/auth/verify";
         $("#site-shell").classList.add("auth-shell");
         $("#home").classList.add("hidden");
         $("#auth").classList.remove("hidden");
         $("#signup-view").hidden = !signup;
-        $("#login-view").hidden = signup;
-        $("#auth-heading").textContent = signup ? "Make room for a new read." : "Welcome back.";
+        $("#login-view").hidden = signup || forgot || reset || verify;
+        $("#forgot-view").hidden = !forgot;
+        $("#reset-view").hidden = !reset;
+        $("#verify-view").hidden = !verify;
+        $("#auth-heading").textContent = signup
+          ? "Make room for a new read."
+          : reset ? "Choose a new password."
+          : verify ? "One quick email check."
+          : forgot ? "Let’s get you back in."
+          : "Welcome back.";
       }
 
       function hidePublicHome() {
@@ -3927,23 +4088,57 @@
         event.preventDefault();
 
         try {
-          await api("/api/signup", {
+          const email = $("#signup-email").value;
+          const password = $("#signup-password").value;
+          const confirmPassword = $("#signup-password-confirm").value;
+          const phone = $("#signup-phone").value.trim();
+          if (password !== confirmPassword) throw new Error("Passwords do not match.");
+          const result = await api("/api/signup", {
             method: "POST",
-
-            body: JSON.stringify({
-              email: $("#signup-email").value,
-
-              password: $("#signup-password").value,
-            }),
+            body: JSON.stringify({ email, password, confirmPassword, phone }),
           });
 
-          message("Account created. Let’s build your reading profile.");
-
-          await loadOptions();
-
-          showOnboarding();
+          if (phone) {
+            try {
+              await api("/api/auth/phone/start-enrollment", {
+                method: "POST",
+                body: JSON.stringify({ email, password, phone }),
+              });
+              $("#signup-phone-verify").hidden = false;
+              showAuthResult({
+                message: `${result.message} A phone code was sent too.`,
+                developmentLink: result.developmentLink,
+              });
+            } catch (phoneError) {
+              showAuthResult({
+                message: `${result.message} Phone sign-in was not set up: ${phoneError.message}`,
+                developmentLink: result.developmentLink,
+              }, true);
+            }
+          } else {
+            showAuthResult(result);
+          }
         } catch (error) {
-          message(error.message, true);
+          showAuthResult(error.data || { error: error.message }, true);
+        }
+      };
+
+      $("#signup-phone-verify").onsubmit = async (event) => {
+        event.preventDefault();
+        try {
+          const result = await api("/api/auth/phone/verify-enrollment", {
+            method: "POST",
+            body: JSON.stringify({
+              email: $("#signup-email").value,
+              password: $("#signup-password").value,
+              phone: $("#signup-phone").value.trim(),
+              code: $("#signup-phone-code").value.trim(),
+            }),
+          });
+          $("#signup-phone-verify").hidden = true;
+          showAuthResult(result);
+        } catch (error) {
+          showAuthResult(error.data || { error: error.message }, true);
         }
       };
 
@@ -3965,27 +4160,174 @@
             }),
           });
 
-          const me = await api("/api/me");
-
-          await loadOptions();
-
-          showOnboarding();
-
-          if (me.hasPreferences) {
-            const preferences = await api("/api/preferences");
-
-            selections = {
-              genreIds: preferences.genreIds,
-
-              authorIds: preferences.authorIds,
-
-              moodIds: preferences.moodIds,
-            };
-
-            await loadRecommendation();
-          }
+          await continueAfterAuthentication();
         } catch (error) {
-          message(error.message, true);
+          showAuthResult(error.data || { error: error.message }, true);
+        }
+      };
+
+      async function continueAfterAuthentication() {
+        const me = await api("/api/me");
+        await loadOptions();
+        showOnboarding();
+        if (me.hasPreferences) {
+          const preferences = await api("/api/preferences");
+          selections = {
+            genreIds: preferences.genreIds,
+            authorIds: preferences.authorIds,
+            moodIds: preferences.moodIds,
+          };
+          await loadRecommendation();
+        }
+      }
+
+      $("#show-forgot-password").onclick = () => {
+        $("#login-view").hidden = true;
+        $("#forgot-view").hidden = false;
+        $("#auth-heading").textContent = "Let’s get you back in.";
+        $("#forgot-email").value = $("#login-email").value;
+      };
+
+      $("#show-resend-verification").onclick = () => {
+        $("#login-view").hidden = true;
+        $("#verify-view").hidden = false;
+        $("#auth-heading").textContent = "One quick email check.";
+        $("#resend-email").value = $("#login-email").value;
+      };
+
+      $("#forgot-password").onsubmit = async (event) => {
+        event.preventDefault();
+        try {
+          const result = await api("/api/auth/request-password-reset", {
+            method: "POST",
+            body: JSON.stringify({ email: $("#forgot-email").value }),
+          });
+          showAuthResult(result);
+        } catch (error) {
+          showAuthResult(error.data || { error: error.message }, true);
+        }
+      };
+
+      $("#resend-verification").onsubmit = async (event) => {
+        event.preventDefault();
+        try {
+          const result = await api("/api/auth/resend-verification", {
+            method: "POST",
+            body: JSON.stringify({ email: $("#resend-email").value }),
+          });
+          showAuthResult(result);
+        } catch (error) {
+          showAuthResult(error.data || { error: error.message }, true);
+        }
+      };
+
+      $("#confirm-email-verification").onclick = async () => {
+        try {
+          const result = await api("/api/auth/verify-email", {
+            method: "POST",
+            body: JSON.stringify({ token: new URLSearchParams(window.location.search).get("token") }),
+          });
+          showAuthResult(result);
+          window.history.replaceState({}, "", "/auth/verify");
+        } catch (error) {
+          showAuthResult(error.data || { error: error.message }, true);
+          window.history.replaceState({}, "", "/auth/verify");
+        }
+      };
+
+      $("#password-reset").onsubmit = async (event) => {
+        event.preventDefault();
+        try {
+          const result = await api("/api/auth/reset-password", {
+            method: "POST",
+            body: JSON.stringify({
+              token: new URLSearchParams(window.location.search).get("token"),
+              password: $("#reset-password-input").value,
+              confirmPassword: $("#reset-password-confirm").value,
+            }),
+          });
+          showAuthResult(result);
+          window.history.replaceState({}, "", "/login");
+          $("#reset-view").hidden = true;
+          $("#login-view").hidden = false;
+          $("#auth-heading").textContent = "Welcome back.";
+        } catch (error) {
+          showAuthResult(error.data || { error: error.message }, true);
+        }
+      };
+
+      $("#show-phone-login").onclick = () => {
+        $("#phone-login").hidden = false;
+        $("#phone-enrollment").hidden = true;
+      };
+
+      $("#show-phone-enrollment").onclick = () => {
+        $("#phone-enrollment").hidden = false;
+        $("#phone-login").hidden = true;
+        $("#enroll-phone-email").value = $("#login-email").value;
+        $("#enroll-phone-password").value = $("#login-password").value;
+      };
+
+      $("#send-phone-code").onclick = async () => {
+        try {
+          const result = await api("/api/auth/phone/start-login", {
+            method: "POST",
+            body: JSON.stringify({ phone: $("#phone-login-number").value.trim() }),
+          });
+          $("#phone-login-code-block").hidden = false;
+          showAuthResult(result);
+        } catch (error) {
+          showAuthResult(error.data || { error: error.message }, true);
+        }
+      };
+
+      $("#verify-phone-login").onclick = async () => {
+        try {
+          await api("/api/auth/phone/complete-login", {
+            method: "POST",
+            body: JSON.stringify({
+              phone: $("#phone-login-number").value.trim(),
+              code: $("#phone-login-code").value.trim(),
+            }),
+          });
+          await continueAfterAuthentication();
+        } catch (error) {
+          showAuthResult(error.data || { error: error.message }, true);
+        }
+      };
+
+      $("#send-enrollment-code").onclick = async () => {
+        try {
+          const result = await api("/api/auth/phone/start-enrollment", {
+            method: "POST",
+            body: JSON.stringify({
+              email: $("#enroll-phone-email").value,
+              password: $("#enroll-phone-password").value,
+              phone: $("#enroll-phone-number").value.trim(),
+            }),
+          });
+          $("#enrollment-code-block").hidden = false;
+          showAuthResult(result);
+        } catch (error) {
+          showAuthResult(error.data || { error: error.message }, true);
+        }
+      };
+
+      $("#verify-enrollment-code").onclick = async () => {
+        try {
+          const result = await api("/api/auth/phone/verify-enrollment", {
+            method: "POST",
+            body: JSON.stringify({
+              email: $("#enroll-phone-email").value,
+              password: $("#enroll-phone-password").value,
+              phone: $("#enroll-phone-number").value.trim(),
+              code: $("#enroll-phone-code").value.trim(),
+            }),
+          });
+          $("#enrollment-code-block").hidden = true;
+          showAuthResult(result);
+        } catch (error) {
+          showAuthResult(error.data || { error: error.message }, true);
         }
       };
 
@@ -4107,9 +4449,18 @@
           const me = await api("/api/me");
           const routePath = window.location.pathname.replace(/\/+$/, "") || "/";
           const legacyBookId = Number(initialBrowseParams.get("book"));
+          const authQuery = new URLSearchParams(window.location.search);
 
           if (routePath === "/" && Number.isInteger(legacyBookId) && legacyBookId > 0) {
             window.location.replace(bookUrl(legacyBookId));
+            return;
+          }
+
+          if (["/auth/verify", "/auth/reset-password"].includes(routePath)) {
+            showAuthPage();
+            if (routePath === "/auth/verify" && !authQuery.get("token")) {
+              message("This verification link is invalid or expired.", true);
+            }
             return;
           }
 
@@ -4131,8 +4482,13 @@
 
               await loadRecommendation();
             }
-          } else if (!me.loggedIn && ["/login", "/signup"].includes(routePath)) {
+          } else if (!me.loggedIn && ["/login", "/signup", "/forgot-password"].includes(routePath)) {
             showAuthPage();
+            if (authQuery.get("authError") === "google_unavailable") {
+              message("Google sign-in is not configured yet. Add GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET to .env.", true);
+            } else if (authQuery.get("authError")) {
+              message("Google sign-in could not be completed. Please try again.", true);
+            }
           } else {
             if (routePath === "/books") {
               showBooksPage(me.loggedIn);

@@ -12,6 +12,32 @@ const schema = fs.readFileSync(path.join(__dirname, "schema.sql"), "utf8");
 db.exec(schema);
 
 /*
+  Authentication migrations
+*/
+
+const userColumns = [
+  ["email_verified_at", "TEXT"],
+  ["phone", "TEXT"],
+  ["phone_verified_at", "TEXT"],
+];
+
+const existingUserColumns = db
+  .prepare(`PRAGMA table_info(users)`)
+  .all()
+  .map((column) => column.name);
+
+for (const [name, type] of userColumns) {
+  if (!existingUserColumns.includes(name)) {
+    db.exec(`ALTER TABLE users ADD COLUMN ${name} ${type}`);
+  }
+}
+
+db.exec(`
+  CREATE UNIQUE INDEX IF NOT EXISTS idx_users_phone
+  ON users(phone)
+`);
+
+/*
   Genre migrations
 */
 

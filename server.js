@@ -1,14 +1,38 @@
 const path = require("path");
+const fs = require("fs");
 const express = require("express");
 const rateLimit = require("express-rate-limit");
 const session = require("express-session");
 const crypto = require("crypto");
+const nodemailer = require("nodemailer");
 const bookNotes = require("./db/book-notes.json");
 const authorNotes = require("./db/author-notes.json");
 const { promisify } = require("util");
 const scrypt = promisify(crypto.scrypt);
 
+function loadLocalEnvironment() {
+  const envPath = path.join(__dirname, ".env");
+  if (!fs.existsSync(envPath)) return;
+
+  for (const line of fs.readFileSync(envPath, "utf8").split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith("#")) continue;
+    const equalsAt = trimmed.indexOf("=");
+    if (equalsAt < 1) continue;
+    const name = trimmed.slice(0, equalsAt).trim();
+    let value = trimmed.slice(equalsAt + 1).trim();
+    if ((value.startsWith('"') && value.endsWith('"'))
+      || (value.startsWith("'") && value.endsWith("'"))) {
+      value = value.slice(1, -1);
+    }
+    if (process.env[name] === undefined) process.env[name] = value;
+  }
+}
+
+loadLocalEnvironment();
+
 const db = require("./db/index.js");
+const SqliteSessionStore = require("./db/session-store.js");
 const recordFeedback = require("./db/feedback.js");
 const getRecommendation = require("./db/recommend.js");
 
@@ -72,8 +96,16 @@ require("./db/seed.js");
 const PORT = process.env.PORT || 3000;
 const IS_PRODUCTION = process.env.NODE_ENV === "production";
 
-if (IS_PRODUCTION && !process.env.SESSION_SECRET) {
-  throw new Error("SESSION_SECRET must be set in production.");
+if (IS_PRODUCTION && (!process.env.SESSION_SECRET || process.env.SESSION_SECRET.length < 32)) {
+  throw new Error("SESSION_SECRET must contain at least 32 characters in production.");
+}
+
+if (IS_PRODUCTION && !process.env.APP_URL) {
+  throw new Error("APP_URL must be set to the public HTTPS origin in production.");
+}
+
+if (IS_PRODUCTION && new URL(process.env.APP_URL).protocol !== "https:") {
+  throw new Error("APP_URL must use HTTPS in production.");
 }
 
 const SESSION_SECRET =
@@ -99,6 +131,16 @@ const authLimiter = rateLimit({
   },
 });
 
+const smsLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: 3,
+  standardHeaders: "draft-8",
+  legacyHeaders: false,
+  message: {
+    error: "Too many code requests. Please wait before requesting another code.",
+  },
+});
+
 const writeLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: 120,
@@ -116,6 +158,7 @@ const writeLimiter = rateLimit({
 app.use(
   session({
     secret: SESSION_SECRET,
+    store: new SqliteSessionStore(db),
     resave: false,
     saveUninitialized: false,
 
@@ -134,7 +177,11 @@ app.get("/book/:id", (req, res) => {
   res.sendFile(path.join(__dirname, "public", "book.html"));
 });
 
-app.get(["/login", "/signup", "/books"], (req, res) => {
+app.get(["/login", "/signup", "/forgot-password", "/books"], (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "index.html"));
+});
+
+app.get(["/auth/verify", "/auth/reset-password"], (req, res) => {
   res.sendFile(path.join(__dirname, "public", "index.html"));
 });
 
@@ -159,7 +206,9 @@ function requireSameOrigin(req, res, next) {
     return next();
   }
 
-  const expectedOrigin = `${req.protocol}://${req.get("host")}`;
+  const expectedOrigin = process.env.APP_URL
+    ? new URL(process.env.APP_URL).origin
+    : `${req.protocol}://${req.get("host")}`;
 
   if (origin !== expectedOrigin) {
     return res.status(403).json({
@@ -174,6 +223,212 @@ function normalizeEmail(email) {
   return String(email || "")
     .trim()
     .toLowerCase();
+}
+
+function isValidEmail(email) {
+  return email.length <= 254
+    && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+}
+
+function isValidPhone(phone) {
+  return /^\+[1-9]\d{7,14}$/.test(String(phone || ""));
+}
+
+function hashToken(token) {
+  return crypto.createHash("sha256").update(token).digest("hex");
+}
+
+function createAuthToken(userId, purpose, expiresInMs) {
+  const token = crypto.randomBytes(32).toString("base64url");
+  const expiresAt = new Date(Date.now() + expiresInMs).toISOString();
+
+  db.prepare("DELETE FROM auth_tokens WHERE user_id = ? AND purpose = ?")
+    .run(userId, purpose);
+  db.prepare(`
+    INSERT INTO auth_tokens (token_hash, user_id, purpose, expires_at)
+    VALUES (?, ?, ?, ?)
+  `).run(hashToken(token), userId, purpose, expiresAt);
+
+  return token;
+}
+
+function getAppOrigin(req) {
+  const configured = process.env.APP_URL;
+
+  if (configured) {
+    const parsed = new URL(configured);
+    if (IS_PRODUCTION && parsed.protocol !== "https:") {
+      throw new Error("APP_URL must use HTTPS in production.");
+    }
+    return parsed.origin;
+  }
+
+  if (IS_PRODUCTION) {
+    throw new Error("APP_URL must be configured in production.");
+  }
+
+  return `${req.protocol}://${req.get("host")}`;
+}
+
+let mailTransport;
+
+function getMailTransport() {
+  const username = process.env.SMTP_USER;
+  const password = process.env.SMTP_PASS;
+  if (!username || !password) return null;
+
+  if (!mailTransport) {
+    const port = Number(process.env.SMTP_PORT || 465);
+    mailTransport = nodemailer.createTransport({
+      host: process.env.SMTP_HOST || "smtp.gmail.com",
+      port,
+      secure: process.env.SMTP_SECURE
+        ? process.env.SMTP_SECURE.toLowerCase() === "true"
+        : port === 465,
+      auth: { user: username, pass: password },
+    });
+  }
+
+  return mailTransport;
+}
+
+function authEmailContent(purpose, link) {
+  const verification = purpose === "email_verification";
+  const action = verification ? "verify your email address" : "reset your password";
+  return {
+    subject: verification ? "Verify your Reader account" : "Reset your Reader password",
+    text: `Use this link to ${action}: ${link}\n\nIf you did not request this, you can ignore this email.`,
+    html: `<p>Use this link to ${action}:</p><p><a href="${link}">${link}</a></p><p>If you did not request this, you can ignore this email.</p>`,
+  };
+}
+
+async function deliverAuthLink(req, email, purpose, token) {
+  const path = purpose === "email_verification"
+    ? "/auth/verify"
+    : "/auth/reset-password";
+  const link = new URL(path, getAppOrigin(req));
+  link.searchParams.set("token", token);
+  const content = authEmailContent(purpose, link.href);
+  const transport = getMailTransport();
+
+  if (!transport) {
+    if (IS_PRODUCTION) {
+      throw new Error("Email delivery is not configured.");
+    }
+    return link.href;
+  }
+
+  await transport.sendMail({
+    from: process.env.EMAIL_FROM || process.env.SMTP_USER,
+    to: email,
+    subject: content.subject,
+    text: content.text,
+    html: content.html,
+  });
+  return null;
+}
+
+function getTwilioConfig() {
+  const { TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_VERIFY_SERVICE_SID } = process.env;
+  if (!TWILIO_ACCOUNT_SID || !TWILIO_AUTH_TOKEN || !TWILIO_VERIFY_SERVICE_SID) {
+    return null;
+  }
+  return { accountSid: TWILIO_ACCOUNT_SID, authToken: TWILIO_AUTH_TOKEN, serviceSid: TWILIO_VERIFY_SERVICE_SID };
+}
+
+async function twilioVerifyRequest(action, fields) {
+  const config = getTwilioConfig();
+  if (!config) throw new Error("Phone verification is not configured.");
+
+  const endpoint = `https://verify.twilio.com/v2/Services/${config.serviceSid}/${action}`;
+  const authorization = Buffer.from(`${config.accountSid}:${config.authToken}`).toString("base64");
+  const response = await fetch(endpoint, {
+    method: "POST",
+    headers: {
+      Authorization: `Basic ${authorization}`,
+      "Content-Type": "application/x-www-form-urlencoded",
+    },
+    body: new URLSearchParams(fields),
+    signal: AbortSignal.timeout(10000),
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    const error = new Error("The SMS provider could not process the request.");
+    error.providerStatus = response.status;
+    throw error;
+  }
+  return result;
+}
+
+async function verifyPassword(user, password) {
+  if (!user) return false;
+  const parts = String(user.password_hash || "").split("$");
+  if (parts.length !== 3 || parts[0] !== "scrypt") return false;
+
+  const stored = Buffer.from(parts[2], "hex");
+  if (!stored.length) return false;
+
+  const derived = await scrypt(password, parts[1], stored.length);
+  return stored.length === derived.length && crypto.timingSafeEqual(stored, derived);
+}
+
+async function createPasswordHash(password) {
+  const salt = crypto.randomBytes(16).toString("hex");
+  const derivedKey = await scrypt(password, salt, 64);
+  return `scrypt$${salt}$${derivedKey.toString("hex")}`;
+}
+
+function googleIsConfigured() {
+  return Boolean(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
+}
+
+let googleJwks = { keys: [], expiresAt: 0 };
+
+async function verifyGoogleIdToken(idToken, expectedNonce) {
+  const parts = String(idToken || "").split(".");
+  if (parts.length !== 3) throw new Error("Invalid Google ID token.");
+
+  const header = JSON.parse(Buffer.from(parts[0], "base64url").toString("utf8"));
+  const claims = JSON.parse(Buffer.from(parts[1], "base64url").toString("utf8"));
+  if (header.alg !== "RS256" || !header.kid) throw new Error("Invalid Google ID token.");
+
+  if (googleJwks.expiresAt <= Date.now()) {
+    const response = await fetch("https://www.googleapis.com/oauth2/v3/certs", {
+      signal: AbortSignal.timeout(10000),
+    });
+    if (!response.ok) throw new Error("Could not validate Google sign-in.");
+    const cacheControl = response.headers.get("cache-control") || "";
+    const maxAge = Number(cacheControl.match(/max-age=(\d+)/)?.[1] || 3600);
+    googleJwks = {
+      keys: (await response.json()).keys || [],
+      expiresAt: Date.now() + Math.min(maxAge, 86400) * 1000,
+    };
+  }
+
+  const jwk = googleJwks.keys.find((key) => key.kid === header.kid);
+  if (!jwk) throw new Error("Could not validate Google sign-in.");
+  const publicKey = crypto.createPublicKey({ key: jwk, format: "jwk" });
+  const signedData = Buffer.from(`${parts[0]}.${parts[1]}`);
+  const signature = Buffer.from(parts[2], "base64url");
+  if (!crypto.verify("RSA-SHA256", signedData, publicKey, signature)) {
+    throw new Error("Invalid Google ID token signature.");
+  }
+
+  const audience = Array.isArray(claims.aud) ? claims.aud : [claims.aud];
+  const issuerIsValid = ["accounts.google.com", "https://accounts.google.com"].includes(claims.iss);
+  const issuedAt = Number(claims.iat);
+  if (!issuerIsValid
+    || !audience.includes(process.env.GOOGLE_CLIENT_ID)
+    || (audience.length > 1 && claims.azp !== process.env.GOOGLE_CLIENT_ID)
+    || Number(claims.exp) <= Math.floor(Date.now() / 1000)
+    || !issuedAt
+    || issuedAt > Math.floor(Date.now() / 1000) + 60
+    || Math.floor(Date.now() / 1000) - issuedAt > 10 * 60
+    || claims.nonce !== expectedNonce
+    || claims.email_verified !== true) {
+    throw new Error("Google sign-in could not be verified.");
+  }
+  return claims;
 }
 
 function regenerateSession(req, userId, callback) {
@@ -197,6 +452,8 @@ app.post("/api/signup", authLimiter, requireSameOrigin, async (req, res) => {
   try {
     const email = normalizeEmail(req.body.email);
     const password = String(req.body.password || "");
+    const passwordConfirmation = String(req.body.confirmPassword || "");
+    const phone = String(req.body.phone || "").trim();
 
     if (!email || !password) {
       return res.status(400).json({
@@ -204,9 +461,15 @@ app.post("/api/signup", authLimiter, requireSameOrigin, async (req, res) => {
       });
     }
 
-    if (!/^\S+@\S+\.\S+$/.test(email)) {
+    if (!isValidEmail(email)) {
       return res.status(400).json({
         error: "Please enter a valid email address.",
+      });
+    }
+
+    if (phone && !isValidPhone(phone)) {
+      return res.status(400).json({
+        error: "Phone numbers must use international format, for example +14155552671.",
       });
     }
 
@@ -222,6 +485,16 @@ app.post("/api/signup", authLimiter, requireSameOrigin, async (req, res) => {
       });
     }
 
+    if (password !== passwordConfirmation) {
+      return res.status(400).json({ error: "Passwords do not match." });
+    }
+
+    if (IS_PRODUCTION && !getMailTransport()) {
+      return res.status(503).json({
+        error: "Email verification is temporarily unavailable. Please try again later.",
+      });
+    }
+
     const existingUser = db
       .prepare("SELECT id FROM users WHERE email = ?")
       .get(email);
@@ -232,28 +505,29 @@ app.post("/api/signup", authLimiter, requireSameOrigin, async (req, res) => {
       });
     }
 
-    const salt = crypto.randomBytes(16).toString("hex");
-
-    const derivedKey = await scrypt(password, salt, 64);
-
-    const passwordHash = `scrypt$${salt}$${derivedKey.toString("hex")}`;
+    const passwordHash = await createPasswordHash(password);
 
     const result = db
       .prepare("INSERT INTO users (email, password_hash) VALUES (?, ?)")
       .run(email, passwordHash);
+    const userId = Number(result.lastInsertRowid);
+    const token = createAuthToken(userId, "email_verification", 24 * 60 * 60 * 1000);
+    let verificationLink = null;
 
-    regenerateSession(req, Number(result.lastInsertRowid), (error) => {
-      if (error) {
-        console.error(error);
-
-        return res.status(500).json({
-          error: "Could not create the session.",
-        });
-      }
-
-      res.status(201).json({
-        message: "Account created.",
+    try {
+      verificationLink = await deliverAuthLink(req, email, "email_verification", token);
+    } catch (deliveryError) {
+      console.error("Could not send account verification email.");
+      return res.status(201).json({
+        message: "Your account was created, but the verification email could not be sent. Try sending it again.",
+        verificationEmailSent: false,
       });
+    }
+
+    res.status(201).json({
+      message: "Account created. Check your email to verify your address before logging in.",
+      verificationEmailSent: Boolean(getMailTransport()),
+      ...(verificationLink ? { developmentLink: verificationLink } : {}),
     });
   } catch (error) {
     console.error(error);
@@ -286,30 +560,30 @@ app.post("/api/login", authLimiter, requireSameOrigin, async (req, res) => {
     }
 
     const user = db
-      .prepare("SELECT id, password_hash FROM users WHERE email = ?")
+      .prepare("SELECT id, email, password_hash, email_verified_at FROM users WHERE email = ?")
       .get(email);
 
-    let passwordValid = false;
-
-    if (user) {
-      const parts = String(user.password_hash).split("$");
-
-      if (parts.length === 3 && parts[0] === "scrypt") {
-        const stored = Buffer.from(parts[2], "hex");
-
-        if (stored.length > 0) {
-          const derived = await scrypt(password, parts[1], stored.length);
-
-          passwordValid =
-            stored.length === derived.length &&
-            crypto.timingSafeEqual(stored, derived);
-        }
-      }
-    }
+    const passwordValid = await verifyPassword(user, password);
 
     if (!user || !passwordValid) {
       return res.status(401).json({
         error: "Invalid email or password.",
+      });
+    }
+
+    if (!user.email_verified_at) {
+      let verificationLink = null;
+      try {
+        const token = createAuthToken(user.id, "email_verification", 24 * 60 * 60 * 1000);
+        verificationLink = await deliverAuthLink(req, user.email, "email_verification", token);
+      } catch {
+        // Keep the login response useful without exposing delivery or account details.
+      }
+
+      return res.status(403).json({
+        code: "EMAIL_NOT_VERIFIED",
+        error: "Verify your email address before logging in. We sent a fresh verification link.",
+        ...(verificationLink ? { developmentLink: verificationLink } : {}),
       });
     }
 
@@ -332,6 +606,357 @@ app.post("/api/login", authLimiter, requireSameOrigin, async (req, res) => {
     res.status(500).json({
       error: "Could not log in.",
     });
+  }
+});
+
+// =========================
+// EMAIL VERIFICATION / PASSWORD RECOVERY
+// =========================
+
+app.post("/api/auth/verify-email", authLimiter, requireSameOrigin, (req, res) => {
+  const token = String(req.body.token || "");
+  if (token.length < 32 || token.length > 128) {
+    return res.status(400).json({ error: "This verification link is invalid or expired." });
+  }
+
+  const authToken = db.prepare(`
+    SELECT user_id
+    FROM auth_tokens
+    WHERE token_hash = ?
+      AND purpose = 'email_verification'
+      AND julianday(expires_at) > julianday('now')
+  `).get(hashToken(token));
+
+  if (!authToken) {
+    return res.status(400).json({ error: "This verification link is invalid or expired." });
+  }
+
+  db.transaction(() => {
+    db.prepare("UPDATE users SET email_verified_at = COALESCE(email_verified_at, datetime('now')) WHERE id = ?")
+      .run(authToken.user_id);
+    db.prepare("DELETE FROM auth_tokens WHERE token_hash = ?").run(hashToken(token));
+  });
+
+  res.json({ message: "Email verified. You can now log in." });
+});
+
+app.post("/api/auth/resend-verification", authLimiter, requireSameOrigin, async (req, res) => {
+  const email = normalizeEmail(req.body.email);
+  if (!isValidEmail(email)) {
+    return res.status(400).json({ error: "Please enter a valid email address." });
+  }
+
+  const user = db.prepare("SELECT id, email_verified_at FROM users WHERE email = ?").get(email);
+  let developmentLink = null;
+  if (user && !user.email_verified_at) {
+    try {
+      const token = createAuthToken(user.id, "email_verification", 24 * 60 * 60 * 1000);
+      developmentLink = await deliverAuthLink(req, email, "email_verification", token);
+    } catch {
+      // Return the same response for known and unknown addresses.
+    }
+  }
+
+  res.json({
+    message: "If an unverified account exists for that email, a verification link has been sent.",
+    ...(developmentLink ? { developmentLink } : {}),
+  });
+});
+
+app.post("/api/auth/request-password-reset", authLimiter, requireSameOrigin, async (req, res) => {
+  const email = normalizeEmail(req.body.email);
+  if (!isValidEmail(email)) {
+    return res.status(400).json({ error: "Please enter a valid email address." });
+  }
+
+  const user = db.prepare("SELECT id, email_verified_at FROM users WHERE email = ?").get(email);
+  let developmentLink = null;
+  if (user?.email_verified_at) {
+    try {
+      const token = createAuthToken(user.id, "password_reset", 60 * 60 * 1000);
+      developmentLink = await deliverAuthLink(req, email, "password_reset", token);
+    } catch {
+      // Do not reveal whether an address exists or whether email delivery failed.
+    }
+  }
+
+  res.json({
+    message: "If a verified account exists for that email, password reset instructions have been sent.",
+    ...(developmentLink ? { developmentLink } : {}),
+  });
+});
+
+app.post("/api/auth/reset-password", authLimiter, requireSameOrigin, async (req, res) => {
+  try {
+    const token = String(req.body.token || "");
+    const password = String(req.body.password || "");
+    const passwordConfirmation = String(req.body.confirmPassword || "");
+    if (token.length < 32 || token.length > 128) {
+      return res.status(400).json({ error: "This password reset link is invalid or expired." });
+    }
+    if (password.length < 8 || password.length > 256) {
+      return res.status(400).json({ error: "Password must be 8 to 256 characters long." });
+    }
+    if (password !== passwordConfirmation) {
+      return res.status(400).json({ error: "Passwords do not match." });
+    }
+
+    const authToken = db.prepare(`
+      SELECT user_id
+      FROM auth_tokens
+      WHERE token_hash = ?
+        AND purpose = 'password_reset'
+        AND julianday(expires_at) > julianday('now')
+    `).get(hashToken(token));
+    if (!authToken) {
+      return res.status(400).json({ error: "This password reset link is invalid or expired." });
+    }
+
+    const passwordHash = await createPasswordHash(password);
+    db.transaction(() => {
+      db.prepare("UPDATE users SET password_hash = ? WHERE id = ?")
+        .run(passwordHash, authToken.user_id);
+      db.prepare("DELETE FROM auth_tokens WHERE user_id = ? AND purpose = 'password_reset'")
+        .run(authToken.user_id);
+    });
+    res.json({ message: "Password updated. You can now log in." });
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({ error: "Could not update the password." });
+  }
+});
+
+// =========================
+// GOOGLE SIGN-IN (OIDC)
+// =========================
+
+app.get("/auth/google", (req, res) => {
+  if (!googleIsConfigured()) return res.redirect("/login?authError=google_unavailable");
+
+  try {
+    const state = crypto.randomBytes(32).toString("base64url");
+    const nonce = crypto.randomBytes(32).toString("base64url");
+    const verifier = crypto.randomBytes(32).toString("base64url");
+    const challenge = crypto.createHash("sha256").update(verifier).digest("base64url");
+    req.session.googleOAuth = { state, nonce, verifier, createdAt: Date.now() };
+    const callbackUrl = `${getAppOrigin(req)}/auth/google/callback`;
+    const authorizationUrl = new URL("https://accounts.google.com/o/oauth2/v2/auth");
+    authorizationUrl.search = new URLSearchParams({
+      client_id: process.env.GOOGLE_CLIENT_ID,
+      redirect_uri: callbackUrl,
+      response_type: "code",
+      scope: "openid email profile",
+      state,
+      nonce,
+      code_challenge: challenge,
+      code_challenge_method: "S256",
+      prompt: "select_account",
+    }).toString();
+
+    req.session.save((error) => {
+      if (error) return res.redirect("/login?authError=google_failed");
+      res.redirect(authorizationUrl.href);
+    });
+  } catch {
+    res.redirect("/login?authError=google_failed");
+  }
+});
+
+app.get("/auth/google/callback", async (req, res) => {
+  const pending = req.session.googleOAuth;
+  delete req.session.googleOAuth;
+  if (req.query.error || !pending
+    || Date.now() - pending.createdAt > 10 * 60 * 1000
+    || typeof req.query.state !== "string"
+    || req.query.state !== pending.state) {
+    return res.redirect("/login?authError=google_failed");
+  }
+
+  try {
+    const callbackUrl = `${getAppOrigin(req)}/auth/google/callback`;
+    const tokenResponse = await fetch("https://oauth2.googleapis.com/token", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({
+        code: String(req.query.code || ""),
+        client_id: process.env.GOOGLE_CLIENT_ID,
+        client_secret: process.env.GOOGLE_CLIENT_SECRET,
+        redirect_uri: callbackUrl,
+        grant_type: "authorization_code",
+        code_verifier: pending.verifier,
+      }),
+      signal: AbortSignal.timeout(10000),
+    });
+    if (!tokenResponse.ok) throw new Error("Google token exchange failed.");
+    const tokenData = await tokenResponse.json();
+    const claims = await verifyGoogleIdToken(tokenData.id_token, pending.nonce);
+    const email = normalizeEmail(claims.email);
+    if (!claims.sub || !isValidEmail(email)) throw new Error("Google profile is incomplete.");
+
+    let userId;
+    const linkedAccount = db.prepare(`
+      SELECT user_id FROM oauth_accounts WHERE provider = 'google' AND subject = ?
+    `).get(claims.sub);
+
+    if (linkedAccount) {
+      userId = linkedAccount.user_id;
+    } else {
+      let user = db.prepare("SELECT id FROM users WHERE email = ?").get(email);
+      if (!user) {
+        const passwordHash = await createPasswordHash(crypto.randomBytes(48).toString("hex"));
+        const created = db.prepare(`
+          INSERT INTO users (email, password_hash, email_verified_at)
+          VALUES (?, ?, datetime('now'))
+        `).run(email, passwordHash);
+        user = { id: Number(created.lastInsertRowid) };
+      } else {
+        // Google has just proved control of this same verified address.
+        db.prepare("UPDATE users SET email_verified_at = COALESCE(email_verified_at, datetime('now')) WHERE id = ?")
+          .run(user.id);
+      }
+
+      db.prepare(`
+        INSERT INTO oauth_accounts (provider, subject, user_id)
+        VALUES ('google', ?, ?)
+      `).run(claims.sub, user.id);
+      userId = user.id;
+    }
+
+    regenerateSession(req, userId, (error) => {
+      if (error) {
+        console.error("Could not create a Google sign-in session.");
+        return res.redirect("/login?authError=google_failed");
+      }
+      res.redirect("/");
+    });
+  } catch (error) {
+    console.error("Google sign-in failed:", error.message);
+    res.redirect("/login?authError=google_failed");
+  }
+});
+
+// =========================
+// PHONE OTP (TWILIO VERIFY)
+// =========================
+
+app.post("/api/auth/phone/start-enrollment", authLimiter, smsLimiter, requireSameOrigin, async (req, res) => {
+  const email = normalizeEmail(req.body.email);
+  const password = String(req.body.password || "");
+  const phone = String(req.body.phone || "").trim();
+  if (!isValidEmail(email) || !isValidPhone(phone) || password.length > 256) {
+    return res.status(400).json({ error: "Enter a valid email, password, and phone number in international format (for example +14155552671)." });
+  }
+  if (!getTwilioConfig()) {
+    return res.status(503).json({ error: "Phone verification is not configured yet." });
+  }
+
+  const user = db.prepare("SELECT id, password_hash, email_verified_at FROM users WHERE email = ?")
+    .get(email);
+  if (!await verifyPassword(user, password)) {
+    return res.status(401).json({ error: "Invalid email or password." });
+  }
+  const phoneOwner = db.prepare("SELECT id FROM users WHERE phone = ?").get(phone);
+  if (phoneOwner && phoneOwner.id !== user.id) {
+    return res.status(409).json({ error: "That phone number is already linked to another account." });
+  }
+
+  try {
+    await twilioVerifyRequest("Verifications", { To: phone, Channel: "sms" });
+    db.prepare(`
+      INSERT INTO phone_enrollments (user_id, phone, expires_at)
+      VALUES (?, ?, ?)
+      ON CONFLICT(user_id) DO UPDATE SET phone = excluded.phone, expires_at = excluded.expires_at, created_at = datetime('now')
+    `).run(user.id, phone, new Date(Date.now() + 10 * 60 * 1000).toISOString());
+    res.json({ message: "A verification code was sent to your phone." });
+  } catch {
+    res.status(503).json({ error: "Could not send a code. Check the SMS provider setup and try again." });
+  }
+});
+
+app.post("/api/auth/phone/verify-enrollment", authLimiter, requireSameOrigin, async (req, res) => {
+  const email = normalizeEmail(req.body.email);
+  const password = String(req.body.password || "");
+  const phone = String(req.body.phone || "").trim();
+  const code = String(req.body.code || "").trim();
+  if (!isValidEmail(email) || !isValidPhone(phone) || !/^\d{4,10}$/.test(code)) {
+    return res.status(400).json({ error: "Enter the email, phone, and numeric verification code." });
+  }
+
+  const user = db.prepare("SELECT id, password_hash, email_verified_at FROM users WHERE email = ?")
+    .get(email);
+  if (!await verifyPassword(user, password)) {
+    return res.status(401).json({ error: "Invalid email or password." });
+  }
+  const pending = db.prepare(`
+    SELECT phone, expires_at FROM phone_enrollments WHERE user_id = ?
+  `).get(user.id);
+  if (!pending || pending.phone !== phone
+    || Date.parse(pending.expires_at) <= Date.now()) {
+    return res.status(400).json({ error: "That phone verification request has expired. Request a new code." });
+  }
+
+  try {
+    const result = await twilioVerifyRequest("VerificationChecks", { To: phone, Code: code });
+    if (result.status !== "approved") {
+      return res.status(400).json({ error: "That verification code is invalid or expired." });
+    }
+    db.transaction(() => {
+      db.prepare("UPDATE users SET phone = ?, phone_verified_at = datetime('now') WHERE id = ?")
+        .run(phone, user.id);
+      db.prepare("DELETE FROM phone_enrollments WHERE user_id = ?").run(user.id);
+    });
+    res.json({ message: "Phone number verified. You can now log in with a code." });
+  } catch {
+    res.status(400).json({ error: "That verification code is invalid or expired." });
+  }
+});
+
+app.post("/api/auth/phone/start-login", authLimiter, smsLimiter, requireSameOrigin, async (req, res) => {
+  const phone = String(req.body.phone || "").trim();
+  if (!isValidPhone(phone)) {
+    return res.status(400).json({ error: "Enter a valid phone number in international format." });
+  }
+  if (!getTwilioConfig()) {
+    return res.status(503).json({ error: "Phone verification is not configured yet." });
+  }
+
+  const user = db.prepare(`
+    SELECT id FROM users
+    WHERE phone = ? AND phone_verified_at IS NOT NULL AND email_verified_at IS NOT NULL
+  `).get(phone);
+  if (user) {
+    try {
+      await twilioVerifyRequest("Verifications", { To: phone, Channel: "sms" });
+    } catch {
+      return res.status(503).json({ error: "Could not send a code. Check the SMS provider setup and try again." });
+    }
+  }
+  res.json({ message: "If this verified number is linked to an account, a sign-in code has been sent." });
+});
+
+app.post("/api/auth/phone/complete-login", authLimiter, requireSameOrigin, async (req, res) => {
+  const phone = String(req.body.phone || "").trim();
+  const code = String(req.body.code || "").trim();
+  if (!isValidPhone(phone) || !/^\d{4,10}$/.test(code)) {
+    return res.status(400).json({ error: "Enter a valid phone number and numeric code." });
+  }
+  const user = db.prepare(`
+    SELECT id FROM users
+    WHERE phone = ? AND phone_verified_at IS NOT NULL AND email_verified_at IS NOT NULL
+  `).get(phone);
+  if (!user) return res.status(401).json({ error: "Invalid phone number or code." });
+
+  try {
+    const result = await twilioVerifyRequest("VerificationChecks", { To: phone, Code: code });
+    if (result.status !== "approved") {
+      return res.status(401).json({ error: "Invalid phone number or code." });
+    }
+    regenerateSession(req, user.id, (error) => {
+      if (error) return res.status(500).json({ error: "Could not create the session." });
+      res.json({ message: "Logged in." });
+    });
+  } catch {
+    res.status(401).json({ error: "Invalid phone number or code." });
   }
 });
 
@@ -373,7 +998,7 @@ app.get("/api/me", (req, res) => {
   }
 
   const user = db
-    .prepare("SELECT id, email FROM users WHERE id = ?")
+    .prepare("SELECT id, email, email_verified_at, phone, phone_verified_at FROM users WHERE id = ?")
     .get(req.session.userId);
 
   if (!user) {
