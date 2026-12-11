@@ -1,0 +1,119 @@
+{
+  "authorProfile": {
+    "born": "Birth and death dates / places for the profile header",
+    "lifeNote": "Short biographical narrative",
+    "period": "Literary period or tradition",
+    "style": "Literary style",
+    "influences": "Documented influences",
+    "signatureThemes": ["Theme", "Theme"],
+    "historicalContext": "The author's historical and literary context",
+    "literarySignificance": "Why this author matters",
+    "readingStart": "Where a reader might begin",
+    "influenceNote": "Cross-career influence or significance",
+    "signatureTerm": {
+      "term": "Concept or term",
+      "summary": "Short explanation",
+      "text": "Definition, context, and any caution about attribution"
+    },
+    "funFacts": [
+      {
+        "kind": "Fact heading",
+        "text": "Fact with uncertainty or attribution stated clearly when needed",
+        "source": {"label": "Source title", "url": "https://example.org/source"}
+      }
+    ],
+    "factSources": [
+      {"label": "Source title", "url": "https://example.org/source"}
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Full name",
+        "born": "Birth date and place",
+        "died": "Death date and place, if applicable",
+        "nationality": "Nationality and literary tradition",
+        "education": "Education",
+        "knownFor": "Known for"
+      },
+      "whyMatters": "Full significance profile",
+      "concepts": [
+        {"term": "Concept", "text": "Definition and how it relates to the author"}
+      ],
+      "workHighlights": "Questions or concerns highlighted across the works",
+      "lifeDetails": [
+        {
+          "heading": "Life detail",
+          "text": "Contextualized fact; retain qualifications and uncertainty",
+          "source": {"label": "Source title", "url": "https://example.org/source"}
+        }
+      ],
+      "crossBookView": {
+        "summary": "How the selected works connect or change over time",
+        "works": [
+          {"title": "Book title", "focus": "Its focus in the author's larger body of work"}
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Additional dossier section",
+          "text": "Optional section text",
+          "items": [
+            {"label": "Item heading", "text": "Item detail", "source": {"label": "Source title", "url": "https://example.org/source"}}
+          ]
+        }
+      ],
+      "sources": [
+        {"label": "Source title", "url": "https://example.org/source"}
+      ]
+    }
+  },
+  "bookProfile": {
+    "synopsis": "Spoiler-free description",
+    "titleNote": {
+      "text": "Title meaning or origin, with uncertainty stated",
+      "source": {"label": "Source title", "url": "https://example.org/source"}
+    },
+    "quote": null,
+    "notes": [
+      {
+        "label": "Publication, reception, context, or memorable detail",
+        "text": "A sourced detail",
+        "source": {"label": "Source title", "url": "https://example.org/source"}
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1900,
+        "firstPublisher": "First publisher",
+        "genreForm": "Genre and form",
+        "language": "Language"
+      },
+      "titleOrigin": "Title history or meaning",
+      "creationStory": "How the work developed",
+      "centralDevice": "Central narrative device, if useful",
+      "centralConflict": "Central conflict, if useful",
+      "distinctiveForm": "Formal or structural features",
+      "themes": ["Theme", "Theme"],
+      "reception": "Publication, reception, and recognition",
+      "connections": "Documented biographical or cross-work context",
+      "whyItMatters": "Why this work matters",
+      "quotationCandidate": "Optional candidate from the supplied dossier; do not use it as the live quote until edition and page are checked",
+      "quotationContext": "Why the candidate passage matters; retain its verification status",
+      "quotationTarget": "Description of the kind of passage to find when no candidate is supplied",
+      "quotationStatus": "Verification status; leave quote null until edition and page are checked",
+      "suggestedTags": ["Tag", "Tag"],
+      "databaseFields": {"field_name": "Suggested value"},
+      "sources": [
+        {"label": "Source title", "url": "https://example.org/source"}
+      ],
+      "sections": [
+        {
+          "heading": "Additional book section",
+          "text": "Optional section text",
+          "items": [
+            {"label": "Item heading", "text": "Item detail", "source": {"label": "Source title", "url": "https://example.org/source"}}
+          ]
+        }
+      ]
+    }
+  }
+}

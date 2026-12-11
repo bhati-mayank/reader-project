@@ -4,16 +4,16 @@ This tracker counts the catalog loaded from `catalog-phase-one.json` through `ca
 
 ## Current coverage
 
-Updated after batch 112 and the catalog audit, 10 December 2026:
+Updated after the user-supplied Gass and Coover dossiers, 11 December 2026:
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 640 / 640 phase entries | 0 generic |
-| Book synopsis records | 658 / 658 live database entries | 0 missing |
-| Sourced book quotations | 218 / 658 live database entries | 440 missing |
-| Supplemental author profiles | 439 / 439 live database authors | 0 missing |
+| Specific seed descriptions | 660 / 660 phase entries | 0 generic |
+| Book synopsis records | 678 / 678 live database entries | 0 missing |
+| Sourced book quotations | 218 / 678 live database entries | 460 missing |
+| Supplemental author profiles | 443 / 443 live database authors | 0 missing |
 
-The eight phase files contain 640 entries, 619 distinct titles, and 427 authors. The live database contains 658 books, 637 distinct titles, and 439 authors; it also has 18 legacy starter titles absent from the phase files. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
+The eight phase files contain 660 entries, 638 distinct titles, and 431 authors. The live database contains 678 books, 656 distinct titles, and 443 authors; it also has 18 legacy starter titles absent from the phase files. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
 
 ## Completed batches
 
@@ -851,12 +851,31 @@ The eight phase files contain 640 entries, 619 distinct titles, and 427 authors.
 - Added French-original excerpts for *Germinal*, *Nana*, and *Thérèse Raquin*, with the speaker or narrative location labeled and each linked to the consulted text.
 - Recalculated coverage: 218 of 640 entries have sourced quotations; 422 remain pending.
 
+### User-supplied dossier — William Gaddis
+
+- Added Gaddis's profile and four novels: *The Recognitions*, *J R*, *Carpenter's Gothic*, and *A Frolic of His Own*.
+- Added reusable author and book dossier fields and page sections, plus a copyable template and field guide.
+- Preserved the award-year discrepancy in the supplied dossier for *A Frolic of His Own*. Quotation candidates remain clearly marked for edition-level verification.
+
+### User-supplied dossier — John Barth
+
+- Added Barth's profile and six foundational early books, with publication details, summaries, formal features, themes, curiosities, career connections, and database-ready fields.
+- Recorded twelve later works on the author page as a reading-map list, without creating unsupported full book profiles for them.
+- Kept suggested quotations as candidates or locators until wording and edition pages are verified.
+
+### User-supplied dossiers — William H. Gass and Robert Coover
+
+- Added each author's profile and five selected works, with publication data, work summaries, forms, themes, career connections, awards, further-reading lists, and dossier sources.
+- Added a separate note key for William H. Gass's *The Tunnel* so it remains distinct from Ernesto Sábato's novel of the same title.
+- Captured the dossier's quotation candidates and their source limitations. Gass's source passages are recorded with edition-specific pagination caveats; Coover's excerpt candidates remain pending where the dossier supplied no stable edition page or direct source URL.
+- Reusable dossier sections remain available for the next author or book profile.
+
 ### Catalog audit and quotation handoff
 
 - A follow-up content audit found 16 stale generic synopsis records in the supplemental book notes even though their catalog descriptions were already specific. Replaced those stale summaries with the matching specific descriptions so the detailed book view no longer shows generic copy.
 - The author-page audit found generated placeholder prose leaking through fields the API did not recognize. Expanded the existing placeholder filter, mapped the 47 detailed supplemental profiles into the author page's existing fields, and used the sourced life note as the directory-card fallback.
 - A database-to-source reconciliation found 18 legacy starter titles present in the live catalog but absent from the eight phase files. All 18 are included in the quotation handoff; their synopsis and author life-note records were already present.
-- The user will add the remaining quotations. The PDF checklist now reflects the full live catalog: 440 of 658 database entries lack a sourced quotation; no quotation was invented or filled from memory.
+- The user will add the remaining quotations. The live catalog now has 668 books; 450 entries lack a sourced quotation. The existing quote checklist predates the ten user-dossier additions, and no quotation was invented or filled from memory.
 
 ## Editorial rules
 
@@ -868,4 +887,4 @@ The eight phase files contain 640 entries, 619 distinct titles, and 427 authors.
 
 ## Next batch
 
-The eight phase files contain 640 entries and 427 authors; the live database contains 658 books and 439 authors, including 18 legacy starter titles outside those phase files. Descriptions and profiles are complete for the phase catalog, and the legacy titles have existing specific synopses and life notes. Quotation sourcing is handed off for the user's own completion; 440 live catalog entries still lack a sourced excerpt. Do not invent text or infer a translator from the author. Keep unverified quote fields explicitly pending. The regional and niche Indian section remains deferred as requested.
+The eight phase files contain 660 entries and 431 authors; the live database contains 678 books and 443 authors, including 18 legacy starter titles outside those phase files. Descriptions and supplemental profiles are present for the phase catalog, and the legacy titles have existing specific synopses and life notes. Quotation sourcing is handed off for the user's own completion; 460 live catalog entries still lack a sourced excerpt. Do not invent text or infer a translator from the author. Keep unverified quote fields explicitly pending. The regional and niche Indian section remains deferred as requested.

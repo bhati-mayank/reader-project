@@ -20,6 +20,18 @@
         font-family: Georgia, serif;
       }
 
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
       main {
         max-width: 1100px;
         margin: auto;
@@ -120,6 +132,46 @@
         font-size: 14px;
         margin-bottom: 35px;
       }
+
+      .author-search {
+        display: block;
+        width: min(100%, 560px);
+        box-sizing: border-box;
+        margin: 0 0 14px;
+        padding: 14px 16px;
+        border: 1px solid #cfd5c9;
+        border-radius: 12px;
+        background: #fffdf8;
+        color: #253229;
+        font: 16px Arial, sans-serif;
+      }
+
+      .author-search:focus-visible,
+      .author-pages button:focus-visible {
+        outline: 2px solid #416d4b;
+        outline-offset: 3px;
+      }
+
+      .author-pages {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        margin-top: 28px;
+        font: 14px Arial, sans-serif;
+      }
+
+      .author-pages button {
+        padding: 10px 14px;
+        border: 1px solid #cfd5c9;
+        border-radius: 999px;
+        background: #fffdf8;
+        color: #34483a;
+        font: inherit;
+        cursor: pointer;
+      }
+
+      .author-pages button:disabled { cursor: not-allowed; opacity: .5; }
 
       .authors {
         display: grid;
@@ -250,11 +302,18 @@
         styles, and the books that made them worth remembering.
       </p>
 
-      <div id="author-count" class="author-count">Loading authors...</div>
+      <label class="sr-only" for="author-search">Search authors by name, place, or biography</label>
+      <input id="author-search" class="author-search" type="search" autocomplete="off" placeholder="Search authors by name, place, or idea…" />
+      <div id="author-count" class="author-count" role="status" aria-live="polite">Loading authors...</div>
 
       <div id="authors" class="authors">
         <p class="empty">Loading authors...</p>
       </div>
+      <nav id="author-pages" class="author-pages" aria-label="Author result pages" hidden>
+        <button id="author-previous" type="button">Previous</button>
+        <span id="author-page-status" aria-live="polite"></span>
+        <button id="author-next" type="button">Next</button>
+      </nav>
     </main>
 
     <script>
@@ -282,10 +341,67 @@
         }
       }
 
-      async function loadAuthors() {
-        const authorContainer = document.getElementById("authors");
+      const authorContainer = document.getElementById("authors");
+      const authorCount = document.getElementById("author-count");
+      const authorSearch = document.getElementById("author-search");
+      const authorPages = document.getElementById("author-pages");
+      const authorPageStatus = document.getElementById("author-page-status");
+      const authorPageSize = 48;
+      let allAuthors = [];
+      let currentAuthorPage = 0;
 
-        const authorCount = document.getElementById("author-count");
+      function renderAuthors() {
+        const query = authorSearch.value.trim().toLocaleLowerCase();
+        const matches = allAuthors.filter((author) => {
+          const searchable = [
+            author.name,
+            author.country?.name,
+            author.region?.name,
+            author.profile?.biography,
+            author.profile?.literaryPeriod,
+            author.profile?.literaryStyle,
+            author.profile?.majorThemes,
+          ].filter(Boolean).join(" ").toLocaleLowerCase();
+          return searchable.includes(query);
+        });
+        const pageCount = Math.ceil(matches.length / authorPageSize);
+        currentAuthorPage = Math.min(currentAuthorPage, Math.max(0, pageCount - 1));
+        const start = currentAuthorPage * authorPageSize;
+        const visibleAuthors = matches.slice(start, start + authorPageSize);
+
+        authorCount.textContent = query
+          ? `${matches.length} matching ${matches.length === 1 ? "author" : "authors"} of ${allAuthors.length}.`
+          : `${allAuthors.length} ${allAuthors.length === 1 ? "author" : "authors"} in the Reader library.`;
+
+        if (!matches.length) {
+          authorContainer.innerHTML = `<p class="empty">No authors match “${escapeHtml(authorSearch.value.trim())}”. Try another name, place, or idea.</p>`;
+          authorPages.hidden = true;
+          return;
+        }
+
+        authorContainer.innerHTML = visibleAuthors
+          .map((author) => {
+            const location = [author.country?.name, author.region?.name]
+              .filter(Boolean)
+              .join(" · ");
+            const biography = author.profile?.biography || "Author information will appear here.";
+            return `
+          <article class="author-card">
+            <h2><a href="${escapeHtml(withBrowseContext(`/author.html?id=${author.id}`))}">${escapeHtml(author.name)}</a></h2>
+            <div class="author-location">${location ? escapeHtml(location) : "Location information unavailable."}</div>
+            <p class="author-description">${escapeHtml(shortenText(biography, 180))}</p>
+            <a class="author-link" href="${escapeHtml(withBrowseContext(`/author.html?id=${author.id}`))}">Explore author →</a>
+          </article>`;
+          })
+          .join("");
+
+        authorPages.hidden = pageCount <= 1;
+        authorPageStatus.textContent = `Showing ${start + 1}–${Math.min(start + authorPageSize, matches.length)} of ${matches.length}`;
+        document.getElementById("author-previous").disabled = currentAuthorPage === 0;
+        document.getElementById("author-next").disabled = currentAuthorPage >= pageCount - 1;
+      }
+
+      async function loadAuthors() {
 
         try {
           const response = await fetch("/api/authors");
@@ -300,77 +416,8 @@
             throw new Error("Invalid author data.");
           }
 
-          authors.sort((a, b) => (a.name || "").localeCompare(b.name || ""));
-
-          authorCount.textContent = `${authors.length} ${
-            authors.length === 1 ? "author" : "authors"
-          } in the Reader library.`;
-
-          if (!authors.length) {
-            authorContainer.innerHTML = `
-        <p class="empty">
-          No authors found.
-        </p>
-      `;
-
-            return;
-          }
-
-          authorContainer.innerHTML = authors
-            .map((author) => {
-              const location = [author.country?.name, author.region?.name]
-                .filter(Boolean)
-                .join(" · ");
-
-              const biography =
-                author.profile?.biography ||
-                "Author information will appear here.";
-
-              return `
-
-          <article class="author-card">
-
-            <h2>
-
-              <a
-                href="${escapeHtml(withBrowseContext(`/author.html?id=${author.id}`))}"
-              >
-                ${escapeHtml(author.name)}
-              </a>
-
-            </h2>
-
-
-            <div class="author-location">
-
-              ${
-                location
-                  ? escapeHtml(location)
-                  : "Location information unavailable."
-              }
-
-            </div>
-
-
-            <p class="author-description">
-
-              ${escapeHtml(shortenText(biography, 180))}
-
-            </p>
-
-
-            <a
-              class="author-link"
-              href="${escapeHtml(withBrowseContext(`/author.html?id=${author.id}`))}"
-            >
-              Explore author →
-            </a>
-
-          </article>
-
-        `;
-            })
-            .join("");
+          allAuthors = authors.sort((a, b) => (a.name || "").localeCompare(b.name || ""));
+          renderAuthors();
         } catch (error) {
           console.error(error);
 
@@ -388,6 +435,19 @@
     `;
         }
       }
+
+      authorSearch.addEventListener("input", () => {
+        currentAuthorPage = 0;
+        renderAuthors();
+      });
+      document.getElementById("author-previous").addEventListener("click", () => {
+        currentAuthorPage = Math.max(0, currentAuthorPage - 1);
+        renderAuthors();
+      });
+      document.getElementById("author-next").addEventListener("click", () => {
+        currentAuthorPage += 1;
+        renderAuthors();
+      });
 
       function shortenText(text, maxLength) {
         if (!text) {

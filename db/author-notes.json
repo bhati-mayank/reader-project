@@ -14903,5 +14903,699 @@
         "url": "https://doi.org/10.1007/978-981-96-0045-8_293"
       }
     ]
+  },
+  "William Gaddis": {
+    "born": "Born 29 December 1922 in Manhattan, New York City · died 16 December 1998.",
+    "lifeNote": "William Thomas Gaddis Jr. was an American novelist associated with postwar experimental fiction. He attended Harvard College and left without a degree in 1945. Afterward, he travelled and lived in Mexico, Panama, Spain, and France before returning to New York in 1951 and developing The Recognitions. He also worked in public relations and industrial writing, experience that informed his attention to corporate language and institutions.",
+    "period": "Postwar American fiction; postmodern fiction",
+    "style": "Large casts, overlapping voices, extended dialogue, allusion, satire, and deliberately difficult structures.",
+    "influences": "Faustian legend, art and religious history, and the language of business and institutions.",
+    "signatureThemes": ["Authenticity and imitation", "Art and commerce", "Institutional authority", "Language and miscommunication", "Ownership and originality"],
+    "historicalContext": "Gaddis's fiction developed in postwar America, where corporate systems, cultural markets, and institutions increasingly shaped public and private life.",
+    "literarySignificance": "A major figure in postwar American experimental fiction, Gaddis made complex dialogue, allusion, and difficult narrative structures tools for examining how institutions shape what people accept as true and valuable.",
+    "readingStart": "Start with J R for dialogue-driven corporate satire, or The Recognitions for a sprawling novel about art, forgery, and belief.",
+    "influenceNote": "Across four major novels, Gaddis connects authenticity and systems of value: art, religion, business, domestic life, politics, and law each become settings where institutions decide what counts as genuine, valuable, or legitimate.",
+    "signatureTerm": {
+      "term": "Authenticity versus imitation",
+      "summary": "A recurring Gaddis concern about how people and institutions decide what is original, valuable, or true.",
+      "text": "This is a critical description of a recurring concern, not a term coined by Gaddis. The Recognitions explores it through forged art and belief; A Frolic of His Own moves related questions into copyright and ownership."
+    },
+    "factSources": [
+      {"label":"American National Biography, William Gaddis","url":"https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570383269"},
+      {"label":"Washington University Libraries, William Gaddis Papers","url":"https://library.washu.edu/spec/gaddis/"},
+      {"label":"Los Angeles Times, William Gaddis obituary (1998)","url":"https://www.latimes.com/archives/la-xpm-1998-dec-18-me-55310-story.html"},
+      {"label":"Jonathan Raban, The New York Review of Books","url":"https://www.nybooks.com/articles/2013/10/10/william-gaddis-americas-best-unknown-writer/"},
+      {"label":"National Book Foundation, William Gaddis","url":"https://www.nationalbook.org/people/william-gaddis/"},
+      {"label":"MacArthur Foundation, William Gaddis","url":"https://www.macfound.org/fellows/class-of-1982/william-gaddis"}
+    ],
+    "funFacts": [
+      {"kind":"Harvard Lampoon editor and president","text":"Gaddis joined the Harvard Lampoon and eventually served as its president. He left Harvard in 1945 after an incident involving a drinking companion and Cambridge police; the university asked him to leave.","source":{"label":"American National Biography, William Gaddis","url":"https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570383269"}},
+      {"kind":"A childhood shaped by separation and boarding school","text":"His parents separated when he was three. He was raised on Long Island by his mother and sent to the Merricourt boarding school in Connecticut at about age five; this context should not be treated as a simple explanation for his fiction.","source":{"label":"Washington University Libraries, William Gaddis Papers","url":"https://library.washu.edu/spec/gaddis/"}},
+      {"kind":"Travel before his first novel","text":"After leaving Harvard, Gaddis travelled and lived in Mexico, Panama, Spain, and France. He returned to New York in 1951 and developed The Recognitions during this period.","source":{"label":"Washington University Libraries, William Gaddis Papers","url":"https://library.washu.edu/spec/gaddis/"}},
+      {"kind":"Work in public relations and industrial writing","text":"Biographical accounts describe Gaddis working in public relations and industrial writing for organizations including Pfizer, Eastman Kodak, IBM, and the U.S. Army. These jobs inform a useful context for his attention to corporate language, without making any single company a direct subject of a novel.","source":{"label":"Washington University Libraries, William Gaddis Papers","url":"https://library.washu.edu/spec/gaddis/"}},
+      {"kind":"Two National Book Awards","text":"Gaddis won the National Book Award for Fiction for J R and again for A Frolic of His Own.","source":{"label":"National Book Foundation, William Gaddis","url":"https://www.nationalbook.org/people/william-gaddis/"}}
+    ],
+    "dossier": {
+      "identity": {
+        "fullName":"William Thomas Gaddis Jr.",
+        "born":"29 December 1922, Manhattan, New York City, United States",
+        "died":"16 December 1998",
+        "nationality":"American; English-language literature",
+        "education":"Harvard College; left in 1945 without a degree",
+        "knownFor":"Experimental novels, satire, allusion, complex dialogue, and postwar American fiction"
+      },
+      "whyMatters":"Gaddis is frequently discussed as an important presence in the development of American postmodernism. His novels challenge conventional storytelling through large casts, overlapping voices, extended dialogue, allusion, satire, and deliberately difficult structures. A recurring concern is the gap between the genuine and the counterfeit: art and market value, knowledge and intellectual performance, belief and institutional authority, originality and imitation.",
+      "concepts":[
+        {"term":"Postmodern fiction","text":"A broad set of literary practices that question stable truth, authority, representation, and inherited storytelling conventions. Gaddis is associated with this tradition, though no single label fully describes his work."},
+        {"term":"Menippean satire","text":"An ancient satirical mode that attacks ideas and systems of thought through parody, grotesque comedy, and philosophical argument. Critics have discussed Gaddis in relation to this tradition; it is not a term he invented."},
+        {"term":"Authenticity versus imitation","text":"A central Gaddis concern, rather than a coined term. His fiction asks how society decides what is original, valuable, true, or legitimate."}
+      ],
+      "workHighlights":"Art and commerce: what happens when artistic value is measured by price or prestige? Authenticity: how do people distinguish an original from a convincing imitation? Institutions: how do religion, business, law, and cultural authority shape what people accept as true? Language: how can conversation reveal character while concealing motives and manufacturing status?",
+      "lifeDetails":[
+        {"heading":"A reported episode in Costa Rica's 1948 civil conflict","text":"A 1998 Los Angeles Times obituary reports that Gaddis joined insurgents during Costa Rica's brief civil war. Corroboration is limited in the sources consulted, so retain the attribution to the obituary.","source":{"label":"Los Angeles Times, William Gaddis obituary (1998)","url":"https://www.latimes.com/archives/la-xpm-1998-dec-18-me-55310-story.html"}},
+        {"heading":"John Napper and Wyatt Gwyon","text":"During his European years, Gaddis formed a close friendship with English painter John Napper. Biographer Jonathan Raban notes that some details of Napper's artistic life echo Wyatt Gwyon's in The Recognitions. Gaddis also met Robert Graves in Majorca; Graves later supplied a blurb for the novel. Wyatt is not a one-to-one portrait.","source":{"label":"Jonathan Raban, The New York Review of Books","url":"https://www.nybooks.com/articles/2013/10/10/william-gaddis-americas-best-unknown-writer/"}},
+        {"heading":"The '53 stupid reviews' line","text":"Novelist William H. Gass joked in his 1993 introduction that The Recognitions received fifty-five notices and only fifty-three were stupid. It is Gass's joke about the novel's hostile reception, not an objective review count.","source":{"label":"The New Yorker, 'Fire the Bastards!'","url":"https://www.newyorker.com/books/page-turner/fire-the-bastards-the-great-defender-of-william-gaddis"}}
+      ],
+      "crossBookView": {
+        "summary":"The four novels form a connected investigation of authenticity and systems of value: art and religion; corporate capitalism and language; domestic life and global power; copyright, ownership, and law.",
+        "works":[
+          {"title":"The Recognitions","focus":"Art, forgery, religion, and authenticity; large-scale encyclopaedic form."},
+          {"title":"J R","focus":"Corporate capitalism, language, and bureaucracy; dialogue-driven sprawl."},
+          {"title":"Carpenter's Gothic","focus":"Domestic life, politics, religion, and global power; compressed form."},
+          {"title":"A Frolic of His Own","focus":"Copyright, legal systems, ownership, and originality; legal satire."}
+        ]
+      },
+      "sources":[
+        {"label":"American National Biography, William Gaddis","url":"https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570383269"},
+        {"label":"Washington University Libraries, William Gaddis Papers","url":"https://library.washu.edu/spec/gaddis/"},
+        {"label":"Los Angeles Times, William Gaddis obituary (1998)","url":"https://www.latimes.com/archives/la-xpm-1998-dec-18-me-55310-story.html"},
+        {"label":"Jonathan Raban, The New York Review of Books","url":"https://www.nybooks.com/articles/2013/10/10/william-gaddis-americas-best-unknown-writer/"},
+        {"label":"National Book Foundation, William Gaddis","url":"https://www.nationalbook.org/people/william-gaddis/"},
+        {"label":"MacArthur Foundation, William Gaddis","url":"https://www.macfound.org/fellows/class-of-1982/william-gaddis"}
+      ]
+    }
+  },
+  "John Barth": {
+    "born":"Born 27 May 1930 in Cambridge, Maryland · died 2 April 2024.",
+    "lifeNote":"John Simmons Barth was an American novelist, short-story writer, essayist, and university teacher. He briefly studied music at Juilliard, then attended Johns Hopkins University, earning a B.A. in 1951 and an M.A. in 1952. He worked at Pennsylvania State University and the State University of New York at Buffalo before joining Johns Hopkins in 1973. Cambridge and Maryland's Eastern Shore remained important imaginative territory in his later Chesapeake novels.",
+    "period":"Postwar American literature; postmodern and metafictional fiction",
+    "style":"Metafiction, parody, frame narratives, mythic retelling, self-conscious narration, and playful transformations of inherited forms.",
+    "influences":"Classical myth; The Arabian Nights; eighteenth-century picaresque fiction; Jorge Luis Borges; postwar American fiction.",
+    "signatureThemes":["Storytelling and authorship","Mortality and meaning","Choice and responsibility","Identity and doubling","History and originality","Reader participation"],
+    "historicalContext":"Barth's writing and criticism developed alongside postwar American experimental literature. His essays on the Literature of Exhaustion and Literature of Replenishment describe not the end of storytelling but the possibility of reusing inherited forms self-consciously.",
+    "literarySignificance":"One of the central American postmodern writers, Barth makes readers notice the machinery of storytelling: narrators select and arrange events, inherited genres can be imitated and transformed, and boundaries between author, narrator, and character can become unstable. His playful fiction repeatedly asks serious questions about meaning, identity, choice, history, and originality.",
+    "readingStart":"Lost in the Funhouse is a concentrated introduction to metafiction. The Floating Opera and The End of the Road show the comparatively realistic early novels; the six-book sequence is a useful reading guide, not a rigid formula.",
+    "influenceNote":"Barth's fiction demonstrates how inherited stories can be retold without pretending they are new: parody, myth, frame narratives, and self-conscious narration become ways to keep literature in motion.",
+    "signatureTerm":{"term":"Literature of Exhaustion and Replenishment","summary":"Barth's critical account of inherited literary forms and the possibility of renewing them through self-conscious reuse.","text":"The Literature of Exhaustion (1967) argues that certain inherited modes of literary representation had become exhausted, not that literature itself was finished. The Literature of Replenishment (1980) clarifies that old forms can be renewed through parody, revision, mythic retelling, and self-conscious reuse. Barth did not coin metafiction, pastiche, or parody."},
+    "funFacts":[
+      {"kind":"Music before literature","text":"Barth initially pursued music and studied briefly at Juilliard before transferring to Johns Hopkins. His musical interests remained relevant to his sense of form, pattern, and composition.","source":{"label":"Johns Hopkins University, Lost & Found in the Funhouse","url":"https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"}},
+      {"kind":"A university library shaped his reading","text":"While at Johns Hopkins, Barth worked in the university's library. He later recalled the importance of discovering large narrative traditions and story cycles, an apt background for a writer drawn to nested tales and frames.","source":{"label":"Johns Hopkins University, Lost & Found in the Funhouse","url":"https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"}},
+      {"kind":"Jack and Jill","text":"Barth was known as Jack and had a twin sister named Jill. The dossier treats this as a biographical detail, not an explanation for recurring doubles and paired identities in his fiction.","source":{"label":"Encyclopedia.com, John Barth","url":"https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/john-barth"}},
+      {"kind":"The Chesapeake landscape","text":"Cambridge and Maryland's Eastern Shore remained important imaginative territory in Barth's later work and became central to his Chesapeake novels.","source":{"label":"Oxford Research Encyclopedia, Barth, John","url":"https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"}},
+      {"kind":"Chimera won the National Book Award","text":"Chimera won the 1973 National Book Award for Fiction, shared with John Edward Williams's Augustus.","source":{"label":"Penguin Random House, John Barth","url":"https://www.penguinrandomhouse.com/authors/1542/john-barth/"}}
+    ],
+    "factSources":[
+      {"label":"Oxford Research Encyclopedia, Barth, John","url":"https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"},
+      {"label":"Johns Hopkins University, Lost & Found in the Funhouse","url":"https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"},
+      {"label":"Encyclopedia.com, John Barth","url":"https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/john-barth"},
+      {"label":"Penguin Random House, John Barth","url":"https://www.penguinrandomhouse.com/authors/1542/john-barth/"}
+    ],
+    "dossier":{
+      "identity":{"fullName":"John Simmons Barth","born":"27 May 1930, Cambridge, Maryland, United States","died":"2 April 2024","nationality":"American; English-language literature","education":"Studied music briefly at Juilliard; Johns Hopkins University, B.A. 1951 and M.A. 1952","knownFor":"Novelist, short-story writer, essayist, and university teacher; postmodernism, metafiction, experimental fiction"},
+      "whyMatters":"Barth is one of the central American postmodern writers. His fiction makes the reader notice the machinery of storytelling: narrators select and arrange events, inherited genres can be imitated and transformed, and the boundary between author, narrator, and character can become unstable. Playful and formally inventive, the work repeatedly asks serious questions about meaning, identity, choice, history, and originality.",
+      "concepts":[
+        {"term":"The Literature of Exhaustion (1967)","text":"Barth argued that certain inherited modes of literary representation had become exhausted. The point was not that literature itself was finished, but that writers had to acknowledge the history of forms and find new ways to use them."},
+        {"term":"The Literature of Replenishment (1980)","text":"Barth later clarified that old forms could be renewed through parody, revision, mythic retelling, and self-conscious reuse. Replenishment is not a return to naive traditionalism; it is creation that knows its literary ancestry."},
+        {"term":"Metafiction and self-reflexive fiction","text":"Fiction that foregrounds its own constructed nature or storytelling process. Barth is an important practitioner and theorist, but did not invent the whole concept."},
+        {"term":"Frame narrative and story-within-a-story","text":"A narrative structure in which one story contains or introduces another. Barth repeatedly uses frames to ask who is telling a story, why it is being told, and how one narrative changes another."},
+        {"term":"Pastiche and parody","text":"Pastiche imitates earlier styles; parody uses imitation with a critical, comic, or transformative purpose. Barth uses both to reactivate older literary forms, especially eighteenth-century fiction and classical myth."}
+      ],
+      "workHighlights":"A career map: The Floating Opera and The End of the Road are comparatively realistic early novels; The Sot-Weed Factor and Giles Goat-Boy expand into long comic and mythic reworkings; Lost in the Funhouse and Chimera turn to shorter, self-conscious fictions. Barth often described books in pairs; that is a reading guide, not a rigid formula.",
+      "lifeDetails":[
+        {"heading":"Music before literature","text":"Barth initially pursued music and studied briefly at Juilliard before transferring to Johns Hopkins. His musical interests remained relevant to his sense of form, pattern, and composition.","source":{"label":"Johns Hopkins University, Lost & Found in the Funhouse","url":"https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"}},
+        {"heading":"The Classics Library","text":"While at Johns Hopkins, Barth worked in the university library and later recalled discovering large narrative traditions and story cycles there.","source":{"label":"Johns Hopkins University, Lost & Found in the Funhouse","url":"https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"}},
+        {"heading":"Jack and Jill","text":"Barth was known as Jack and had a twin sister named Jill. This memorable detail should not be treated as the explanation for recurring doubles and paired identities in his fiction.","source":{"label":"Encyclopedia.com, John Barth","url":"https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/john-barth"}},
+        {"heading":"The Chesapeake landscape","text":"Cambridge and Maryland's Eastern Shore remained important imaginative territory and became central to Barth's later Chesapeake novels.","source":{"label":"Oxford Research Encyclopedia, Barth, John","url":"https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"}},
+        {"heading":"University teaching","text":"Barth taught at Pennsylvania State University and the State University of New York at Buffalo, then joined Johns Hopkins University in 1973.","source":{"label":"Encyclopedia.com, John Barth","url":"https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/john-barth"}}
+      ],
+      "crossBookView":{"summary":"The first six books trace a development from realist philosophical novels to historical satire, allegory, experimental short fiction, and mythic metafiction. The forms change, while questions about choice, identity, authorship, and the making of stories recur.","works":[
+        {"title":"The Floating Opera","focus":"Philosophical novel; first-person narrator; mortality and meaning."},
+        {"title":"The End of the Road","focus":"Companion existential novel; paralysis, choice, and responsibility."},
+        {"title":"The Sot-Weed Factor","focus":"Historical-picaresque satire; colonial history, parody, and unreliable stories."},
+        {"title":"Giles Goat-Boy; or, The Revised New Syllabus","focus":"Large allegorical novel; university as world; technology, education, and myth."},
+        {"title":"Lost in the Funhouse: Fiction for Print, Tape, Live Voice","focus":"Interconnected experimental stories; self-conscious narration and metafiction."},
+        {"title":"Chimera","focus":"Three mythic novellas; storytelling, artistic identity, and classical / Arabic traditions."}
+      ]},
+      "sections":[
+        {"heading":"Beyond the first six books","text":"The dossier presents six foundational early works, not Barth's complete bibliography. These later works are recorded for future expansion; they are not given full book dossiers in this batch.","items":[
+          {"label":"LETTERS (1979)","text":"Epistolary novel; brings figures and echoes from earlier works into a correspondence-driven structure."},
+          {"label":"Sabbatical: A Romance (1982)","text":"Novel set in the Chesapeake world."},
+          {"label":"The Tidewater Tales (1987)","text":"Chesapeake-set novel built around storytelling, sailing, and literary conversation."},
+          {"label":"The Last Voyage of Somebody the Sailor (1991)","text":"Reworks travel narrative and the Scheherazade tradition."},
+          {"label":"Once upon a Time: A Floating Opera (1994)","text":"Later work that revisits the title and concerns of Barth's first novel."},
+          {"label":"On with the Story (1996)","text":"Short-story collection."},
+          {"label":"Coming Soon!!! (2001)","text":"Late experimental narrative."},
+          {"label":"The Book of Ten Nights and a Night (2004)","text":"Story collection engaging with the frame-tale tradition."},
+          {"label":"Where Three Roads Meet (2005)","text":"Three novellas."},
+          {"label":"The Development (2008)","text":"Story collection."},
+          {"label":"Every Third Thought (2011)","text":"Late novel."},
+          {"label":"Collected Stories (2015)","text":"Collected short fiction."}
+        ]},
+        {"heading":"Literary connections","items":[
+          {"label":"William Gaddis","text":"A fellow major figure in postwar American experimental fiction. Compare their approaches to institutions, authenticity, and narrative construction without assuming direct influence where evidence is unavailable."},
+          {"label":"Jorge Luis Borges","text":"Barth acknowledged Borges as a major example in his discussion of the exhaustion and renewal of literary forms. Their work shares an interest in labyrinths, fictional authorship, invented texts, and stories that comment on themselves."},
+          {"label":"The Arabian Nights","text":"Especially important to Chimera and Barth's recurring interest in nested stories and the storyteller's relationship with an audience."},
+          {"label":"Eighteenth-century fiction","text":"Fielding, Sterne, and Smollett are reference points for the comic, digressive, picaresque manner of The Sot-Weed Factor."}
+        ]}
+      ],
+      "sources":[
+        {"label":"Oxford Research Encyclopedia, Barth, John","url":"https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"},
+        {"label":"Johns Hopkins University, Lost & Found in the Funhouse","url":"https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"},
+        {"label":"Encyclopedia.com, John Barth","url":"https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/john-barth"},
+        {"label":"Penguin Random House, John Barth","url":"https://www.penguinrandomhouse.com/authors/1542/john-barth/"},
+        {"label":"The Paris Review, The Art of Fiction No. 86: John Barth","url":"https://www.theparisreview.org/interviews/2910/the-art-of-fiction-no-86-john-barth"}
+      ]
+    }
+  },
+  "William H. Gass": {
+    "born": "Born 30 July 1924 in Fargo, North Dakota · died 6 December 2017 in St. Louis, Missouri.",
+    "lifeNote": "William Howard Gass was a novelist, short-story writer, essayist, literary critic, philosopher, and university teacher. He served in the U.S. Navy during the Second World War, studied philosophy at Kenyon College, and completed a doctorate at Cornell University in 1954. He taught at the College of Wooster, Purdue University, and Washington University in St. Louis, where he became an influential teacher and a major figure in the university’s literary life.",
+    "period": "Postwar American literature; postmodern and experimental fiction",
+    "style": "Sentence-level craft, sound, rhythm, image, verbal texture, shifting perspective, and philosophical self-consciousness.",
+    "influences": "Philosophy of language, theories of metaphor, Henry James, Herman Melville, William Faulkner, Gertrude Stein, Marcel Proust, Paul Valéry, Rainer Maria Rilke, Franz Kafka, James Joyce, and Samuel Beckett.",
+    "signatureThemes": [
+      "Consciousness and metaphor",
+      "Language and meaning",
+      "Moral judgment",
+      "History and memory",
+      "The relation between words and the world"
+    ],
+    "historicalContext": "Gass’s philosophical education shaped a sustained interest in meaning, reference, metaphor, consciousness, and the relation between words and the world. His fiction works through sensory language rather than simply illustrating philosophical positions.",
+    "literarySignificance": "Gass made the sentence a visible subject of American fiction. He showed that a novel could be intellectually ambitious without sacrificing verbal pleasure, and that narrative could organize consciousness and language as much as external action.",
+    "readingStart": "In the Heart of the Heart of the Country is a short-fiction entry point; Omensetter’s Luck introduces Gass’s shifting voices; The Tunnel is the long, difficult culmination.",
+    "influenceNote": "Gass’s centre of gravity is the sentence itself: sound, rhythm, syntax, diction, and imagery carry the intellectual and emotional life of his work.",
+    "signatureTerm": {
+      "term": "Prose stylist",
+      "summary": "A writer whose sentence-level craft is central to a work’s identity.",
+      "text": "For Gass, sound, rhythm, syntax, diction, and imagery are not decoration. They shape how readers think, feel, and experience consciousness."
+    },
+    "funFacts": [
+      {
+        "kind": "A literary critic and philosopher",
+        "text": "Gass completed a doctorate in philosophy at Cornell in 1954. His doctoral work on metaphor and his study of language and meaning remained central to his literary criticism and fiction.",
+        "source": {
+          "label": "Washington University in St. Louis Libraries, William H. Gass Papers",
+          "url": "https://library.washu.edu/spec/william-h-gass/"
+        }
+      },
+      {
+        "kind": "He deliberately changed his handwriting",
+        "text": "In a 1977 Paris Review interview, Gass described deliberately changing his handwriting in college as an exercise in changing the self, and linked this to his attention to the physical shape of language.",
+        "source": {
+          "label": "The Paris Review, The Art of Fiction No. 65: William H. Gass",
+          "url": "https://www.theparisreview.org/interviews/3576/the-art-of-fiction-no-65-william-gass"
+        }
+      },
+      {
+        "kind": "A sentence from an interview",
+        "text": "“I care only for affective effects.” Gass used this in an interview to describe his aesthetic priorities; it is an interview remark, not a quotation from one of his books.",
+        "source": {
+          "label": "The Paris Review, The Art of Fiction No. 65: William H. Gass",
+          "url": "https://www.theparisreview.org/interviews/3576/the-art-of-fiction-no-65-william-gass"
+        }
+      },
+      {
+        "kind": "Another interview remark",
+        "text": "“I write because I hate. A lot. Hard.” This sharp self-description is not a complete account of his motives or the full range of his writing.",
+        "source": {
+          "label": "The Paris Review, The Art of Fiction No. 65: William H. Gass",
+          "url": "https://www.theparisreview.org/interviews/3576/the-art-of-fiction-no-65-william-gass"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Washington University in St. Louis Libraries, William H. Gass Papers",
+        "url": "https://library.washu.edu/spec/william-h-gass/"
+      },
+      {
+        "label": "Washington University Digital Exhibits, William H. Gass: The Soul Inside the Sentence",
+        "url": "https://digitalexhibits.library.washu.edu/s/gass/page/home"
+      },
+      {
+        "label": "The Paris Review, The Art of Fiction No. 65: William H. Gass",
+        "url": "https://www.theparisreview.org/interviews/3576/the-art-of-fiction-no-65-william-gass"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "William Howard Gass",
+        "born": "30 July 1924, Fargo, North Dakota, United States",
+        "died": "6 December 2017, St. Louis, Missouri, United States",
+        "nationality": "American",
+        "education": "Kenyon College; Ph.D. in philosophy, Cornell University, 1954",
+        "knownFor": "Novelist, short-story writer, essayist, literary critic, philosopher, and professor"
+      },
+      "whyMatters": "Gass helped make the sentence a visible subject of American fiction. His work shows how a novel can be intellectually ambitious while remaining sensuous, comic, tender, analytical, and lyrical. Literary criticism itself becomes a crafted literary performance.",
+      "concepts": [
+        {
+          "term": "Metaphor and philosophical language",
+          "text": "Gass studied philosophy of language, logic, and theories of meaning. His work asks whether metaphor is an ornament added to thought or a way of thinking and perceiving that can alter the field of thought itself."
+        },
+        {
+          "term": "Metafiction",
+          "text": "Fiction that draws attention to its status as made language or constructed narrative. Gass helped develop and theorise literary self-consciousness but did not invent the practice or the term."
+        },
+        {
+          "term": "Postmodern fiction",
+          "text": "A broad critical category for writing that questions stable authority, transparent representation, and inherited forms. It is useful context for Gass, but does not by itself explain his work."
+        },
+        {
+          "term": "Philosophical fiction",
+          "text": "Fiction that stages conceptual problems through narrative, character, form, and language rather than simply illustrating a philosophical position."
+        }
+      ],
+      "workHighlights": "The five selected works move from the multi-voiced first novel to the short fiction that established Gass’s stylistic reputation, then to essays, The Tunnel, and later philosophical novellas. The sequence is curated, not a complete bibliography.",
+      "lifeDetails": [
+        {
+          "heading": "Personal history and the making of a writer",
+          "text": "Gass spoke about an unhappy childhood and a desire to remake himself. He later described his writing as emerging partly from aggression and anger; these are retrospective accounts, not a master key to the emotional range of his fiction."
+        },
+        {
+          "heading": "A demanding writing routine",
+          "text": "Brown University’s memorial biography describes Gass working almost every day, often through the night, then sleeping into the afternoon. He remained interested in new forms throughout his career.",
+          "source": {
+            "label": "Brown University, Robert Coover memorial biography"
+          }
+        },
+        {
+          "heading": "A long institutional association",
+          "text": "After teaching at the College of Wooster and Purdue University, Gass joined Washington University in St. Louis, where he taught for decades and became a major figure in its literary life.",
+          "source": {
+            "label": "Washington University in St. Louis Libraries, William H. Gass Papers",
+            "url": "https://library.washu.edu/spec/william-h-gass/"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "Across novels, short fiction, criticism, and novellas, Gass uses language as both subject and instrument. The chosen sequence moves from shifting communal voices to concentrated short fiction, essays, the monumental Tunnel, and later philosophical experiments.",
+        "works": [
+          {
+            "title": "Omensetter’s Luck",
+            "focus": "First novel; moral and psychological pressure in a small Ohio community."
+          },
+          {
+            "title": "In the Heart of the Heart of the Country",
+            "focus": "Five Midwestern fictions; memory, place, loneliness, and consciousness."
+          },
+          {
+            "title": "The World Within the Word",
+            "focus": "Essays on literature, language, writers, and the nature of art."
+          },
+          {
+            "title": "The Tunnel",
+            "focus": "A monumental novel of guilt, history, hatred, and self-deception."
+          },
+          {
+            "title": "Cartesian Sonata and Other Novellas",
+            "focus": "Four philosophical novellas on mind, matter, God, evil, and redemption."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Intellectual formation and literary significance",
+          "items": [
+            {
+              "label": "Philosophy, language, and metaphor",
+              "text": "At Cornell, Gass studied philosophy of language, logic, and theories of meaning. His doctoral work on metaphor placed him near a central question: does metaphor ornament thought, or help us think and perceive? His literary practice strongly suggests the latter."
+            },
+            {
+              "label": "Literary affinities and conversations",
+              "text": "Gass’s essays and interviews discuss Henry James, Herman Melville, William Faulkner, Gertrude Stein, Marcel Proust, Paul Valéry, Rainer Maria Rilke, Franz Kafka, James Joyce, and Samuel Beckett. These are recurring problems and conversations, not a simple list of direct influences."
+            },
+            {
+              "label": "His contribution",
+              "text": "Gass’s prose makes sound, rhythm, syntax, diction, imagery, and the material life of words central to fiction. He challenged the expectation that narrative must be immediately transparent or conventionally plot-driven."
+            }
+          ]
+        },
+        {
+          "heading": "Literary connections and reading route",
+          "items": [
+            {
+              "label": "John Barth",
+              "text": "Formal self-consciousness and inherited narrative forms."
+            },
+            {
+              "label": "William Gaddis",
+              "text": "Difficult prose, institutional critique, and competing voices."
+            },
+            {
+              "label": "Thomas Pynchon",
+              "text": "Systems, history, paranoia, and explanatory narratives."
+            },
+            {
+              "label": "William Faulkner",
+              "text": "Fractured chronology, voice, memory, and place."
+            },
+            {
+              "label": "James Joyce and Henry James",
+              "text": "Verbal invention, consciousness, sentence composition, and moral interpretation."
+            }
+          ]
+        },
+        {
+          "heading": "Other works to add later",
+          "items": [
+            {
+              "label": "Willie Masters’ Lonesome Wife (1968)",
+              "text": "An illustrated, formally experimental novella that tests the page as a visual and material medium."
+            },
+            {
+              "label": "Fiction and the Figures of Life (1970)",
+              "text": "Essays on fiction, form, and language."
+            },
+            {
+              "label": "On Being Blue: A Philosophical Inquiry (1975/1976)",
+              "text": "A playful philosophical meditation on the colour blue and the word itself."
+            },
+            {
+              "label": "Habitation of the Word (1985)",
+              "text": "Essays on language and literature."
+            },
+            {
+              "label": "Finding a Form (1996)",
+              "text": "A major essay collection; the dossier notes National Book Critics Circle recognition for criticism."
+            },
+            {
+              "label": "Middle C (2013)",
+              "text": "A late novel concerning identity, invention, and self-mythology."
+            },
+            {
+              "label": "Eyes: Novellas and Stories (2015)",
+              "text": "A late collection of fiction."
+            }
+          ]
+        },
+        {
+          "heading": "Awards",
+          "text": "The Tunnel won the American Book Award. The dossier also notes National Book Critics Circle Awards for Habitation of the Word and Finding a Form, and the Truman Capote Award for A Temple of Texts; verify award years and categories against the awarding organisations before treating them as final."
+        },
+        {
+          "heading": "Author’s own words",
+          "items": [
+            {
+              "label": "Interview remark",
+              "text": "“I care only for affective effects.” Gass was describing aesthetic priorities, not quoting one of his books.",
+              "source": {
+                "label": "The Paris Review, The Art of Fiction No. 65: William H. Gass",
+                "url": "https://www.theparisreview.org/interviews/3576/the-art-of-fiction-no-65-william-gass"
+              }
+            },
+            {
+              "label": "Interview remark",
+              "text": "“I write because I hate. A lot. Hard.” A sharp self-description, not a complete account of his motives.",
+              "source": {
+                "label": "The Paris Review, The Art of Fiction No. 65: William H. Gass",
+                "url": "https://www.theparisreview.org/interviews/3576/the-art-of-fiction-no-65-william-gass"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "Sources and verification",
+          "text": "The supplied dossier prioritises university archives, primary interviews, publisher previews, and clearly identified excerpts. Its author-profile quotations are interview remarks, while the book quotations come from the named works."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Washington University in St. Louis Libraries, William H. Gass Papers",
+          "url": "https://library.washu.edu/spec/william-h-gass/"
+        },
+        {
+          "label": "Washington University Digital Exhibits, William H. Gass: The Soul Inside the Sentence",
+          "url": "https://digitalexhibits.library.washu.edu/s/gass/page/home"
+        },
+        {
+          "label": "The Paris Review, The Art of Fiction No. 65: William H. Gass",
+          "url": "https://www.theparisreview.org/interviews/3576/the-art-of-fiction-no-65-william-gass"
+        },
+        {
+          "label": "Sprachsalz, Textspende von William H. Gass (2012)",
+          "url": "https://www.sprachsalz.com/2012/08/07/textspende-von-william-h-gass/"
+        },
+        {
+          "label": "Johns Hopkins University Libraries, Matheson collection of William H. Gass letters and poetry",
+          "url": "https://aspace.library.wustl.edu/repositories/3/resources/313"
+        },
+        {
+          "label": "Claire Maniez, Innocence and Guilt in William H. Gass’s The Tunnel",
+          "url": "https://www.persee.fr/doc/rfea_0397-7870_1994_num_62_1_1558"
+        }
+      ]
+    }
+  },
+  "Robert Coover": {
+    "born": "Born 4 February 1932 in Charles City, Iowa · died 5 October 2024.",
+    "lifeNote": "Robert Coover studied Slavic languages at Indiana University, receiving a bachelor’s degree in 1953. He served in the United States Navy from 1953 to 1957 and completed a master’s degree in humanities at the University of Chicago in 1965. He taught at several universities before joining Brown University in 1978, where he became a major figure in the development of its Literary Arts programme.",
+    "period": "Postwar American literature; postmodern and experimental fiction",
+    "style": "Fabulation, metafiction, fairy-tale revision, political satire, fragmented narrative, multiple realities, and hypertext experimentation.",
+    "influences": "Fairy tales, religious prophecy, baseball, popular culture, national history, and the narrative frames through which societies understand themselves.",
+    "signatureThemes": [
+      "Storytelling and authority",
+      "Competing realities",
+      "Myth and public memory",
+      "Political spectacle",
+      "Reader participation"
+    ],
+    "historicalContext": "Coover’s fiction remakes religious prophecy, fairy tales, baseball, and national history. His career also includes early electronic literature and institutional work to develop the field.",
+    "literarySignificance": "One of the central American experimental writers of the postwar period, Coover makes the machinery of familiar forms visible. His fiction asks who gets to tell a story, how stories become reality, and what happens when competing versions refuse to settle into one authoritative account.",
+    "readingStart": "Pricksongs & Descants introduces Coover’s short fiction and “The Babysitter”; The Universal Baseball Association explores creation and rules; Briar Rose offers a concentrated fairy-tale revision.",
+    "influenceNote": "Coover connects postmodern fiction with digital narrative. His work makes readers active interpreters among branching stories, competing versions, and unstable frames.",
+    "signatureTerm": {
+      "term": "Fabulation",
+      "summary": "Fiction that foregrounds invention, fantasy, myth, and the constructed nature of narrative.",
+      "text": "Coover bends familiar stories and forms to expose their assumptions and open them to competing meanings. Metafiction, fabulation, and hypertext are useful critical terms; he did not invent the practices or terms."
+    },
+    "funFacts": [
+      {
+        "kind": "A story about storytelling",
+        "text": "Coover’s fiction repeatedly turns familiar forms into subjects: fairy tales, baseball, political history, and religious prophecy become ways to examine how stories shape reality.",
+        "source": {
+          "label": "Brown University Literary Arts, Robert Coover memorial biography"
+        }
+      },
+      {
+        "kind": "An early advocate of electronic literature",
+        "text": "Coover co-founded the Electronic Literature Organization in 1999 with Scott Rettberg and Jeff Ballowe and taught experimental digital writing at Brown.",
+        "source": {
+          "label": "Electronic Literature Organization, ELO History"
+        }
+      },
+      {
+        "kind": "A writer who kept several books in motion",
+        "text": "In a 1966 interview, Coover described keeping five or six books in motion and waiting for one to “catch.” He often wrote when his children were likely to be asleep.",
+        "source": {
+          "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966"
+        }
+      },
+      {
+        "kind": "A playful account of writing",
+        "text": "“We live in a babel of visions and revisions.” This is Coover quoted in a 1966 interview, not a line from one of the five selected books.",
+        "source": {
+          "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966"
+        }
+      }
+    ],
+    "factSources": [
+      {
+        "label": "Brown University Literary Arts, Robert Coover memorial biography"
+      },
+      {
+        "label": "American Academy of Arts and Sciences, Robert Coover"
+      },
+      {
+        "label": "Electronic Literature Organization, ELO History"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Robert Lowell Coover",
+        "born": "4 February 1932, Charles City, Iowa, United States",
+        "died": "5 October 2024",
+        "nationality": "American; English-language literature",
+        "education": "Indiana University; M.A. in humanities, University of Chicago, 1965",
+        "knownFor": "Novelist, short-story writer, playwright, essayist, professor; experimental fiction and electronic literature"
+      },
+      "whyMatters": "Coover is one of the central American experimental writers of the postwar period. He takes familiar forms—religious prophecy, baseball, fairy tales, and the national past—and makes their underlying machinery visible. His fiction asks who gets to tell a story, how stories become accepted as reality, and what happens when competing versions refuse to settle into one authoritative account.",
+      "concepts": [
+        {
+          "term": "Fabulation",
+          "text": "Fiction foregrounding invention, fantasy, myth, and the constructed nature of narrative. Coover bends familiar materials to expose assumptions and open them to competing meanings."
+        },
+        {
+          "term": "Metafiction",
+          "text": "Fiction that makes its status as fiction visible through its conventions, narrators, frames, and storytelling choices. Coover is a major practitioner but did not invent the term or practice."
+        },
+        {
+          "term": "Narrative indeterminacy",
+          "text": "A text withholds a single settled account and leaves several versions or interpretations in play."
+        },
+        {
+          "term": "Hypertext fiction",
+          "text": "Digital literature navigated through linked textual segments rather than one fixed linear sequence. Coover helped expand literary practice in this area."
+        }
+      ],
+      "workHighlights": "The five works span the novel, short fiction, political satire, and novella. Across them, Coover makes readers move among incompatible versions, genres, voices, and frames, while asking how power, history, and memory are shaped by stories.",
+      "lifeDetails": [
+        {
+          "heading": "Education and teaching",
+          "text": "Coover studied Slavic languages at Indiana University, served in the U.S. Navy, and earned a humanities master’s degree at the University of Chicago. He taught at several universities before joining Brown University in 1978."
+        },
+        {
+          "heading": "The future of literature",
+          "text": "Coover co-founded the Electronic Literature Organization in 1999 and taught experimental digital writing at Brown University. His work in hypertext grew from the same curiosity about branching possibilities already visible in his print fiction.",
+          "source": {
+            "label": "Electronic Literature Organization, ELO History"
+          }
+        },
+        {
+          "heading": "Political and institutional engagement",
+          "text": "Coover signed the 1968 Writers and Editors War Tax Protest against funding the Vietnam War. At Brown he helped establish the Freedom to Write Program in 1989 and supported international writing initiatives; he was elected to the American Academy of Arts and Letters in 1987 and the American Academy of Arts and Sciences in 2000."
+        },
+        {
+          "heading": "The making of The Origin of the Brunists",
+          "text": "A 1966 Bard Observer interview reported that Coover’s first draft ran to about 370 pages and was written in roughly a month in autumn 1962, followed by ten months of revision.",
+          "source": {
+            "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "The selected works move from a small-town religious movement to a private baseball universe, branching domestic fictions, public political spectacle, and a fairy-tale dream. Their forms change while the question of how stories make reality remains.",
+        "works": [
+          {
+            "title": "The Origin of the Brunists",
+            "focus": "A mining disaster, a survivor, and a new religious movement."
+          },
+          {
+            "title": "The Universal Baseball Association, Inc., J. Henry Waugh, Prop.",
+            "focus": "An accountant’s invented baseball league becomes a world with emotional stakes."
+          },
+          {
+            "title": "Pricksongs & Descants",
+            "focus": "Fairy-tale revision and fragmented narrative, including “The Babysitter.”"
+          },
+          {
+            "title": "The Public Burning",
+            "focus": "Political satire and historical fabulation around the Rosenberg case."
+          },
+          {
+            "title": "Briar Rose",
+            "focus": "A dreamlike revision of “Sleeping Beauty” and the Grimm tradition."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Literary ideas and significance",
+          "items": [
+            {
+              "label": "Fabulation and familiar stories",
+              "text": "Coover invents boldly and bends ordinary worlds and familiar forms into new possibilities, exposing assumptions instead of retelling inherited stories faithfully."
+            },
+            {
+              "label": "Metafiction and multiple realities",
+              "text": "Frames and storytelling choices become visible. In “The Babysitter,” fragments offer incompatible possibilities for one evening instead of one authoritative version."
+            },
+            {
+              "label": "Myth, politics, and public memory",
+              "text": "The Public Burning makes national history a performance assembled from media images, political theatre, popular myth, and competing narratives."
+            },
+            {
+              "label": "Electronic literature",
+              "text": "Coover’s work in hypertext grew from the same curiosity visible in print fiction: what happens when readers can move through a text in more than one direction?"
+            }
+          ]
+        },
+        {
+          "heading": "Literary connections and reading route",
+          "items": [
+            {
+              "label": "John Barth",
+              "text": "Metafiction, self-conscious storytelling, and inherited narrative forms."
+            },
+            {
+              "label": "William H. Gass",
+              "text": "Experimental prose and the sentence as a central site of invention."
+            },
+            {
+              "label": "William Gaddis",
+              "text": "Formal complexity, institutional criticism, and competing voices."
+            },
+            {
+              "label": "Thomas Pynchon",
+              "text": "History, systems, paranoia, and popular culture."
+            },
+            {
+              "label": "Angela Carter and Donald Barthelme",
+              "text": "Fairy-tale revision, collage, fragmentation, and transformed cultural materials."
+            }
+          ]
+        },
+        {
+          "heading": "Further works to add later",
+          "text": "The PDF identifies these important works beyond the five selected for full profiles.",
+          "items": [
+            {
+              "label": "Spanking the Maid (1982)",
+              "text": "Further work in Coover’s fiction."
+            },
+            {
+              "label": "Gerald’s Party (1986)",
+              "text": "Further work in Coover’s fiction."
+            },
+            {
+              "label": "Pinocchio in Venice (1991)",
+              "text": "Further work in Coover’s fiction."
+            },
+            {
+              "label": "John’s Wife (1996)",
+              "text": "Further work in Coover’s fiction."
+            },
+            {
+              "label": "Ghost Town (1998)",
+              "text": "Further work in Coover’s fiction."
+            },
+            {
+              "label": "A Child Again (2005)",
+              "text": "Further work in Coover’s fiction."
+            },
+            {
+              "label": "Noir (2010)",
+              "text": "Further work in Coover’s fiction."
+            },
+            {
+              "label": "The Brunists sequel: The Brunist Day of Wrath (2014)",
+              "text": "Returns to the world of The Origin of the Brunists."
+            }
+          ]
+        },
+        {
+          "heading": "Author’s own words",
+          "items": [
+            {
+              "label": "1966 interview",
+              "text": "“We live in a babel of visions and revisions.” This is an interview remark, not a quotation from one of Coover’s books.",
+              "source": {
+                "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "Awards and recognition",
+          "text": "The Origin of the Brunists won the 1966 William Faulkner Foundation Award for Best First Novel. The Public Burning was shortlisted for the National Book Award. The dossier also lists later awards for other works; verify award years and categories with the awarding organisations before using them as final records."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Brown University Literary Arts, Robert Coover memorial biography"
+        },
+        {
+          "label": "American Academy of Arts and Sciences, Robert Coover"
+        },
+        {
+          "label": "Grove Atlantic, The Origin of the Brunists"
+        },
+        {
+          "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966"
+        },
+        {
+          "label": "Electronic Literature Organization, ELO History"
+        }
+      ]
+    }
   }
 }

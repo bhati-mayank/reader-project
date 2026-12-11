@@ -57,6 +57,7 @@ function authorProfileFor(name, fields = {}, { biographyFallbackToLifeNote = fal
     historicalContext: choose("historicalContext", "historicalContext"),
     whyTheyMatter: choose("whyTheyMatter", "whyTheyMatter", "literarySignificance"),
     whereToStart: choose("whereToStart", "whereToStart", "readingStart"),
+    dossier: supplemental.dossier || null,
   };
 }
 

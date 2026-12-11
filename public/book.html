@@ -98,6 +98,12 @@
       .note-card h3 { margin: 0 0 8px; font: 20px/1.2 Georgia, serif; }
       .note-card p { margin: 0; color: #435247; font-size: 16px; line-height: 1.7; }
       .note-source { display: inline-block; margin-top: 12px; color: var(--green); font-size: 14px; font-weight: 700; text-underline-offset: 3px; }
+      .edition-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-top: 18px; }
+      .edition-item { padding: 14px; border-radius: 10px; background: #edf1e8; }
+      .edition-item span { display: block; margin-bottom: 5px; color: var(--muted); font-size: 13px; }
+      .edition-item strong { color: var(--ink); font-size: 15px; }
+      .dossier-links { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 16px; }
+      .dossier-links a { color: var(--green); font-weight: 700; text-underline-offset: 3px; }
       .synopsis-label { margin: 26px 0 0; color: var(--green); font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
       .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; color: var(--muted); font-size: 14px; }
       .crumbs a { color: var(--green); text-underline-offset: 3px; }
@@ -254,6 +260,33 @@
             <article class="detail-card"><h2>${escapeHtml(title)}</h2>${textBlock(value)}</article>
           `).join("");
           const authorProfile = book.author?.profile || {};
+          const dossier = book.editorial?.dossier || {};
+          const publication = dossier.publication || {};
+          const publicationRows = Object.entries({
+            "First publication": publication.firstPublication,
+            "First publisher": publication.firstPublisher,
+            "Genre / form": publication.genreForm,
+            "Language": publication.language,
+          }).filter(([, value]) => value).map(([label, value]) => `<div class="edition-item"><span>${escapeHtml(label)}</span><strong>${escapeHtml(value)}</strong></div>`).join("");
+          const dossierDetails = [
+            ["How the work developed", dossier.creationStory],
+            ["What makes it distinctive", dossier.distinctiveForm],
+            ["Central device", dossier.centralDevice],
+            ["Central conflict", dossier.centralConflict],
+            ["Publication, reception and recognition", dossier.reception],
+            ["Connections and context", dossier.connections],
+            ["Why this book matters", dossier.whyItMatters],
+            ["Quotation candidate (verify against the chosen edition)", dossier.quotationCandidate],
+            ["Quotation context", dossier.quotationContext],
+            ["Quotation direction", dossier.quotationTarget],
+            ["Quotation status", dossier.quotationStatus],
+          ].filter(([, value]) => value).map(([heading, value]) => `<article class="detail-card"><h2>${escapeHtml(heading)}</h2>${textBlock(value)}</article>`).join("");
+          const dossierTags = (dossier.suggestedTags || []).map((tag) => `<span class="chip">${escapeHtml(tag)}</span>`).join("");
+          const dossierSources = (dossier.sources || []).filter((source) => source.url).map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label || "Read source")} ↗</a>`).join("");
+          const extraDossierSections = (dossier.sections || []).map((section) => {
+            const items = (section.items || []).map((item) => `<article class="note-card"><h3>${escapeHtml(item.label || item.title || "")}</h3>${textBlock(item.text || item.focus || "")}${item.source?.url ? `<a class="note-source" href="${escapeHtml(item.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(item.source.label || "Read more")} ↗</a>` : ""}</article>`).join("");
+            return `<section class="detail-card"><p class="eyebrow">Book dossier</p><h2>${escapeHtml(section.heading || "More context")}</h2>${section.text ? textBlock(section.text) : ""}${items ? `<div class="note-grid">${items}</div>` : ""}${section.source?.url ? `<a class="note-source" href="${escapeHtml(section.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(section.source.label || "Read more")} ↗</a>` : ""}</section>`;
+          }).join("");
           const authorContext = [
             ["Why they matter", authorProfile.whyTheyMatter],
             ["Literary style", authorProfile.literaryStyle],
@@ -287,6 +320,11 @@
               </div>
             </article>
             ${titleNote?.text ? `<section class="detail-card editorial-notes"><p class="eyebrow">The title</p><h2>Why this name?</h2>${textBlock(titleNote.text)}${titleNote.source?.url ? `<a class="note-source" href="${escapeHtml(titleNote.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(titleNote.source.label || "Read more")} ↗</a>` : ""}</section>` : ""}
+            ${publicationRows ? `<section class="detail-card"><p class="eyebrow">Publication and edition</p><h2>At a glance</h2><div class="edition-grid">${publicationRows}</div></section>` : ""}
+            ${dossierDetails ? `<section class="detail-grid">${dossierDetails}</section>` : ""}
+            ${extraDossierSections}
+            ${dossierTags ? `<section class="detail-card"><p class="eyebrow">Suggested tags</p><h2>Topics and forms</h2><div class="chips">${dossierTags}</div></section>` : ""}
+            ${dossierSources ? `<section class="detail-card"><p class="eyebrow">Sources</p><h2>Further reading</h2><div class="dossier-links">${dossierSources}</div></section>` : ""}
             ${notes ? `<section class="detail-card editorial-notes"><p class="eyebrow">A few rabbit holes</p><h2>Little things worth knowing</h2><p class="editorial-intro">True stories, strange details, and the occasional unresolved legend behind the book.</p><div class="note-grid">${notes}</div></section>` : ""}
             <div class="detail-grid">
               ${sections}

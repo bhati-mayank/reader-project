@@ -100,6 +100,18 @@
           transform 0.2s ease;
       }
 
+      .dossier-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+      .dossier-card { padding: 22px; border: 1px solid #d9ddd1; border-radius: 12px; background: #fffdf8; }
+      .dossier-card h3 { margin: 0 0 10px; color: #253229; font-size: 21px; }
+      .dossier-card p { margin: 0; font-size: 16px; }
+      .dossier-card a { color: #355e40; font: 700 14px Arial, sans-serif; }
+      .dossier-meta { display: grid; grid-template-columns: minmax(130px, 220px) 1fr; margin: 18px 0; border: 1px solid #d9ddd1; border-radius: 10px; overflow: hidden; background: #fffdf8; }
+      .dossier-meta dt, .dossier-meta dd { margin: 0; padding: 11px 14px; border-bottom: 1px solid #d9ddd1; font: 15px/1.5 Arial, sans-serif; }
+      .dossier-meta dt { background: #edf1e8; font-weight: 700; }
+      .dossier-meta dd { color: #4d5b50; }
+      .dossier-meta dt:last-of-type, .dossier-meta dd:last-of-type { border-bottom: 0; }
+      @media (max-width: 600px) { .dossier-meta { grid-template-columns: 1fr; } .dossier-meta dt { border-bottom: 0; padding-bottom: 2px; } .dossier-meta dd { padding-top: 4px; } }
+
       .book:hover {
         border-color: #aab9a8;
         transform: translateY(-2px);
@@ -363,6 +375,19 @@
           );
           const authorFacts = Array.isArray(author.profile?.funFacts) ? author.profile.funFacts : [];
           const signatureTerm = author.profile?.signatureTerm;
+          const dossier = author.profile?.dossier || {};
+          const identity = dossier.identity || {};
+          const identityLabels = { fullName: "Full name", born: "Born", died: "Died", nationality: "Nationality / tradition", education: "Education", knownFor: "Known for" };
+          const identityRows = Object.entries(identityLabels).filter(([key]) => identity[key]).map(([key, label]) => `<dt>${escapeHtml(label)}</dt><dd>${escapeHtml(identity[key])}</dd>`).join("");
+          const concepts = (dossier.concepts || []).map((item) => `<article class="dossier-card"><h3>${escapeHtml(item.term || "")}</h3><p>${escapeHtml(item.text || "")}</p></article>`).join("");
+          const lifeDetails = (dossier.lifeDetails || []).map((item) => `<article class="dossier-card"><h3>${escapeHtml(item.heading || "")}</h3><p>${escapeHtml(item.text || "")}</p>${item.source?.url ? `<p><a href="${escapeHtml(item.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(item.source.label || "Read more")} ↗</a></p>` : ""}</article>`).join("");
+          const crossBook = dossier.crossBookView || {};
+          const crossBookRows = (crossBook.works || []).map((item) => `<article class="dossier-card"><h3>${escapeHtml(item.title || "")}</h3><p>${escapeHtml(item.focus || "")}</p></article>`).join("");
+          const dossierSources = (dossier.sources || []).filter((source) => source.url).map((source) => `<a class="fact-source" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label || "Read source")} ↗</a>`).join("");
+          const extraDossierSections = (dossier.sections || []).map((section) => {
+            const items = (section.items || []).map((item) => `<article class="dossier-card"><h3>${escapeHtml(item.label || item.title || "")}</h3><p>${escapeHtml(item.text || item.focus || "")}</p>${item.source?.url ? `<p><a href="${escapeHtml(item.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(item.source.label || "Read more")} ↗</a></p>` : ""}</article>`).join("");
+            return `<section><div class="label">Author dossier</div><h2>${escapeHtml(section.heading || "More context")}</h2>${section.text ? `<p>${escapeHtml(section.text)}</p>` : ""}${items ? `<div class="dossier-grid">${items}</div>` : ""}${section.source?.url ? `<a class="fact-source" href="${escapeHtml(section.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(section.source.label || "Read more")} ↗</a>` : ""}</section>`;
+          }).join("");
 
           authorPage.innerHTML = `
 
@@ -413,6 +438,8 @@
 
       ${author.profile?.born ? `<p class="origin-line">${escapeHtml(author.profile.born)}</p>` : ""}
 
+      ${identityRows ? `<section><div class="label">Author dossier</div><h2>Identity and background</h2><dl class="dossier-meta">${identityRows}</dl></section>` : ""}
+
 
       <!-- =========================
            ABOUT THE AUTHOR
@@ -452,6 +479,18 @@
           ${authorFacts.map((fact, index) => { const item = typeof fact === "string" ? { text: fact } : fact; const source = item.source || author.profile?.factSources?.[index]; return `<article class="fun-fact">${item.kind ? `<span class="fact-kind">${escapeHtml(item.kind)}</span>` : ""}<p>${escapeHtml(item.text || "")}</p>${source?.url ? `<a class="fact-source" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(source.label || "Read more")} ↗</a>` : ""}</article>`; }).join("")}
         </div>
       </section>` : ""}
+
+      ${concepts ? `<section><div class="label">Literary concepts and legacy</div><h2>Ideas connected to the work</h2><div class="dossier-grid">${concepts}</div></section>` : ""}
+
+      ${dossier.workHighlights ? `<section><div class="label">What the work highlights</div><h2>Recurring questions and concerns</h2><p>${escapeHtml(dossier.workHighlights)}</p></section>` : ""}
+
+      ${lifeDetails ? `<section><div class="label">Life details worth remembering</div><h2>Context and anecdotes</h2><div class="dossier-grid">${lifeDetails}</div></section>` : ""}
+
+      ${crossBook.summary || crossBookRows ? `<section><div class="label">Across the works</div><h2>Connections and changes over time</h2>${crossBook.summary ? `<p>${escapeHtml(crossBook.summary)}</p>` : ""}${crossBookRows ? `<div class="dossier-grid">${crossBookRows}</div>` : ""}</section>` : ""}
+
+      ${extraDossierSections}
+
+      ${dossierSources ? `<section><div class="label">Sources and further reading</div><h2>Reference list</h2><div class="life-grid">${dossierSources}</div></section>` : ""}
 
       ${signatureTerm?.term ? `<section><div class="label">A word from their world</div><h2>What does “${escapeHtml(signatureTerm.term)}” mean?</h2><div class="signature-term"><strong>${escapeHtml(signatureTerm.summary || "")}</strong><p>${escapeHtml(signatureTerm.text || "")}</p>${signatureTerm.source?.url ? `<a class="fact-source" href="${escapeHtml(signatureTerm.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(signatureTerm.source.label || "Read more")} ↗</a>` : ""}</div></section>` : ""}
 
@@ -550,7 +589,7 @@
            WHY THEY MATTER
       ========================== -->
 
-      ${author.profile?.whyTheyMatter || author.profile?.influenceNote ? `<section>
+      ${dossier.whyMatters || author.profile?.whyTheyMatter || author.profile?.influenceNote ? `<section>
 
         <div class="label">
           Their place in literature
@@ -562,7 +601,7 @@
 
         <p>
           ${escapeHtml(
-            author.profile?.whyTheyMatter || author.profile.influenceNote,
+            dossier.whyMatters || author.profile?.whyTheyMatter || author.profile.influenceNote,
           )}
         </p>
 
