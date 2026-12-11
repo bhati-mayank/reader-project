@@ -9,7 +9,7 @@
       @view-transition { navigation: auto; }
       @keyframes route-fade-in { from { opacity: 0; } to { opacity: 1; } }
       ::view-transition-new(root) { animation: route-fade-in 180ms ease-out both; }
-      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } ::view-transition-new(root) { animation: none; } .quote-overlay, .cover-title { transition: none; } }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } ::view-transition-new(root) { animation: none; } }
 
       :root {
         color-scheme: light;
@@ -51,32 +51,67 @@
       main { padding: 38px 0 90px; }
       .back-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 700; text-decoration: none; }
       .back-link:hover { text-decoration: underline; }
-      .book-hero { display: grid; grid-template-columns: minmax(220px, 330px) 1fr; gap: clamp(30px, 7vw, 90px); align-items: center; margin: 20px 0 70px; }
+      .book-hero { display: grid; grid-template-columns: minmax(220px, 330px) minmax(0, 1fr); gap: clamp(30px, 7vw, 76px); align-items: center; margin: 20px 0 32px; }
       .cover {
         position: relative; overflow: hidden; display: grid; place-items: end start; min-height: 430px; width: 100%; padding: 30px;
         border-radius: 8px 18px 18px 8px; color: #fff;
         background: linear-gradient(150deg, #355e40, #987257 85%);
         box-shadow: 12px 18px 36px rgba(48, 54, 43, .18), inset 7px 0 0 rgba(255,255,255,.12);
-        font: clamp(26px, 4vw, 38px)/1.12 Georgia, serif; text-align: left; cursor: pointer;
+        font: clamp(26px, 4vw, 38px)/1.12 Georgia, serif; text-align: left;
         border-top: 0; border-right: 0; border-bottom: 0;
       }
-      .cover-wrap { width: min(100%, 330px); }
-      .cover-title { position: relative; z-index: 1; transition: opacity .18s ease; }
-      .quote-overlay { position: absolute; inset: 0; z-index: 2; display: grid; align-content: center; gap: 16px; padding: 28px; color: #fff; background: rgba(25, 42, 30, .96); opacity: 0; transform: translateY(8px); transition: opacity .18s ease, transform .18s ease; pointer-events: none; }
-      .quote-overlay q { font: clamp(19px, 2.5vw, 25px)/1.45 Georgia, serif; }
-      .quote-overlay .cover-note-text { font: clamp(18px, 2.3vw, 23px)/1.55 Georgia, serif; }
-      .quote-label { display: block; color: #dce7d7; font: 800 11px/1.4 Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
-      .quote-overlay cite { color: #dce7d7; font: 13px/1.5 Arial, sans-serif; }
-      .cover:hover .quote-overlay, .cover:focus-visible .quote-overlay, .cover.is-quote-visible .quote-overlay { opacity: 1; transform: translateY(0); }
-      .cover:hover .cover-title, .cover:focus-visible .cover-title, .cover.is-quote-visible .cover-title { opacity: 0; }
-      .cover-hint { margin: 12px 0 0; color: var(--muted); font-size: 13px; text-align: center; }
+      .cover-wrap { width: min(100%, 330px); margin: 0; }
+      .cover-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; }
+      .cover.has-image { background: #e5e6d8; }
+      .cover.has-image .cover-image { opacity: 1; }
+      .cover.has-image .cover-title { visibility: hidden; }
+      .cover-preview { border: 0; cursor: pointer; }
+      .cover-preview:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+      .cover-passage {
+        position: absolute; inset: 0; display: grid; align-content: center; gap: 13px;
+        padding: clamp(16px, 3vw, 28px); background: rgba(25, 42, 30, .97); color: white;
+        font: clamp(17px, 2.3vw, 24px)/1.4 Georgia, serif; overflow-wrap: anywhere;
+        visibility: hidden;
+      }
+      .cover-passage-label {
+        color: #dce7d7; font: 700 11px/1.4 Arial, sans-serif; letter-spacing: .09em; text-transform: uppercase;
+      }
+      .cover-preview:not([data-dismissed]):is(:focus-visible, [aria-pressed="true"]) .cover-passage {
+        visibility: visible;
+      }
+      @media (hover: hover) {
+        .cover-preview:not([data-dismissed]):hover .cover-passage { visibility: visible; }
+      }
       .cover-source { display: block; margin-top: 5px; color: var(--green); font-size: 13px; font-weight: 700; text-align: center; text-underline-offset: 3px; }
+      .cover-source[hidden] { display: none; }
+      .profile-sections { display: grid; gap: 20px; }
+      .profile-sections > section { scroll-margin-top: 24px; }
+      .profile-sections .editorial-notes { margin-bottom: 0; }
+      .book-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+      .book-jump a { padding: 8px 13px; border: 1px solid var(--line); border-radius: 999px; color: var(--green); background: var(--card); font-weight: 700; }
+      .book-jump a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+      .book-quote { padding: clamp(20px, 4vw, 38px) 0; }
+      .book-quote h2 { margin: 0; color: var(--green); font: 700 15px/1.5 Arial, sans-serif; }
+      .book-quote figure { margin: 0; }
+      .book-quote blockquote { max-width: 32em; margin: 12px 0 18px; font: clamp(23px, 4vw, 32px)/1.4 Georgia, serif; }
+      .book-quote blockquote::before { content: open-quote; color: var(--green); }
+      .book-quote blockquote::after { content: close-quote; color: var(--green); }
+      .book-quote cite { color: var(--muted); }
+      .book-quote .quote-note { margin-top: 8px; font-size: 14px; }
+      .book-quote .quote-context { max-width: 66ch; margin-top: 14px; }
+      .book-dossier { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 40px; margin-top: 18px; }
+      .book-dossier article { padding-top: 14px; border-top: 1px solid var(--line); }
+      .book-dossier h3 { margin: 0 0 8px; font: 21px/1.25 Georgia, serif; }
+      .profile-sections p { line-height: 1.65; }
       .eyebrow { margin: 0 0 12px; color: var(--green); font-size: 14px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
       h1 { max-width: 780px; margin: 0; font: clamp(42px, 7vw, 72px)/1.04 Georgia, serif; letter-spacing: -.035em; }
       .author-line { margin: 18px 0; color: var(--muted); font-size: 19px; }
       .author-line a { color: var(--green); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
       .description { max-width: 720px; color: #435247; font-size: 18px; line-height: 1.8; }
       .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+      .book-theme-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); gap: 12px; list-style: none; padding: 0; margin: 16px 0 0; }
+      .book-theme-card { min-width: 0; padding: 16px; border: 1px solid var(--line); border-radius: 10px; background: #edf1e8; overflow-wrap: anywhere; }
+      .book-theme-card h3 { margin: 0 0 6px; font: 20px/1.3 Georgia, serif; }
       .chip { padding: 7px 12px; border: 1px solid #d1d8cb; border-radius: 999px; background: #e8eee5; color: #365640; font-size: 14px; }
       .detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
       .detail-card { padding: clamp(22px, 4vw, 34px); border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
@@ -123,10 +158,11 @@
         .nav-actions { margin-left: auto; }
         .nav-actions a, .nav-actions button, .nav-links a { min-height: 44px; padding: 8px 11px; font-size: 14px; }
         main { padding-top: 22px; }
-        .book-hero { grid-template-columns: 1fr; gap: 28px; margin: 14px 0 44px; }
-        .cover { min-height: 300px; width: min(100%, 280px); }
+        .book-hero { grid-template-columns: 1fr; gap: 22px; margin: 14px 0 24px; }
+        .cover-wrap { width: min(100%, 210px); margin-inline: auto; }
+        .cover { min-height: 0; aspect-ratio: 2/3; }
         .description { font-size: 17px; }
-        .detail-grid { grid-template-columns: 1fr; }
+        .detail-grid, .book-dossier { grid-template-columns: 1fr; }
       }
     </style>
   </head>
@@ -230,9 +266,10 @@
           const tags = [...(book.genres || []), ...(book.moods || [])]
             .map((item) => `<span class="chip">${escapeHtml(item.name)}</span>`).join("");
           const themes = (book.themes || []).map((theme) => `
-            <article class="theme"><h3>${escapeHtml(theme.theme)}</h3>${textBlock(theme.description)}</article>
+            <li class="book-theme-card"><h3>${escapeHtml(theme.theme)}</h3>${textBlock(theme.description)}</li>
           `).join("");
-          const notes = (book.editorial?.notes || []).map((note) => `
+          const quote = book.editorial?.quote;
+          const notes = (book.editorial?.notes || []).filter((note) => !quote?.text || note.label !== "Quoted passage").map((note) => `
             <article class="note-card">
               ${note.kind ? `<span class="note-kind">${escapeHtml(note.kind)}</span>` : ""}
               <h3>${escapeHtml(note.label)}</h3>
@@ -240,9 +277,11 @@
               ${note.source?.url ? `<a class="note-source" href="${escapeHtml(note.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(note.source.label || "Read more")} ↗</a>` : ""}
             </article>
           `).join("");
-          const titleNote = book.editorial?.titleNote;
-          const quote = book.editorial?.quote;
-          const coverSource = quote?.source;
+          const dossier = book.editorial?.dossier || {};
+          const titleNote = book.editorial?.titleNote || (dossier.titleOrigin ? { text: dossier.titleOrigin } : null);
+          const quoteHeading = quote?.status === "attributed" ? "Attributed passage" : "From the book";
+          const coverImage = book.editorial?.cover;
+          const hasCover = !coverImage?.hidden && coverImage?.url?.startsWith("https://");
           const facts = [
             ["Atmosphere", book.content?.atmosphere],
             ["Pacing", book.content?.pacing],
@@ -260,14 +299,19 @@
             <article class="detail-card"><h2>${escapeHtml(title)}</h2>${textBlock(value)}</article>
           `).join("");
           const authorProfile = book.author?.profile || {};
-          const dossier = book.editorial?.dossier || {};
           const publication = dossier.publication || {};
           const publicationRows = Object.entries({
             "First publication": publication.firstPublication,
             "First publisher": publication.firstPublisher,
             "Genre / form": publication.genreForm,
             "Language": publication.language,
+            "Setting": dossier.setting,
           }).filter(([, value]) => value).map(([label, value]) => `<div class="edition-item"><span>${escapeHtml(label)}</span><strong>${escapeHtml(value)}</strong></div>`).join("");
+          const quotationHeading = new Map([
+            ["chapterHeading", "Chapter heading"],
+            ["subtitle", "Subtitle"],
+            ["editorialDescription", "Editorial description"],
+          ]).get(dossier.quotationKind) || "Quotation candidate";
           const dossierDetails = [
             ["How the work developed", dossier.creationStory],
             ["What makes it distinctive", dossier.distinctiveForm],
@@ -276,11 +320,16 @@
             ["Publication, reception and recognition", dossier.reception],
             ["Connections and context", dossier.connections],
             ["Why this book matters", dossier.whyItMatters],
-            ["Quotation candidate (verify against the chosen edition)", dossier.quotationCandidate],
+            ...(!quote?.text ? [
+            [quotationHeading, dossier.quotationCandidate],
             ["Quotation context", dossier.quotationContext],
             ["Quotation direction", dossier.quotationTarget],
             ["Quotation status", dossier.quotationStatus],
-          ].filter(([, value]) => value).map(([heading, value]) => `<article class="detail-card"><h2>${escapeHtml(heading)}</h2>${textBlock(value)}</article>`).join("");
+            ] : []),
+          ].filter(([, value]) => value).map(([heading, value]) => `<article><h3>${escapeHtml(heading)}</h3>${textBlock(value)}</article>`).join("");
+          const themeLabels = new Set((book.themes || []).map(({ theme }) => theme.trim().toLowerCase()));
+          const dossierThemes = (dossier.themes || []).filter((theme) => !themeLabels.has(theme.trim().toLowerCase()))
+            .map((theme) => `<li class="book-theme-card">${escapeHtml(theme)}</li>`).join("");
           const dossierTags = (dossier.suggestedTags || []).map((tag) => `<span class="chip">${escapeHtml(tag)}</span>`).join("");
           const dossierSources = (dossier.sources || []).filter((source) => source.url).map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label || "Read source")} ↗</a>`).join("");
           const extraDossierSections = (dossier.sections || []).map((section) => {
@@ -297,39 +346,37 @@
           content.innerHTML = `
             <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="${escapeHtml(resultsUrl)}">Books</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(book.title)}</span></nav>
             <article class="book-hero">
-              <div class="cover-wrap">
-                <button class="cover" type="button" aria-pressed="false" aria-label="${quote?.text ? `Reveal a quote from ${escapeHtml(book.title)}` : `No sourced quotation is available yet for ${escapeHtml(book.title)}`}" aria-describedby="book-cover-note">
-                  <span class="cover-title">${escapeHtml(book.title)}</span>
-                  <span id="book-cover-note" class="quote-overlay">
-                    ${quote?.text
-                      ? `<span class="quote-label">From the book</span><q>${escapeHtml(quote.text)}</q><cite>— ${escapeHtml(quote.attribution || book.title)}${quote.source?.label ? ` · ${escapeHtml(quote.source.label)}` : ""}</cite>`
-                      : `<span class="quote-label">Quote being researched</span><span class="cover-note-text">A verified passage from this book will appear here.</span>`}
-                  </span>
-                </button>
-                <p class="cover-hint">${quote?.text ? "Hover, focus, or tap for a line from the book" : "A sourced quote is not available for this title yet"}</p>
-                ${coverSource?.url ? `<a class="cover-source" href="${escapeHtml(coverSource.url)}" target="_blank" rel="noopener noreferrer">Quote source: ${escapeHtml(coverSource.label || "Read more")} ↗</a>` : ""}
-              </div>
+              <figure class="cover-wrap">
+                ${quote?.text ? '<button class="cover cover-preview" type="button" aria-label="Keep cover passage visible" aria-describedby="cover-passage-text" aria-pressed="false">' : '<div class="cover">'}
+                  <span class="cover-title" aria-hidden="true">${escapeHtml(book.title)}</span>
+                  ${hasCover ? `<img class="cover-image" hidden src="${escapeHtml(coverImage.url)}" alt="Cover of ${escapeHtml(book.title)}" referrerpolicy="no-referrer" />` : ""}
+                  ${quote?.text ? `<span class="cover-passage" aria-hidden="true"><span class="cover-passage-label">${quoteHeading}</span><q>${escapeHtml(quote.text)}</q></span></button>` : "</div>"}
+                ${hasCover && coverImage.source?.url?.startsWith("https://") ? `<figcaption class="cover-source" hidden><a href="${escapeHtml(coverImage.source.url)}" target="_blank" rel="noopener noreferrer">Cover: ${escapeHtml(coverImage.source.label || "Edition record")}</a></figcaption>` : ""}
+              </figure>
               <div>
-                <p class="eyebrow">A book from the Reader library</p>
                 <h1>${escapeHtml(book.title)}</h1>
                 <p class="author-line">by <a href="${escapeHtml(withBrowseContext(`/author.html?id=${Number(book.author.id)}`))}">${escapeHtml(book.author.name)}</a></p>
                 ${authorPlace ? `<p class="author-line">${escapeHtml(authorPlace)}</p>` : ""}
                 <p class="synopsis-label">Spoiler-free synopsis</p>
                 ${textBlock(book.description || "A fuller spoiler-free introduction is being researched for this title.")}
                 ${tags ? `<div class="chips" aria-label="Genres and moods">${tags}</div>` : ""}
+                ${quote?.text || dossier.readingNote ? `<nav class="book-jump" aria-label="On this book page">${quote?.text ? `<a href="#book-passage">Read a passage</a>` : ""}${dossier.readingNote ? '<a href="#reading-note">Reading note</a>' : ""}</nav>` : ""}
               </div>
             </article>
+            <div class="profile-sections">
+            ${quote?.text ? `<section id="book-passage" class="book-quote"><h2>${quoteHeading}</h2><figure><blockquote id="cover-passage-text">${escapeHtml(quote.text)}</blockquote><figcaption><cite>${escapeHtml(quote.attribution || book.title)}</cite>${quote.note ? `<p class="quote-note">${escapeHtml(quote.note)}</p>` : ""}${quote.source?.url ? `<a class="note-source" href="${escapeHtml(quote.source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(quote.source.label || "Quote source")}</a>` : ""}</figcaption></figure>${dossier.quotationContext ? `<p class="quote-context">${escapeHtml(dossier.quotationContext)}</p>` : ""}</section>` : ""}
+            ${dossier.readingNote ? `<section id="reading-note" class="detail-card"><h2>Reading note</h2>${textBlock(dossier.readingNote)}</section>` : ""}
             ${titleNote?.text ? `<section class="detail-card editorial-notes"><p class="eyebrow">The title</p><h2>Why this name?</h2>${textBlock(titleNote.text)}${titleNote.source?.url ? `<a class="note-source" href="${escapeHtml(titleNote.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(titleNote.source.label || "Read more")} ↗</a>` : ""}</section>` : ""}
-            ${publicationRows ? `<section class="detail-card"><p class="eyebrow">Publication and edition</p><h2>At a glance</h2><div class="edition-grid">${publicationRows}</div></section>` : ""}
-            ${dossierDetails ? `<section class="detail-grid">${dossierDetails}</section>` : ""}
+            ${publicationRows ? `<section class="detail-card"><h2>${dossier.setting ? "Publication and setting" : "Publication"}</h2><div class="edition-grid">${publicationRows}</div></section>` : ""}
+            ${dossierDetails ? `<section class="detail-card"><h2>About the work</h2><div class="book-dossier">${dossierDetails}</div></section>` : ""}
             ${extraDossierSections}
             ${dossierTags ? `<section class="detail-card"><p class="eyebrow">Suggested tags</p><h2>Topics and forms</h2><div class="chips">${dossierTags}</div></section>` : ""}
             ${dossierSources ? `<section class="detail-card"><p class="eyebrow">Sources</p><h2>Further reading</h2><div class="dossier-links">${dossierSources}</div></section>` : ""}
-            ${notes ? `<section class="detail-card editorial-notes"><p class="eyebrow">A few rabbit holes</p><h2>Little things worth knowing</h2><p class="editorial-intro">True stories, strange details, and the occasional unresolved legend behind the book.</p><div class="note-grid">${notes}</div></section>` : ""}
+            ${notes ? `<section class="detail-card editorial-notes"><h2>Stories behind the book</h2><div class="note-grid">${notes}</div></section>` : ""}
             <div class="detail-grid">
               ${sections}
               ${facts ? `<section class="detail-card"><h2>At a glance</h2><div class="facts">${facts}</div></section>` : ""}
-              ${themes ? `<section class="detail-card"><h2>Themes</h2><div class="themes">${themes}</div></section>` : ""}
+              ${themes || dossierThemes ? `<section class="detail-card"><h2>Themes</h2><ul class="book-theme-cards">${themes}${dossierThemes}</ul></section>` : ""}
               <section class="detail-card">
                 <h2>Explore the author</h2>
                 ${textBlock(book.author?.profile?.biography)}
@@ -337,7 +384,43 @@
                 <a class="back-link" href="${escapeHtml(withBrowseContext(`/author.html?id=${Number(book.author.id)}`))}">Read about ${escapeHtml(book.author.name)} →</a>
               </section>
             </div>
+            </div>
           `;
+          const coverPreview = content.querySelector(".cover-preview");
+          if (coverPreview) {
+            const hidePassage = () => {
+              coverPreview.setAttribute("aria-pressed", "false");
+              coverPreview.dataset.dismissed = "";
+            };
+            const clearDismissal = () => delete coverPreview.dataset.dismissed;
+            coverPreview.addEventListener("click", () => {
+              if (coverPreview.getAttribute("aria-pressed") === "true") {
+                hidePassage();
+              } else {
+                clearDismissal();
+                coverPreview.setAttribute("aria-pressed", "true");
+              }
+            });
+            coverPreview.addEventListener("pointerleave", clearDismissal);
+            coverPreview.addEventListener("blur", clearDismissal);
+            content.onkeydown = (event) => {
+              if (event.key === "Escape") hidePassage();
+            };
+          } else {
+            content.onkeydown = null;
+          }
+          const image = content.querySelector(".cover-image");
+          if (image) {
+            const revealCover = () => {
+              if (image.naturalWidth <= 1) return;
+              image.hidden = false;
+              image.parentElement.classList.add("has-image");
+              const credit = content.querySelector(".cover-source");
+              if (credit) credit.hidden = false;
+            };
+            image.addEventListener("load", revealCover, { once: true });
+            if (image.complete) revealCover();
+          }
           loading.hidden = true;
           content.hidden = false;
         } catch (error) {
@@ -348,18 +431,6 @@
       }
 
       document.querySelector("#retry").addEventListener("click", loadBook);
-      document.addEventListener("click", (event) => {
-        const cover = event.target.closest(".cover");
-        if (cover) {
-          const isVisible = cover.classList.toggle("is-quote-visible");
-          cover.setAttribute("aria-pressed", String(isVisible));
-        }
-        else {
-          const visibleCover = document.querySelector(".cover.is-quote-visible");
-          visibleCover?.classList.remove("is-quote-visible");
-          visibleCover?.setAttribute("aria-pressed", "false");
-        }
-      });
       loadBook();
     </script>
   </body>

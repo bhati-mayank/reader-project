@@ -15162,13 +15162,6 @@
           "text": "Gass spoke about an unhappy childhood and a desire to remake himself. He later described his writing as emerging partly from aggression and anger; these are retrospective accounts, not a master key to the emotional range of his fiction."
         },
         {
-          "heading": "A demanding writing routine",
-          "text": "Brown University’s memorial biography describes Gass working almost every day, often through the night, then sleeping into the afternoon. He remained interested in new forms throughout his career.",
-          "source": {
-            "label": "Brown University, Robert Coover memorial biography"
-          }
-        },
-        {
           "heading": "A long institutional association",
           "text": "After teaching at the College of Wooster and Purdue University, Gass joined Washington University in St. Louis, where he taught for decades and became a major figure in its literary life.",
           "source": {
@@ -15363,40 +15356,47 @@
         "kind": "A story about storytelling",
         "text": "Coover’s fiction repeatedly turns familiar forms into subjects: fairy tales, baseball, political history, and religious prophecy become ways to examine how stories shape reality.",
         "source": {
-          "label": "Brown University Literary Arts, Robert Coover memorial biography"
+          "label": "Brown University Literary Arts, Robert Coover memorial biography",
+          "url": "https://literaryarts.brown.edu/people/robert-coover"
         }
       },
       {
         "kind": "An early advocate of electronic literature",
         "text": "Coover co-founded the Electronic Literature Organization in 1999 with Scott Rettberg and Jeff Ballowe and taught experimental digital writing at Brown.",
         "source": {
-          "label": "Electronic Literature Organization, ELO History"
+          "label": "Electronic Literature Organization, ELO History",
+          "url": "https://eliterature.org/elo-history/"
         }
       },
       {
         "kind": "A writer who kept several books in motion",
         "text": "In a 1966 interview, Coover described keeping five or six books in motion and waiting for one to “catch.” He often wrote when his children were likely to be asleep.",
         "source": {
-          "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966"
+          "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966",
+          "url": "https://www.bard.edu/library/archive/newspapers/students/Observer/1966/OB66_10_18.pdf"
         }
       },
       {
         "kind": "A playful account of writing",
         "text": "“We live in a babel of visions and revisions.” This is Coover quoted in a 1966 interview, not a line from one of the five selected books.",
         "source": {
-          "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966"
+          "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966",
+          "url": "https://www.bard.edu/library/archive/newspapers/students/Observer/1966/OB66_10_18.pdf"
         }
       }
     ],
     "factSources": [
       {
-        "label": "Brown University Literary Arts, Robert Coover memorial biography"
+        "label": "Brown University Literary Arts, Robert Coover memorial biography",
+        "url": "https://literaryarts.brown.edu/people/robert-coover"
       },
       {
-        "label": "American Academy of Arts and Sciences, Robert Coover"
+        "label": "American Academy of Arts and Sciences, Robert Coover",
+        "url": "https://www.amacad.org/person/robert-coover-0"
       },
       {
-        "label": "Electronic Literature Organization, ELO History"
+        "label": "Electronic Literature Organization, ELO History",
+        "url": "https://eliterature.org/elo-history/"
       }
     ],
     "dossier": {
@@ -15435,9 +15435,10 @@
         },
         {
           "heading": "The future of literature",
-          "text": "Coover co-founded the Electronic Literature Organization in 1999 and taught experimental digital writing at Brown University. His work in hypertext grew from the same curiosity about branching possibilities already visible in his print fiction.",
+          "text": "Coover co-founded the Electronic Literature Organization in 1999 and taught experimental digital writing at Brown University. His Cave Writing workshops explored writing in immersive virtual reality. In his 1992 essay “The End of Books,” he considered what digital media could mean for the novel.",
           "source": {
-            "label": "Electronic Literature Organization, ELO History"
+            "label": "Electronic Literature Organization, ELO History",
+            "url": "https://eliterature.org/elo-history/"
           }
         },
         {
@@ -15445,10 +15446,19 @@
           "text": "Coover signed the 1968 Writers and Editors War Tax Protest against funding the Vietnam War. At Brown he helped establish the Freedom to Write Program in 1989 and supported international writing initiatives; he was elected to the American Academy of Arts and Letters in 1987 and the American Academy of Arts and Sciences in 2000."
         },
         {
+          "heading": "A nighttime writing routine",
+          "text": "Brown University’s memorial biography describes Coover writing almost every day, often working through the night and rising around noon. He published more than twenty books.",
+          "source": {
+            "label": "Brown University Literary Arts, Robert Coover",
+            "url": "https://literaryarts.brown.edu/people/robert-coover"
+          }
+        },
+        {
           "heading": "The making of The Origin of the Brunists",
           "text": "A 1966 Bard Observer interview reported that Coover’s first draft ran to about 370 pages and was written in roughly a month in autumn 1962, followed by ten months of revision.",
           "source": {
-            "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966"
+            "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966",
+            "url": "https://www.bard.edu/library/archive/newspapers/students/Observer/1966/OB66_10_18.pdf"
           }
         }
       ],
@@ -15569,7 +15579,8 @@
               "label": "1966 interview",
               "text": "“We live in a babel of visions and revisions.” This is an interview remark, not a quotation from one of Coover’s books.",
               "source": {
-                "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966"
+                "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966",
+                "url": "https://www.bard.edu/library/archive/newspapers/students/Observer/1966/OB66_10_18.pdf"
               }
             }
           ]
@@ -15581,19 +15592,24 @@
       ],
       "sources": [
         {
-          "label": "Brown University Literary Arts, Robert Coover memorial biography"
+          "label": "Brown University Literary Arts, Robert Coover memorial biography",
+          "url": "https://literaryarts.brown.edu/people/robert-coover"
         },
         {
-          "label": "American Academy of Arts and Sciences, Robert Coover"
+          "label": "American Academy of Arts and Sciences, Robert Coover",
+          "url": "https://www.amacad.org/person/robert-coover-0"
         },
         {
-          "label": "Grove Atlantic, The Origin of the Brunists"
+          "label": "Grove Atlantic, The Origin of the Brunists",
+          "url": "https://groveatlantic.com/book/the-origin-of-the-brunists/"
         },
         {
-          "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966"
+          "label": "Sharon Barcan, Talking With Robert Coover, Bard Observer, 18 October 1966",
+          "url": "https://www.bard.edu/library/archive/newspapers/students/Observer/1966/OB66_10_18.pdf"
         },
         {
-          "label": "Electronic Literature Organization, ELO History"
+          "label": "Electronic Literature Organization, ELO History",
+          "url": "https://eliterature.org/elo-history/"
         }
       ]
     }

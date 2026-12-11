@@ -3,6 +3,7 @@ CREATE TABLE IF NOT EXISTS users (
   email TEXT UNIQUE NOT NULL,
   password_hash TEXT NOT NULL,
   email_verified_at TEXT,
+  auth_version INTEGER NOT NULL DEFAULT 0,
   phone TEXT UNIQUE,
   phone_verified_at TEXT,
   created_at TEXT NOT NULL DEFAULT (datetime('now'))

@@ -2,10 +2,10 @@ const path = require("path");
 const fs = require("fs");
 const { DatabaseSync } = require("node:sqlite");
 
-const dbPath = path.join(__dirname, "reader.db");
+const dbPath = process.env.READER_DB_PATH || path.join(__dirname, "reader.db");
 const db = new DatabaseSync(dbPath);
 
-db.exec("PRAGMA foreign_keys = ON");
+db.exec("PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000");
 
 const schema = fs.readFileSync(path.join(__dirname, "schema.sql"), "utf8");
 
@@ -17,25 +17,23 @@ db.exec(schema);
 
 const userColumns = [
   ["email_verified_at", "TEXT"],
+  ["auth_version", "INTEGER NOT NULL DEFAULT 0"],
   ["phone", "TEXT"],
   ["phone_verified_at", "TEXT"],
 ];
 
-const existingUserColumns = db
-  .prepare(`PRAGMA table_info(users)`)
-  .all()
-  .map((column) => column.name);
-
-for (const [name, type] of userColumns) {
-  if (!existingUserColumns.includes(name)) {
-    db.exec(`ALTER TABLE users ADD COLUMN ${name} ${type}`);
+db.exec("BEGIN IMMEDIATE");
+try {
+  const existingUserColumns = db.prepare("PRAGMA table_info(users)").all().map((column) => column.name);
+  for (const [name, type] of userColumns) {
+    if (!existingUserColumns.includes(name)) db.exec(`ALTER TABLE users ADD COLUMN ${name} ${type}`);
   }
+  db.exec("CREATE UNIQUE INDEX IF NOT EXISTS idx_users_phone ON users(phone)");
+  db.exec("COMMIT");
+} catch (error) {
+  db.exec("ROLLBACK");
+  throw error;
 }
-
-db.exec(`
-  CREATE UNIQUE INDEX IF NOT EXISTS idx_users_phone
-  ON users(phone)
-`);
 
 /*
   Genre migrations

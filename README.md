@@ -12,7 +12,7 @@ This version removes native npm dependencies (`better-sqlite3` and `bcrypt`) so 
 ## Run
 
 ```bash
-npm install
+npm ci
 npm start
 ```
 
@@ -24,13 +24,14 @@ http://localhost:3000
 
 ```bash
 npm test
+npm run test:auth
 npm run seed
 npm run test:recommend
 ```
 
 ## First demo
 
-1. Open the app.
+1. Follow **Local email/password demo** below, then open the app.
 2. Create an account with an email and an 8+ character password.
 3. Verify the email from your inbox (or open the development link shown locally).
 4. Log in, then pick genres, authors, and moods.
@@ -50,26 +51,42 @@ The included database is intentionally not shipped; startup seeds a clean demo c
 
 ## Account sign-in setup
 
-Copy `.env.example` to `.env` and keep `.env` private. Email/password accounts require a one-time email verification before login. Accounts created before verification was added must verify on their next login; they can request a fresh link from the login page. Reset links are single-use and expire after one hour; verification links expire after 24 hours. Local development without SMTP returns a local-only link in the app so the flow can be exercised without sending mail. For production, set `SESSION_SECRET` to a random value of at least 32 characters and `APP_URL` to the deployed HTTPS origin.
+Copy `.env.example` to `.env` in the project directory and restart Reader after changes. Set `APP_URL` to the exact browser origin, including the port when applicable. Use the same hostname throughout the flow. Keep `.env` outside version control and use your local environment or deployment secret settings for credentials.
+
+### Local email/password demo
+
+Set `DEV_AUTH_LINKS=true` and leave SMTP credentials blank. Use `APP_URL=http://localhost:3000` and open that address on the machine running the app. Reader returns a development link after signup or a reset request. It only returns links for loopback requests to the configured loopback origin, and setting this flag binds the app to localhost by default. Keep this flag disabled on shared and deployed instances.
+
+Email/password accounts require email verification before their first sign-in. Older accounts keep their passwords and reading data. They can sign in with their existing password to request verification or use **Resend verification email**. Verification links expire after 24 hours. Reset links for verified accounts expire after one hour. Both are single-use. A successful password reset ends existing signed-in sessions.
+
+A fixed `SESSION_SECRET` lets sessions survive an app restart. Reader generates a temporary secret when this value is blank in development.
 
 ### Gmail email delivery
 
-The app uses Gmail SMTP by default. Set `SMTP_USER` to the mailbox address, create a Google App Password for that account, and put it in `SMTP_PASS`. Use `EMAIL_FROM` as the same mailbox unless Gmail has authorized another sender. Google applies daily sending limits, so Gmail is suitable for a small app or development rather than high-volume production mail.
+1. Enable 2-Step Verification for the Gmail account and create a Google App Password if available for that account.
+2. Set `SMTP_USER` and `EMAIL_FROM` to the Gmail address and set `SMTP_PASS` to the App Password. The example uses `smtp.gmail.com`, port `465`, and `SMTP_SECURE=true`.
+3. Restart Reader and sign up with an inbox you control. Open the verification email, confirm the address, and log in. Use **Forgot your password?** to check reset delivery separately.
+
+Gmail sending limits apply. Check spam and confirm the configured sender is allowed if mail does not arrive.
 
 ### Google sign-in
 
-Create a Google OAuth web client and set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`. Add this exact redirect URI to the client:
+1. Configure the OAuth consent screen, add test users if the app is in Testing, and create an OAuth client of type **Web application**.
+2. Register `http://localhost:3000/auth/google/callback` as an **Authorized redirect URI** for local development. For deployment, also register the public HTTPS origin followed by `/auth/google/callback`.
+3. Set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`, then restart Reader.
 
-```text
-http://localhost:3000/auth/google/callback
-```
-
-For deployment, set `APP_URL` to the public HTTPS origin and register `${APP_URL}/auth/google/callback` as another redirect URI. Google sign-in is free to use, but requires the OAuth client credentials.
-
-Apple sign-in is deferred for the free setup. Apple lists the standard Developer Program membership at USD 99 per year (local pricing and eligible fee waivers can vary): [Apple membership](https://developer.apple.com/programs/).
+New accounts can use Google sign-in with a Gmail or managed Google Workspace address. For an existing Reader account, first sign in to Reader and choose **Link Google sign-in**. Select the Google account with the same email address. Previously linked Google accounts can continue to sign in. Apple sign-in remains deferred. [Apple Developer Program membership](https://developer.apple.com/programs/)
 
 ### Phone sign-in
 
-Phone sign-in uses Twilio Verify. Set `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, and `TWILIO_VERIFY_SERVICE_SID`. In a Twilio trial, SMS can only be sent to destination numbers verified in the Twilio console and trial usage is limited; ongoing SMS is paid. Phone numbers must use E.164 format, such as `+14155552671`. Users verify a number during sign-up or from the phone sign-in setup section on the login page.
+1. Create a Verify service in Twilio. Set `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, and `TWILIO_VERIFY_SERVICE_SID`, then restart Reader.
+2. Verify your Reader email first. From the login page select **Set up phone sign-in**, enter your Reader email and password, and use an international E.164 number such as `+14155552671`.
+3. Finish enrollment in the same browser that requested the code. To use the enrolled number, select **Sign in with phone code** and finish in the same browser.
 
-SMS code requests are limited to three per IP per 15 minutes, in addition to the shared authentication rate limit. Do not commit `.env` or paste provider credentials into chat.
+Twilio trials can send only to destination numbers verified in the Twilio console. Ongoing SMS is paid. Reader limits code sends to three per IP in 15 minutes.
+
+### Deployment
+
+Set `NODE_ENV=production`, configure SMTP, use the public HTTPS origin for `APP_URL`, and set a stable random `SESSION_SECRET` of at least 32 characters. If TLS terminates at a reverse proxy, set `TRUST_PROXY` to the exact trusted proxy IPs or CIDRs and configure that proxy to overwrite incoming forwarded headers. Reader uses the forwarded scheme for secure cookies and the client address for rate limiting. Keep the SQLite database on persistent storage.
+
+Run `npm run test:auth` for local integration tests with simulated Google and Twilio responses. Test deliveries and provider consent separately with locally configured credentials.

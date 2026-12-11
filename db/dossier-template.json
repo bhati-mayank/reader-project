@@ -68,6 +68,10 @@
   },
   "bookProfile": {
     "synopsis": "Spoiler-free description",
+    "cover": {
+      "url": "https://example.org/edition-cover.jpg",
+      "source": {"label": "Edition image source", "url": "https://example.org/edition"}
+    },
     "titleNote": {
       "text": "Title meaning or origin, with uncertainty stated",
       "source": {"label": "Source title", "url": "https://example.org/source"}
@@ -88,6 +92,7 @@
         "language": "Language"
       },
       "titleOrigin": "Title history or meaning",
+      "setting": "Place or period when the dossier identifies one",
       "creationStory": "How the work developed",
       "centralDevice": "Central narrative device, if useful",
       "centralConflict": "Central conflict, if useful",
@@ -96,6 +101,7 @@
       "reception": "Publication, reception, and recognition",
       "connections": "Documented biographical or cross-work context",
       "whyItMatters": "Why this work matters",
+      "readingNote": "Spoiler-light guidance on where to start or what to notice",
       "quotationCandidate": "Optional candidate from the supplied dossier; do not use it as the live quote until edition and page are checked",
       "quotationContext": "Why the candidate passage matters; retain its verification status",
       "quotationTarget": "Description of the kind of passage to find when no candidate is supplied",

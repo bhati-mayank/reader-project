@@ -105,6 +105,8 @@
       .dossier-card h3 { margin: 0 0 10px; color: #253229; font-size: 21px; }
       .dossier-card p { margin: 0; font-size: 16px; }
       .dossier-card a { color: #355e40; font: 700 14px Arial, sans-serif; }
+      .dossier-card h3 a { font: inherit; text-underline-offset: 3px; }
+      .dossier-card a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
       .dossier-meta { display: grid; grid-template-columns: minmax(130px, 220px) 1fr; margin: 18px 0; border: 1px solid #d9ddd1; border-radius: 10px; overflow: hidden; background: #fffdf8; }
       .dossier-meta dt, .dossier-meta dd { margin: 0; padding: 11px 14px; border-bottom: 1px solid #d9ddd1; font: 15px/1.5 Arial, sans-serif; }
       .dossier-meta dt { background: #edf1e8; font-weight: 700; }
@@ -224,15 +226,21 @@
 
       .origin-line { margin: 12px 0 34px; color: #4d5b50; font: 16px/1.6 Arial, sans-serif; }
       .life-note, .fun-fact { border: 1px solid #d9ddd1; border-radius: 12px; padding: 22px; background: #fffdf8; }
-      .life-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 14px; margin-top: 22px; }
+      .life-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); align-items: start; gap: 14px; margin-top: 18px; }
+      .life-note { padding: clamp(20px, 4vw, 32px); }
       .life-note h3 { margin: 0 0 8px; font-size: 21px; }
       .life-note p, .fun-fact p { margin: 0; font-size: 16px; line-height: 1.7; }
+      .life-note p { max-width: 76ch; }
+      .facts-heading { margin: 24px 0 0; font: 24px/1.3 Georgia, serif; }
       .fun-fact { background: #edf1e8; }
+      .fun-fact h4 { margin: 0 0 8px; font: 700 19px/1.35 Georgia, serif; }
+      .author-themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), 1fr)); gap: 12px; list-style: none; padding: 0; margin: 0; }
+      .author-theme { padding: 16px 18px; border: 1px solid #d9ddd1; border-radius: 10px; background: #edf1e8; color: #253229; font: 600 16px/1.5 Arial, sans-serif; overflow-wrap: anywhere; }
+      .author-theme-prose { max-width: 76ch; font-weight: normal; }
       .fact-source { display: inline-block; margin-top: 12px; color: #355e40; font: 700 14px Arial, sans-serif; text-underline-offset: 3px; }
       .location-link { color: #355e40; text-decoration-thickness: 1px; text-underline-offset: 3px; }
       .crumbs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 30px; color: #536254; font: 14px Arial, sans-serif; }
       .crumbs a { color: #355e40; text-underline-offset: 3px; }
-      .fact-kind { display: inline-block; margin-bottom: 9px; color: #536254; font: 800 12px Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
       .signature-term { max-width: 800px; padding: 20px 22px; border-left: 4px solid #71906d; border-radius: 0 12px 12px 0; background: #e8eee5; }
       .signature-term strong { display: block; margin-bottom: 5px; color: #253229; font: 700 17px Arial, sans-serif; }
       .signature-term p { margin: 0; font-size: 15px; }
@@ -374,6 +382,7 @@
             Boolean,
           );
           const authorFacts = Array.isArray(author.profile?.funFacts) ? author.profile.funFacts : [];
+          const authorThemes = author.profile?.majorThemeItems || [];
           const signatureTerm = author.profile?.signatureTerm;
           const dossier = author.profile?.dossier || {};
           const identity = dossier.identity || {};
@@ -382,7 +391,14 @@
           const concepts = (dossier.concepts || []).map((item) => `<article class="dossier-card"><h3>${escapeHtml(item.term || "")}</h3><p>${escapeHtml(item.text || "")}</p></article>`).join("");
           const lifeDetails = (dossier.lifeDetails || []).map((item) => `<article class="dossier-card"><h3>${escapeHtml(item.heading || "")}</h3><p>${escapeHtml(item.text || "")}</p>${item.source?.url ? `<p><a href="${escapeHtml(item.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(item.source.label || "Read more")} ↗</a></p>` : ""}</article>`).join("");
           const crossBook = dossier.crossBookView || {};
-          const crossBookRows = (crossBook.works || []).map((item) => `<article class="dossier-card"><h3>${escapeHtml(item.title || "")}</h3><p>${escapeHtml(item.focus || "")}</p></article>`).join("");
+          const titleKey = (title) => String(title || "").replace(/[‘’]/g, "'").trim().toLowerCase();
+          const booksByTitle = new Map(books.map((book) => [titleKey(book.title), book]));
+          const crossBookRows = (crossBook.works || []).map((item) => {
+            const book = booksByTitle.get(titleKey(item.title));
+            const title = escapeHtml(item.title || "");
+            const label = book ? `<a href="${escapeHtml(withBrowseContext(`/book/${book.id}`))}">${title}</a>` : title;
+            return `<article class="dossier-card"><h3>${label}</h3><p>${escapeHtml(item.focus || "")}</p></article>`;
+          }).join("");
           const dossierSources = (dossier.sources || []).filter((source) => source.url).map((source) => `<a class="fact-source" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label || "Read source")} ↗</a>`).join("");
           const extraDossierSections = (dossier.sections || []).map((section) => {
             const items = (section.items || []).map((item) => `<article class="dossier-card"><h3>${escapeHtml(item.label || item.title || "")}</h3><p>${escapeHtml(item.text || item.focus || "")}</p>${item.source?.url ? `<p><a href="${escapeHtml(item.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(item.source.label || "Read more")} ↗</a></p>` : ""}</article>`).join("");
@@ -472,12 +488,13 @@
 
       ${author.profile?.lifeNote || authorFacts.length ? `
       <section>
-        <div class="label">The life behind the work</div>
-        <h2>Where it all begins</h2>
+        <h2>Life and work</h2>
+        ${author.profile?.lifeNote ? `<article class="life-note"><h3>Life &amp; times</h3><p>${escapeHtml(author.profile.lifeNote)}</p></article>` : ""}
+        ${authorFacts.length ? `
+        <h3 class="facts-heading">Facts and anecdotes</h3>
         <div class="life-grid">
-          ${author.profile?.lifeNote ? `<article class="life-note"><h3>Life &amp; times</h3><p>${escapeHtml(author.profile.lifeNote)}</p></article>` : ""}
-          ${authorFacts.map((fact, index) => { const item = typeof fact === "string" ? { text: fact } : fact; const source = item.source || author.profile?.factSources?.[index]; return `<article class="fun-fact">${item.kind ? `<span class="fact-kind">${escapeHtml(item.kind)}</span>` : ""}<p>${escapeHtml(item.text || "")}</p>${source?.url ? `<a class="fact-source" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(source.label || "Read more")} ↗</a>` : ""}</article>`; }).join("")}
-        </div>
+          ${authorFacts.map((fact, index) => { const item = typeof fact === "string" ? { text: fact } : fact; const source = item.source || author.profile?.factSources?.[index]; return `<article class="fun-fact">${item.kind ? `<h4>${escapeHtml(item.kind)}</h4>` : ""}<p>${escapeHtml(item.text || "")}</p>${source?.url ? `<a class="fact-source" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(source.label || "Read more")} ↗</a>` : ""}</article>`; }).join("")}
+        </div>` : ""}
       </section>` : ""}
 
       ${concepts ? `<section><div class="label">Literary concepts and legacy</div><h2>Ideas connected to the work</h2><div class="dossier-grid">${concepts}</div></section>` : ""}
@@ -567,21 +584,10 @@
       ========================== -->
 
       ${author.profile?.majorThemes ? `<section>
-
-        <div class="label">
-          Beneath the books
-        </div>
-
-        <h2>
-          Major themes
-        </h2>
-
-        <p>
-          ${escapeHtml(
-            author.profile.majorThemes,
-          )}
-        </p>
-
+        <h2>Major themes</h2>
+        ${authorThemes.length
+          ? `<ul class="author-themes">${authorThemes.map((theme) => `<li class="author-theme">${escapeHtml(theme)}</li>`).join("")}</ul>`
+          : `<p class="author-theme author-theme-prose">${escapeHtml(author.profile.majorThemes)}</p>`}
       </section>` : ""}
 
 
