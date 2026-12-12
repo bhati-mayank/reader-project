@@ -168,6 +168,14 @@
     "lifeNote": "A programmer and lifelong space enthusiast, Weir built a readership by putting stories online. He kept his software job while writing The Martian, and the book’s success eventually let him write full-time.",
     "funFacts": [
       {
+        "kind": "A short story took more than two years to animate",
+        "text": "Kurzgesagt made an animated version of Weir’s short story “The Egg.” The studio says the video was more than two years in the making. It offers an animated route into writing far shorter than any of his space novels.",
+        "source": {
+          "label": "Kurzgesagt, production note for The Egg",
+          "url": "https://www.youtube.com/watch?v=h6fcK_fRYaI"
+        }
+      },
+      {
         "kind": "He wrote software for a fictional spaceship",
         "text": "To keep the journeys of the Hermes consistent in The Martian, Weir wrote a program to calculate its orbital paths. The crew has a timetable because the author had one, too.",
         "source": {
@@ -396,6 +404,14 @@
     "lifeNote": "Francis Scott Key Fitzgerald grew up in St. Paul and attended Princeton before joining the U.S. Army. He married Zelda Sayre in 1920, the year his first novel appeared. Their years in New York, Europe and elsewhere gave him material for fiction. In his final years he worked in Hollywood and began a novel about the studio system.",
     "funFacts": [
       {
+        "kind": "The ledger tells a different Gatsby money story",
+        "text": "Fitzgerald’s ledger records $16,666 as his share of the sale of Gatsby’s silent-film rights. Years later the novel was yielding almost nothing in book royalties. His ledger and the publisher’s royalty statement measure two very different ways a book can earn money.",
+        "source": {
+          "label": "Los Angeles Times, Fitzgerald’s ledger",
+          "url": "https://www.latimes.com/books/jacketcopy/la-et-jc-the-great-gatsby-movie-fitzgerald-20130502-story.html"
+        }
+      },
+      {
         "kind": "He drew James Joyce with a halo",
         "text": "Sylvia Beach recalled taking part in a dinner arranged so Fitzgerald could meet Joyce. In her copy of Gatsby, he drew Joyce wearing a halo, himself kneeling, and the two booksellers as mermaids.",
         "source": {
@@ -554,6 +570,14 @@
     "born": "October 8, 1920, Tacoma, Washington",
     "lifeNote": "Herbert worked in journalism before writing the novels that made Arrakis famous. His Oregon research taught him to look at a patch of sand as part of a living system. The Dune books apply that attention to ecosystems, political parties and institutions that may outlast their founders.",
     "funFacts": [
+      {
+        "kind": "He tried to run his home on alternative energy",
+        "text": "At their Port Townsend home, Frank and Beverly Herbert lived with the author’s experiments in alternative energy. He made a solar collector, a wind plant and a methane fuel generator. The photograph in the museum collection records the home where he tried the ideas out.",
+        "source": {
+          "label": "Museum of History and Industry, Herbert home photograph",
+          "url": "https://digitalcollections.lib.washington.edu/digital/collection/imlsmohai/id/9704/"
+        }
+      },
       {
         "kind": "He chartered a plane for a story about sand",
         "text": "Herbert wanted to see a federal dune-control project near Florence, Oregon. The project used beach grass to anchor moving sand. He took the research much further than the original assignment.",
@@ -1511,6 +1535,14 @@
     "lifeNote": "James Arthur Baldwin grew up in Harlem as the eldest of nine children. His mother, Emma Berdis Jones, and stepfather, David Baldwin, shaped a childhood marked by family responsibility and the Pentecostal church. From ages 14 to 17 he preached in a Harlem church. After leaving school he worked and wrote in New York; support from Richard Wright helped make possible a move to Paris in 1948. He lived and worked in France and spent important periods in Istanbul, but remained focused on the United States: its racial history, family life, faith, sexuality, violence, and possibilities for change.",
     "funFacts": [
       {
+        "kind": "He turned a hotel bedsheet into an essay about jail",
+        "text": "Baldwin recalled borrowing a sheet from a friend in Paris, then discovering from the police that the hotel it came from had marked it as its own. The arrest and detention became “Equal in Paris,” an essay later collected in Notes of a Native Son.",
+        "source": {
+          "label": "Commentary, Baldwin’s original essay",
+          "url": "https://www.commentary.org/articles/james-baldwin/equal-in-parisan-autobiographical-story/"
+        }
+      },
+      {
         "kind": "A teenage preacher",
         "text": "Baldwin preached in Harlem between the ages of 14 and 17; church language and performance later informed the cadence and conflicts of his fiction.",
         "source": {
@@ -1776,6 +1808,14 @@
       "Language and knowledge"
     ],
     "funFacts": [
+      {
+        "kind": "A MacArthur fellowship introduced him to a Nobel physicist",
+        "text": "After receiving a MacArthur fellowship in 1981, McCarthy met board member and physicist Murray Gell-Mann. The friendship brought the novelist into the circle of researchers who built the Santa Fe Institute, where he eventually became a trustee.",
+        "source": {
+          "label": "Santa Fe Institute, account of the friendship",
+          "url": "https://web-prod.santafe.edu/news-center/news/cormac-and-sfi-abiding-friendship"
+        }
+      },
       {
         "kind": "An Alaska radio voice",
         "text": "During part of his four years in the U.S. Air Force, McCarthy was stationed in Alaska and hosted a radio programme.",
@@ -2061,6 +2101,14 @@
     "lifeNote": "DeLillo grew up in an Italian-American family in the Bronx, graduated from Fordham in 1958 and wrote advertising copy before publishing Americana in 1971. In his fiction, a family speaking at the dinner table has to share the air with the television, the radio and remembered bits of advertising.",
     "funFacts": [
       {
+        "kind": "He co-wrote a hockey novel under the name of its fictional star",
+        "text": "In 1980 Amazons appeared under the name Cleo Birdwell, its fictional woman in the NHL. The Don DeLillo Society’s bibliography credits DeLillo and Sue Buck, and the Harry Ransom Center catalogs drafts among his papers.",
+        "source": {
+          "label": "The Don DeLillo Society, bibliography",
+          "url": "https://delillosociety.wordpress.com/bibliography/"
+        }
+      },
+      {
         "kind": "A summer job with time for Joyce",
         "text": "As a young playground attendant, DeLillo was supposed to wear a uniform and carry a whistle. He recalled spending much of the summer on a bench reading Joyce, Hemingway and Faulkner.",
         "source": {
@@ -2259,6 +2307,14 @@
     "lifeNote": "O’Connor drew cartoons in college, studied writing at Iowa and spent much of her working life at Andalusia, the family farm near Milledgeville. Her fiction brings the habits of a cartoonist’s eye to dialogue, social rank and the pressure of Catholic ideas about grace.",
     "funFacts": [
       {
+        "kind": "The New Yorker turned down her cartoons",
+        "text": "Before her novels, O’Connor drew cartoons for her college newspaper. She submitted cartoons to The New Yorker in 1944 and the magazine declined them. Georgia College’s collection traces the visual work she did before the stories made her famous.",
+        "source": {
+          "label": "Georgia College, Flannery O’Connor Collection",
+          "url": "https://libguides.gcsu.edu/c.php?g=1500242&p=11209903"
+        }
+      },
+      {
         "kind": "A backward-walking chicken made the news",
         "text": "British Pathé’s 1932 footage shows young Mary O’Connor with the bird. She later recalled how a photographer came from New York to film it. The newsreel survives, so you can watch the animal that made her a public figure before her fiction did.",
         "source": {
@@ -2380,6 +2436,14 @@
       "Survival"
     ],
     "funFacts": [
+      {
+        "kind": "A manuscript with a publication date in 2114",
+        "text": "In 2015 Atwood handed over Scribbler Moon as the first contribution to Katie Paterson’s Future Library. The text is to remain unread until 2114. Trees planted for the project are meant to supply paper for the books.",
+        "source": {
+          "label": "The Guardian, manuscript handover report",
+          "url": "https://www.theguardian.com/books/2015/may/27/margaret-atwood-scribbler-moon-future-library-norway-katie-paterson"
+        }
+      },
       {
         "kind": "A book signing from another country",
         "text": "Atwood’s LongPen reproduced a signature remotely. Alice Munro used it to sign books at the 2007 Edinburgh International Book Festival without making the trip.",
@@ -2633,6 +2697,14 @@
     ],
     "funFacts": [
       {
+        "kind": "Before the Nobel, she helped open a bookshop",
+        "text": "In 1963 Alice and Jim Munro opened a long, narrow shop on Victoria’s Yates Street near the movie theaters. Munro’s Books went on trading under their name. Her first collection was still five years away when the shop opened.",
+        "source": {
+          "label": "Munro’s Books, founding history",
+          "url": "https://www.munrobooks.com/about-munro-s/about-munro-s"
+        }
+      },
+      {
         "kind": "Writing with young children",
         "text": "Munro remembered writing while caring for her children, including working with a baby in a crib beside her.",
         "source": {
@@ -2849,6 +2921,14 @@
     ],
     "funFacts": [
       {
+        "kind": "The archive has his office-door note and a sherry trifle recipe",
+        "text": "The University of Toronto’s finding aid puts a handwritten note posted on Davies’s office door in the same folder as a copy of his sherry trifle recipe for the Canadian Women’s Press Club. The official papers of a college master preserve some very unofficial writing.",
+        "source": {
+          "label": "University of Toronto Libraries, Davies papers",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/davies50.pdf#page=70"
+        }
+      },
+      {
         "kind": "A ghost at Christmas dinner",
         "text": "As Master of Massey College, Davies told an original ghost story at the annual Christmas feast, the Gaudy. Those performances gave him an audience who could recognize their own college in the haunting.",
         "source": {
@@ -2997,6 +3077,14 @@
       "Memory and aging"
     ],
     "funFacts": [
+      {
+        "kind": "The city named a gazebo after him and fenced it off",
+        "text": "A Mount Royal gazebo was named for Richler. In 2015 a Radio Canada International report found the tribute still fenced off and in disrepair. Even the local controversy over what to name for him had acquired the shape of municipal satire.",
+        "source": {
+          "label": "Radio Canada International, 2015 report",
+          "url": "https://www.rcinet.ca/en/2015/08/26/token-tribute-to-world-renowned-author-still-under-repair/"
+        }
+      },
       {
         "kind": "You can see the typewriter behind both novels",
         "text": "Concordia preserves the manual typewriter Richler used for The Apprenticeship of Duddy Kravitz and Barney’s Version. The reading room also holds his desk, books, papers and cigar ashtray.",
@@ -3178,6 +3266,14 @@
     ],
     "funFacts": [
       {
+        "kind": "She kept a notebook through the Paris barricades",
+        "text": "In May 1968 Gallant followed the upheaval from street barricades to bread lines, writing down conversations and checking what she heard against what she could see. The New Yorker published her notebook in two installments that September.",
+        "source": {
+          "label": "The New Yorker, Gallant’s Paris notebook",
+          "url": "https://www.newyorker.com/magazine/1968/09/14/the-events-in-may-a-paris-notebook"
+        }
+      },
+      {
         "kind": "Seventeen schools in eight years",
         "text": "Gallant moved among seventeen schools in eight years. A French-language convent school was one of her first classrooms, although the books sent from home were in English.",
         "source": {
@@ -3329,6 +3425,14 @@
       "Labor and hidden histories"
     ],
     "funFacts": [
+      {
+        "kind": "He usually wrote four drafts by hand",
+        "text": "When the Harry Ransom Center acquired his papers, Ondaatje said he generally wrote about four drafts of a book by hand before turning to a typewriter or computer. The archive includes notebooks, heavily revised drafts, and other evidence of that slow transfer from one medium to another.",
+        "source": {
+          "label": "Sightlines, report on the archive acquisition",
+          "url": "https://sightlinesmag.org/ransom-center-acquires-michael-ondaatje-archive"
+        }
+      },
       {
         "kind": "He wrote poetry before he wrote novels",
         "text": "Coach House Press published his first volume, The Dainty Monsters, in 1967. The poems, documents and voices in The Collected Works of Billy the Kid already show how much he could do with gaps between fragments.",
@@ -3485,6 +3589,14 @@
       "Home and distance"
     ],
     "funFacts": [
+      {
+        "kind": "She returned to Neepawa a day before her childhood home opened",
+        "text": "At Laurence’s request, her children brought her ashes to Neepawa. They interred them the day before the house where she grew up opened to visitors as the Margaret Laurence Home.",
+        "source": {
+          "label": "Margaret Laurence Home, biography",
+          "url": "https://www.margaretlaurencehome.ca/biography.html"
+        }
+      },
       {
         "kind": "A teenager’s Manawaka",
         "text": "Laurence used the name Manawaka in “The Land of Our Fathers,” a story she submitted to a newspaper competition while still a teenager.",
@@ -3709,6 +3821,14 @@
       }
     ],
     "funFacts": [
+      {
+        "kind": "She wrote a lecture delivered by the sky",
+        "text": "In Wrong Norma, the “Lecture on the History of Skywriting” makes the sky its lecturer. The thing a pilot expects to write on can address its own audience.",
+        "source": {
+          "label": "The Paris Review, Carson interview",
+          "url": "https://www.theparisreview.org/blog/2024/04/17/throwing-yourself-into-the-dark-a-conversation-with-anne-carson/"
+        }
+      },
       {
         "kind": "Greek at lunchtime",
         "text": "Her high-school Latin teacher, Mrs. Cowan, offered her lunchtime lessons in ancient Greek. Carson described reading Sappho with her in The Paris Review.",
@@ -5315,6 +5435,14 @@
     "influenceNote": "Listen for a familiar hymn rhythm, then notice the word that strains it. Dickinson could use the sound of a congregational song to ask a question a congregation might find difficult to answer.",
     "funFacts": [
       {
+        "kind": "Her black cake took nineteen eggs",
+        "text": "Dickinson’s handwritten recipe calls for nineteen eggs and five pounds of raisins. Harvard keeps it alongside manuscripts and letters. Its librarians have also filmed themselves making the cake.",
+        "source": {
+          "label": "Harvard Library, Emily Dickinson’s Black Cake",
+          "url": "https://library.harvard.edu/collections/emily-dickinson-collection"
+        }
+      },
+      {
         "kind": "A herbarium before the poems",
         "text": "As a young woman Dickinson assembled a herbarium that eventually held 424 plant specimens. The book gives readers a chance to see how carefully she arranged and labeled the things she collected.",
         "source": {
@@ -5448,6 +5576,14 @@
     "lifeNote": "Hemingway worked as a reporter, volunteered as an ambulance driver in Italy, and reported on the Spanish Civil War. He lived in Paris, Key West and Cuba. His movements supplied material for novels, but the manuscripts show how extensively he reshaped what he had seen.",
     "influenceNote": "Hemingway described omission as a craft that depends on understanding the material. A pause in dialogue, an object someone handles or a sentence repeated with one change can carry pressure that the narrator leaves unstated.",
     "funFacts": [
+      {
+        "kind": "His early work disappeared in a stolen suitcase",
+        "text": "In December 1922 Hadley Hemingway set out from Paris to join him in Lausanne. A valise containing his works in progress was stolen at the Gare de Lyon, taking much of the writing he had done up to that point.",
+        "source": {
+          "label": "Cambridge University Press, Hemingway chronology",
+          "url": "https://assets.cambridge.org/97811070/10550/excerpt/9781107010550_excerpt.pdf#page=5"
+        }
+      },
       {
         "kind": "He wrote on his feet",
         "text": "Hemingway showed The Paris Review the raised surface where he wrote standing up and explained how he kept track of his daily word count.",
@@ -17276,6 +17412,14 @@
       {"label":"MacArthur Foundation, William Gaddis","url":"https://www.macfound.org/fellows/class-of-1982/william-gaddis"}
     ],
     "funFacts": [
+      {
+        "kind": "Before J R, he had to write for corporations himself",
+        "text": "Between novels Gaddis supported his family by doing public relations and making documentary films. His client list included Pfizer, Kodak, IBM and the U.S. Army. The archives preserve part of the working life behind his fictional tangles of corporate language.",
+        "source": {
+          "label": "WashU Libraries, William Gaddis Papers",
+          "url": "https://library.washu.edu/spec/gaddis/"
+        }
+      },
       {"kind":"Harvard Lampoon editor and president","text":"Gaddis joined the Harvard Lampoon and eventually served as its president. He left Harvard in 1945 after an incident involving a drinking companion and Cambridge police; the university asked him to leave.","source":{"label":"American National Biography, William Gaddis","url":"https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570383269"}},
       {"kind":"A childhood shaped by separation and boarding school","text":"His parents separated when he was three. He was raised on Long Island by his mother and sent to the Merricourt boarding school in Connecticut at about age five; this context should not be treated as a simple explanation for his fiction.","source":{"label":"Washington University Libraries, William Gaddis Papers","url":"https://library.washu.edu/spec/gaddis/"}},
       {"kind":"Travel before his first novel","text":"After leaving Harvard, Gaddis travelled and lived in Mexico, Panama, Spain, and France. He returned to New York in 1951 and developed The Recognitions during this period.","source":{"label":"Washington University Libraries, William Gaddis Papers","url":"https://library.washu.edu/spec/gaddis/"}},
@@ -17335,6 +17479,14 @@
     "influenceNote":"Barth's fiction demonstrates how inherited stories can be retold without pretending they are new: parody, myth, frame narratives, and self-conscious narration become ways to keep literature in motion.",
     "signatureTerm":{"term":"Literature of Exhaustion and Replenishment","summary":"Barth's critical account of inherited literary forms and the possibility of renewing them through self-conscious reuse.","text":"The Literature of Exhaustion (1967) argues that certain inherited modes of literary representation had become exhausted, not that literature itself was finished. The Literature of Replenishment (1980) clarifies that old forms can be renewed through parody, revision, mythic retelling, and self-conscious reuse. Barth did not coin metafiction, pastiche, or parody."},
     "funFacts":[
+      {
+        "kind": "The factory night shift gave him time to read",
+        "text": "Barth worked as a floor checker on the night shift at a Chevrolet assembly plant. At the campus library, another job brought him close to a multivolume One Thousand and One Nights. The night shift and library together gave him time and material for a lifetime of nested stories.",
+        "source": {
+          "label": "Baltimore magazine, Barth’s early reading",
+          "url": "https://www.baltimoremagazine.com/section/artsentertainment/john-barth-maryland-novelist-author-passes-away/"
+        }
+      },
       {"kind":"Music before literature","text":"Barth initially pursued music and studied briefly at Juilliard before transferring to Johns Hopkins. His musical interests remained relevant to his sense of form, pattern, and composition.","source":{"label":"Johns Hopkins University, Lost & Found in the Funhouse","url":"https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"}},
       {"kind":"A university library shaped his reading","text":"While at Johns Hopkins, Barth worked in the university's library. He later recalled the importance of discovering large narrative traditions and story cycles, an apt background for a writer drawn to nested tales and frames.","source":{"label":"Johns Hopkins University, Lost & Found in the Funhouse","url":"https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"}},
       {"kind":"Jack and Jill","text":"Barth was known as Jack and had a twin sister named Jill. The dossier treats this as a biographical detail, not an explanation for recurring doubles and paired identities in his fiction.","source":{"label":"Encyclopedia.com, John Barth","url":"https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/john-barth"}},
@@ -17427,6 +17579,14 @@
       "text": "For Gass, sound, rhythm, syntax, diction, and imagery are not decoration. They shape how readers think, feel, and experience consciousness."
     },
     "funFacts": [
+      {
+        "kind": "The book designer kept the evidence",
+        "text": "Decades after the illustrated novella Willie Masters’ Lonesome Wife came out, designer Lawrence Levy turned up with correspondence, clippings and drafts of the project. WashU acquired them in 2022, making it possible to see the collaboration behind the printed book.",
+        "source": {
+          "label": "WashU Libraries, Gass centenary exhibit",
+          "url": "https://source.washu.edu/2024/09/washu-libraries-celebrates-centenary-of-accliamed-writer-william-gass/"
+        }
+      },
       {
         "kind": "A literary critic and philosopher",
         "text": "Gass completed a doctorate in philosophy at Cornell in 1954. His doctoral work on metaphor and his study of language and meaning remained central to his literary criticism and fiction.",
@@ -17699,6 +17859,14 @@
       "text": "Coover bends familiar stories and forms to expose their assumptions and open them to competing meanings. Metafiction, fabulation, and hypertext are useful critical terms; he did not invent the practices or terms."
     },
     "funFacts": [
+      {
+        "kind": "He taught writers to work inside a virtual room",
+        "text": "At Brown, Coover created a course in immersive virtual-reality writing called Cave Writing, later Writing3D. A story made in that course had to consider what would happen if a reader could move through the space occupied by its words.",
+        "source": {
+          "label": "Brown University, Literary Arts",
+          "url": "https://literaryarts.brown.edu/people/robert-coover"
+        }
+      },
       {
         "kind": "A story about storytelling",
         "text": "Coover’s fiction repeatedly turns familiar forms into subjects: fairy tales, baseball, political history, and religious prophecy become ways to examine how stories shape reality.",
