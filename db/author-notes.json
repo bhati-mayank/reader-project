@@ -2381,35 +2381,185 @@
     "influenceNote": "Davies joined psychology, myth, and comic storytelling in novels that helped define modern Canadian literary culture."
   },
   "Mordecai Richler": {
-    "born": "Born 27 January 1931 in Montreal, Quebec, Canada · died 3 July 2001.",
-    "lifeNote": "Richler grew up in Montreal’s Jewish community and later spent years in London before returning to Canada. His fiction was matched by a combative, comic career in journalism.",
+    "born": "Born January 27, 1931, in Montreal, Quebec · died July 3, 2001, in Montreal.",
+    "lifeNote": "Richler grew up near St. Urbain Street in Montreal’s Jewish immigrant district. He left for Europe at nineteen, built his career in fiction, journalism and television while living abroad, and returned to Montreal in 1972.",
+    "influenceNote": "The Main gave Richler an ear for jokes, arguments and fine distinctions of class. Writing from Paris and London put distance between him and the neighborhood, which he returned to in fiction through schoolboys, hustlers, émigrés and ambitious families.",
+    "signatureThemes": [
+      "Class and ambition",
+      "Jewish Montreal and belonging",
+      "Reputation and self-invention",
+      "Family loyalty",
+      "Memory and aging"
+    ],
     "funFacts": [
       {
-        "kind": "Montreal never left the books",
-        "text": "His novels repeatedly return to the city’s Jewish neighborhoods and language politics.",
+        "kind": "You can see the typewriter behind both novels",
+        "text": "Concordia preserves the manual typewriter Richler used for The Apprenticeship of Duddy Kravitz and Barney’s Version. The reading room also holds his desk, books, papers and cigar ashtray.",
         "source": {
-          "label": "Encyclopedia.com",
-          "url": "https://www.encyclopedia.com/people/literature-and-arts/english-canadian-literature-biographies/mordecai-richler"
+          "label": "Concordia University, Richler’s typewriter",
+          "url": "https://www.concordia.ca/cunews/main/stories/2017/09/20/peter-behrens-is-the-newest-richler-writer-in-residence.html"
         }
       },
       {
-        "kind": "Duddy moved from page to screen",
-        "text": "The Apprenticeship of Duddy Kravitz was adapted as a 1974 film, with Richard Dreyfuss in the title role.",
+        "kind": "A child who had to say everything twice",
+        "text": "In the Jacob Two-Two books, the youngest child repeats himself to be heard over his older siblings. In a 1976 CBC clip, Richler talks about the first book alongside his son Jacob.",
         "source": {
-          "label": "Canadian Encyclopedia / Infoplease",
-          "url": "https://sudoku.infoplease.com/encyclopedia/arts/english-lit/canada-bios/richler-mordecai"
+          "label": "CBC Archives, Mordecai and Jacob Richler, 1976",
+          "url": "https://www.youtube.com/watch?v=xDoZhEnhA2k"
         }
       },
       {
-        "kind": "A final novel won a major Canadian prize",
-        "text": "Barney’s Version, published in 1997, became a bestseller and won the Giller Prize.",
+        "kind": "His former school got a second name",
+        "text": "Richler turned Baron Byng High School into Fletcher’s Field. The school’s alumni museum still points readers to its fictional double in the opening of Duddy Kravitz.",
         "source": {
-          "label": "Encyclopedia.com",
-          "url": "https://www.encyclopedia.com/people/literature-and-arts/english-canadian-literature-biographies/mordecai-richler"
+          "label": "Baron Byng High School Museum, school history",
+          "url": "https://baronbynghighschool.ca/history/"
         }
       }
     ],
-    "influenceNote": "Richler’s satire made Montreal’s cultural divisions and ambitious outsiders central to Canadian fiction."
+    "factSources": [
+      {
+        "label": "Concordia University, Richler’s typewriter",
+        "url": "https://www.concordia.ca/cunews/main/stories/2017/09/20/peter-behrens-is-the-newest-richler-writer-in-residence.html"
+      },
+      {
+        "label": "Concordia University, Mordecai Richler Reading Room",
+        "url": "https://www.concordia.ca/artsci/english/research/mordecai-richler-reading-room.html"
+      },
+      {
+        "label": "CBC Archives, Mordecai and Jacob Richler, 1976",
+        "url": "https://www.youtube.com/watch?v=xDoZhEnhA2k"
+      },
+      {
+        "label": "Publishers Weekly, Jacob Two-Two",
+        "url": "https://www2.publishersweekly.com/pw/print/20090817/11600-the-return-of-jacob-two-two.html"
+      },
+      {
+        "label": "Baron Byng High School Museum, school history",
+        "url": "https://baronbynghighschool.ca/history/"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Mordecai Richler",
+        "born": "January 27, 1931, Montreal, Quebec",
+        "died": "July 3, 2001, Montreal, Quebec",
+        "nationality": "Canadian",
+        "education": "Baron Byng High School; studied English at Sir George Williams University, now part of Concordia",
+        "knownFor": "Comic novels, journalism, screenwriting and the Jacob Two-Two children’s books"
+      },
+      "concepts": [
+        {
+          "term": "The comic antihero",
+          "text": "Richler lets a character’s speed and wit win the reader over before another person has a chance to say what the joke cost them."
+        },
+        {
+          "term": "Neighborhood knowledge",
+          "text": "A street, an address or the ability to buy on credit can tell neighbors exactly how a family is doing. Richler trusts readers to learn those codes from conversation."
+        },
+        {
+          "term": "Self-invention",
+          "text": "Duddy sets out to become somebody. Barney is already somebody and wants a say in how he will be remembered. Both turn storytelling into part of the work."
+        }
+      ],
+      "workHighlights": "Listen for the stock stories a family or a neighborhood tells about success. Richler gets comedy from the person who uses a familiar story for an unexpected purpose.",
+      "lifeDetails": [
+        {
+          "heading": "Leaving the Main and coming back",
+          "text": "The son of a scrap dealer, Richler studied English before leaving for Paris at nineteen. He lived in London and made a career of writing fiction and working in the media before returning to Montreal in 1972.",
+          "source": {
+            "label": "Quebec Writers’ Federation, Richler biography and bibliography",
+            "url": "https://quebecbooks.qwf.org/authors/richler-mordecai/"
+          }
+        },
+        {
+          "heading": "A public argument with Quebec nationalism",
+          "text": "His essays on Quebec language politics and nationalism drew fierce responses. Read those pieces as interventions in particular debates. In the novels, competing loyalties emerge through family arguments, friendships and deals.",
+          "source": {
+            "label": "Juifs d’ici, Richler and Jewish Montreal",
+            "url": "https://www.juifsdici.ca/en/mordecai-richler/"
+          }
+        },
+        {
+          "heading": "An honor at the end of his career",
+          "text": "He was appointed a Companion of the Order of Canada in 2001. The citation recognizes his work across literary fiction, essays and children’s writing.",
+          "source": {
+            "label": "Governor General of Canada, Order of Canada citation",
+            "url": "https://www.gg.ca/en/honours/recipients/146-5580"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "Read the two novels together to follow a shift from a young man trying to acquire a future to an older man trying to keep control of his past.",
+        "works": [
+          {
+            "title": "The Apprenticeship of Duddy Kravitz",
+            "focus": "Follow Duddy’s movement from schoolroom pranks to business deals. Notice who keeps helping him as the stakes rise."
+          },
+          {
+            "title": "Barney’s Version",
+            "focus": "Read Barney’s rebuttal alongside his son’s corrections. Watch for the points where a funny account leaves another person’s experience out of view."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Where to go next",
+          "items": [
+            {
+              "label": "St. Urbain’s Horseman",
+              "text": "For another Montreal-born character looking back from London. Jake Hersh’s distance from home gives family expectations and the pull of the neighborhood a different shape.",
+              "source": {
+                "label": "Quebec Writers’ Federation, Richler biography and bibliography",
+                "url": "https://quebecbooks.qwf.org/authors/richler-mordecai/"
+              }
+            },
+            {
+              "label": "Solomon Gursky Was Here",
+              "text": "For Richler on a bigger canvas. A would-be biographer tries to piece together the story of a powerful Canadian family, with rumor and competing accounts constantly getting in the way.",
+              "source": {
+                "label": "Quebec Writers’ Federation, Richler biography and bibliography",
+                "url": "https://quebecbooks.qwf.org/authors/richler-mordecai/"
+              }
+            },
+            {
+              "label": "Jacob Two-Two Meets the Hooded Fang",
+              "text": "For his comedy from a child’s side of the argument. In the first book, a boy’s habit of repeating himself lands him in trouble with the grown-ups.",
+              "source": {
+                "label": "Publishers Weekly, Jacob Two-Two",
+                "url": "https://www2.publishersweekly.com/pw/print/20090817/11600-the-return-of-jacob-two-two.html"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Quebec Writers’ Federation, Richler biography and bibliography",
+          "url": "https://quebecbooks.qwf.org/authors/richler-mordecai/"
+        },
+        {
+          "label": "Juifs d’ici, Richler and Jewish Montreal",
+          "url": "https://www.juifsdici.ca/en/mordecai-richler/"
+        },
+        {
+          "label": "The Guardian, Richler obituary",
+          "url": "https://www.theguardian.com/news/2001/jul/05/guardianobituaries.books"
+        },
+        {
+          "label": "Governor General of Canada, Order of Canada citation",
+          "url": "https://www.gg.ca/en/honours/recipients/146-5580"
+        },
+        {
+          "label": "Fresh Air, Richler interviews from 1987 and 1999",
+          "url": "https://freshairarchive.org/segments/we-remember-mordecai-richler"
+        },
+        {
+          "label": "Concordia University, Mordecai Richler Reading Room",
+          "url": "https://www.concordia.ca/artsci/english/research/mordecai-richler-reading-room.html"
+        }
+      ]
+    }
   },
   "Mavis Gallant": {
     "born": "1922, Montreal, Quebec, Canada",

@@ -526,19 +526,19 @@
         "name": "Mordecai Richler",
         "country": "Canada",
         "region": "North America",
-        "biography": "Mordecai Richler was a Canadian novelist, essayist, and journalist whose sharp comic writing drew on Montreal’s Jewish community and the city’s divisions.",
+        "biography": "Mordecai Richler (1931–2001) grew up near St. Urbain Street in Montreal’s Jewish immigrant district. He worked in fiction, journalism and screenwriting in Europe, then returned to Montreal in 1972. The Main and its arguments over money, loyalty and belonging remained central to his work.",
         "literary_period": "20th-century Canadian literature",
-        "literary_style": "Satire, irreverent dialogue, social comedy, and lively urban narration.",
-        "influences": "Montreal, Jewish immigrant life, journalism, and the comedy of ambition.",
-        "major_themes": "Belonging, class, language, family, ambition, and cultural identity.",
-        "historical_context": "Richler wrote amid debates over Quebec language politics and the place of Jewish communities in Canadian public life.",
-        "why_they_matter": "His comic fiction gave Montreal’s neighborhoods and conflicts an enduring place in Canadian literature.",
-        "where_to_start": "The Apprenticeship of Duddy Kravitz for youthful ambition; Barney’s Version for an older narrator’s self-serving memories."
+        "literary_style": "Fast dialogue, neighborhood anecdote, social satire and affectionate portraits of exasperating people. His late fiction lets competing accounts of the same life share the page.",
+        "influences": "Jewish Montreal, the schoolrooms and streets of the Main, years in Paris and London, journalism and writing for film and television.",
+        "major_themes": "Class mobility, family loyalty, self-invention, belonging, Jewish identity, aging and the stories people tell about their own lives.",
+        "historical_context": "Richler wrote about a Jewish Montreal shaped by immigration and changing patterns of opportunity. His journalism also brought him into public debates about Quebec nationalism and language politics.",
+        "why_they_matter": "He made the distinctions and arguments of one Montreal neighborhood part of the language of Canadian fiction. His comic protagonists keep a reader laughing while showing how ambition and charm can become hard on other people.",
+        "where_to_start": "Begin with The Apprenticeship of Duddy Kravitz for the Main and the speed of Richler’s dialogue. Read Barney’s Version for a later voice full of digressions, grief and argument."
       },
       "books": [
         {
           "title": "The Apprenticeship of Duddy Kravitz",
-          "description": "A driven young man from Montreal’s working-class Jewish neighborhood pursues success and land, learning what ambition can cost.",
+          "description": "Duddy Kravitz grows up on Montreal’s St. Urbain Street hearing that a man needs land to count for something. When a summer job takes him to the Laurentians, he sees the property that could make his name. He starts assembling the money through favors, salesmanship and schemes whose costs often fall on other people.",
           "genres": [
             "Literary Fiction"
           ],
@@ -546,29 +546,33 @@
             "Fast-Paced"
           ],
           "content": {
-            "about": "A comic coming-of-age novel about class, family loyalty, and the moral compromises of getting ahead.",
-            "story_behind": "Richler’s novel turned Duddy into a lasting antihero and was adapted into a 1974 film starring Richard Dreyfuss.",
-            "historical_context": "Published in 1959, it portrays postwar Montreal and the pressures of class and ethnic belonging.",
+            "about": "From a schoolroom in Montreal to a summer job in the Laurentians, Duddy is always learning how to make a deal. His schemes test the loyalties that have helped him get as far as he has.",
+            "story_behind": "The novel draws on Richler’s St. Urbain Street upbringing and schooldays at Baron Byng. His former London flatmate Ted Kotcheff adapted it for British television, then directed the 1974 feature.",
+            "historical_context": "Richler’s postwar Montreal is a city of overlapping communities. School, family businesses and a Laurentian resort put Duddy in rooms where people judge success by different rules.",
             "author_bio": "Mordecai Richler was a Canadian novelist and journalist from Montreal.",
-            "atmosphere": "Raucous, energetic, and satirical.",
-            "pacing": "Fast, driven by the protagonist’s schemes and reversals.",
-            "difficulty": "Accessible, with period and cultural context adding depth.",
+            "atmosphere": "Raucous, sharp-eared and occasionally tender, with the chill of Montreal streets and the promise of a summer lake.",
+            "pacing": "Quick, episodic and driven by a new scheme whenever the last one runs out of money or goodwill.",
+            "difficulty": "Accessible. Neighborhood references and period language add texture.",
             "length": "Medium."
           },
           "themes": [
             {
-              "theme": "Ambition and ethics",
-              "description": "The novel asks whether success is worth the damage done along the way."
+              "theme": "Owning land and being somebody",
+              "description": "Duddy treats ownership as proof of his worth. His grandfather’s maxim starts to mean something different as Duddy gets closer to his goal."
             },
             {
-              "theme": "Belonging and class",
-              "description": "Duddy’s neighborhood shapes both his opportunities and the limits he wants to escape."
+              "theme": "Loyalty and the costs of getting ahead",
+              "description": "Yvette, Virgil and Duddy’s family have their own ambitions and expectations. A deal can be successful for Duddy while costing someone else more than they agreed to pay."
+            },
+            {
+              "theme": "Class and local knowledge",
+              "description": "A walk home from school, a summer job and an address all reveal distinctions that are easy to miss from outside the neighborhood."
             }
           ]
         },
         {
           "title": "Barney’s Version",
-          "description": "An aging Montreal producer writes a version of his life, correcting the record while revealing how unreliable memory can be.",
+          "description": "Montreal television producer Barney Panofsky sits down to answer an old acquaintance’s accusations. His defense takes in his bohemian years in Paris, three marriages and the disappearance of his friend Boogie. His son’s corrections give the reader another account to weigh as Barney’s memory falters.",
           "genres": [
             "Literary Fiction"
           ],
@@ -576,23 +580,27 @@
             "Fast-Paced"
           ],
           "content": {
-            "about": "A comic, self-conscious memoir-like novel about love, friendship, aging, and competing accounts of the past.",
-            "story_behind": "The novel is framed as Barney Panofsky’s attempt to answer a published account of his life, making its contradictions part of the entertainment.",
-            "historical_context": "Published in 1997, it was Richler’s final novel and won the Giller Prize.",
+            "about": "A successful producer and gifted raconteur tries writing his own defense. His three marriages give the account a loose shape while the disappearance of a friend keeps drawing it back to the past.",
+            "story_behind": "Richler’s final novel turns a literary feud into a reason for an older man to write. Barney’s son supplies corrections, creating a second voice alongside the one that claims control of the story.",
+            "historical_context": "Barney looks back on an expatriate circle in 1950s Paris and a long career in Montreal television. His arguments bring the languages, literary quarrels and sporting loyalties of the city into the book.",
             "author_bio": "Mordecai Richler was a Canadian writer known for satire and Montreal-set fiction.",
-            "atmosphere": "Comic, irreverent, and rueful.",
-            "pacing": "Brisk monologue, interrupted by memories and corrections.",
-            "difficulty": "Approachable, though the narrator’s timeline and self-editing require attention.",
-            "length": "Long."
+            "atmosphere": "Funny, combative and rueful, with tenderness where Barney least expects his story to admit it.",
+            "pacing": "Brisk in the voice, irregular in chronology. The digressions return to earlier scenes with new details.",
+            "difficulty": "The voice is conversational. Chronology and conflicting accounts take a little attention.",
+            "length": "Long, 432 pages in the 2010 Vintage paperback."
           },
           "themes": [
             {
               "theme": "Memory and self-defense",
-              "description": "Barney tells his story as both confession and rebuttal."
+              "description": "Barney writes to defend his name and finds that the facts he wants to control are among the ones most open to dispute."
             },
             {
-              "theme": "Friendship and aging",
-              "description": "The novel asks what remains when old loyalties are tested by time."
+              "theme": "Aging and the limits of charm",
+              "description": "Jokes and anecdotes can hold an audience. They have less power over old injuries and a narrator’s slipping memory."
+            },
+            {
+              "theme": "Friendship, marriage and other versions",
+              "description": "The people Barney remembers have their own loyalties and reasons for acting. His son’s notes give readers an early way to hear a second account."
             }
           ]
         }
