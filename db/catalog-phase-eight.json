@@ -1399,6 +1399,103 @@
           ]
         }
       ]
+    },
+    {
+      "author": {
+        "name": "Andy Weir",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Andy Weir spent two decades writing software before he became a full-time novelist. His first novel reached readers chapter by chapter on his website. His space adventures retain something of that early conversation with readers who might stop at the end of a chapter and check his arithmetic.",
+        "literary_period": "Contemporary American science fiction",
+        "literary_style": "Conversational first-person narration, technical puzzles, dry humor and suspense built from the consequences of earlier decisions.",
+        "influences": "Spaceflight, orbital mechanics, programming and the pleasures of working out how an imagined place could function.",
+        "major_themes": "Survival, skilled labor, scientific curiosity, cooperation and the distribution of risk.",
+        "historical_context": "Weir began publishing The Martian on the open web, where readers could respond to installments and public NASA records could inform a fictional expedition.",
+        "why_they_matter": "Weir makes the act of changing your mind dramatic. A broken assumption can reverse a chapter as decisively as a physical accident, and another person’s expertise can rescue an idea that looked finished.",
+        "where_to_start": "Start with The Martian for a survival log, Artemis for a lunar caper, or Project Hail Mary for a mystery that begins with the narrator’s own identity."
+      },
+      "books": [
+        {
+          "title": "The Martian",
+          "description": "After an evacuation leaves Mark Watney alone on Mars, he inventories the food, equipment and time his crew left behind. From Earth, the same emergency looks different. The people planning a rescue must make decisions about a man they can barely reach.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Fast-Paced",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Dates in the log measure survival in Martian days. The shift to Earth changes what the reader can know. Someone at mission control can spot a danger that has yet to make it into Watney’s diary.",
+            "story_behind": "James Green describes the serial’s use of NASA’s public Mars research. Watney’s voice belongs to Weir, but a reader following him across Mars can recognize a landscape that missions had already visited and measured.",
+            "historical_context": "The Ares 3 landing site on Mars, the Hermes spacecraft and mission operations on Earth",
+            "author_bio": "Andy Weir was a software engineer before becoming a full-time science-fiction writer.",
+            "atmosphere": "Sardonic, solitary and increasingly communal.",
+            "pacing": "Sol-by-sol entries make small gains measurable. Earth scenes widen the interval between a decision and its result.",
+            "difficulty": "Accessible. The narrator works through technical questions as they arise.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "Survival by the calendar",
+              "description": "The next meal, the next launch window and the next chance to communicate run on different clocks."
+            }
+          ]
+        },
+        {
+          "title": "Artemis",
+          "description": "Jazz Bashara carries freight around the first city on the Moon and earns extra money smuggling goods past customs. A wealthy client offers her a job worth far more than her usual deliveries. The closer she gets to the people who own the city’s industry, the harder it becomes to keep the consequences of the job private.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Fast-Paced"
+          ],
+          "content": {
+            "about": "Jazz knows two maps of the same city. One shows tourists the sights. The other tells a porter which passages, customers and favors can get a delivery where it needs to go. A caper gives her reasons to use both.",
+            "story_behind": "A slug entitles its holder to ship one gram from Earth to the Moon. Weir thought through the economy in a separate paper. A porter who knows what a parcel weighs therefore knows something about its price before she opens it.",
+            "historical_context": "Artemis, a tourist and industrial settlement on the Moon",
+            "author_bio": "Andy Weir was a software engineer before becoming a full-time science-fiction writer.",
+            "atmosphere": "Bustling, irreverent and alert to differences in class.",
+            "pacing": "Quick chapters alternate between deliveries, negotiations and the unforeseen costs of a job.",
+            "difficulty": "Accessible. The narrator works through technical questions as they arise.",
+            "length": "Medium."
+          },
+          "themes": [
+            {
+              "theme": "The price of a livable city",
+              "description": "People who breathe the same air can have very different stakes in who owns the machinery."
+            }
+          ]
+        },
+        {
+          "title": "Project Hail Mary",
+          "description": "Ryland Grace wakes in an unfamiliar room. A machine is asking him a simple question, his body barely obeys him, and he cannot remember his name. As he works out where he is, fragments of his former life return. They point toward a mission whose outcome matters to everyone he left behind.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Emotional"
+          ],
+          "content": {
+            "about": "The spacecraft story moves forward while the memories fill in what came before. A recovered scene can answer a scientific question and open a harder one about why Grace is aboard.",
+            "story_behind": "Weir had been carrying around an amnesiac astronaut and the possibility of a first encounter for years. His thought experiment about a new spacecraft fuel gave the separate ideas a reason to share a story.",
+            "historical_context": "A spacecraft far from Earth, intercut with memories of classrooms, laboratories and mission planning",
+            "author_bio": "Andy Weir was a software engineer before becoming a full-time science-fiction writer.",
+            "atmosphere": "Curious, intimate and expansive.",
+            "pacing": "Short experiments carry the opening. Recovered memories gradually change the meaning of the mission.",
+            "difficulty": "Accessible. The narrator works through technical questions as they arise.",
+            "length": "Long."
+          },
+          "themes": [
+            {
+              "theme": "Trust and evidence",
+              "description": "Grace must decide what to believe about his surroundings, his memories and the people whose judgment he depends on."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

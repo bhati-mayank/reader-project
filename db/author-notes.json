@@ -165,34 +165,133 @@
   },
   "Andy Weir": {
     "born": "Born 16 June 1972 in Davis, California, United States.",
-    "lifeNote": "Weir worked as a software engineer and kept learning about space, orbital mechanics, and engineering for fun. That hobbyist research habit became the signature engine of his fiction: meet a crisis, understand the system, work the problem.",
+    "lifeNote": "A programmer and lifelong space enthusiast, Weir built a readership by putting stories online. He kept his software job while writing The Martian, and the book’s success eventually let him write full-time.",
     "funFacts": [
       {
-        "kind": "Readers helped launch the book",
-        "text": "The Martian began as a free serial on Weir’s site. He built a following of roughly 3,000 readers before a Kindle edition helped turn the story into a publishing hit.",
+        "kind": "He wrote software for a fictional spaceship",
+        "text": "To keep the journeys of the Hermes consistent in The Martian, Weir wrote a program to calculate its orbital paths. The crew has a timetable because the author had one, too.",
         "source": {
-          "label": "Smithsonian interview",
+          "label": "Aerospace America, interview with Weir",
+          "url": "https://aiaa.org/docs/default-source/uploadedfiles/publications/aerospace-america-march-2016.pdf#page=18"
+        }
+      },
+      {
+        "kind": "His first readers could answer back",
+        "text": "The free serial gave readers time to query details between installments. Readers also asked for an easier way to load the story onto a Kindle. The resulting 99-cent edition found an audience beyond his website.",
+        "source": {
+          "label": "Smithsonian, readers of the original serial",
           "url": "https://www.smithsonianmag.com/science-nature/secret-martian-success-scientific-peer-review-180956745/"
         }
       },
       {
-        "kind": "Code, comics, and space",
-        "text": "Before the novels, Weir made the webcomic Casey and Andy and worked on software, including work at AOL. He has described himself as a lifelong space and science-fiction fan.",
+        "kind": "A city before a protagonist",
+        "text": "For Artemis, Weir spent about a year returning to the design of the lunar settlement. The economics interested him enough to write a ten-page analysis of the place before readers ever met its porter.",
         "source": {
-          "label": "Smithsonian Air & Space interview",
-          "url": "https://www.smithsonianmag.com/air-space-magazine/andy-weir-author-martian-180950383/"
-        }
-      },
-      {
-        "kind": "Readers checked the science",
-        "text": "As chapters appeared online, readers questioned details and sent suggestions. The serial’s audience acted like an informal peer-review group for the story’s technical puzzles.",
-        "source": {
-          "label": "Smithsonian on the serial",
-          "url": "https://www.smithsonianmag.com/science-nature/secret-martian-success-scientific-peer-review-180956745/"
+          "label": "Nautilus, Andy Weir Visits the Moon",
+          "url": "https://nautil.us/andy-weir-visits-the-moon-236879"
         }
       }
     ],
-    "influenceNote": "Weir made technical problem-solving feel warm, funny, and propulsive, helping hard science fiction reach readers who might not otherwise pick it up."
+    "influenceNote": "The three novels borrow different pleasures from engineering. Watney keeps a record another astronaut might use. Jazz knows a city by the jobs that keep it running. Grace thinks like a teacher who has to make a difficult idea intelligible to somebody else.",
+    "signatureThemes": [
+      "Work under pressure",
+      "Cooperation across distance",
+      "Failure and revision",
+      "Who pays for technology"
+    ],
+    "factSources": [
+      {
+        "label": "Penguin Random House, Andy Weir",
+        "url": "https://www.penguinrandomhouse.com/authors/184612/andy-weir/"
+      },
+      {
+        "label": "Smithsonian, readers of the original serial",
+        "url": "https://www.smithsonianmag.com/science-nature/secret-martian-success-scientific-peer-review-180956745/"
+      },
+      {
+        "label": "Aerospace America, interview with Weir",
+        "url": "https://aiaa.org/docs/default-source/uploadedfiles/publications/aerospace-america-march-2016.pdf#page=18"
+      },
+      {
+        "label": "Nautilus, Andy Weir Visits the Moon",
+        "url": "https://nautil.us/andy-weir-visits-the-moon-236879"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Andy Weir",
+        "born": "June 16, 1972, Davis, California",
+        "nationality": "American",
+        "knownFor": "The Martian, Artemis and Project Hail Mary"
+      },
+      "concepts": [
+        {
+          "term": "The second problem",
+          "text": "Watch what the solution to the first emergency uses up. A character can gain several days of breathing room and spend the power needed to reach tomorrow’s destination."
+        },
+        {
+          "term": "Who gets to know what",
+          "text": "An astronaut’s log, a porter’s delivery route and a teacher’s half-recovered memories give three quite different views of a space mission. Each narrator is unusually good at noticing some things and badly placed to notice others."
+        }
+      ],
+      "lifeDetails": [
+        {
+          "heading": "A writer using a public space program",
+          "text": "NASA scientist James Green recalled how extensively Weir used agency material already available online. Reading the book gave Green a chance to see the research his agency shared recast as one astronaut’s working day.",
+          "source": {
+            "label": "NASA, James Green oral history, 2017",
+            "url": "https://www.nasa.gov/wp-content/uploads/2024/11/greenjl-4-11-17.pdf#page=50"
+          }
+        },
+        {
+          "heading": "Where his stories start",
+          "text": "Weir describes imagining a mission to Mars, the finances of a Moon settlement and a spacecraft fuel as starting points. Reading across the books, you can catch the moment each private thought experiment becomes somebody’s urgent problem.",
+          "source": {
+            "label": "Penguin Random House, interview with Weir",
+            "url": "https://www.penguinrandomhouse.com/articles/andy-weir-interview"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "Each novel gives its protagonist something different to count: days of supplies, the price of freight, or clues in a room whose purpose is unknown.",
+        "works": [
+          {
+            "title": "The Martian",
+            "focus": "A field report from one person eventually becomes a conversation across a planet-sized gap."
+          },
+          {
+            "title": "Artemis",
+            "focus": "A porter knows the working city beneath its holiday-brochure surface."
+          },
+          {
+            "title": "Project Hail Mary",
+            "focus": "An investigator has to reconstruct his own assignment before he can carry it out."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Penguin Random House, Andy Weir",
+          "url": "https://www.penguinrandomhouse.com/authors/184612/andy-weir/"
+        },
+        {
+          "label": "Smithsonian, readers of the original serial",
+          "url": "https://www.smithsonianmag.com/science-nature/secret-martian-success-scientific-peer-review-180956745/"
+        },
+        {
+          "label": "NASA, James Green oral history, 2017",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/11/greenjl-4-11-17.pdf#page=50"
+        },
+        {
+          "label": "Space.com, making the city of Artemis",
+          "url": "https://www.space.com/38725-artemis-andy-weir-author-interview.html"
+        },
+        {
+          "label": "Penguin Random House, interview with Weir",
+          "url": "https://www.penguinrandomhouse.com/articles/andy-weir-interview"
+        }
+      ]
+    }
   },
   "Jane Austen": {
     "born": "Born 16 December 1775 in Steventon, Hampshire, England · died 18 July 1817.",

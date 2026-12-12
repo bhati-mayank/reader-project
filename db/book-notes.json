@@ -80,41 +80,64 @@
     ]
   },
   "The Martian": {
-    "synopsis": "Stranded on Mars with limited supplies and no clear way home, astronaut Mark Watney turns survival into a sequence of problems to solve—one calculation, repair, and stubborn joke at a time.",
+    "synopsis": "After an evacuation leaves Mark Watney alone on Mars, he inventories the food, equipment and time his crew left behind. From Earth, the same emergency looks different. The people planning a rescue must make decisions about a man they can barely reach.",
     "quote": {
-      "text": "I'm pretty much fucked.",
-      "attribution": "Opening line"
+      "text": "I don’t even know who’ll read this.",
+      "attribution": "Mark Watney, Chapter 1, log entry for Sol 6",
+      "note": "Watney begins keeping a record before he knows whether it will be a message to rescuers or a document found years later.",
+      "source": {
+        "label": "Penguin Random House Canada, Sol 6 excerpt",
+        "url": "https://www.penguinrandomhouse.ca/books/234102/the-martian-by-andy-weir/9780553418026/excerpt"
+      }
     },
     "notes": [
       {
-        "label": "It started as a free online serial",
-        "text": "Weir posted chapters on his personal site and built a small, devoted audience. Readers asked for an ebook, so he put one up for 99 cents; its success led to a publisher taking notice.",
+        "label": "NASA had already put the research online",
+        "text": "James Green describes the serial’s use of NASA’s public Mars research. Watney’s voice belongs to Weir, but a reader following him across Mars can recognize a landscape that missions had already visited and measured.",
         "source": {
-          "label": "Smithsonian: the story began as a blog",
+          "label": "NASA, James Green oral history, 2017",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/11/greenjl-4-11-17.pdf#page=50"
+        }
+      },
+      {
+        "label": "The readers who bought a free book",
+        "text": "Readers could still get the chapters on the web when Weir offered the Kindle edition for 99 cents. What readers wanted to buy was the convenience of having the whole novel on their device.",
+        "source": {
+          "label": "Smithsonian, readers of the original serial",
           "url": "https://www.smithsonianmag.com/science-nature/secret-martian-success-scientific-peer-review-180956745/"
         }
-      },
-      {
-        "label": "The comments section became a test crew",
-        "text": "Readers questioned the science as the serial appeared. Weir incorporated that feedback, and the book’s chapter-by-chapter problem solving kept some readers checking the math alongside the story.",
-        "source": {
-          "label": "Smithsonian interview",
-          "url": "https://www.smithsonianmag.com/science-nature/secret-martian-success-scientific-peer-review-180956745/"
-        }
-      },
-      {
-        "label": "A technical caveat became a plot spark",
-        "text": "The opening dust storm is dramatically useful, but Mars’s thin atmosphere would not produce hurricane-force winds like the film suggests. Weir has discussed the science-versus-drama compromise in interviews.",
-        "source": {
-          "label": "TIME on the film’s science",
-          "url": "https://time.com/4047859/the-martian-celebrates-the-gutsy-ambition-that-weve-denied-the-real-nasa/"
-        }
-      },
-      {
-        "label": "Why it caught on",
-        "text": "The story turns survival into a chain of solvable engineering problems, with a funny narrator as the pressure valve. That made technical detail feel like momentum instead of homework."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "2011 independently; 2014 Crown edition",
+        "firstPublisher": "Andy Weir (independent ebook), then Crown",
+        "genreForm": "Hard science fiction and survival adventure",
+        "language": "English"
+      },
+      "setting": "The Ares 3 landing site on Mars, the Hermes spacecraft and mission operations on Earth",
+      "distinctiveForm": "Dates in the log measure survival in Martian days. The shift to Earth changes what the reader can know. Someone at mission control can spot a danger that has yet to make it into Watney’s diary.",
+      "readingNote": "Choose one entry in which Watney makes a joke. Ask whom he imagines hearing it. His technical voice changes surprisingly little when his situation worsens, so the jokes can tell you how lonely, relieved or frightened he is.",
+      "connections": "In Artemis, the air and equipment that Watney has to account for become city services. Someone has to pay the people who keep them running.",
+      "sources": [
+        {
+          "label": "Penguin Random House Canada, Sol 6 excerpt",
+          "url": "https://www.penguinrandomhouse.ca/books/234102/the-martian-by-andy-weir/9780553418026/excerpt"
+        },
+        {
+          "label": "Smithsonian, readers of the original serial",
+          "url": "https://www.smithsonianmag.com/science-nature/secret-martian-success-scientific-peer-review-180956745/"
+        },
+        {
+          "label": "NASA, James Green oral history, 2017",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/11/greenjl-4-11-17.pdf#page=50"
+        },
+        {
+          "label": "Aerospace America, interview with Weir",
+          "url": "https://aiaa.org/docs/default-source/uploadedfiles/publications/aerospace-america-march-2016.pdf#page=18"
+        }
+      ]
+    }
   },
   "Pride and Prejudice": {
     "synopsis": "Elizabeth Bennet navigates family pressure, money, and first impressions in a world where marriage can shape a woman’s future. Austen’s comedy follows what happens when confident judgments meet complicated people.",
@@ -25278,6 +25301,126 @@
         }
       ],
       "connections": "Companion to The Passenger. Published separately in 2022."
+    }
+  },
+  "Artemis": {
+    "synopsis": "Jazz Bashara carries freight around the first city on the Moon and earns extra money smuggling goods past customs. A wealthy client offers her a job worth far more than her usual deliveries. The closer she gets to the people who own the city’s industry, the harder it becomes to keep the consequences of the job private.",
+    "quote": {
+      "text": "Trust me on this, Bob. I know metal.",
+      "attribution": "Jazz Bashara, Chapter 1",
+      "note": "During a troubled excursion outside the city, Jazz has to persuade the person in charge that her own trade knowledge matters.",
+      "source": {
+        "label": "Penguin Random House, Artemis opening chapter",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780553448139"
+      }
+    },
+    "notes": [
+      {
+        "label": "The Moon has a freight-backed currency",
+        "text": "A slug entitles its holder to ship one gram from Earth to the Moon. Weir thought through the economy in a separate paper. A porter who knows what a parcel weighs therefore knows something about its price before she opens it.",
+        "source": {
+          "label": "Nautilus, Andy Weir Visits the Moon",
+          "url": "https://nautil.us/andy-weir-visits-the-moon-236879"
+        }
+      },
+      {
+        "label": "The supporting character who got the book",
+        "text": "Jazz began as a minor character. Weir says she kept acquiring more of the action as he tried different plots for his lunar city. Eventually he put her at the center.",
+        "source": {
+          "label": "Paul Semel, interview with Weir about Artemis",
+          "url": "https://paulsemel.com/exclusive-interview-artemis-author-andy-weir/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "2017",
+        "firstPublisher": "Crown",
+        "genreForm": "Lunar heist novel and science fiction",
+        "language": "English"
+      },
+      "setting": "Artemis, a tourist and industrial settlement on the Moon",
+      "distinctiveForm": "Jazz knows two maps of the same city. One shows tourists the sights. The other tells a porter which passages, customers and favors can get a delivery where it needs to go. A caper gives her reasons to use both.",
+      "readingNote": "When Jazz notices a price or complains about her living quarters, take her seriously. Compare what a tourist can buy in Artemis with what a worker needs in order to stay there. The gap explains why one offer looks so tempting.",
+      "connections": "Watney has to make his equipment last. Jazz lives where equipment also has owners, customers and competitors. Her engineering choices can have consequences for people she has never met.",
+      "sources": [
+        {
+          "label": "Penguin Random House, Artemis opening chapter",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780553448139"
+        },
+        {
+          "label": "Nautilus, Andy Weir Visits the Moon",
+          "url": "https://nautil.us/andy-weir-visits-the-moon-236879"
+        },
+        {
+          "label": "Space.com, making the city of Artemis",
+          "url": "https://www.space.com/38725-artemis-andy-weir-author-interview.html"
+        },
+        {
+          "label": "Paul Semel, interview with Weir about Artemis",
+          "url": "https://paulsemel.com/exclusive-interview-artemis-author-andy-weir/"
+        }
+      ]
+    }
+  },
+  "Project Hail Mary": {
+    "synopsis": "Ryland Grace wakes in an unfamiliar room. A machine is asking him a simple question, his body barely obeys him, and he cannot remember his name. As he works out where he is, fragments of his former life return. They point toward a mission whose outcome matters to everyone he left behind.",
+    "quote": {
+      "text": "What’s two plus two?",
+      "attribution": "The computer, Chapter 1, opening line",
+      "note": "Grace can hear the question before he can make his mouth produce an answer. It is the book’s first experiment in communication.",
+      "source": {
+        "label": "Penguin Random House, Project Hail Mary opening chapter",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780593395561"
+      }
+    },
+    "notes": [
+      {
+        "label": "One novel from several unconnected ideas",
+        "text": "Weir had been carrying around an amnesiac astronaut and the possibility of a first encounter for years. His thought experiment about a new spacecraft fuel gave the separate ideas a reason to share a story.",
+        "source": {
+          "label": "Astronomy, Weir on the origins of Project Hail Mary",
+          "url": "https://www.astronomy.com/science/andy-weir-on-project-hail-mary/"
+        }
+      },
+      {
+        "label": "The sound of an experiment",
+        "text": "The computer repeats its question with precisely the same pronunciation. Grace uses that tiny observation to identify his questioner before he can even open his eyes. The opening puts the reader in the position of repeating his inference.",
+        "source": {
+          "label": "Penguin Random House, Project Hail Mary opening chapter",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780593395561"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "2021",
+        "firstPublisher": "Ballantine Books",
+        "genreForm": "Interstellar science-fiction mystery",
+        "language": "English"
+      },
+      "setting": "A spacecraft far from Earth, intercut with memories of classrooms, laboratories and mission planning",
+      "distinctiveForm": "The spacecraft story moves forward while the memories fill in what came before. A recovered scene can answer a scientific question and open a harder one about why Grace is aboard.",
+      "readingNote": "Read the opening before looking up the cast of characters. Mark the first thing Grace establishes by observation and the first thing he accepts because he remembers it. The tension between those two kinds of evidence lasts well beyond the opening puzzle.",
+      "connections": "Grace shares Watney’s appetite for testing a guess, but his experience in the classroom gives a different purpose to explanation. An idea only becomes shared knowledge when somebody else can understand and use it.",
+      "sources": [
+        {
+          "label": "Penguin Random House, Project Hail Mary opening chapter",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780593395561"
+        },
+        {
+          "label": "Penguin Random House, interview with Weir",
+          "url": "https://www.penguinrandomhouse.com/articles/andy-weir-interview"
+        },
+        {
+          "label": "Astronomy, Weir on the origins of Project Hail Mary",
+          "url": "https://www.astronomy.com/science/andy-weir-on-project-hail-mary/"
+        },
+        {
+          "label": "Audible, conversation with Andy Weir",
+          "url": "https://www.audible.com/blog/andy-weir-is-on-a-mission-to-create-an-unpausable-story-project-hail-mary"
+        }
+      ]
     }
   }
 }
