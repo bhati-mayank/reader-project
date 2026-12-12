@@ -507,19 +507,19 @@
         "name": "Ernest Hemingway",
         "country": "United States",
         "region": "North America",
-        "biography": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
-        "literary_period": "19th- and 20th-century literature",
-        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
-        "historical_context": "His controlled, understated style became one of the most influential approaches to modern prose.",
-        "why_they_matter": "His controlled, understated style became one of the most influential approaches to modern prose.",
-        "where_to_start": "The Old Man and the Sea"
+        "biography": "Hemingway worked as a reporter, volunteered as an ambulance driver in Italy, and reported on the Spanish Civil War. He lived in Paris, Key West and Cuba. His movements supplied material for novels, but the manuscripts show how extensively he reshaped what he had seen.",
+        "literary_period": "Twentieth-century American modernism",
+        "literary_style": "Understatement, concrete detail, repeated phrases and dialogue that circles what matters",
+        "influences": "Journalism, the First World War, expatriate Paris, Spanish Civil War reporting and life in Cuba",
+        "major_themes": "Loss, skilled work, trust, war, endurance and private loyalty",
+        "historical_context": "His fiction developed across the world wars and the Spanish Civil War, with settings drawn from places he knew through travel, reporting and residence.",
+        "why_they_matter": "Hemingway described omission as a craft that depends on understanding the material. A pause in dialogue, an object someone handles or a sentence repeated with one change can carry pressure that the narrator leaves unstated.",
+        "where_to_start": "Begin with The Old Man and the Sea, then read A Farewell to Arms and For Whom the Bell Tolls."
       },
       "books": [
         {
           "title": "The Old Man and the Sea",
-          "description": "An aging Cuban fisherman returns to sea after a long run of bad luck and hooks an enormous marlin far from shore.",
+          "description": "Santiago, an aging fisherman, sets out alone after weeks without a catch. Far from his Cuban village he hooks a marlin that can tow his skiff. Every decision about line, food and strength matters as the distance from shore grows.",
           "genres": [
             "Literary Fiction"
           ],
@@ -527,14 +527,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "An aging Cuban fisherman returns to sea after a long run of bad luck and hooks an enormous marlin far from shore.",
-            "story_behind": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
-            "historical_context": "The work reflects its literary period and the social world in which Ernest Hemingway wrote.",
+            "about": "Time at sea is measured by what the fish does to the line. Santiago’s memories and spoken thoughts fill the long intervals between small movements.",
+            "story_behind": "Hemingway’s 1936 Esquire dispatch told of a Cuban fisherman pulled far out by a marlin. In the novella he can stay with the fisherman long enough for an anecdote about a catch to become a story about judgment and endurance.",
+            "historical_context": "A Cuban fishing village and the Gulf Stream",
             "author_bio": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "atmosphere": "Solitary, exacting and quietly affectionate.",
+            "pacing": "Slow stretches of attention alternate with sudden, decisive movements.",
+            "difficulty": "Accessible prose with emotional and historical implications that reward a close reading.",
+            "length": "Short novella."
           },
           "themes": [
             {
@@ -549,7 +549,7 @@
         },
         {
           "title": "A Farewell to Arms",
-          "description": "An American ambulance driver and a British nurse fall in love amid the Italian front of the First World War.",
+          "description": "Frederic Henry, an American ambulance officer serving in Italy during the First World War, falls in love with British nurse Catherine Barkley. Their plans change with wounds, orders and a retreat that makes even the next night’s lodging uncertain.",
           "genres": [
             "Literary Fiction"
           ],
@@ -557,14 +557,14 @@
             "Dark"
           ],
           "content": {
-            "about": "An American ambulance driver and a British nurse fall in love amid the Italian front of the First World War.",
-            "story_behind": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
-            "historical_context": "The work reflects its literary period and the social world in which Ernest Hemingway wrote.",
+            "about": "Frederic tells the story looking back. Roads, weather and fragments of conversation carry much of the emotional force before he names what he feels.",
+            "story_behind": "Hemingway recalled rewriting the last page thirty-nine times. The Morgan Library describes how later editors identified forty-seven alternative endings among his papers. What counts as a separate ending depends on how you read the drafts.",
+            "historical_context": "The Italian front and Switzerland during the First World War",
             "author_bio": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "atmosphere": "Intimate, restless and increasingly grave.",
+            "pacing": "Quiet pauses give way to fast movement on crowded roads.",
+            "difficulty": "Accessible prose with emotional and historical implications that reward a close reading.",
+            "length": "Medium-length novel."
           },
           "themes": [
             {
@@ -579,7 +579,7 @@
         },
         {
           "title": "For Whom the Bell Tolls",
-          "description": "An American volunteer joins a Spanish guerrilla band on a mission during the Spanish Civil War.",
+          "description": "Robert Jordan, an American volunteer fighting for the Spanish Republic, joins a guerrilla band before a planned offensive. Over a few days in the mountains he must earn the band’s trust and weigh his orders against what they will cost the people helping him.",
           "genres": [
             "Literary Fiction"
           ],
@@ -587,14 +587,14 @@
             "Dark"
           ],
           "content": {
-            "about": "An American volunteer joins a Spanish guerrilla band on a mission during the Spanish Civil War.",
-            "story_behind": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
-            "historical_context": "The work reflects its literary period and the social world in which Ernest Hemingway wrote.",
+            "about": "A mission with a short timetable contains much longer memories. The shifts between planning and storytelling let different people reckon with the same war.",
+            "story_behind": "Hemingway began a second Spanish Civil War story after completing “Under the Ridge.” By about fifteen thousand words, he realized the new story needed the space of a novel.",
+            "historical_context": "The mountains of central Spain during the Spanish Civil War",
             "author_bio": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "atmosphere": "Watchful and compressed, with eruptions of remembered violence.",
+            "pacing": "A short countdown repeatedly gives way to longer memories.",
+            "difficulty": "Accessible prose with emotional and historical implications that reward a close reading.",
+            "length": "Long novel."
           },
           "themes": [
             {

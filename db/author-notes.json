@@ -1888,34 +1888,162 @@
   },
   "Don DeLillo": {
     "born": "Born 20 November 1936 in the Bronx, New York, United States.",
-    "lifeNote": "Before publishing fiction, DeLillo worked as an advertising copywriter. The slogans, images, and rhythms of mass media became lasting material for his novels.",
+    "lifeNote": "DeLillo grew up in an Italian-American family in the Bronx, graduated from Fordham in 1958 and wrote advertising copy before publishing Americana in 1971. In his fiction, a family speaking at the dinner table has to share the air with the television, the radio and remembered bits of advertising.",
     "funFacts": [
       {
-        "kind": "White Noise won a major award",
-        "text": "White Noise received the National Book Award for Fiction in 1985 and helped establish DeLillo as a leading American novelist.",
+        "kind": "A summer job with time for Joyce",
+        "text": "As a young playground attendant, DeLillo was supposed to wear a uniform and carry a whistle. He recalled spending much of the summer on a bench reading Joyce, Hemingway and Faulkner.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/don-delillo/"
+          "label": "Library of Congress, DeLillo’s early reading and career",
+          "url": "https://blogs.loc.gov/bookmarked/2023/07/21/lit-bits-don-delillo/"
         }
       },
       {
-        "kind": "Underworld nearly swept the field",
-        "text": "Underworld was a finalist for both the National Book Award and the Pulitzer Prize, and later became one of DeLillo’s most discussed novels.",
+        "kind": "Looking at letters one by one",
+        "text": "In a 2016 interview he described how the shapes of letters affect his prose at the typewriter. Try reading a grocery list in White Noise aloud, then look at how its words sit on the page. The two experiences can be quite different.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/don-delillo/"
+          "label": "Los Angeles Times, DeLillo on writing by typewriter",
+          "url": "https://www.latimes.com/books/jacketcopy/la-et-jc-don-delillo-q-a-20160426-story.html"
         }
       },
       {
-        "kind": "Advertising left a trace",
-        "text": "DeLillo wrote his first fiction while working in advertising; consumer language and public imagery became central subjects in his work.",
+        "kind": "Walking back into the Bronx",
+        "text": "While working on Underworld, DeLillo revisited the Bronx streets that would become Nick Shay’s neighborhood. Among the places he returned to was the Paradise movie theatre on the Grand Concourse.",
         "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n79059951/don-delillo/"
+          "label": "The New Yorker, DeLillo revisits the Bronx",
+          "url": "https://www.newyorker.com/magazine/1997/09/15/exile-on-main-street-don-delillo-profile-remnick"
         }
       }
     ],
-    "influenceNote": "DeLillo made media, consumer language, and public anxiety central subjects of the contemporary American novel."
+    "influenceNote": "Listen for changes of speaker even when the quotation marks offer little help. A child can sound like a broadcaster, and an expert can sound like a frightened parent. DeLillo makes it possible to hear what people have been listening to before they tell us what they think.",
+    "signatureThemes": [
+      "Media and collective memory",
+      "Family and mortality",
+      "Crowds and spectators",
+      "Consumption and waste",
+      "Cold War America"
+    ],
+    "factSources": [
+      {
+        "label": "Library of Congress, DeLillo’s early reading and career",
+        "url": "https://blogs.loc.gov/bookmarked/2023/07/21/lit-bits-don-delillo/"
+      },
+      {
+        "label": "Los Angeles Times, DeLillo on writing by typewriter",
+        "url": "https://www.latimes.com/books/jacketcopy/la-et-jc-don-delillo-q-a-20160426-story.html"
+      },
+      {
+        "label": "The New Yorker, DeLillo revisits the Bronx",
+        "url": "https://www.newyorker.com/magazine/1997/09/15/exile-on-main-street-don-delillo-profile-remnick"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Donald Richard DeLillo",
+        "born": "November 20, 1936, New York City",
+        "nationality": "American",
+        "education": "Fordham University, communication arts, 1958",
+        "knownFor": "White Noise, Libra, Mao II and Underworld"
+      },
+      "concepts": [
+        {
+          "term": "Borrowed speech",
+          "text": "Listen to who gets to finish a thought. In the Gladney home, a sentence barely started by one person might be interrupted by a child, a commercial or a bulletin. Sometimes the interruption sounds uncannily like an answer."
+        },
+        {
+          "term": "The life of an object",
+          "text": "A souvenir grows in value each time someone tells the story of possessing it. Rubbish loses its owner and still has to go somewhere. Underworld follows both kinds of object with much the same curiosity."
+        },
+        {
+          "term": "Crowds",
+          "text": "At a scenic overlook or in a ballpark, everyone can appear to be watching the same thing. DeLillo moves between spectators until the scene has as many meanings as there are reasons for being there."
+        }
+      ],
+      "lifeDetails": [
+        {
+          "heading": "From advertising to Americana",
+          "text": "After several years as a copywriter, DeLillo left advertising in 1964. His debut, published in 1971, follows a television executive who takes a film camera on the road. Even away from the office, the character has to decide what belongs in the frame.",
+          "source": {
+            "label": "Library of Congress, DeLillo’s early reading and career",
+            "url": "https://blogs.loc.gov/bookmarked/2023/07/21/lit-bits-don-delillo/"
+          }
+        },
+        {
+          "heading": "Recognition across two very different novels",
+          "text": "White Noise, his eighth novel, won the National Book Award for Fiction in 1985. Underworld was a finalist in 1997. The first lets us overhear a household over the course of an academic year. The second disperses its voices across decades.",
+          "source": {
+            "label": "National Book Foundation, DeLillo’s awards",
+            "url": "https://www.nationalbook.org/people/don-delillo/"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "Try following one ordinary purchase across the two novels. Jack Gladney pays attention to what it feels like to bring things home. Nick Shay earns his living dealing with what happens after people throw them away.",
+        "works": [
+          {
+            "title": "White Noise",
+            "focus": "Begin with the supermarket and Jack’s pleasure in the shelves. Who notices when a familiar arrangement changes?"
+          },
+          {
+            "title": "Underworld",
+            "focus": "Follow one thing that people choose to keep and one they pay to have taken away. Both accumulate histories."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Other routes through DeLillo",
+          "items": [
+            {
+              "label": "Libra (1988)",
+              "text": "If the slippage between documented events and private invention in Underworld interests you, try this imagined account of Lee Harvey Oswald and the Kennedy assassination. It asks what happens when people expect a single plot to make history intelligible.",
+              "source": {
+                "label": "National Book Foundation, DeLillo’s awards",
+                "url": "https://www.nationalbook.org/people/don-delillo/"
+              }
+            },
+            {
+              "label": "Mao II (1991)",
+              "text": "For another encounter with crowds, turn to a reclusive novelist and the photographer who wants his picture. The camera raises a question that also haunts the barn scene in White Noise: what will people see once the photograph begins to circulate?",
+              "source": {
+                "label": "University of South Carolina Press, Understanding Don DeLillo",
+                "url": "https://manifold.sc.edu/read/understanding-don-delillo/section/2839016c-c62c-46b6-8166-93fa2cf2d467"
+              }
+            },
+            {
+              "label": "The Body Artist (2001)",
+              "text": "For a shorter, quieter way in, follow a performance artist through bereavement. Attention shifts from public spectacle to what one person can hear, remember or repeat inside a house.",
+              "source": {
+                "label": "Harry Ransom Center, inventory of the DeLillo papers",
+                "url": "https://research.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00313"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Library of Congress, DeLillo’s early reading and career",
+          "url": "https://blogs.loc.gov/bookmarked/2023/07/21/lit-bits-don-delillo/"
+        },
+        {
+          "label": "The Paris Review, DeLillo on the art of fiction",
+          "url": "https://www.theparisreview.org/interviews/1887/the-art-of-fiction-no-135-don-delillo"
+        },
+        {
+          "label": "Harry Ransom Center, inventory of the DeLillo papers",
+          "url": "https://research.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00313"
+        },
+        {
+          "label": "National Book Foundation, DeLillo’s awards",
+          "url": "https://www.nationalbook.org/people/don-delillo/"
+        },
+        {
+          "label": "The New Yorker, DeLillo revisits the Bronx",
+          "url": "https://www.newyorker.com/magazine/1997/09/15/exile-on-main-street-don-delillo-profile-remnick"
+        }
+      ]
+    }
   },
   "Philip Roth": {
     "born": "Born 19 March 1933 in Newark, New Jersey, United States · died 22 May 2018.",
@@ -4951,18 +5079,106 @@
     ]
   },
   "Ernest Hemingway": {
-    "lifeNote": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction. Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
-    "influenceNote": "His controlled, understated style became one of the most influential approaches to modern prose.",
+    "lifeNote": "Hemingway worked as a reporter, volunteered as an ambulance driver in Italy, and reported on the Spanish Civil War. He lived in Paris, Key West and Cuba. His movements supplied material for novels, but the manuscripts show how extensively he reshaped what he had seen.",
+    "influenceNote": "Hemingway described omission as a craft that depends on understanding the material. A pause in dialogue, an object someone handles or a sentence repeated with one change can carry pressure that the narrator leaves unstated.",
     "funFacts": [
       {
-        "kind": "A detail worth knowing",
-        "text": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
+        "kind": "He wrote on his feet",
+        "text": "Hemingway showed The Paris Review the raised surface where he wrote standing up and explained how he kept track of his daily word count.",
         "source": {
-          "label": "Biographical reference",
+          "label": "The Paris Review, Hemingway on his writing",
+          "url": "https://www.theparisreview.org/interviews/4825/the-art-of-fiction-no-21-ernest-hemingway"
+        }
+      },
+      {
+        "kind": "Two honors in two years",
+        "text": "The Old Man and the Sea won the 1953 Pulitzer Prize for Fiction. The following year the Swedish Academy cited it specifically when awarding him the Nobel Prize in Literature.",
+        "source": {
+          "label": "Nobel Prize, Hemingway biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+        }
+      },
+      {
+        "kind": "War changed his work before it became his subject",
+        "text": "He volunteered for ambulance duty on the Italian front and was seriously wounded. Years later, he returned to war as a correspondent in Spain and drew on that experience for For Whom the Bell Tolls.",
+        "source": {
+          "label": "Nobel Prize, Hemingway biography",
           "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
         }
       }
-    ]
+    ],
+    "born": "July 21, 1899, Oak Park, Illinois. Died July 2, 1961, Ketchum, Idaho.",
+    "signatureThemes": [
+      "Work and skill",
+      "Loss and endurance",
+      "War and obligation",
+      "Speech and silence"
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Ernest Miller Hemingway",
+        "born": "July 21, 1899, Oak Park, Illinois",
+        "died": "July 2, 1961, Ketchum, Idaho",
+        "nationality": "American",
+        "knownFor": "Modernist fiction, short stories and war correspondence"
+      },
+      "concepts": [
+        {
+          "term": "The iceberg principle",
+          "text": "Hemingway’s image for omission assumes the writer knows what lies beneath the visible action. In dialogue, pay attention to the answers people give to questions nobody has asked aloud."
+        },
+        {
+          "term": "The rhythm of practical work",
+          "text": "Counting a catchless day or watching a retreat change pace gives abstract values like patience and duty a physical measure."
+        }
+      ],
+      "crossBookView": {
+        "summary": "The three books offer different scales of obligation, from a small boat to a couple travelling through wartime Italy to a guerrilla band awaiting an offensive.",
+        "works": [
+          {
+            "title": "The Old Man and the Sea",
+            "focus": "Time at sea is measured by what the fish does to the line. Santiago’s memories and spoken thoughts fill the long intervals between small movements."
+          },
+          {
+            "title": "A Farewell to Arms",
+            "focus": "Frederic tells the story looking back. Roads, weather and fragments of conversation carry much of the emotional force before he names what he feels."
+          },
+          {
+            "title": "For Whom the Bell Tolls",
+            "focus": "A mission with a short timetable contains much longer memories. The shifts between planning and storytelling let different people reckon with the same war."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Further reading",
+          "items": [
+            {
+              "label": "The Paris years",
+              "text": "The Sun Also Rises follows an expatriate circle whose talk often skirts what its members have lost. The memoir A Moveable Feast returns to literary Paris from much later in Hemingway’s life.",
+              "source": {
+                "label": "Nobel Prize, Hemingway biography",
+                "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nobel Prize, Hemingway biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+        },
+        {
+          "label": "The Paris Review, Hemingway on his writing",
+          "url": "https://www.theparisreview.org/interviews/4825/the-art-of-fiction-no-21-ernest-hemingway"
+        },
+        {
+          "label": "Morgan Library, Hemingway’s revised endings",
+          "url": "https://www.themorgan.org/blog/getting-question-right"
+        }
+      ]
+    }
   },
   "William Faulkner": {
     "lifeNote": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South. Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",

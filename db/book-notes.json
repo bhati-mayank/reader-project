@@ -2606,76 +2606,198 @@
     ]
   },
   "White Noise": {
-    "synopsis": "A professor and his family navigate media-saturated daily life and a toxic airborne event that brings their private fears into focus.",
+    "synopsis": "Jack Gladney has made a career teaching Hitler studies at a small American college. Even a conversation with his son about whether it is raining can turn into a dispute about evidence. When a chemical spill forces Jack, his wife Babette and their children to evacuate, deciding whose account to trust becomes urgent.",
     "titleNote": {
-      "text": "“White noise” names both electronic static and an ambient wash of sound; DeLillo’s title suits a world filled with media signals.",
+      "text": "The archive lists Panasonic as an early title. Read the published title with your ears open: the hum of household equipment, the television in another room and the reassurance of people talking all compete for Jack’s attention.",
       "source": {
-        "label": "National Book Foundation",
-        "url": "https://www.nationalbook.org/people/don-delillo/"
+        "label": "Harry Ransom Center, inventory of the DeLillo papers",
+        "url": "https://research.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00313"
       }
     },
     "quote": {
-      "text": "The station wagons arrived at noon",
-      "attribution": "Opening sentence",
+      "text": "Once you’ve seen the signs about the barn, it becomes impossible to see the barn.",
+      "attribution": "Murray Jay Siskind, at the photographed barn",
+      "note": "Murray and Jack have driven past signs advertising the attraction. Standing among the visitors, Murray watches the people taking pictures.",
       "source": {
-        "label": "National Book Foundation",
-        "url": "https://www.nationalbook.org/people/don-delillo/"
+        "label": "Penguin Random House, White Noise excerpt",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780143129554"
       }
     },
     "notes": [
       {
-        "label": "A National Book Award winner",
-        "text": "White Noise won the 1985 National Book Award for Fiction.",
+        "label": "A brand name on the manuscript",
+        "text": "DeLillo’s papers preserve White Noise under its earlier title Panasonic. A reader can follow the novel’s revisions through the working copy and manuscript materials listed in the Ransom Center’s inventory.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/don-delillo/"
+          "label": "Harry Ransom Center, inventory of the DeLillo papers",
+          "url": "https://research.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00313"
         }
       },
       {
-        "label": "A darkly comic disaster",
-        "text": "The airborne toxic event brings public announcements, scientific uncertainty, and family anxiety into the same story.",
+        "label": "An academic without the language",
+        "text": "Jack has built his public identity around the study of Hitler, yet he is embarrassed by his command of German. His private lessons give an otherwise imposing professor a remarkably ordinary fear of being called on unprepared.",
         "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n79059951/don-delillo/"
+          "label": "Penguin Random House, White Noise excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780143129554"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1985",
+        "firstPublisher": "Viking",
+        "genreForm": "Campus satire and domestic novel",
+        "language": "English"
+      },
+      "setting": "Blacksmith, an American college town, over an academic year",
+      "distinctiveForm": "The novel first trains your ear on overlapping conversations and lists of belongings. By the time a public announcement asks the family to act, you have practice hearing a difference between what an authoritative voice says and what each listener takes away.",
+      "readingNote": "Read the early shopping and TV scenes for who supplies the facts. Then watch the family listen to the radio during the evacuation. A change in the wording of a bulletin can change what someone thinks they feel in their own body.",
+      "reception": "Winner of the 1985 National Book Award for Fiction.",
+      "connections": "Mao II returns to the circulation of photographs. Underworld follows consumer goods beyond the supermarket and into the long afterlife of waste.",
+      "sections": [
+        {
+          "heading": "Two scenes to put side by side",
+          "items": [
+            {
+              "label": "Arrivals on campus",
+              "text": "Jack watches families unload their station wagons. Read down the inventory of possessions and see when you begin picturing a class of people before you have learned a single student’s name.",
+              "source": {
+                "label": "Penguin Random House, White Noise excerpt",
+                "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780143129554"
+              }
+            },
+            {
+              "label": "The airborne toxic event",
+              "text": "As descriptions of the chemical cloud change, the family tries to decide how frightened to be. Listen for which labels come from the radio and which a child carries from one conversation into the next.",
+              "source": {
+                "label": "University of South Carolina Press, Understanding Don DeLillo",
+                "url": "https://manifold.sc.edu/read/understanding-don-delillo/section/2839016c-c62c-46b6-8166-93fa2cf2d467"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, White Noise excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780143129554"
+        },
+        {
+          "label": "Harry Ransom Center, inventory of the DeLillo papers",
+          "url": "https://research.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00313"
+        },
+        {
+          "label": "University of South Carolina Press, Understanding Don DeLillo",
+          "url": "https://manifold.sc.edu/read/understanding-don-delillo/section/2839016c-c62c-46b6-8166-93fa2cf2d467"
+        },
+        {
+          "label": "National Book Foundation, DeLillo’s awards",
+          "url": "https://www.nationalbook.org/people/don-delillo/"
+        }
+      ]
+    }
   },
   "Underworld": {
-    "synopsis": "A baseball hit into the stands in 1951 becomes the thread connecting a broad cast and the changing landscape of postwar America.",
+    "synopsis": "In 1951 a Bronx teenager slips into the Polo Grounds for a Giants–Dodgers playoff. A home-run ball leaves the field and acquires a history no official scorecard could record. Decades later, waste executive Nick Shay visits artist Klara Sax in the desert. Their shared past gradually brings a much larger Cold War America into view.",
     "titleNote": {
-      "text": "The title points to lives and histories beneath the official surface, as well as the waste and discarded objects that recur in the novel.",
+      "text": "DeLillo connected the title to Pluto, the classical ruler of the underworld, by way of the word plutonium. It also fits Nick’s working life: cities need places to put what their inhabitants no longer want to see.",
       "source": {
-        "label": "National Book Foundation",
-        "url": "https://www.nationalbook.org/people/don-delillo/"
+        "label": "DeLillo in conversation with Jörg Burger",
+        "url": "https://www.perival.com/delillo/interview_burger_1998.html"
       }
     },
     "quote": {
-      "text": "He speaks in your voice, American",
-      "attribution": "Opening sentence",
+      "text": "The game doesn’t change the way you sleep or wash your face or chew your food. It changes nothing but your life.",
+      "attribution": "Don DeLillo, the Polo Grounds prologue",
+      "note": "The Ransom Center reproduces this wording from the published novel alongside the earlier manuscript. The narrator briefly gives a spectator’s ordinary routines the weight of the whole game.",
       "source": {
-        "label": "National Book Foundation",
-        "url": "https://www.nationalbook.org/people/don-delillo/"
+        "label": "Harry Ransom Center, Underworld manuscript and published passage",
+        "url": "https://sites.utexas.edu/ransomcentermagazine/2013/07/16/delillo-underworld/"
       }
     },
     "notes": [
       {
-        "label": "A real baseball game begins it",
-        "text": "The novel opens with the 1951 Giants-Dodgers playoff game remembered for Bobby Thomson’s home run.",
+        "label": "Two headlines on one front page",
+        "text": "Looking up the Giants’ pennant victory, DeLillo found news of a Soviet atomic test beside the game report in the October 4, 1951 New York Times. The layout put a local celebration and an international rivalry into the same field of vision.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/don-delillo/"
+          "label": "Los Angeles Times, interview on Underworld",
+          "url": "https://www.latimes.com/archives/la-xpm-1997-oct-08-ls-40336-story.html"
         }
       },
       {
-        "label": "A finalist for two major awards",
-        "text": "Underworld was a finalist for both the National Book Award and the Pulitzer Prize.",
+        "label": "The broadcast in his handwriting",
+        "text": "Among DeLillo’s research materials is his own transcript of Russ Hodges calling the end of the game. In the novel a radio listener, a boy inside the grounds and a spectator distracted by a scrap of paper can each inhabit a different version of that afternoon.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/don-delillo/"
+          "label": "Harry Ransom Center, Underworld manuscript and published passage",
+          "url": "https://sites.utexas.edu/ransomcentermagazine/2013/07/16/delillo-underworld/"
+        }
+      },
+      {
+        "label": "The opening had its own readers",
+        "text": "Five years before the novel appeared, Harper’s published the ballpark sequence as “Pafko at the Wall” in October 1992. Someone could have read the entire game without knowing whose mantelpiece or memories the ball might reach.",
+        "source": {
+          "label": "Harry Ransom Center, Underworld manuscript and published passage",
+          "url": "https://sites.utexas.edu/ransomcentermagazine/2013/07/16/delillo-underworld/"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1997",
+        "firstPublisher": "Scribner",
+        "genreForm": "Historical novel with an ensemble cast",
+        "language": "English"
+      },
+      "setting": "The Bronx, the American Southwest and other Cold War landscapes, from 1951 into the 1990s",
+      "distinctiveForm": "After the prologue the book leaps ahead to Nick and Klara, much older. The major sections then work back toward the 1950s. Episodes following the home-run ball interrupt that movement, so the reader gets to know the consequences of an event before reaching the people who set them in motion.",
+      "readingNote": "Let the printed dates orient you at each section break. Follow one object for a while: the ball someone treasures, an aircraft Klara paints, or a piece of waste Nick’s business accepts. Ask what its current owner can see and what only the reader knows about where it has been.",
+      "reception": "A finalist for the 1997 National Book Award and the 1998 Pulitzer Prize for Fiction. It received the William Dean Howells Medal from the American Academy of Arts and Letters.",
+      "connections": "White Noise stays close to a household as it consumes things and information. Underworld follows what can survive that household: recordings, scraps of film, discarded machinery and stories traded with a souvenir.",
+      "sections": [
+        {
+          "heading": "From the stands to the desert",
+          "items": [
+            {
+              "label": "The boy at the gate",
+              "text": "Cotter Martin has to get into the ballpark before the celebrated game can matter to him. Follow what he notices about money, access and the adults around him before following the celebrities in the stands.",
+              "source": {
+                "label": "Scribner, Underworld and reading guide",
+                "url": "https://www.simonandschuster.com/books/Underworld/Don-DeLillo/9780684848150"
+              }
+            },
+            {
+              "label": "Klara’s aircraft",
+              "text": "Klara works with decommissioned military planes. Compare the labor involved in keeping those enormous objects visible with the labor Nick’s industry puts into making other objects disappear.",
+              "source": {
+                "label": "Scribner, Underworld and reading guide",
+                "url": "https://www.simonandschuster.com/books/Underworld/Don-DeLillo/9780684848150"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Scribner, Underworld and reading guide",
+          "url": "https://www.simonandschuster.com/books/Underworld/Don-DeLillo/9780684848150"
+        },
+        {
+          "label": "Harry Ransom Center, Underworld manuscript and published passage",
+          "url": "https://sites.utexas.edu/ransomcentermagazine/2013/07/16/delillo-underworld/"
+        },
+        {
+          "label": "Los Angeles Times, interview on Underworld",
+          "url": "https://www.latimes.com/archives/la-xpm-1997-oct-08-ls-40336-story.html"
+        },
+        {
+          "label": "The New Yorker, DeLillo revisits the Bronx",
+          "url": "https://www.newyorker.com/magazine/1997/09/15/exile-on-main-street-don-delillo-profile-remnick"
+        },
+        {
+          "label": "National Book Foundation, DeLillo’s awards",
+          "url": "https://www.nationalbook.org/people/don-delillo/"
+        }
+      ]
+    }
   },
   "American Pastoral": {
     "synopsis": "A Newark businessman’s carefully built family life is disrupted by political violence, while a later narrator tries to reconstruct what happened.",
@@ -20087,55 +20209,180 @@
     ]
   },
   "The Old Man and the Sea": {
-    "synopsis": "An aging Cuban fisherman returns to sea after a long run of bad luck and hooks an enormous marlin far from shore.",
+    "synopsis": "Santiago, an aging fisherman, sets out alone after weeks without a catch. Far from his Cuban village he hooks a marlin that can tow his skiff. Every decision about line, food and strength matters as the distance from shore grows.",
+    "quote": {
+      "text": "He was an old man who fished alone in a skiff in the Gulf Stream",
+      "attribution": "Opening sentence",
+      "source": {
+        "label": "Scribner, The Old Man and the Sea excerpt",
+        "url": "https://www.simonandschuster.com/books/Old-Man-And-The-Sea/Ernest-Hemingway/Hemingway-Library-Edition/9780684830490"
+      }
+    },
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
+        "label": "A fisherman appeared in print sixteen years earlier",
+        "text": "Hemingway’s 1936 Esquire dispatch told of a Cuban fisherman pulled far out by a marlin. In the novella he can stay with the fisherman long enough for an anecdote about a catch to become a story about judgment and endurance.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+          "label": "Esquire, On the Blue Water",
+          "url": "https://www.esquire.com/entertainment/books/a35926817/on-the-blue-water/"
         }
       },
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "An entire novella in a magazine",
+        "text": "Life printed the complete story in its September 1, 1952 issue, before the Scribner book. The Morgan’s copy carries an inscription from Hemingway below the title.",
+        "source": {
+          "label": "Morgan Library, September 1952 Life edition",
+          "url": "https://www.themorgan.org/printed-books/91859"
+        }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1952",
+        "firstPublisher": "Charles Scribner’s Sons, New York",
+        "genreForm": "Novella",
+        "language": "English"
+      },
+      "setting": "A Cuban fishing village and the Gulf Stream",
+      "readingNote": "Watch what Santiago says aloud, and what he reserves for himself. Keep Manolin’s ordinary acts of care in mind while the old man is alone. They give you another way to measure the value of his voyage.",
+      "distinctiveForm": "Time at sea is measured by what the fish does to the line. Santiago’s memories and spoken thoughts fill the long intervals between small movements.",
+      "reception": "Won the 1953 Pulitzer Prize for Fiction. The Nobel citation in 1954 singled out the novella when recognizing Hemingway’s narrative art.",
+      "sources": [
+        {
+          "label": "Esquire, On the Blue Water",
+          "url": "https://www.esquire.com/entertainment/books/a35926817/on-the-blue-water/"
+        },
+        {
+          "label": "Morgan Library, September 1952 Life edition",
+          "url": "https://www.themorgan.org/printed-books/91859"
+        },
+        {
+          "label": "Scribner, The Old Man and the Sea excerpt",
+          "url": "https://www.simonandschuster.com/books/Old-Man-And-The-Sea/Ernest-Hemingway/Hemingway-Library-Edition/9780684830490"
+        },
+        {
+          "label": "Nobel Prize, Hemingway biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+        }
+      ],
+      "connections": "Follow the practical attention to work and weather into the opening of A Farewell to Arms."
+    }
   },
   "A Farewell to Arms": {
-    "synopsis": "An American ambulance driver and a British nurse fall in love amid the Italian front of the First World War.",
+    "synopsis": "Frederic Henry, an American ambulance officer serving in Italy during the First World War, falls in love with British nurse Catherine Barkley. Their plans change with wounds, orders and a retreat that makes even the next night’s lodging uncertain.",
+    "quote": {
+      "text": "In the late summer of that year we lived in a house in a village that looked across the river and the plain to the mountains.",
+      "attribution": "Book One, Chapter I, opening sentence",
+      "source": {
+        "label": "Project Gutenberg, 1929 Scribner text",
+        "url": "https://www.gutenberg.org/files/75201/75201-h/75201-h.htm"
+      }
+    },
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
+        "label": "The ending kept changing",
+        "text": "Hemingway recalled rewriting the last page thirty-nine times. The Morgan Library describes how later editors identified forty-seven alternative endings among his papers. What counts as a separate ending depends on how you read the drafts.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+          "label": "Morgan Library, Hemingway’s revised endings",
+          "url": "https://www.themorgan.org/blog/getting-question-right"
         }
       },
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "An ambulance driver writes an ambulance officer",
+        "text": "Hemingway volunteered for ambulance work in Italy and was wounded in 1918. That experience supplies a useful parallel to Frederic’s posting, while the novel gives the narrator his own choices and history.",
+        "source": {
+          "label": "Nobel Prize, Hemingway biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+        }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1929",
+        "firstPublisher": "Charles Scribner’s Sons, New York",
+        "genreForm": "War novel and love story",
+        "language": "English"
+      },
+      "setting": "The Italian front and Switzerland during the First World War",
+      "readingNote": "Read the opening for distance. Note what Frederic can see across the plain and what he declines to tell you about himself. Later, listen to the different work rain does when the lovers talk about it and when men have to travel through it.",
+      "distinctiveForm": "Frederic tells the story looking back. Roads, weather and fragments of conversation carry much of the emotional force before he names what he feels.",
+      "reception": "Published by Scribner in 1929. The Hemingway Library Edition shares many of its surviving alternatives for readers interested in the revision process.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, 1929 Scribner text",
+          "url": "https://www.gutenberg.org/files/75201/75201-h/75201-h.htm"
+        },
+        {
+          "label": "Morgan Library, Hemingway’s revised endings",
+          "url": "https://www.themorgan.org/blog/getting-question-right"
+        },
+        {
+          "label": "The Paris Review, Hemingway on his writing",
+          "url": "https://www.theparisreview.org/interviews/4825/the-art-of-fiction-no-21-ernest-hemingway"
+        },
+        {
+          "label": "Nobel Prize, Hemingway biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+        }
+      ],
+      "connections": "For Whom the Bell Tolls gives more room to the people around its central American volunteer and to the ways they remember the war."
+    }
   },
   "For Whom the Bell Tolls": {
-    "synopsis": "An American volunteer joins a Spanish guerrilla band on a mission during the Spanish Civil War.",
+    "synopsis": "Robert Jordan, an American volunteer fighting for the Spanish Republic, joins a guerrilla band before a planned offensive. Over a few days in the mountains he must earn the band’s trust and weigh his orders against what they will cost the people helping him.",
+    "quote": {
+      "text": "He lay flat on the brown, pine-needled floor of the forest",
+      "attribution": "Chapter One, opening sentence",
+      "source": {
+        "label": "Scribner, For Whom the Bell Tolls excerpt",
+        "url": "https://www.simonandschuster.net/books/For-Whom-the-Bell-Tolls/Ernest-Hemingway/Hemingway-Library-Edition/9781476787817"
+      }
+    },
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Hemingway served as an ambulance driver in Italy during the First World War and was seriously wounded; he received the Nobel Prize in Literature in 1954.",
+        "label": "A short story grew into the novel",
+        "text": "Hemingway began a second Spanish Civil War story after completing “Under the Ridge.” By about fifteen thousand words, he realized the new story needed the space of a novel.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+          "label": "Library Edition introduction, What Hemingway Cut",
+          "url": "https://lithub.com/what-hemingway-cut-from-for-whom-the-bell-tolls/"
         }
       },
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "A title borrowed from a meditation",
+        "text": "The epigraph comes from John Donne’s Meditation XVII. Read it alongside the scenes where people debate who owes what to strangers. The bell gives the people in the mountains a community that extends beyond their own camp.",
+        "source": {
+          "label": "Scribner, For Whom the Bell Tolls excerpt",
+          "url": "https://www.simonandschuster.net/books/For-Whom-the-Bell-Tolls/Ernest-Hemingway/Hemingway-Library-Edition/9781476787817"
+        }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1940",
+        "firstPublisher": "Charles Scribner’s Sons, New York",
+        "genreForm": "Spanish Civil War novel",
+        "language": "English"
+      },
+      "setting": "The mountains of central Spain during the Spanish Civil War",
+      "readingNote": "Notice when the narrative leaves Jordan’s immediate assignment to make room for Pilar’s account of the past. Her story changes what the present group can mean by loyalty. Listen, too, for moments when English is made to sound like speech remembered in Spanish.",
+      "distinctiveForm": "A mission with a short timetable contains much longer memories. The shifts between planning and storytelling let different people reckon with the same war.",
+      "reception": "The 1940 Scribner novel drew on Hemingway’s experience reporting from Spain. The Hemingway Library Edition includes manuscript material that shows parts of the novel taking shape.",
+      "sources": [
+        {
+          "label": "Scribner, For Whom the Bell Tolls excerpt",
+          "url": "https://www.simonandschuster.net/books/For-Whom-the-Bell-Tolls/Ernest-Hemingway/Hemingway-Library-Edition/9781476787817"
+        },
+        {
+          "label": "Library Edition introduction, What Hemingway Cut",
+          "url": "https://lithub.com/what-hemingway-cut-from-for-whom-the-bell-tolls/"
+        },
+        {
+          "label": "Nobel Prize, Hemingway biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/biographical/"
+        }
+      ],
+      "connections": "Read A Farewell to Arms beside Jordan’s story for two different relationships between military duty and private obligation."
+    }
   },
   "The Sound and the Fury": {
     "synopsis": "The decline of a Southern family is told through fractured memories and sharply different points of view.",
