@@ -2412,66 +2412,310 @@
     "influenceNote": "Richler’s satire made Montreal’s cultural divisions and ambitious outsiders central to Canadian fiction."
   },
   "Mavis Gallant": {
-    "born": "Born 11 August 1922 in Montreal, Quebec, Canada · died 18 February 2014 in Paris, France.",
-    "lifeNote": "Gallant moved to Paris in 1950 and built a long career writing short fiction. Her stories observe expatriate life and social manners with a reporter’s eye.",
+    "born": "1922, Montreal, Quebec, Canada",
+    "lifeNote": "Gallant reported for the Montreal Standard before leaving Canada in 1950 to write fiction full-time. She traveled widely in Europe and made her home in Paris while continuing to write about Canada in English.",
+    "influenceNote": "Her work carries the ear of a reporter and a child educated across languages. In her Paris Review interview, she describes learning how the same behavior could have a different meaning under two sets of social rules.",
+    "signatureThemes": [
+      "Exile and belonging",
+      "Memory and self-invention",
+      "Money, manners and social rank",
+      "War and its aftermath"
+    ],
     "funFacts": [
       {
-        "kind": "A New Yorker regular",
-        "text": "Her first story appeared in The New Yorker in 1951, beginning a long association with the magazine.",
+        "kind": "Seventeen schools in eight years",
+        "text": "Gallant moved among seventeen schools in eight years. A French-language convent school was one of her first classrooms, although the books sent from home were in English.",
         "source": {
-          "label": "University of Toronto finding aid",
-          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/gallant189.pdf"
+          "label": "The Paris Review, Gallant interview",
+          "url": "https://www.theparisreview.org/interviews/838/the-art-of-fiction-no-160-mavis-gallant"
         }
       },
       {
-        "kind": "A life in Paris",
-        "text": "Gallant spent most of her adult life in Paris, often writing about Europeans and expatriates from an outsider’s perspective.",
+        "kind": "She found her own fiction in a Madrid library",
+        "text": "Her agent kept the money from stories he had sold. While struggling to earn enough to eat in Spain, Gallant opened an old issue of The New Yorker and found one of the pieces she thought had gone unpublished.",
         "source": {
-          "label": "The Atlantic",
-          "url": "https://www.theatlantic.com/books/archive/2025/05/mavis-gallant-knew-costs-freedom/682652/"
+          "label": "JSTOR Daily, Remembering Mavis Gallant",
+          "url": "https://daily.jstor.org/remembering-mavis-gallant/"
         }
       },
       {
-        "kind": "Fifty-two stories in one volume",
-        "text": "The Selected Stories of Mavis Gallant gathers 52 stories from across her career.",
+        "kind": "One hundred and sixteen stories in The New Yorker",
+        "text": "The magazine first published her in 1951 with “Madeline’s Birthday.” The stories that followed ranged from funny portraits of cultural misunderstandings to accounts of people trying to live in the aftermath of war.",
         "source": {
-          "label": "Penguin Random House Canada",
-          "url": "https://www.penguinrandomhouse.ca/books/57663/the-selected-stories-of-mavis-gallant-by-mavis-gallant/9781551996349"
+          "label": "The New Yorker, Gallant archive",
+          "url": "https://www.newyorker.com/contributors/mavis-gallant"
         }
       }
     ],
-    "influenceNote": "Gallant renewed the international short story through precise, layered portraits of exile, class, and everyday performance."
+    "factSources": [
+      {
+        "label": "The Paris Review, Gallant interview",
+        "url": "https://www.theparisreview.org/interviews/838/the-art-of-fiction-no-160-mavis-gallant"
+      },
+      {
+        "label": "JSTOR Daily, Remembering Mavis Gallant",
+        "url": "https://daily.jstor.org/remembering-mavis-gallant/"
+      },
+      {
+        "label": "The New Yorker, Gallant archive",
+        "url": "https://www.newyorker.com/contributors/mavis-gallant"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Mavis Leslie de Trafford Young",
+        "born": "August 11, 1922, Montreal, Quebec",
+        "died": "February 18, 2014, Paris, France",
+        "nationality": "Canadian",
+        "education": "Schools in Canada and the United States, including French-language convent schooling",
+        "knownFor": "Short fiction about Montreal, postwar Europe and lives across borders"
+      },
+      "concepts": [
+        {
+          "term": "Displacement",
+          "text": "Her characters can be outsiders in a foreign city or in a family that assumes they belong. Watch how letters, passports and invitations set the terms of belonging."
+        },
+        {
+          "term": "Memory as a social act",
+          "text": "A memory can defend someone’s status, excuse a choice or make it possible to face an old hurt. Gallant quietly lets another version of the same event enter the conversation."
+        },
+        {
+          "term": "Comedy of manners",
+          "text": "A guest who gets the French wrong, a carefully worded invitation or a misplaced confidence can expose class and power in a few lines."
+        }
+      ],
+      "lifeDetails": [
+        {
+          "heading": "A reporter’s deadline for herself",
+          "text": "While working at the Montreal Standard, Gallant set herself a deadline to leave journalism by thirty. She resigned in 1950 and gave herself two years in Europe to see whether fiction could support her.",
+          "source": {
+            "label": "The Paris Review, Gallant interview",
+            "url": "https://www.theparisreview.org/interviews/838/the-art-of-fiction-no-160-mavis-gallant"
+          }
+        },
+        {
+          "heading": "From a pawned typewriter to a short story",
+          "text": "The Madrid diary records giving English lessons and pawning possessions while she waited to be paid. She later turned those lean years into “When We Were Nearly Young,” which is included in The Selected Stories.",
+          "source": {
+            "label": "The New Yorker, Fact Into Fiction",
+            "url": "https://www.newyorker.com/books/double-take/mavis-gallant-fact-into-fiction"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "Gallant’s selection lets you move between the Montreal of her youth and the cities of her adult life. Reading a story from each setting side by side makes the shifts in her voice especially clear.",
+        "works": [
+          {
+            "title": "The Selected Stories",
+            "focus": "Pair the social comedy of “The Other Paris” with Linnet Muir’s account of making a living in “In Youth Is Pleasure.”"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Where to go after the selection",
+          "items": [
+            {
+              "label": "Home Truths",
+              "text": "The 1981 Canadian selection collects stories set in or connected to Canada, including those about Linnet Muir. It won the Governor General’s Award for fiction.",
+              "source": {
+                "label": "University of Toronto Libraries, Gallant papers",
+                "url": "https://discoverarchives.library.utoronto.ca/downloads/mavis-gallant-papers.pdf"
+              }
+            },
+            {
+              "label": "Paris Stories",
+              "text": "Ondaatje’s later selection stays with the European settings. It offers a concentrated way to read Gallant on expatriate circles and the afterlife of war.",
+              "source": {
+                "label": "New York Review Books, Paris Stories",
+                "url": "https://www.nyrb.com/products/paris-stories"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Paris Review, Gallant interview",
+          "url": "https://www.theparisreview.org/interviews/838/the-art-of-fiction-no-160-mavis-gallant"
+        },
+        {
+          "label": "The New Yorker, Gallant’s Madrid diary",
+          "url": "https://www.newyorker.com/magazine/2012/07/09/the-hunger-diaries"
+        },
+        {
+          "label": "The New Yorker, Gallant archive",
+          "url": "https://www.newyorker.com/contributors/mavis-gallant"
+        },
+        {
+          "label": "University of Toronto Libraries, Gallant papers",
+          "url": "https://discoverarchives.library.utoronto.ca/downloads/mavis-gallant-papers.pdf"
+        },
+        {
+          "label": "Penguin Random House, selection and contents",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781101907634"
+        },
+        {
+          "label": "New York Review Books, Paris Stories",
+          "url": "https://www.nyrb.com/products/paris-stories"
+        }
+      ],
+      "workHighlights": "Notice what characters have to pay for, how adults speak around children and who is allowed to describe a place as home."
+    }
   },
   "Michael Ondaatje": {
-    "born": "Born 12 September 1943 in Colombo, Ceylon (now Sri Lanka).",
-    "lifeNote": "Ondaatje moved to Canada as a teenager and began his literary career as a poet. His fiction often combines archival history with invention and lyrical fragments.",
+    "born": "1943, Ceylon (now Sri Lanka)",
+    "lifeNote": "Ondaatje spent part of his childhood and adolescence in England before moving to Canada in 1962. He published poetry in the 1960s and developed a body of work across novels, memoir, poetry and writing about film.",
+    "influenceNote": "Family storytelling, archival photographs and voices preserved in interviews all feed his work. His books let distinct accounts of the same place or event sit beside each other, leaving the reader to hear where they agree and diverge.",
+    "signatureThemes": [
+      "Migration and belonging",
+      "Memory and storytelling",
+      "War and empire",
+      "Labor and hidden histories"
+    ],
     "funFacts": [
       {
-        "kind": "A poet before a novelist",
-        "text": "Ondaatje first won critical attention as a poet, with The Collected Works of Billy the Kid among his early landmarks.",
+        "kind": "He wrote poetry before he wrote novels",
+        "text": "Coach House Press published his first volume, The Dainty Monsters, in 1967. The poems, documents and voices in The Collected Works of Billy the Kid already show how much he could do with gaps between fragments.",
         "source": {
-          "label": "Academy of American Poets",
-          "url": "https://poets.org/poet/michael-ondaatje"
+          "label": "Harry Ransom Center, Ondaatje papers",
+          "url": "https://txarchives.org/uthrc/finding_aids/01447.xml"
         }
       },
       {
-        "kind": "The English Patient won the Booker",
-        "text": "His 1992 novel shared the Booker Prize and later inspired the Academy Award-winning film.",
+        "kind": "A collaboration grew out of the cutting room",
+        "text": "After seeing how Walter Murch worked on the film of The English Patient, Ondaatje interviewed him at length. Those conversations became a 2002 book about the art of film editing.",
         "source": {
-          "label": "The Booker Prizes",
-          "url": "https://thebookerprizes.com/the-booker-library/authors/michael-ondaatje"
+          "label": "Harry Ransom Center, Ondaatje papers",
+          "url": "https://txarchives.org/uthrc/finding_aids/01447.xml"
         }
       },
       {
-        "kind": "A city’s hidden builders",
-        "text": "In the Skin of a Lion recovers the immigrant workers who built Toronto’s early infrastructure.",
+        "kind": "He chose Mavis Gallant’s Paris Stories",
+        "text": "Ondaatje selected the stories and wrote the introduction for New York Review Books’ 2002 edition. The book opens another route into Gallant’s fiction about people living away from home.",
         "source": {
-          "label": "Academy of American Poets",
-          "url": "https://poets.org/poet/michael-ondaatje"
+          "label": "New York Review Books, Paris Stories",
+          "url": "https://www.nyrb.com/products/paris-stories"
         }
       }
     ],
-    "influenceNote": "Ondaatje brought poetic compression and collage to historical fiction, making migration and overlooked lives central to the narrative."
+    "factSources": [
+      {
+        "label": "Harry Ransom Center, Ondaatje papers",
+        "url": "https://txarchives.org/uthrc/finding_aids/01447.xml"
+      },
+      {
+        "label": "New York Review Books, Paris Stories",
+        "url": "https://www.nyrb.com/products/paris-stories"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Philip Michael Ondaatje",
+        "born": "1943, Ceylon (now Sri Lanka)",
+        "nationality": "Sri Lankan-born Canadian",
+        "knownFor": "Poetry, historical novels, family memoir and writing on film editing"
+      },
+      "concepts": [
+        {
+          "term": "Montage",
+          "text": "A scene can cut to another period on the strength of a shared detail. The link may be a voice, an object or a gesture whose meaning shifts in the second scene."
+        },
+        {
+          "term": "Reading the archive",
+          "text": "Ondaatje gives drawings, records and photographs a place beside stories people tell. In his Toronto novel, they give different answers about whose work made the city."
+        },
+        {
+          "term": "Migration and names",
+          "text": "The books register what changes when a person crosses a border, enters a profession or receives a name from someone with power."
+        }
+      ],
+      "lifeDetails": [
+        {
+          "heading": "A childhood across three countries",
+          "text": "He left Ceylon for England in 1952 and moved to Canada in 1962. Sri Lanka reappears in the family accounts of Running in the Family and the landscapes of Handwriting.",
+          "source": {
+            "label": "Toronto Metropolitan University, Ondaatje profile",
+            "url": "https://library.torontomu.ca/asianheritage/authors/ondaatje/"
+          }
+        },
+        {
+          "heading": "Family stories had a theatrical streak",
+          "text": "He remembers his mother Doris as someone who could hold a room with a tall story. Running in the Family preserves something of that performance as it tries to recover a family past from anecdotes, family voices and travel.",
+          "source": {
+            "label": "Poetry Foundation, Gifts From Forgetfulness",
+            "url": "https://www.poetryfoundation.org/articles/1787359/gifts-from-forgetfulness"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "Start in Toronto for a city seen through the people who built it, or in Italy for four people living around a damaged villa. Hana and Caravaggio link the books, carrying pieces of one world into the other.",
+        "works": [
+          {
+            "title": "In the Skin of a Lion",
+            "focus": "Follow Patrick Lewis from rural Ontario to Toronto and watch other workers’ stories move into the foreground."
+          },
+          {
+            "title": "The English Patient",
+            "focus": "Watch who can read the patient’s story, the villa and the traces of war, and what each kind of reading misses."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Follow a thread beyond the two novels",
+          "items": [
+            {
+              "label": "Running in the Family",
+              "text": "For a return to Sri Lanka through family recollections, photographs and tall stories. The gaps between what people remember are part of the book’s form.",
+              "source": {
+                "label": "Poetry Foundation, Gifts From Forgetfulness",
+                "url": "https://www.poetryfoundation.org/articles/1787359/gifts-from-forgetfulness"
+              }
+            },
+            {
+              "label": "The Conversations",
+              "text": "For the film-editing questions behind some of Ondaatje’s literary interests. His exchanges with Walter Murch move from practical decisions about a cut to the ways an audience experiences time.",
+              "source": {
+                "label": "Harry Ransom Center, Ondaatje papers",
+                "url": "https://txarchives.org/uthrc/finding_aids/01447.xml"
+              }
+            },
+            {
+              "label": "Anil’s Ghost",
+              "text": "For a novel about trying to establish what happened in the midst of Sri Lanka’s civil war. It brings the question of what counts as evidence into the work of a forensic investigator.",
+              "source": {
+                "label": "Toronto Metropolitan University, Ondaatje profile",
+                "url": "https://library.torontomu.ca/asianheritage/authors/ondaatje/"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Harry Ransom Center, Ondaatje papers",
+          "url": "https://txarchives.org/uthrc/finding_aids/01447.xml"
+        },
+        {
+          "label": "Toronto Metropolitan University, Ondaatje profile",
+          "url": "https://library.torontomu.ca/asianheritage/authors/ondaatje/"
+        },
+        {
+          "label": "Poetry Foundation, Gifts From Forgetfulness",
+          "url": "https://www.poetryfoundation.org/articles/1787359/gifts-from-forgetfulness"
+        },
+        {
+          "label": "New York Review Books, Paris Stories",
+          "url": "https://www.nyrb.com/products/paris-stories"
+        },
+        {
+          "label": "The Booker Prizes, The English Patient",
+          "url": "https://thebookerprizes.com/the-booker-library/books/the-english-patient"
+        }
+      ],
+      "workHighlights": "Notice the working knowledge that organizes a scene, from how a person reads a tunnel or a room to how a nurse reads a body or a book."
+    }
   },
   "Margaret Laurence": {
     "born": "Born 18 July 1926 in Neepawa, Manitoba, Canada · died 5 January 1987 in Lakefield, Ontario.",

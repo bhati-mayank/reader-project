@@ -603,19 +603,19 @@
         "name": "Mavis Gallant",
         "country": "Canada",
         "region": "North America",
-        "biography": "Mavis Gallant was a Canadian short-story writer who spent much of her adult life in Paris and wrote with precision about exile, class, and social performance.",
+        "biography": "Mavis Gallant (1922–2014) grew up between languages and schools, worked as a reporter in Montreal, and moved to Europe in 1950 to write fiction. From Paris she wrote in English about postwar Europe and the Canadian settings she knew as a child and young reporter.",
         "literary_period": "20th-century Canadian literature",
-        "literary_style": "Elegant, observant short fiction, shifting perspective, irony, and tightly controlled detail.",
-        "influences": "Montreal, postwar Europe, journalism, and the modern short story.",
-        "major_themes": "Exile, class, identity, memory, and the fragile arrangements of social life.",
-        "historical_context": "Gallant wrote across Canadian and European settings during the postwar decades, often portraying expatriate communities.",
-        "why_they_matter": "Her stories expanded the geographic and psychological range of Canadian short fiction.",
-        "where_to_start": "The Selected Stories for a broad view of her craft."
+        "literary_style": "Shifting viewpoints, dry comedy, precisely observed manners and leaps in time that change the meaning of a remembered event.",
+        "influences": "Montreal journalism, a school life divided between French and English, and years spent living and traveling in postwar Europe.",
+        "major_themes": "Displacement, money and class, the stories families tell about themselves, and the private aftermath of public events.",
+        "historical_context": "Gallant observed postwar Europe from the position of a Canadian living abroad. Wartime Montreal and the refugees, expatriates and survivors of postwar Europe supply very different settings for her fiction.",
+        "why_they_matter": "She made the short story large enough to contain the afterlife of a war or a family’s migrations, beginning with details as small as a meal, a nickname or a letter.",
+        "where_to_start": "Read “The Other Paris” and “In Youth Is Pleasure” in The Selected Stories. Then try the ghost reports of “From the Fifteenth District” for a change of register."
       },
       "books": [
         {
           "title": "The Selected Stories",
-          "description": "A wide-ranging collection brings together stories of expatriates, families, and strangers navigating social worlds in Canada and Europe.",
+          "description": "Fifty-two stories move from Montreal to postwar Europe, where a romance, a conversation or a glimpse of someone else’s childhood can change the story a person tells about home.",
           "genres": [
             "Literary Fiction"
           ],
@@ -623,23 +623,27 @@
             "Emotional"
           ],
           "content": {
-            "about": "A selection of Gallant’s short fiction, attentive to the hidden tensions beneath polite conversation.",
-            "story_behind": "The 1996 collection gathers 52 stories, spanning decades of Gallant’s work and giving readers a substantial overview of her career.",
+            "about": "Gallant’s own selection includes some of her funniest social portraits and some of her most formally unusual stories, from Linnet Muir’s Montreal recollections to a report on hauntings.",
+            "story_behind": "The 1996 Canadian selection collects fifty-two stories and opens with a preface by Gallant. The first US edition appeared as The Collected Stories of Mavis Gallant.",
             "historical_context": "Gallant published many stories in The New Yorker after moving to Paris in the 1950s.",
             "author_bio": "Mavis Gallant was a Canadian writer of short stories who lived for decades in Paris.",
-            "atmosphere": "Elegant, ironic, and observant.",
-            "pacing": "Each story stands alone, with meaning often arriving obliquely.",
-            "difficulty": "Moderate; social context and carefully withheld information matter.",
-            "length": "Story collection."
+            "atmosphere": "Wry, intimate and alert to the unease under polite conversation.",
+            "pacing": "Individual stories are compact. A sentence or detail can reach back across decades.",
+            "difficulty": "Clear at the sentence level, with shifts of perspective and unspoken tensions that reward a second look.",
+            "length": "52 stories; 912 pages in the 2004 Bloomsbury paperback."
           },
           "themes": [
             {
               "theme": "Exile and belonging",
-              "description": "Characters try to build a sense of home in places where they remain outsiders."
+              "description": "People invent ways to call a place home while still living outside its habits and histories."
             },
             {
-              "theme": "Public face and private life",
-              "description": "Gallant reveals the unease beneath manners and social performance."
+              "theme": "Memory and self-invention",
+              "description": "A remembered scene can preserve a cherished story or undermine the version someone has relied on for years."
+            },
+            {
+              "theme": "Manners and money",
+              "description": "A meal, invitation or casual remark can expose who depends on whom."
             }
           ]
         }
@@ -650,19 +654,19 @@
         "name": "Michael Ondaatje",
         "country": "Canada",
         "region": "North America",
-        "biography": "Michael Ondaatje is a Sri Lankan-born Canadian novelist and poet whose fiction blends history, memory, lyricism, and fragmented storytelling.",
+        "biography": "Michael Ondaatje is a Sri Lankan-born Canadian poet, novelist and memoirist who lived in England before moving to Canada in 1962. His writing moves among family stories, documentary fragments and imagined voices, from the immigrant builders of Toronto to the occupants of a wartime Italian villa.",
         "literary_period": "Contemporary literature",
-        "literary_style": "Lyrical prose, collage, multiple perspectives, and poetic compression.",
-        "influences": "Poetry, film editing, oral histories, Sri Lankan and Canadian experience, and archival fragments.",
-        "major_themes": "Memory, migration, war, identity, love, and the stories that survive history.",
-        "historical_context": "Ondaatje writes across national histories and genres, often placing imagined lives beside documented events.",
-        "why_they_matter": "He brought a poet’s formal attention to the contemporary historical novel and to stories of migration and memory.",
-        "where_to_start": "The English Patient for layered wartime history; In the Skin of a Lion for immigrant Toronto."
+        "literary_style": "Poetic compression and montage, with scenes linked by recurring gestures, images or objects across gaps in time.",
+        "influences": "Poetry, family storytelling, oral histories, documentary photographs and the choices editors make in the cutting room.",
+        "major_themes": "Migration, memory, work, love, war and the histories people carry with them.",
+        "historical_context": "His novels bring national histories down to the scale of people making a living, caring for someone or trying to find out what happened. The stories cross early Toronto, wartime Europe and North Africa, and Sri Lanka.",
+        "why_they_matter": "He shows how a novel can bring records, rumors and lived memories together while giving readers room to discover who has been left outside a familiar history.",
+        "where_to_start": "Start with In the Skin of a Lion for Toronto’s bridges and workers, or The English Patient for four lives converging in a wartime villa."
       },
       "books": [
         {
           "title": "The English Patient",
-          "description": "Four people inhabit an abandoned Italian villa near the end of World War II, while a badly burned patient’s past slowly emerges.",
+          "description": "Four people occupy a damaged Italian villa near the end of World War II. As they care for one another, the burned patient’s account of desert exploration and wartime love opens questions about his identity.",
           "genres": [
             "Literary Fiction",
             "Historical Fiction"
@@ -671,29 +675,33 @@
             "Emotional"
           ],
           "content": {
-            "about": "A lyrical wartime novel about love, identity, memory, and the damage history leaves on individual lives.",
-            "story_behind": "Ondaatje’s novel took the Booker Prize in 1992 and later inspired the Academy Award-winning film adaptation.",
-            "historical_context": "Set near the end of World War II, the story moves among a desert expedition, a villa, and the lives of people caught in conflict.",
+            "about": "A nurse, a patient, a thief and a Sikh sapper share the improvised routines of the villa. Each carries a history the others understand only in pieces.",
+            "story_behind": "Ondaatje began with a conversation between a nurse and a burned man. From there the novel grew into a story spanning Italy, North Africa and wartime England.",
+            "historical_context": "The story moves between the end of war in Italy and the patient’s memories of desert expeditions and the North African campaign.",
             "author_bio": "Michael Ondaatje is a Sri Lankan-born Canadian novelist and poet.",
-            "atmosphere": "Lyrical, intimate, and atmospheric.",
-            "pacing": "Fragmented and multi-voiced, moving through memories and testimony.",
-            "difficulty": "Moderate; timelines and identities unfold gradually.",
+            "atmosphere": "Intimate, watchful and suspended between the war and whatever comes after it.",
+            "pacing": "The villa provides a recurring point of return as scenes cut to earlier times and different narrators.",
+            "difficulty": "Moderate to demanding. Identities and timelines become clear by accumulation.",
             "length": "Medium."
           },
           "themes": [
             {
-              "theme": "Identity and history",
-              "description": "The novel asks how identity survives when names and national loyalties become uncertain."
+              "theme": "Identity and empire",
+              "description": "The names people give one another carry claims about who belongs and who can be trusted."
             },
             {
-              "theme": "Love amid war",
-              "description": "Private attachments persist inside a world damaged by conflict."
+              "theme": "Ways of caring",
+              "description": "Reading aloud, tending a body and making a room safe give the occupants different ways to look after each other."
+            },
+            {
+              "theme": "Memory and evidence",
+              "description": "A book filled with notes and scraps holds a history that no one person can recount in full."
             }
           ]
         },
         {
           "title": "In the Skin of a Lion",
-          "description": "The lives of immigrant workers, an actress, and a bridge builder intersect as Toronto grows in the early 20th century.",
+          "description": "A search for a vanished millionaire brings Patrick Lewis into the lives of the people building Toronto’s bridges, tunnels and waterworks in the early twentieth century.",
           "genres": [
             "Literary Fiction",
             "Historical Fiction"
@@ -702,23 +710,27 @@
             "Emotional"
           ],
           "content": {
-            "about": "A layered novel about labor, migration, art, and the people omitted from official histories.",
-            "story_behind": "Ondaatje drew on Toronto’s early infrastructure and immigrant histories, centering workers who built the city but rarely appear in its monuments.",
-            "historical_context": "The novel is set in Toronto from the 1910s into the 1930s, during rapid urban growth.",
+            "about": "Patrick’s search opens onto an ensemble of bridge builders, immigrant laborers and performers. Their work and relationships give the city a history that could be hard to find in its official records.",
+            "story_behind": "Ondaatje worked with civic records and immigrant oral histories, setting imagined lives beside documented figures and Toronto landmarks.",
+            "historical_context": "Early twentieth-century Toronto expanded across the Don Valley and out toward Lake Ontario. The Prince Edward Viaduct and the city’s waterworks give the novel physical points of reference.",
             "author_bio": "Michael Ondaatje is a Canadian novelist and poet whose work often recovers hidden histories.",
-            "atmosphere": "Lyrical, restless, and vivid.",
-            "pacing": "Episodic, with characters and histories gradually converging.",
-            "difficulty": "Moderate; the structure is associative rather than strictly chronological.",
+            "atmosphere": "Intimate and restless, alternating the darkness of work sites with the public life of a growing city.",
+            "pacing": "Episodes often begin at a distance from the previous chapter before people and places reappear.",
+            "difficulty": "Moderate to demanding. Follow the voices and recurring images as the chronology comes together.",
             "length": "Medium."
           },
           "themes": [
             {
-              "theme": "Invisible labor",
-              "description": "The story restores attention to workers whose effort shaped the city."
+              "theme": "Labor and civic memory",
+              "description": "The bridge and tunnel survive in public view. The novel asks whose skills and sacrifices their histories preserve."
             },
             {
               "theme": "Migration and belonging",
-              "description": "Characters make lives in a city that does not always recognize them."
+              "description": "Workplaces, boarding rooms and gatherings become places to make a community across languages."
+            },
+            {
+              "theme": "Performance and storytelling",
+              "description": "Theatre and remembered stories let people claim attention a civic record might never have given them."
             }
           ]
         }

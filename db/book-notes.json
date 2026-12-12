@@ -3255,88 +3255,395 @@
     ]
   },
   "The Selected Stories": {
-    "synopsis": "This substantial collection brings together 52 stories from across Gallant’s career, spanning Canada, France, and expatriate communities.",
+    "synopsis": "In fifty-two stories chosen by Gallant, people try to make a life across borders, in families, hotels and offices where everyone has a different idea of what belonging costs. A remembered street scene or a sentence spoken at dinner can rearrange an entire relationship.",
     "titleNote": {
-      "text": "The Selected Stories is an editorial collection title, not one original story title; its breadth offers an entry into Gallant’s decades of short fiction.",
+      "text": "The 1996 selection was published as The Selected Stories of Mavis Gallant in Canada and The Collected Stories of Mavis Gallant in the United States. Gallant chose the fifty-two stories herself and wrote its preface.",
       "source": {
-        "label": "The New Yorker story text",
-        "url": "https://www.newyorker.com/magazine/1962/03/03/the-cost-of-living"
+        "label": "Penguin Random House, selection and contents",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781101907634"
       }
     },
     "quote": {
-      "text": "Louise, my sister, talked to Sylvie Laval",
-      "attribution": "Opening words of “The Cost of Living”",
+      "text": "the Seine, moonlight, barrows of violets, acacias in flower",
+      "attribution": "Mavis Gallant, “The Other Paris”",
+      "note": "From the opening paragraph of the story as first published in The New Yorker. Carol imagines the Paris in which her engagement should have happened.",
       "source": {
-        "label": "The New Yorker story text",
-        "url": "https://www.newyorker.com/magazine/1962/03/03/the-cost-of-living"
+        "label": "The New Yorker, The Other Paris",
+        "url": "https://www.newyorker.com/magazine/1953/04/11/the-other-paris"
       }
     },
     "notes": [
       {
-        "label": "Fifty-two stories",
-        "text": "The 1996 collection gathers stories from across Gallant’s career.",
+        "label": "Fifty-two stories chosen by Gallant",
+        "text": "The anthology brings together stories from more than four decades of work and includes a preface by Gallant about how she came to write. The Bloomsbury paperback runs to 912 pages, and the stories reward reading a few at a time.",
         "source": {
-          "label": "Penguin Random House Canada",
-          "url": "https://www.penguinrandomhouse.ca/books/57663/the-selected-stories-of-mavis-gallant-by-mavis-gallant/9781551996349"
+          "label": "Bloomsbury, The Selected Stories",
+          "url": "https://www.bloomsbury.com/in/selected-stories-of-mavis-gallant-9780747568063/"
+        }
+      },
+      {
+        "label": "From the Fifteenth District",
+        "text": "An epidemic of hauntings comes to the police in the form of three complaints. Gallant tells the uncanny story in the voice of a municipal report, turning the formality of paperwork into part of the joke.",
+        "source": {
+          "label": "The New Yorker, From the Fifteenth District",
+          "url": "https://www.newyorker.com/magazine/1978/10/30/from-the-fifteenth-district"
+        }
+      },
+      {
+        "label": "The Ice Wagon Going Down the Street",
+        "text": "In Toronto, Peter Frazier recalls a Geneva colleague, Agnes Brusen. The ice wagon belongs to her childhood. Watch how a memory briefly glimpsed through someone else’s account can compete with Peter’s own version of his life.",
+        "source": {
+          "label": "The New Yorker, The Ice Wagon Going Down the Street",
+          "url": "https://www.newyorker.com/magazine/1963/12/14/the-ice-wagon-going-down-the-street"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1996",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Selected short fiction",
+        "language": "English"
+      },
+      "setting": "Montreal, Paris and other Canadian and European settings across the mid-to-late twentieth century",
+      "distinctiveForm": "The book moves among remembered childhoods, close third-person narration and a police-style report. Gallant changes how much a voice will admit, so a story can pivot when a familiar detail comes back with a different meaning.",
+      "readingNote": "Start with “The Other Paris” for the comedy of expectation, then read “In Youth Is Pleasure” for Linnet’s Montreal. Try “The Ice Wagon Going Down the Street” next and track which memories Peter volunteers and which details he has to hear from someone else.",
+      "connections": "For a shorter path through her European fiction, try Paris Stories, selected by Michael Ondaatje. Home Truths: Selected Canadian Stories gives the Montreal pieces room to sit beside other Canadian settings.",
+      "suggestedTags": [
+        "Short fiction",
+        "Expatriate life",
+        "Memory",
+        "Social comedy",
+        "Postwar Europe"
+      ],
+      "sections": [
+        {
+          "heading": "Start with these stories",
+          "items": [
+            {
+              "label": "The Other Paris",
+              "text": "An American office worker expects romance to announce itself in moonlight and violets. Gallant starts inside that fantasy, then lets the practical circumstances of the engagement come into focus.",
+              "source": {
+                "label": "The New Yorker, The Other Paris",
+                "url": "https://www.newyorker.com/magazine/1953/04/11/the-other-paris"
+              }
+            },
+            {
+              "label": "In Youth Is Pleasure",
+              "text": "Follow Linnet Muir back to wartime Montreal. She keeps track of what it costs to live independently, and her sharp account of the people who expect to supervise her gives the story much of its bite.",
+              "source": {
+                "label": "The New Yorker, In Youth Is Pleasure",
+                "url": "https://www.newyorker.com/magazine/1975/11/24/in-youth-is-pleasure"
+              }
+            },
+            {
+              "label": "The Moslem Wife",
+              "text": "At a hotel in the south of France, Netta overhears the nickname that supplies the title. Notice who assigns it, what the speaker thinks he knows about her, and how much of the hotel’s life depends on her work.",
+              "source": {
+                "label": "The New Yorker, The Moslem Wife",
+                "url": "https://www.newyorker.com/magazine/1976/08/23/the-moslem-wife"
+              }
+            },
+            {
+              "label": "When We Were Nearly Young",
+              "text": "Gallant drew on the lean months in her Madrid diary for this story. Read the diary alongside the fiction and see how drastically a writer can rearrange her own experience.",
+              "source": {
+                "label": "The New Yorker, Fact Into Fiction",
+                "url": "https://www.newyorker.com/books/double-take/mavis-gallant-fact-into-fiction"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "Editions and companion reading",
+          "items": [
+            {
+              "label": "A Canadian and an American title",
+              "text": "The US book’s title uses Collected Stories. Its contents still represent a selection, and the 1996 contents list is a practical way to check individual story titles across editions.",
+              "source": {
+                "label": "Indiana University Libraries, 1996 US edition contents",
+                "url": "https://iucat.iu.edu/iusb/4263441"
+              }
+            },
+            {
+              "label": "Ondaatje’s route through Europe",
+              "text": "For Paris Stories, Ondaatje selected Gallant stories set in France and elsewhere in Europe and supplied an introduction. Readers of both authors can see what he found in her handling of people away from home.",
+              "source": {
+                "label": "New York Review Books, Paris Stories",
+                "url": "https://www.nyrb.com/products/paris-stories"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bloomsbury, The Selected Stories",
+          "url": "https://www.bloomsbury.com/in/selected-stories-of-mavis-gallant-9780747568063/"
+        },
+        {
+          "label": "Penguin Random House, selection and contents",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781101907634"
+        },
+        {
+          "label": "Indiana University Libraries, 1996 US edition contents",
+          "url": "https://iucat.iu.edu/iusb/4263441"
+        },
+        {
+          "label": "The New Yorker, The Other Paris",
+          "url": "https://www.newyorker.com/magazine/1953/04/11/the-other-paris"
+        },
+        {
+          "label": "New York Review Books, Paris Stories",
+          "url": "https://www.nyrb.com/products/paris-stories"
+        }
+      ]
+    }
   },
   "The English Patient": {
-    "synopsis": "Four people share an Italian villa near the end of World War II while the identity and memories of a burned patient gradually emerge.",
+    "synopsis": "Near the end of the Second World War, a Canadian nurse stays with a badly burned patient in a damaged Italian villa. A Canadian thief and a Sikh bomb-disposal specialist join them. Their routines in the villa open onto accounts of desert exploration, love, espionage and war that none of the four can tell in full.",
     "titleNote": {
-      "text": "The title reflects how the patient is identified by others, while the novel steadily unsettles the assumption that a national label can tell his whole story.",
+      "text": "The people at the villa have a working description for their patient. His voice, memories and possessions give them other leads, making the title’s apparent certainty part of the novel’s opening puzzle.",
       "source": {
-        "label": "Publisher excerpt",
-        "url": "https://www.va.gov/WHOLEHEALTHLIBRARY/docs/4-The-English-Patient-USE.pdf"
+        "label": "Penguin Random House, The English Patient reading guide",
+        "url": "https://www.penguinrandomhouse.com/books/124597/the-english-patient-by-michael-ondaatje-introduction-by-pico-iyer/9780307700872/readers-guide/"
       }
     },
     "quote": {
-      "text": "She stands up in the garden where she has been working",
-      "attribution": "Opening sentence",
+      "text": "She stands up in the garden where she has been working and looks into the distance.",
+      "attribution": "Michael Ondaatje, opening of “The Villa”",
+      "note": "Hana is in the garden of the Italian villa. The first sentence begins outside the patient’s room.",
       "source": {
-        "label": "Publisher excerpt",
-        "url": "https://www.va.gov/WHOLEHEALTHLIBRARY/docs/4-The-English-Patient-USE.pdf"
+        "label": "U.S. Department of Veterans Affairs, opening excerpt",
+        "url": "https://www.va.gov/WHOLEHEALTHLIBRARY/docs/4-The-English-Patient-USE.pdf#page=1"
       }
     },
     "notes": [
       {
-        "label": "A Booker Prize and a film",
-        "text": "The novel won the 1992 Booker Prize and was adapted into the 1996 film that won nine Academy Awards.",
+        "label": "It began with two people talking",
+        "text": "Ondaatje remembers beginning with a nighttime conversation between a nurse and a man burned in a crash. The novel grew outward from that encounter into the four lives at the villa and the desert histories that reach it.",
         "source": {
-          "label": "The Booker Prizes",
-          "url": "https://thebookerprizes.com/the-booker-library/authors/michael-ondaatje"
+          "label": "The Guardian, Ondaatje on writing The English Patient",
+          "url": "https://www.theguardian.com/books/2018/jul/09/michael-ondaatje-interview-the-english-patient-golden-booker"
+        }
+      },
+      {
+        "label": "A shared Booker, then a public vote",
+        "text": "The novel shared the 1992 Booker Prize with Barry Unsworth’s Sacred Hunger. In 2018 the public chose it from a shortlist of five past winners for the one-off Golden Man Booker.",
+        "source": {
+          "label": "The Booker Prizes, The English Patient",
+          "url": "https://thebookerprizes.com/the-booker-library/books/the-english-patient"
+        }
+      },
+      {
+        "label": "From the novel to the cutting room",
+        "text": "Anthony Minghella’s adaptation won nine Oscars. Walter Murch won two of them, for film editing and sound.",
+        "source": {
+          "label": "Academy of Motion Picture Arts and Sciences, 1997 awards",
+          "url": "https://www.oscars.org/oscars/ceremonies/1997/memorable-moments"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1992",
+        "firstPublisher": "McClelland & Stewart, Toronto (Canadian edition)",
+        "genreForm": "Historical novel",
+        "language": "English"
+      },
+      "setting": "A villa near Florence at the end of the Second World War; memories extend to North Africa and wartime England",
+      "distinctiveForm": "The villa anchors a story that cuts across rooms, years and continents. A copy of Herodotus stuffed with notes and scraps becomes a model for the novel’s own way of holding multiple histories in one place.",
+      "readingNote": "Keep the four people in view as the story cuts away from the villa. Notice what Hana reads, what Kip sees in a room that others miss and what Caravaggio wants from a conversation. Scenes gain a different weight as you learn whose memories brought you there.",
+      "reception": "Joint winner of the 1992 Booker Prize with Sacred Hunger. The 1996 film won nine Academy Awards, including Best Picture. In 2018 readers voted the novel the Golden Man Booker winner.",
+      "connections": "Hana and Caravaggio also appear in In the Skin of a Lion. Reading both shows how people shaped by Toronto’s earlier history carry it, sometimes only in fragments, into the Italian villa.",
+      "suggestedTags": [
+        "Second World War",
+        "Memory",
+        "Empire",
+        "North Africa",
+        "Italy"
+      ],
+      "sections": [
+        {
+          "heading": "Objects worth following",
+          "items": [
+            {
+              "label": "A personal archive inside Herodotus",
+              "text": "The patient’s battered volume incorporates his own papers and observations. Keep track of who reads from other people’s books and what a reader can discover by holding a book beside what its owner remembers.",
+              "source": {
+                "label": "Penguin Random House, The English Patient reading guide",
+                "url": "https://www.penguinrandomhouse.com/books/124597/the-english-patient-by-michael-ondaatje-introduction-by-pico-iyer/9780307700872/readers-guide/"
+              }
+            },
+            {
+              "label": "The different ways of reading a room",
+              "text": "Hana tends bodies, Caravaggio looks for what people hide, and Kip has learned to recognize the traces a retreating army might leave behind. The same building holds a different history for each of them.",
+              "source": {
+                "label": "Penguin Random House, The English Patient reading guide",
+                "url": "https://www.penguinrandomhouse.com/books/124597/the-english-patient-by-michael-ondaatje-introduction-by-pico-iyer/9780307700872/readers-guide/"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "The novel and the film",
+          "items": [
+            {
+              "label": "Two ways to enter the villa",
+              "text": "The film gives the desert relationship more space. When returning to the book, follow how much of its attention goes to Hana and Kip, whose relationship carries questions the villa’s other stories leave open.",
+              "source": {
+                "label": "The Booker Prizes, The English Patient",
+                "url": "https://thebookerprizes.com/the-booker-library/books/the-english-patient"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Morgan Library & Museum, 1992 Canadian edition",
+          "url": "https://www.themorgan.org/printed-books/307727"
+        },
+        {
+          "label": "Penguin Random House, The English Patient reading guide",
+          "url": "https://www.penguinrandomhouse.com/books/124597/the-english-patient-by-michael-ondaatje-introduction-by-pico-iyer/9780307700872/readers-guide/"
+        },
+        {
+          "label": "U.S. Department of Veterans Affairs, opening excerpt",
+          "url": "https://www.va.gov/WHOLEHEALTHLIBRARY/docs/4-The-English-Patient-USE.pdf#page=1"
+        },
+        {
+          "label": "The Booker Prizes, The English Patient",
+          "url": "https://thebookerprizes.com/the-booker-library/books/the-english-patient"
+        },
+        {
+          "label": "The Guardian, Ondaatje on writing The English Patient",
+          "url": "https://www.theguardian.com/books/2018/jul/09/michael-ondaatje-interview-the-english-patient-golden-booker"
+        },
+        {
+          "label": "Academy of Motion Picture Arts and Sciences, 1997 awards",
+          "url": "https://www.oscars.org/oscars/ceremonies/1997/memorable-moments"
+        },
+        {
+          "label": "Harry Ransom Center, Ondaatje papers",
+          "url": "https://txarchives.org/uthrc/finding_aids/01447.xml"
+        }
+      ]
+    }
   },
   "In the Skin of a Lion": {
-    "synopsis": "A bridge builder and other immigrant workers shape Toronto’s growth in the early 20th century, though official history rarely remembers them.",
+    "synopsis": "Patrick Lewis comes to 1920s Toronto, where a job searching for a vanished millionaire and work tunneling under Lake Ontario bring him into contact with bridge builders, actors and immigrant workers. Their stories gradually take over the map of a city whose public history remembers other names.",
     "titleNote": {
-      "text": "The title evokes exposure and vulnerability; Ondaatje’s novel places workers inside the city’s physical history and asks whose labor remains visible.",
+      "text": "The title comes from the novel’s epigraph from the Epic of Gilgamesh. The image enters as a gesture of grief for a friend, giving Patrick’s encounters with other people’s stories a much older echo.",
       "source": {
-        "label": "Cornell University research on the novel",
-        "url": "https://ecommons.cornell.edu/server/api/core/bitstreams/a6313f4c-e7ed-4253-8c78-ff081a332945/content"
+        "label": "Studies in Canadian Literature, the Gilgamesh epigraph",
+        "url": "https://journals.lib.unb.ca/index.php/SCL/article/download/8175/9232?inline=1"
       }
     },
     "quote": {
-      "text": "This is a story",
-      "attribution": "Opening words",
+      "text": "If he is awake early enough the boy sees the men walk past the farmhouse down First Lake Road.",
+      "attribution": "Michael Ondaatje, Chapter One, “Little Seeds”",
+      "note": "The opening of the chapter as reproduced in the authorized excerpt. The boy is Patrick, watching men on their way to work.",
       "source": {
-        "label": "Cornell University research on the novel",
-        "url": "https://ecommons.cornell.edu/server/api/core/bitstreams/a6313f4c-e7ed-4253-8c78-ff081a332945/content"
+        "label": "VPM/NPR, authorized Chapter One excerpt",
+        "url": "https://www.vpm.org/npr-news/2009-05-12/excerpt-in-the-skin-of-a-lion/"
       }
     },
     "notes": [
       {
-        "label": "The city’s hidden builders",
-        "text": "Ondaatje centers workers who built Toronto’s bridges and infrastructure but were left out of official accounts.",
+        "label": "The millionaire really vanished",
+        "text": "Theatre owner Ambrose Small disappeared in December 1919 after he and his wife sold their theatre chain. In the novel, Patrick is hired to look for him, giving Ondaatje a way into the city’s private rooms and public works.",
         "source": {
-          "label": "Academy of American Poets",
-          "url": "https://poets.org/poet/michael-ondaatje"
+          "label": "Dictionary of Canadian Biography, Ambrose Small",
+          "url": "https://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html"
+        }
+      },
+      {
+        "label": "Read the bridge scene on the bridge",
+        "text": "In 2009, Project Bookmark Canada installed its first literary plaque at Toronto’s Bloor Street Viaduct. It carries a passage set on the bridge, within walking distance of the structure that gave the fiction its setting.",
+        "source": {
+          "label": "Project Bookmark Canada, Bookmark No. 1",
+          "url": "https://www.projectbookmarkcanada.ca/bookmarks-1-5"
+        }
+      },
+      {
+        "label": "The archive could count sand",
+        "text": "Ondaatje found construction records rich in material detail and thin on the workers themselves. He also listened to immigrant oral histories, which gave him another way to imagine the city that the official records described.",
+        "source": {
+          "label": "University of Manitoba, Ondaatje’s archival research",
+          "url": "https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/271e8096-de46-4025-95fb-64fcd8357f51/content#page=59"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1987",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Historical novel",
+        "language": "English"
+      },
+      "setting": "Rural Ontario, then Toronto during the building of its bridges, tunnels and waterworks in the early twentieth century",
+      "creationStory": "The infrastructure research and immigrant oral histories gave Ondaatje different kinds of evidence. The novel lets named engineers and real projects share space with the partly imagined lives that made the work possible.",
+      "distinctiveForm": "An episode that seems to belong to one person can turn out to be the beginning of another person’s story. The opening frame makes the act of telling part of the plot, and chapters circle back to earlier images from new viewpoints.",
+      "readingNote": "Follow the bridge, water and light as they recur. Keep a loose sense of who is telling each episode, especially when the narrative moves from Patrick to Nicholas Temelcoff. Some connections become visible several chapters after the people first appear.",
+      "connections": "Hana and Caravaggio return in The English Patient. Reading Toronto first gives their later encounters a longer history, and either novel can be read on its own.",
+      "suggestedTags": [
+        "Toronto",
+        "Immigration",
+        "Labor",
+        "Oral history",
+        "Urban history"
+      ],
+      "sections": [
+        {
+          "heading": "Walk through the novel’s Toronto",
+          "items": [
+            {
+              "label": "A bridge with room for a future subway",
+              "text": "The Prince Edward Viaduct was built with a lower deck that could carry an eventual rail line. Toronto’s city archives show how the crossing was planned and built, and readers can see the steelwork that frames the novel’s bridge chapter.",
+              "source": {
+                "label": "City of Toronto Archives, Prince Edward Viaduct",
+                "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/online-exhibits/web-exhibits/web-exhibits-architecture-infrastructure/bridging-the-don-the-prince-edward-viaduct/"
+              }
+            },
+            {
+              "label": "A loss behind the title",
+              "text": "The Gilgamesh passage links the lion skin to mourning. Read the epigraph again after the novel’s episodes of public performance and private loss start to speak to each other.",
+              "source": {
+                "label": "Studies in Canadian Literature, the Gilgamesh epigraph",
+                "url": "https://journals.lib.unb.ca/index.php/SCL/article/download/8175/9232?inline=1"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, In the Skin of a Lion",
+          "url": "https://www.penguinrandomhouse.com/books/124591/in-the-skin-of-a-lion-by-michael-ondaatje/"
+        },
+        {
+          "label": "VPM/NPR, authorized Chapter One excerpt",
+          "url": "https://www.vpm.org/npr-news/2009-05-12/excerpt-in-the-skin-of-a-lion/"
+        },
+        {
+          "label": "City of Toronto Archives, Prince Edward Viaduct",
+          "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/online-exhibits/web-exhibits/web-exhibits-architecture-infrastructure/bridging-the-don-the-prince-edward-viaduct/"
+        },
+        {
+          "label": "Studies in Canadian Literature, the Gilgamesh epigraph",
+          "url": "https://journals.lib.unb.ca/index.php/SCL/article/download/8175/9232?inline=1"
+        },
+        {
+          "label": "Project Bookmark Canada, Bookmark No. 1",
+          "url": "https://www.projectbookmarkcanada.ca/bookmarks-1-5"
+        },
+        {
+          "label": "University of Manitoba, Ondaatje’s archival research",
+          "url": "https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/271e8096-de46-4025-95fb-64fcd8357f51/content#page=59"
+        }
+      ]
+    }
   },
   "The Stone Angel": {
     "synopsis": "At ninety, Hagar Shipley resists plans that would take away her independence. Conflict with her family brings back memories of marriage, motherhood, and the prairie town where she grew up.",
