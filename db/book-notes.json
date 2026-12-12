@@ -3542,7 +3542,17 @@
         "label": "Penguin Random House, Dear Life reading guide",
         "url": "https://www.penguinrandomhouse.com/books/209867/dear-life-by-alice-munro/readers-guide/"
       }
-    }
+    },
+    "notes": [
+      {
+        "label": "The last four pieces change the terms",
+        "text": "Munro groups the closing four works as Finale. She introduces them as autobiographical in feeling while qualifying their relation to literal fact. The distinction lets the reader encounter childhood memories while remaining attentive to the acts of reconstruction.",
+        "source": {
+          "label": "The last four pieces change the terms",
+          "url": "https://www.kirkusreviews.com/book-reviews/alice-munro/dear-life/"
+        }
+      }
+    ]
   },
   "The Moons of Jupiter": {
     "synopsis": "Eleven stories follow people whose loyalties change with age. In the title story, a writer visits her father in a Toronto hospital and later goes to a planetarium as she waits for news about him.",
@@ -4747,7 +4757,17 @@
       },
       "isbn": "9780811218702",
       "status": "attributed"
-    }
+    },
+    "notes": [
+      {
+        "label": "The book unfolds out of its box",
+        "text": "New Directions reproduced Carson’s handmade memorial for her brother as an accordion-fold book in a box. Photographs, scraps and a word-by-word engagement with Catullus’s elegy for his own brother turn the physical act of unfolding into part of the reading.",
+        "source": {
+          "label": "The book unfolds out of its box",
+          "url": "https://www.ndbooks.com/book/nox/"
+        }
+      }
+    ]
   },
   "Pedro Páramo": {
     "synopsis": "A son travels to the village of Comala to find the father he has never known, and encounters a place where memory and presence refuse to stay separate.",
@@ -20662,6 +20682,14 @@
           "label": "Biographical reference",
           "url": "https://www.poetryfoundation.org/poets/walt-whitman"
         }
+      },
+      {
+        "label": "The erotic poems stayed in",
+        "text": "Emerson urged Whitman to leave the sexually explicit Children of Adam poems out of the 1860 edition. Whitman retained them. Five years later the book’s reputation for indecency helped cost him his federal clerkship.",
+        "source": {
+          "label": "The erotic poems stayed in",
+          "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html"
+        }
       }
     ],
     "quote": {
@@ -21085,10 +21113,22 @@
         }
       },
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "The time shifts eventually came in different colors",
+        "text": "Faulkner wanted changes in narrative time marked with colored ink. In 2012 the Folio Society worked with two scholars to produce an edition that carried the idea into print. An expensive printing problem became part of the book’s long history of being read and decoded.",
+        "source": {
+          "label": "The time shifts eventually came in different colors",
+          "url": "https://www.abaa.org/articles/faulkner-in-color-special-edition-of-amp-039-the-sound-and-the-fury-amp-039"
+        }
       }
-    ]
+    ],
+    "quote": {
+      "text": "Through the fence, between the curling flower spaces, I could see them hitting.",
+      "attribution": "William Faulkner, ‘April Seventh, 1928’",
+      "source": {
+        "label": "Library of Congress, publisher-authorized excerpt",
+        "url": "https://catdir.loc.gov/catdir/samples/random051/90050274.html"
+      }
+    }
   },
   "As I Lay Dying": {
     "synopsis": "A rural family carries the body of its matriarch across Mississippi, each member narrating a different part of the journey.",
@@ -21102,10 +21142,22 @@
         }
       },
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "A novel between shifts at the power plant",
+        "text": "Faulkner drafted the book in about six weeks while working nights at a power plant. His later claim to have changed nothing belongs to his own telling of the feat. The surviving drafts give readers a way to examine the work behind that story.",
+        "source": {
+          "label": "A novel between shifts at the power plant",
+          "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner-introduction-by-jesmyn-ward/readers-guide/"
+        }
       }
-    ]
+    ],
+    "quote": {
+      "text": "Jewel and I come up from the field, following the path in single file.",
+      "attribution": "William Faulkner, first Darl section",
+      "source": {
+        "label": "University of Virginia, manuscript facsimile and transcription",
+        "url": "https://faulkner.iath.virginia.edu/media/resources/MANUSCRIPTS/AILDMS1.html"
+      }
+    }
   },
   "Absalom, Absalom!": {
     "synopsis": "The rise and collapse of a Southern family are reconstructed through layered, sometimes conflicting memories.",
@@ -21117,12 +21169,16 @@
           "label": "Biographical reference",
           "url": "https://www.nobelprize.org/prizes/literature/1949/faulkner/biographical/"
         }
-      },
-      {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
       }
-    ]
+    ],
+    "quote": {
+      "text": "From a little after two oclock until almost sundown of the long still hot weary dead September afternoon",
+      "attribution": "William Faulkner, chapter 1",
+      "source": {
+        "label": "Open Library, edition and opening passage",
+        "url": "https://openlibrary.org/books/OL17309595M/Absalom_Absalom%21"
+      }
+    }
   },
   "East of Eden": {
     "synopsis": "The Hamilton and Trask families make very different lives in California’s Salinas Valley. Rivalries across generations invite comparison with Cain and Abel, while the people living through them still have to decide what they owe to their families and what choices are theirs.",
@@ -21187,6 +21243,14 @@
           "label": "The Guardian, the surviving manuscript fragment",
           "url": "https://www.theguardian.com/books/2023/sep/29/john-steinbeck-of-mice-and-men-draft-eaten-by-dog-up-for-auction"
         }
+      },
+      {
+        "label": "His puppy ate the draft",
+        "text": "Toby, Steinbeck’s young dog, destroyed much of the first handwritten draft in 1936. A surviving fragment and the author’s later inscription about Toby preserve evidence of the episode. The book readers know was written after Steinbeck had to start over.",
+        "source": {
+          "label": "Steinbeck Institute, discussion guide and archival account",
+          "url": "https://www.steinbeckinstitute.org/doc/how-to-organize-a-steinbeck-book-or-film-discussion-group.pdf#page=32"
+        }
       }
     ],
     "quote": {
@@ -21220,21 +21284,36 @@
   },
   "The Left Hand of Darkness": {
     "synopsis": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
-    "notes": [
-      {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+    "notes": [],
+    "quote": {
+      "text": "I’ll make my report as if I told a story",
+      "attribution": "Ursula K. Le Guin, chapter 1",
+      "source": {
+        "label": "LitCharts, quotation with chapter locator",
+        "url": "https://www.litcharts.com/lit/the-left-hand-of-darkness/quotes"
       }
-    ]
+    }
   },
   "The Dispossessed": {
     "synopsis": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
     "notes": [
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "The revolutionary has her own story",
+        "text": "Le Guin also wrote The Day Before the Revolution about Odo, the woman whose ideas later shape the society on Anarres. The companion story moves the reader from an inherited doctrine back to a person’s life before a revolution.",
+        "source": {
+          "label": "Ursula K. Le Guin estate, companion reading",
+          "url": "https://www.ursulakleguin.com/dispossessed"
+        }
       }
-    ]
+    ],
+    "quote": {
+      "text": "There was a wall. It did not look important",
+      "attribution": "Ursula K. Le Guin, chapter 1",
+      "source": {
+        "label": "Gollancz, publisher quotation",
+        "url": "https://www.hachette.co.uk/titles/ursula-k-le-guin/the-dispossessed/9781473229495/"
+      }
+    }
   },
   "The Recognitions": {
     "quote": {"text": "What’s any artist but the dregs of his work?", "attribution": "William Gaddis, The Recognitions", "source": {"label": "LibQuotes, excerpt from The Recognitions", "url": "https://libquotes.com/william-gaddis/works/the-recognitions"}, "note": "The quotation locator reproduces this wording without an edition or page.", "status": "attributed"},
@@ -21648,8 +21727,23 @@
     "dossier":{"publication":{"firstPublication":1972,"firstPublisher":"Random House","genreForm":"Mythic fiction; metafiction; experimental novella cycle","language":"English"},"titleOrigin":"In Greek mythology the Chimera combines different animal parts. The title offers a compact image for a book made from three distinct but interrelated narratives.","creationStory":"Barth brings ancient myth into contact with a modern writer's anxieties about originality, artistic exhaustion, and the need to keep telling stories.","distinctiveForm":"Three linked novellas—'Dunyazadiad,' 'Perseid,' and 'Bellerophoniad'—retain distinct narrative identities while forming a larger meditation on the hero, the artist, and the stories that sustain both.","themes":["Storytelling","Artistic identity","Myth","Authorship","Gender and power","Repetition","Self-consciousness","Heroism","Creative renewal"],"reception":"Chimera won the 1973 National Book Award for Fiction, shared with John Edward Williams's Augustus.","connections":"The book links Scheherazade and The Arabian Nights with Greek heroic myth. Its genie resembles a middle-aged American writer from the future, a playful self-representation that makes authorship part of the story.","whyItMatters":"The linked myths turn the storyteller's need to keep an audience listening into a figure for the writer's need to keep readers engaged and renew inherited stories.","readingNote":"Start with the storyteller in “Dunyazadiad.” In the Greek-myth sections that follow, compare what each storyteller needs from their audience.","quotationKind":"editorialDescription","quotationCandidate":"The story of a story-teller","quotationContext": "The line makes the act of telling a story part of what the characters are searching for.","quotationStatus":"Not a verified quotation. Choose a line from a named edition and record page and novella section before adding a formal quote.","suggestedTags":["Dunyazadiad","Perseid","Bellerophoniad","Scheherazade","Greek myth","Chimera","Metafiction","National Book Award"],"databaseFields":{"publication_year":"1972","first_publisher":"Random House","form":"Three linked mythic novellas","sources_of_myth":"The Arabian Nights; Greek myth","award":"1973 National Book Award for Fiction, shared with Augustus","themes":"Storytelling; artistic identity; myth; authorship; creative renewal"},"sources":[{"label":"EBSCO Research Starters, Chimera by John Barth","url":"https://www.ebsco.com/research-starters/literature-and-writing/chimera-john-barth"},{"label":"E. M. Edelstein, The Function of Self-Consciousness in John Barth's Chimera","url":"https://scholarcommons.sc.edu/engl/93/"},{"label":"Penguin Random House, John Barth","url":"https://www.penguinrandomhouse.com/authors/1542/john-barth/"}]}
   },
   "Omensetter's Luck": {
-    "quote": {"text": "The path took Henry Pimber past the slag across the meadow creek where his only hornbeam hardened slowly", "attribution": "Opening passage", "source": {"label": "Sprachsalz, excerpt supplied by Gass", "url": "https://www.sprachsalz.com/2012/08/07/textspende-von-william-h-gass/"}, "note": "The source cites page 63 in its edition."},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/107631-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL755281M"}},
+    "quote": {
+      "text": "The path took Henry Pimber past the slag across the meadow creek where his only hornbeam hardened slowly",
+      "attribution": "Opening passage",
+      "source": {
+        "label": "Sprachsalz, excerpt supplied by Gass",
+        "url": "https://www.sprachsalz.com/2012/08/07/textspende-von-william-h-gass/"
+      },
+      "note": "The source cites page 63 in its edition."
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/107631-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL755281M"
+      }
+    },
     "synopsis": "In the fictional Ohio town of Gilean in the 1890s, the arrival of Brackett Omensetter unsettles the Reverend Jethro Furber and the community around them. The novel moves among distinct voices and consciousnesses.",
     "notes": [
       {
@@ -21658,6 +21752,14 @@
         "source": {
           "label": "Johns Hopkins University Libraries, Matheson collection",
           "url": "https://aspace.library.jhu.edu/repositories/3/resources/313"
+        }
+      },
+      {
+        "label": "A colleague stole the manuscript",
+        "text": "Washington University’s Gass exhibition records that his completed manuscript was stolen from his office in 1958 by a jealous colleague who tried to turn it into a play. Gass rewrote the novel from earlier drafts and notes. It finally appeared in 1966.",
+        "source": {
+          "label": "A colleague stole the manuscript",
+          "url": "https://digitalexhibits.library.washu.edu/s/gass/page/omensetter-s-luck"
         }
       }
     ],
@@ -22254,6 +22356,14 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "One writes out of one thing only—one’s own experience.",
+      "attribution": "James Baldwin, ‘Autobiographical Notes’",
+      "source": {
+        "label": "Library of America, quoted author text",
+        "url": "https://www.penguinrandomhouse.com/books/755755/the-james-baldwin-collection-by-james-baldwin--toni-morrison-and-darryl-pinckney-editors/"
+      }
     }
   },
   "Nobody Knows My Name": {
@@ -22446,6 +22556,14 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "I have begun this letter five times and torn it up five times.",
+      "attribution": "James Baldwin, ‘My Dungeon Shook’",
+      "source": {
+        "label": "NPR via VPM, authorized excerpt",
+        "url": "https://www.vpm.org/npr-news/2007-09-04/excerpt-the-fire-next-time/"
+      }
     }
   },
   "Going to Meet the Man": {
@@ -22814,6 +22932,14 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "I look at myself in the mirror.",
+      "attribution": "James Baldwin, ‘Troubled About My Soul’",
+      "source": {
+        "label": "Published opening excerpt",
+        "url": "https://www.uncovered.ink/read/if-beale-street-could-talk-james-baldwin"
+      }
     }
   },
   "The Devil Finds Work": {
@@ -23080,7 +23206,16 @@
       ],
       "quotationTarget": "“Epilogue: The Photographer,” Del’s description of lives in Jubilee. The Guardian identifies the passage without print pagination.",
       "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
-    }
+    },
+    "quote": {
+      "text": "We spent days along the Wawanash River, helping Uncle Benny fish.",
+      "attribution": "Alice Munro, ‘The Flats Road’",
+      "source": {
+        "label": "University of Manitoba, quotation of the opening",
+        "url": "https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/aa9f7fa3-211b-4f9a-8f29-0e3d2bed8eba/content#page=51"
+      }
+    },
+    "notes": []
   },
   "Who Do You Think You Are?": {
     "synopsis": "Rose grows up poor with her stepmother Flo, leaves home to study, and enters relationships that sharpen her awareness of class. Later stories return to earlier experiences from new vantage points.",
@@ -23204,7 +23339,16 @@
       ],
       "quotationTarget": "“The Progress of Love,” the narrator’s account of her mother’s childhood recollection.",
       "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
-    }
+    },
+    "quote": {
+      "text": "I got a call at work, and it was my father.",
+      "attribution": "Alice Munro, title story",
+      "source": {
+        "label": "Macmillan Learning, licensed anthology excerpt",
+        "url": "https://prod-cat-files.macmillan.cloud/CMS/SampleChapters/a3391d3899f84a2ca3d881df5c3da5e6/Jago%202e_Ch5_HomeandFamily.pdf#page=112"
+      }
+    },
+    "notes": []
   },
   "Friend of My Youth": {
     "synopsis": "A daughter tries to piece together her mother’s earlier life and her connection to a strict religious community. Other stories revisit friendships, marriages, and rivalries that have outlasted their original circumstances.",
@@ -23240,7 +23384,16 @@
       ],
       "quotationTarget": "“Friend of My Youth,” the opening dream and the approach to the mother’s story.",
       "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
-    }
+    },
+    "quote": {
+      "text": "I used to dream about my mother",
+      "attribution": "Alice Munro, title story",
+      "source": {
+        "label": "The New Yorker, original story",
+        "url": "https://www.newyorker.com/magazine/1990/01/22/friend-of-my-youth"
+      }
+    },
+    "notes": []
   },
   "Open Secrets": {
     "synopsis": "A young woman vanishes on a hiking trip in the title story, and competing accounts circulate in the town. The collection also includes letters, long absences, and secrets sustained across generations.",
@@ -23276,7 +23429,16 @@
       ],
       "quotationTarget": "“Open Secrets,” the hiking group’s early account of the disappearance.",
       "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
-    }
+    },
+    "quote": {
+      "text": "In the dining room of the Commercial Hotel, Louisa opened the letter",
+      "attribution": "Alice Munro, ‘Carried Away’",
+      "source": {
+        "label": "Penguin Random House, published excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780679755623"
+      }
+    },
+    "notes": []
   },
   "The Love of a Good Woman": {
     "synopsis": "Boys discover a local optometrist’s body in the title story. The discovery is one beginning for a collection about what people know, what they suspect, and what they can bear to say.",
@@ -23348,7 +23510,17 @@
       ],
       "quotationTarget": "The title story’s forged correspondence, or the opening of “The Bear Came Over the Mountain.”",
       "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
-    }
+    },
+    "notes": [
+      {
+        "label": "A cruel prank becomes an unexpected possibility",
+        "text": "In the title story, forged love letters send a housekeeper across Canada. The deception begins as somebody else’s entertainment. Munro follows the practical consequences far enough for the woman’s own decisions to matter more than the pranksters expected.",
+        "source": {
+          "label": "A cruel prank becomes an unexpected possibility",
+          "url": "https://www.penguin.co.uk/books/356759/hateship-friendship-courtship-loveship-marriage-by-alice-munro/9780099422747"
+        }
+      }
+    ]
   },
   "The View from Castle Rock": {
     "synopsis": "Munro follows her paternal ancestors from Scotland toward Canada and later generations into the places she knew growing up. Family records provide some of the starting points for imagined lives.",
@@ -23502,6 +23674,24 @@
           "url": "https://muse.jhu.edu/book/34050"
         }
       ]
+    },
+    "notes": [
+      {
+        "label": "A word that holds incompatible feelings together",
+        "text": "The book begins with Sappho’s description of eros as bittersweet and follows the distance between a lover and the beloved into questions about reading and imagination. An ancient word supplies Carson with a problem large enough to sustain an entire book.",
+        "source": {
+          "label": "Princeton University Press",
+          "url": "https://press.princeton.edu/books/hardcover/9780691250625/eros-the-bittersweet"
+        }
+      }
+    ],
+    "quote": {
+      "text": "It was Sappho who first called eros “bittersweet.”",
+      "attribution": "Anne Carson, ‘Bittersweet’",
+      "source": {
+        "label": "Deakin University, Cinder essay quoting Carson",
+        "url": "https://ojs.deakin.edu.au/index.php/cinder/article/download/1742/1546#page=2"
+      }
     }
   },
   "Glass, Irony, and God (Anne Carson)": {
@@ -23614,6 +23804,24 @@
           "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
         }
       ]
+    },
+    "notes": [
+      {
+        "label": "Lazarus gets a documentary crew",
+        "text": "In TV Men: Lazarus, Carson gives a biblical resurrection a director of photography and a voiceover. The speaker worries about exploiting suffering while planning the footage. The poem makes the machinery of documentary attention part of its question about miracles.",
+        "source": {
+          "label": "Vintage Canada, poem excerpt",
+          "url": "https://www.penguinrandomhouse.ca/books/24645/men-in-the-off-hours-by-anne-carson/9780676973563/excerpt"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Yes I admit a degree of unease about my\nmotives in making\nthis documentary.",
+      "attribution": "Anne Carson, ‘TV Men: Lazarus’",
+      "source": {
+        "label": "Vintage Canada, published poem",
+        "url": "https://www.penguinrandomhouse.ca/books/24645/men-in-the-off-hours-by-anne-carson/9780676973563/excerpt"
+      }
     }
   },
   "The Beauty of the Husband: A Fictional Essay in 29 Tangos (Anne Carson)": {
@@ -23640,6 +23848,24 @@
           "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
         }
       ]
+    },
+    "notes": [
+      {
+        "label": "Adultery gets a dance structure",
+        "text": "Carson divides the story of a marriage to an unfaithful man into twenty-nine tangos. The form lets attraction keep moving alongside betrayal. A title associated with beauty gives the reader a sustained account of the trouble beauty can cause.",
+        "source": {
+          "label": "Publishers Weekly, contemporary review",
+          "url": "https://www.publishersweekly.com/9780375408045"
+        }
+      }
+    ],
+    "quote": {
+      "text": "A wound gives off its own light surgeons say.",
+      "attribution": "Anne Carson, first tango",
+      "source": {
+        "label": "Dublin City University, study quoting the first tango",
+        "url": "https://doras.dcu.ie/25092/1/Annette%20Skade%2011106174%20Thesis%20Nov%202020.pdf#page=142"
+      }
     }
   },
   "If Not, Winter: Fragments of Sappho (Anne Carson)": {
@@ -23758,7 +23984,17 @@
         }
       ],
       "connections": "Read alongside Autobiography of Red."
-    }
+    },
+    "notes": [
+      {
+        "label": "The title keeps the working file in view",
+        "text": "Carson linked the title to her manuscript’s computer filename. Its odd punctuation survived publication. This continuation of Autobiography of Red carries a trace of the document in which it was written.",
+        "source": {
+          "label": "Dublin Review of Books, Carson and the Bookworm interview",
+          "url": "https://drb.ie/article/measure-taking/"
+        }
+      }
+    ]
   },
   "Short Talks (Anne Carson)": {
     "synopsis": "A series of brief talks takes up subjects from everyday objects to artists and myths. A single odd association can set a whole piece in motion.",
@@ -23784,7 +24020,16 @@
           "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
         }
       ]
-    }
+    },
+    "quote": {
+      "text": "Early one morning words were missing.",
+      "attribution": "Anne Carson, introduction",
+      "source": {
+        "label": "University of Waterloo, bibliographic record quoting the opening",
+        "url": "https://unlost.uwaterloo.ca/ii-c-1993-002/"
+      }
+    },
+    "notes": []
   },
   "Economy of the Unlost (Anne Carson)": {
     "synopsis": "Carson reads the ancient Greek poet Simonides of Keos alongside Paul Celan to examine what poems keep, spend or leave unsaid.",
@@ -23869,6 +24114,14 @@
           "label": "University of Waterloo, unlost collection",
           "url": "https://unlost.uwaterloo.ca/i-a-2012-001/"
         }
+      },
+      {
+        "label": "The pictures lie over the words",
+        "text": "The illustrated edition places Bianca Stone’s drawings on translucent pages over text hand-lettered by Carson and Robert Currie. Moving a page changes what can be seen through it, giving the act of reading a visual rhythm alongside the dialogue.",
+        "source": {
+          "label": "University of Waterloo, Carson bibliography",
+          "url": "https://unlost.uwaterloo.ca/i-a-2012-001/"
+        }
       }
     ]
   },
@@ -23905,6 +24158,14 @@
           "label": "Quill & Quire, production feature",
           "url": "https://quillandquire.com/bookselling-2/2016/10/03/book-making-anne-carsons-new-collection-waves-off-conventional-book-packaging/"
         }
+      },
+      {
+        "label": "You can change the order of the book",
+        "text": "Float consists of twenty-two separate chapbooks in a case. Carson described reading it on shuffle. The reader can change the sequence of poems, essays and performance pieces by rearranging the book’s physical parts.",
+        "source": {
+          "label": "Bucknell University, West Branch review",
+          "url": "https://west-branch-wired.bucknell.edu/past-issues-of-wired/spring/summer-2017/christopher-j-adamson.html"
+        }
       }
     ]
   },
@@ -23936,7 +24197,17 @@
           "url": "https://www.ndbooks.com/book/wrong-norma/"
         }
       ]
-    }
+    },
+    "notes": [
+      {
+        "label": "A collection allowed to disagree with itself",
+        "text": "Carson’s description names subjects as far apart as Guantánamo, Flaubert, snow, her father and Roget’s Thesaurus. The publisher presents the pieces as deliberately unconnected. Their refusal to settle into a single argument gives the title its force.",
+        "source": {
+          "label": "New Directions",
+          "url": "https://www.ndbooks.com/book/wrong-norma/"
+        }
+      }
+    ]
   },
   "Electra (Anne Carson)": {
     "synopsis": "Electra grieves her murdered father and waits for her brother Orestes to return. Her insistence on remembering puts her at odds with the household around her.",
@@ -24030,7 +24301,17 @@
           ]
         }
       ]
-    }
+    },
+    "notes": [
+      {
+        "label": "The same translator gives four tragedies different pressures",
+        "text": "The volume brings together Alkestis, Herakles, Hekabe and Hippolytos. Carson pairs the translations with introductions that ask how people can keep living after catastrophe and what their explanations of suffering can conceal.",
+        "source": {
+          "label": "New York Review Books",
+          "url": "https://www.nyrb.com/products/grief-lessons"
+        }
+      }
+    ]
   },
   "An Oresteia (Anne Carson)": {
     "synopsis": "Three plays trace connected crises in the house of Atreus through Aeschylus’s Agamemnon, Sophocles’s Elektra and Euripides’s Orestes.",
@@ -24075,7 +24356,17 @@
           ]
         }
       ]
-    }
+    },
+    "notes": [
+      {
+        "label": "Three playwrights share one family catastrophe",
+        "text": "Carson combines Aeschylus’s Agamemnon, Sophocles’s Electra and Euripides’s Orestes. The three dramatists bring different assumptions to the same family’s vengeance. Their shifts in tone become part of the sequence a reader experiences.",
+        "source": {
+          "label": "Farrar, Straus and Giroux",
+          "url": "https://us.macmillan.com/books/9781429922920/anoresteia/"
+        }
+      }
+    ]
   },
   "Iphigenia among the Taurians (Anne Carson)": {
     "synopsis": "Iphigenia serves Artemis among the Taurians. The arrival of two strangers from Greece brings her obligations in Tauris into conflict with a past she thought she had lost.",
@@ -24264,7 +24555,17 @@
           ]
         }
       ]
-    }
+    },
+    "notes": [
+      {
+        "label": "Marilyn Monroe meets Helen of Troy",
+        "text": "Carson brings Helen and Marilyn Monroe into the same work. The pairing asks what happens when a woman’s beauty becomes a story other people feel entitled to possess, repeat and sell.",
+        "source": {
+          "label": "New Directions",
+          "url": "https://www.ndbooks.com/book/norma-jeane-baker-of-troy/"
+        }
+      }
+    ]
   },
   "H of H Playbook (Anne Carson)": {
     "synopsis": "Carson reimagines Euripides’s Herakles through fragments of writing and drawings, following the strain of bringing a celebrated warrior home.",
