@@ -20251,42 +20251,113 @@
     "synopsis": "A widely read work by Kurban Said, bringing characters into contact with the history, social pressures, and imagination of Azerbaijan."
   },
   "Moby-Dick": {
-    "synopsis": "A whaling ship’s voyage becomes a consuming pursuit when Captain Ahab turns the crew toward the white whale that took his leg.",
+    "synopsis": "Ishmael signs on to a whaling voyage and finds a crew drawn from across the world. Captain Ahab intends to use the ship for a single pursuit. Between the work of the voyage and the chase for the white whale, Ishmael keeps finding things worth looking at that Ahab barely sees.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Before becoming a writer, Melville sailed on merchant and whaling ships; those voyages informed Moby-Dick and other sea stories.",
+        "label": "His lifetime earnings came to $556.37",
+        "text": "The Smithsonian records a first American printing of 2,915 copies at $1.50 each and lifetime earnings for Melville of $556.37. The museum’s own copy is a much later illustrated edition, evidence of the readership the book acquired after his death.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Herman-Melville"
+          "label": "Smithsonian, Moby-Dick printing and lifetime earnings",
+          "url": "https://americanhistory.si.edu/ru/collections/object/nmah_1326069"
+        }
+      },
+      {
+        "label": "British reviewers had a missing page of evidence",
+        "text": "The British first edition went out without the epilogue that accounts for Ishmael’s ability to tell the story. Some reviewers objected to the narrator’s apparent predicament, unaware that the American edition supplied the answer.",
+        "source": {
+          "label": "Melville Society site, first editions and contemporary reviews",
+          "url": "https://www.melville.org/hmmoby.htm"
         }
       }
     ],
     "quote": {
       "text": "Call me Ishmael.",
-      "attribution": "Opening line",
+      "attribution": "Chapter 1, “Loomings”",
       "source": {
-        "label": "Public-domain text",
-        "url": "https://www.gutenberg.org/ebooks/2701"
+        "label": "Project Gutenberg, first U.S. edition text",
+        "url": "https://www.gutenberg.org/cache/epub/15/pg15.html"
       }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1851",
+        "firstPublisher": "Richard Bentley, London (The Whale); Harper & Brothers, New York (Moby-Dick; or, The Whale)",
+        "genreForm": "Maritime novel",
+        "language": "English"
+      },
+      "setting": "New Bedford, Nantucket and the oceans crossed by the Pequod",
+      "readingNote": "Follow the digressions for what they preserve. A paragraph about rope or a description of a whaleman at work gives the reader a reason to care about the people whose lives Ahab treats as part of his plan.",
+      "distinctiveForm": "Ishmael can move from a description of a tool to a sermon, a play scene or a dispute with a book he has read. Each form gives him another way of questioning what a whale can mean.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, first U.S. edition text",
+          "url": "https://www.gutenberg.org/cache/epub/15/pg15.html"
+        },
+        {
+          "label": "Smithsonian, Moby-Dick printing and lifetime earnings",
+          "url": "https://americanhistory.si.edu/ru/collections/object/nmah_1326069"
+        },
+        {
+          "label": "Melville Society site, first editions and contemporary reviews",
+          "url": "https://www.melville.org/hmmoby.htm"
+        }
+      ],
+      "reception": "The first American printing was 2,915 copies. An illustrated edition by Rockwell Kent appeared in 1930, after the novel had begun finding a much larger audience."
     }
   },
   "Bartleby the Scrivener": {
-    "synopsis": "A Wall Street lawyer tries to understand a copyist whose quiet refusal to work unsettles the routines of the office.",
+    "synopsis": "A lawyer hires a copyist who works quietly behind a screen. When the employee begins to decline requests in the same mild words, the lawyer has to decide what to do with a person his rules of business and charity seem unable to explain.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Before becoming a writer, Melville sailed on merchant and whaling ships; those voyages informed Moby-Dick and other sea stories.",
+        "label": "The man who wrote the refusal went uncredited",
+        "text": "Readers of Putnam’s first met Bartleby in two installments without Melville’s name attached. Three years later they could find the story under his name in The Piazza Tales.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Herman-Melville"
+          "label": "Scholarly account of Melville’s periodical publication",
+          "url": "https://www.degruyterbrill.com/document/doi/10.65516/9781613765593-001/pdf#page=1"
         }
       },
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "The lawyer gives the office a floor plan before explaining its mystery",
+        "text": "In the 1856 book text, he describes a white wall on one side and a brick wall on the other, then puts the new clerk behind a screen. The man he says he wants to understand begins as someone he deliberately keeps out of his sight.",
+        "source": {
+          "label": "Project Gutenberg, The Piazza Tales",
+          "url": "https://www.gutenberg.org/files/15859/15859-h/15859-h.htm"
+        }
       }
-    ]
+    ],
+    "quote": {
+      "text": "I would prefer not to.",
+      "attribution": "Bartleby, in the Wall Street office",
+      "source": {
+        "label": "Project Gutenberg, The Piazza Tales",
+        "url": "https://www.gutenberg.org/files/15859/15859-h/15859-h.htm"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1853 serial; 1856 book collection",
+        "firstPublisher": "Putnam’s Monthly Magazine; Dix & Edwards (The Piazza Tales)",
+        "genreForm": "Short story",
+        "language": "English"
+      },
+      "setting": "A law office on Wall Street in mid-nineteenth-century New York",
+      "readingNote": "Notice the conditions under which the lawyer calls himself reasonable. The room’s screens, windows and walls matter as much as his explanations of what happens there.",
+      "distinctiveForm": "The lawyer tells his own story of being baffled. Bartleby’s repeated phrase changes its effect as the lawyer changes the instructions that precede it.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, The Piazza Tales",
+          "url": "https://www.gutenberg.org/files/15859/15859-h/15859-h.htm"
+        },
+        {
+          "label": "Scholarly account of Melville’s periodical publication",
+          "url": "https://www.degruyterbrill.com/document/doi/10.65516/9781613765593-001/pdf#page=1"
+        },
+        {
+          "label": "Project Gutenberg, The Piazza Tales",
+          "url": "https://www.gutenberg.org/files/15859/15859-h/15859-h.htm"
+        }
+      ]
+    }
   },
   "The Scarlet Letter": {
     "synopsis": "In a Puritan settlement, Hester Prynne faces public punishment and private scrutiny after giving birth outside marriage.",
@@ -20456,41 +20527,99 @@
     }
   },
   "The Portrait of a Lady": {
-    "synopsis": "Isabel Archer travels from America to Europe and must reckon with the choices made in the name of independence.",
+    "synopsis": "American Isabel Archer travels to Europe determined to decide what her life will be. Relatives, friends and suitors open doors for her, but their interest in her future turns out to carry plans she must learn to recognize.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
+        "label": "He remembered the Venetian sounds that interrupted his work",
+        "text": "In the preface, James recalls writing in rooms on the Riva Schiavoni. The passing voices and the water outside his window were part of the conditions under which he wrote a novel that often depends on what somebody hears from another room.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Henry-James"
+          "label": "James’s preface, Project Gutenberg",
+          "url": "https://www.gutenberg.org/files/2833/2833-h/2833-h.htm"
         }
       },
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
-      }
-    ]
-  },
-  "The Turn of the Screw": {
-    "synopsis": "A governess at an isolated country house becomes convinced that the children in her care are threatened by unseen visitors.",
-    "notes": [
-      {
-        "label": "A detail behind the work",
-        "text": "James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
+        "label": "One novel, two periodical schedules and a three-volume book",
+        "text": "The story ran in both The Atlantic Monthly and Macmillan’s Magazine. The London three-volume edition appeared as the magazine serial was concluding. For a later collected edition James revised the novel and gave readers a new preface.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Henry-James"
+          "label": "Penn State, notes on the Cambridge edition",
+          "url": "https://portraitofalady.la.psu.edu/editors-introduction/"
         }
       }
     ],
     "quote": {
-      "text": "The story had held us, round the fire, sufficiently breathless.",
-      "attribution": "Opening line",
+      "text": "there are few hours in life more agreeable than the hour dedicated to the ceremony known as afternoon tea",
+      "attribution": "Chapter I, opening description in the revised text",
       "source": {
-        "label": "Public-domain text",
-        "url": "https://www.gutenberg.org/ebooks/209"
+        "label": "Project Gutenberg, New York Edition text",
+        "url": "https://www.gutenberg.org/files/2833/2833-h/2833-h.htm"
       }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1881 book edition",
+        "firstPublisher": "Macmillan, London; Houghton, Mifflin and Company, Boston",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "England and Italy in the late nineteenth century",
+      "readingNote": "Notice who describes Isabel before she has a chance to describe herself. Later, when she considers an invitation or proposes to be independent, listen for language she has learned from the very people who want her to choose a certain way.",
+      "distinctiveForm": "James places Isabel at the center without giving her immediate access to every plan made about her. Conversation and changes of viewpoint allow the reader to learn different things at different speeds.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, New York Edition text",
+          "url": "https://www.gutenberg.org/files/2833/2833-h/2833-h.htm"
+        },
+        {
+          "label": "James’s preface, Project Gutenberg",
+          "url": "https://www.gutenberg.org/files/2833/2833-h/2833-h.htm"
+        },
+        {
+          "label": "Penn State, notes on the Cambridge edition",
+          "url": "https://portraitofalady.la.psu.edu/editors-introduction/"
+        }
+      ]
+    }
+  },
+  "The Turn of the Screw": {
+    "synopsis": "A young governess takes charge of two children at a country house. When she begins seeing unfamiliar figures, she tries to decide what her employer has left unsaid and whether the children need protection. The people she questions give her little she can independently check.",
+    "notes": [
+      {
+        "label": "A ghost story by way of the Archbishop of Canterbury",
+        "text": "James’s notebook dates the seed of the story to an evening at Addington. Archbishop Edward White Benson told him a brief tale of children and dead servants. The uncertainty that James called attention to in his note became a condition of reading the finished story.",
+        "source": {
+          "label": "A scholarly transcription of James’s notebook entry",
+          "url": "https://fileserver-az.core.ac.uk/download/pdf/12826756.pdf#page=143"
+        }
+      }
+    ],
+    "quote": {
+      "text": "The story had held us, round the fire, sufficiently breathless",
+      "attribution": "The frame narrator, opening sentence",
+      "source": {
+        "label": "Project Gutenberg, 1898 The Two Magics",
+        "url": "https://www.gutenberg.org/files/42486/42486-h/42486-h.htm"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1898",
+        "firstPublisher": "Collier’s Weekly (serial); William Heinemann and Macmillan (The Two Magics)",
+        "genreForm": "Gothic novella",
+        "language": "English"
+      },
+      "setting": "Bly, an English country estate, inside a Christmas storytelling frame",
+      "readingNote": "Write down exactly what the governess sees before taking down what she concludes. When she asks another person to agree, notice who supplies the words for what has allegedly happened.",
+      "distinctiveForm": "The manuscript arrives as a story handed from one person to another. The frame tells you who is willing to believe it before the governess begins to tell you what she saw.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, 1898 The Two Magics",
+          "url": "https://www.gutenberg.org/files/42486/42486-h/42486-h.htm"
+        },
+        {
+          "label": "A scholarly transcription of James’s notebook entry",
+          "url": "https://fileserver-az.core.ac.uk/download/pdf/12826756.pdf#page=143"
+        }
+      ]
     }
   },
   "Tender Is the Night": {
@@ -27064,6 +27193,294 @@
         {
           "label": "Library of America, Novels & Stories 1963–1973",
           "url": "https://www.loa.org/books/345-novels-amp-stories-1963-1973/"
+        }
+      ]
+    }
+  },
+  "Typee": {
+    "synopsis": "After months on a whaler, Tommo and Toby leave the ship in the Marquesas. Tommo tries to make sense of the valley where he finds shelter, relying on people whose intentions his seafaring companions have taught him to fear.",
+    "quote": {
+      "text": "Six months at sea!",
+      "attribution": "Chapter I, opening line",
+      "source": {
+        "label": "Project Gutenberg, Typee",
+        "url": "https://www.gutenberg.org/cache/epub/1900/pg1900-images.html"
+      }
+    },
+    "notes": [
+      {
+        "label": "Toby came back with his own account",
+        "text": "Richard Tobias Greene, the man behind Toby, resurfaced after the book came out. The revised American edition includes “The Story of Toby,” extending a book about an uncertain disappearance with new testimony.",
+        "source": {
+          "label": "Melville Society site, publishing history and Toby",
+          "url": "https://www.melville.org/hmtypee.htm"
+        }
+      },
+      {
+        "label": "One year, two American texts",
+        "text": "A revised American edition arrived within months of the first. It softened or removed controversial material, so a reader comparing early copies can see publishing pressure at work on the account of missionary activity.",
+        "source": {
+          "label": "Melville Electronic Library, versions of Typee",
+          "url": "https://melville.electroniclibrary.org/versions-of-typee.html"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1846",
+        "firstPublisher": "John Murray, London; Wiley & Putnam, New York",
+        "genreForm": "Pacific travel narrative and romance",
+        "language": "English"
+      },
+      "setting": "Nuku Hiva in the Marquesas Islands",
+      "readingNote": "Watch how quickly Tommo changes what he calls danger after he has eaten, rested, or learned a word. Where he sounds most sure, ask how he knows and what a person in the valley might add.",
+      "distinctiveForm": "It reads in the first person and borrows from Melville’s voyage, while the narrator’s predictions and uncertainties give it the movement of a romance.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, Typee",
+          "url": "https://www.gutenberg.org/cache/epub/1900/pg1900-images.html"
+        },
+        {
+          "label": "Melville Society site, publishing history and Toby",
+          "url": "https://www.melville.org/hmtypee.htm"
+        },
+        {
+          "label": "Melville Electronic Library, versions of Typee",
+          "url": "https://melville.electroniclibrary.org/versions-of-typee.html"
+        }
+      ]
+    }
+  },
+  "Benito Cereno": {
+    "synopsis": "American captain Amasa Delano boards a stalled Spanish ship to offer help. Its captain, Benito Cereno, keeps close to an enslaved attendant named Babo. Delano tries to make the scene fit his assumptions about who can speak, give orders and plan a course of action.",
+    "quote": {
+      "text": "Everything was mute and calm; everything gray.",
+      "attribution": "Opening description of the waters off Chile",
+      "source": {
+        "label": "Project Gutenberg, The Piazza Tales",
+        "url": "https://www.gutenberg.org/files/15859/15859-h/15859-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "A real captain printed the documents Melville used",
+        "text": "Amasa Delano’s 1817 narrative included papers about the seizure of the Spanish ship Tryal. Melville changed the year, people’s names and details of the encounter, then made the language of the depositions part of the fiction.",
+        "source": {
+          "label": "University of Nebraska–Lincoln, Delano’s source documents",
+          "url": "https://digitalcommons.unl.edu/etas/95/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1855 serial; 1856 book collection",
+        "firstPublisher": "Putnam’s Monthly Magazine; Dix & Edwards (The Piazza Tales)",
+        "genreForm": "Historical novella",
+        "language": "English"
+      },
+      "setting": "Off the coast of Chile, late eighteenth century",
+      "readingNote": "Record two observations Delano makes and the explanations he supplies for them. Later, compare his account with the legal documents. Ask which people become more audible there and which have their lives reduced to evidence.",
+      "distinctiveForm": "A point of view that seems hospitable at first limits much of what the reader can know. The shift to documentary prose changes the terms on which the scene can be understood.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, The Piazza Tales",
+          "url": "https://www.gutenberg.org/files/15859/15859-h/15859-h.htm"
+        },
+        {
+          "label": "University of Nebraska–Lincoln, Delano’s source documents",
+          "url": "https://digitalcommons.unl.edu/etas/95/"
+        }
+      ]
+    }
+  },
+  "Billy Budd": {
+    "synopsis": "Billy Budd is transferred from a merchant ship to a British warship. The crew takes to him, but an accusation puts his fate in the hands of officers afraid of anything that might look like a challenge to discipline.",
+    "quote": {
+      "text": "an occasional liability to a vocal defect.",
+      "attribution": "Narrator describing Billy, 1924 edition",
+      "source": {
+        "label": "Project Gutenberg, 1924 Constable edition",
+        "url": "https://www.gutenberg.org/files/76513/76513-h/76513-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "The manuscript spent decades in a metal breadbox",
+        "text": "The papers remained in the family after Melville’s death. His granddaughter shared them with Raymond Weaver in 1919, and readers first saw a transcription in 1924. The improvised storage kept an unfinished book in reach of a later generation.",
+        "source": {
+          "label": "Salem Press, Billy Budd manuscript history",
+          "url": "https://salempress.com/Media/SalemPress/samples/ci_billybudd_pgs.pdf#page=7"
+        }
+      },
+      {
+        "label": "Editors had to decide which Billy Budd to print",
+        "text": "The Melville Electronic Library presents layers of revision rather than a single tidy original. Weaver’s edition called Billy a foretopman in the title. Later editors established a different text and used Billy Budd, Sailor.",
+        "source": {
+          "label": "Melville Electronic Library, tracking Billy Budd’s versions",
+          "url": "https://melville.electroniclibrary.org/tracking-the-versions"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1924, posthumous",
+        "firstPublisher": "Constable, London (Billy Budd, Foretopman)",
+        "genreForm": "Unfinished maritime novella",
+        "language": "English"
+      },
+      "setting": "A British naval vessel in 1797, in the shadow of recent mutinies",
+      "readingNote": "Watch for the moments when somebody must speak before the appropriate words are available. Compare a conversation among sailors with the way an officer gives an account of duty under pressure.",
+      "distinctiveForm": "Melville’s draft grew in several stages and he left it unprepared for publication. The text’s shifts in emphasis sometimes look different as you move between editions.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, 1924 Constable edition",
+          "url": "https://www.gutenberg.org/files/76513/76513-h/76513-h.htm"
+        },
+        {
+          "label": "Salem Press, Billy Budd manuscript history",
+          "url": "https://salempress.com/Media/SalemPress/samples/ci_billybudd_pgs.pdf#page=7"
+        },
+        {
+          "label": "Melville Electronic Library, tracking Billy Budd’s versions",
+          "url": "https://melville.electroniclibrary.org/tracking-the-versions"
+        }
+      ]
+    }
+  },
+  "Daisy Miller": {
+    "synopsis": "Winterbourne meets a young American traveler whose frankness puzzles him. Daisy’s willingness to go where she likes draws the attention of expatriates who think they know how an American woman ought to behave. Winterbourne has to decide whether he knows her any better than the people talking about her.",
+    "quote": {
+      "text": "At the little town of Vevey, in Switzerland, there is a particularly comfortable hotel.",
+      "attribution": "Part I, opening sentence",
+      "source": {
+        "label": "Project Gutenberg, Daisy Miller",
+        "url": "https://www.gutenberg.org/files/208/208-h/208-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "Rejected in Philadelphia and pirated after London said yes",
+        "text": "Lippincott’s declined the story. Leslie Stephen accepted it for The Cornhill Magazine, whose two installments were followed almost immediately by unauthorized American reprints. The young woman one editor had passed on helped make James’s reputation.",
+        "source": {
+          "label": "Cambridge chronology and publication history",
+          "url": "https://assets.cambridge.org/97811070/02708/frontmatter/9781107002708_frontmatter.pdf#page=22"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1878",
+        "firstPublisher": "The Cornhill Magazine (serial); Harper & Brothers (U.S. book)",
+        "genreForm": "Novella",
+        "language": "English"
+      },
+      "setting": "Vevey, Switzerland, and Rome",
+      "readingNote": "Follow the words Winterbourne uses when he tries to put Daisy in a social category. When the category changes, look for what she has actually done that could justify his change of mind.",
+      "distinctiveForm": "The distance between Daisy’s conduct and the stories about it grows across two places. James gives the judgments considerable room and leaves their subject more room than her critics expect.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, Daisy Miller",
+          "url": "https://www.gutenberg.org/files/208/208-h/208-h.htm"
+        },
+        {
+          "label": "Cambridge chronology and publication history",
+          "url": "https://assets.cambridge.org/97811070/02708/frontmatter/9781107002708_frontmatter.pdf#page=22"
+        }
+      ]
+    }
+  },
+  "Washington Square": {
+    "synopsis": "Doctor Sloper suspects Morris Townsend of courting Catherine for her inheritance. Catherine has her own reasons to want the marriage. Her aunt encourages it, adding a third account of what is happening in a house where Catherine is often the last person asked.",
+    "quote": {
+      "text": "to play a social part, you must either earn your income or make believe that you earn it",
+      "attribution": "Chapter I, on income and position",
+      "source": {
+        "label": "Project Gutenberg, Washington Square",
+        "url": "https://www.gutenberg.org/files/2870/2870-h/2870-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "An actress brought James a real family story",
+        "text": "In February 1879 James recorded an anecdote told by Fanny Kemble about a wealthy woman courted by Kemble’s brother. The tale gave him the first arrangement of people and money. Moving it to New York let him give Catherine that neighborhood and family of her own.",
+        "source": {
+          "label": "Cambridge edition, on Fanny Kemble and James’s notebook",
+          "url": "https://api.pageplace.de/preview/DT0400.9781009072274_A45553060/preview-9781009072274_A45553060.pdf#page=30"
+        }
+      },
+      {
+        "label": "Early readers could see the people James was describing",
+        "text": "George du Maurier supplied illustrations for the serialization. The Cambridge edition reproduces the original illustrations, so readers can compare what the artist makes visible with the way James gradually introduces the people in the room.",
+        "source": {
+          "label": "Cambridge University Press, Washington Square",
+          "url": "https://www.cambridge.org/core/books/washington-square/2412A46F667A9DE328701C29EE93ED1F"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1880",
+        "firstPublisher": "Harper & Brothers, New York (title page dated 1881); Macmillan, London (collected with two tales)",
+        "genreForm": "Short novel",
+        "language": "English"
+      },
+      "setting": "A wealthy household in nineteenth-century New York",
+      "readingNote": "Look at how much of the book is spent discussing Catherine while she is in the room. Her silence can conceal acquiescence, dislike, resolve or a refusal to give someone the answer he wants.",
+      "distinctiveForm": "The narrator moves between a doctor’s deductions, an aunt’s romances and Catherine’s quieter experience. The same marriage proposal can look like an experiment, a story, or a decision about an entire life.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, Washington Square",
+          "url": "https://www.gutenberg.org/files/2870/2870-h/2870-h.htm"
+        },
+        {
+          "label": "Cambridge edition, on Fanny Kemble and James’s notebook",
+          "url": "https://api.pageplace.de/preview/DT0400.9781009072274_A45553060/preview-9781009072274_A45553060.pdf#page=30"
+        },
+        {
+          "label": "Cambridge University Press, Washington Square",
+          "url": "https://www.cambridge.org/core/books/washington-square/2412A46F667A9DE328701C29EE93ED1F"
+        }
+      ]
+    }
+  },
+  "The Ambassadors": {
+    "synopsis": "Lambert Strether travels to Paris to bring a young American home. He finds someone who seems to have made a life worth staying for. As Strether spends time with the people he was expected to disapprove of, it becomes harder for him to tell whose wishes he is representing.",
+    "quote": {
+      "text": "Live all you can; it’s a mistake not to.",
+      "attribution": "Lambert Strether, Book Fifth",
+      "source": {
+        "label": "Project Gutenberg, The Ambassadors",
+        "url": "https://www.gutenberg.org/files/432/432-h/432-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "Two first editions disagreed about what came next",
+        "text": "The early Methuen and Harper editions put two late chapters in opposite orders. The Cambridge editor traces how the extra chapter traveled between serial and book publication. Scholars have disagreed about which order captures James’s intention.",
+        "source": {
+          "label": "Cambridge edition, The Ambassadors chapter-order history",
+          "url": "https://assets.cambridge.org/97810096/55705/frontmatter/9781009655705_frontmatter.pdf#page=50"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1903",
+        "firstPublisher": "Methuen, London; Harper & Brothers, New York",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Paris and its surroundings, with New England exerting pressure from afar",
+      "readingNote": "Look for a word Strether uses twice about the same person. On the second appearance he may be taking something back without declaring that he has. The book can change his mind in a sentence that sounds like he is merely qualifying a remark.",
+      "distinctiveForm": "Most of Paris reaches the reader through Strether’s attention. The comedy follows a man who can describe an assignment quite clearly and still discover its purpose has changed while he was talking.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, The Ambassadors",
+          "url": "https://www.gutenberg.org/files/432/432-h/432-h.htm"
+        },
+        {
+          "label": "Cambridge edition, The Ambassadors chapter-order history",
+          "url": "https://assets.cambridge.org/97810096/55705/frontmatter/9781009655705_frontmatter.pdf#page=50"
         }
       ]
     }

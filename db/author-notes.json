@@ -5561,18 +5561,130 @@
     ]
   },
   "Herman Melville": {
-    "lifeNote": "American novelist, sailor, and short-story writer whose fiction turns maritime experience into philosophical inquiry. Before becoming a writer, Melville sailed on merchant and whaling ships; those voyages informed Moby-Dick and other sea stories.",
-    "influenceNote": "Moby-Dick transformed a whaling voyage into a searching novel about obsession, knowledge, nature, and the limits of human control.",
+    "lifeNote": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
+    "influenceNote": "Melville borrows the voices of the sermon, the ship’s log, legal testimony and the classification manual. Pay attention when one kind of writing interrupts another. The switch often changes who gets to speak with authority.",
     "funFacts": [
       {
-        "kind": "A detail worth knowing",
-        "text": "Before becoming a writer, Melville sailed on merchant and whaling ships; those voyages informed Moby-Dick and other sea stories.",
+        "kind": "He thought his farmhouse felt like a ship",
+        "text": "From Arrowhead, Melville wrote that his room felt like a cabin. When wind shrieked at night, he could almost imagine that he ought to go up and rig the chimney. He was writing about the sea from a farm in the Berkshire hills.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Herman-Melville"
+          "label": "Berkshire 18th Century Trail, Melville’s letter from Arrowhead",
+          "url": "https://berkshire18thcenturytrail.org/arrowhead/"
+        }
+      },
+      {
+        "kind": "The obituary knew his name and misspelled his book",
+        "text": "The New York Times printed Herman Melville’s name correctly in its death notice. It called his best-known novel Mobie Dick. The city archives reproduce the wording and put it alongside accounts of his nineteen years on the docks as a customs inspector.",
+        "source": {
+          "label": "New York City Municipal Archives, Melville’s New York",
+          "url": "https://www.archives.nyc/blog/2024/9/13/herman-melvilles-new-york"
+        }
+      },
+      {
+        "kind": "His barn was also a place to talk books",
+        "text": "The Berkshire Historical Society preserves the barn where Melville and Nathaniel Hawthorne spent time discussing their writing. Moby-Dick would carry a dedication to Hawthorne.",
+        "source": {
+          "label": "Berkshire Historical Society, Arrowhead and Melville",
+          "url": "https://berkshirehistory.org/herman-melville-arrowhead/melville-in-the-berkshires/"
         }
       }
-    ]
+    ],
+    "born": "August 1, 1819, New York City",
+    "signatureThemes": [
+      "Commerce and labor",
+      "Slavery and empire",
+      "Obedience and refusal",
+      "The limits of testimony",
+      "Obsession and uncertainty"
+    ],
+    "factSources": [
+      {
+        "label": "New York City Municipal Archives, Melville’s New York",
+        "url": "https://www.archives.nyc/blog/2024/9/13/herman-melvilles-new-york"
+      },
+      {
+        "label": "Berkshire Historical Society, Arrowhead and Melville",
+        "url": "https://berkshirehistory.org/herman-melville-arrowhead/melville-in-the-berkshires/"
+      },
+      {
+        "label": "Berkshire 18th Century Trail, Melville’s letter from Arrowhead",
+        "url": "https://berkshire18thcenturytrail.org/arrowhead/"
+      },
+      {
+        "label": "Smithsonian, Moby-Dick printing and lifetime earnings",
+        "url": "https://americanhistory.si.edu/ru/collections/object/nmah_1326069"
+      },
+      {
+        "label": "Melville Electronic Library, tracking Billy Budd’s versions",
+        "url": "https://melville.electroniclibrary.org/tracking-the-versions"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Herman Melville",
+        "born": "August 1, 1819, New York City",
+        "died": "September 28, 1891, New York City",
+        "nationality": "American",
+        "knownFor": "Maritime fiction, short stories, poetry"
+      },
+      "concepts": [
+        {
+          "term": "Whose evidence carries weight?",
+          "text": "A narrator can believe he knows why a person acts and still be reading the wrong signs. Try separating what he witnessed from what he was trained to expect."
+        },
+        {
+          "term": "The world inside a workplace",
+          "text": "A ship or an office has equipment, pay and procedures. Melville gives the details an imaginative life, then asks what happens when someone wants the people inside to do what the rules do not anticipate."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Begin with Moby-Dick and Bartleby the Scrivener. Read Benito Cereno and Billy Budd for two very different inquiries into command at sea.",
+        "works": [
+          {
+            "title": "Moby-Dick",
+            "focus": "Follow the digressions for what they preserve. A paragraph about rope or a description of a whaleman at work gives the reader a reason to care about the people whose lives Ahab treats as part of his plan."
+          },
+          {
+            "title": "Bartleby the Scrivener",
+            "focus": "Notice the conditions under which the lawyer calls himself reasonable. The room’s screens, windows and walls matter as much as his explanations of what happens there."
+          },
+          {
+            "title": "Typee",
+            "focus": "Watch how quickly Tommo changes what he calls danger after he has eaten, rested, or learned a word. Where he sounds most sure, ask how he knows and what a person in the valley might add."
+          },
+          {
+            "title": "Benito Cereno",
+            "focus": "Record two observations Delano makes and the explanations he supplies for them. Later, compare his account with the legal documents. Ask which people become more audible there and which have their lives reduced to evidence."
+          },
+          {
+            "title": "Billy Budd",
+            "focus": "Watch for the moments when somebody must speak before the appropriate words are available. Compare a conversation among sailors with the way an officer gives an account of duty under pressure."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "New York City Municipal Archives, Melville’s New York",
+          "url": "https://www.archives.nyc/blog/2024/9/13/herman-melvilles-new-york"
+        },
+        {
+          "label": "Berkshire Historical Society, Arrowhead and Melville",
+          "url": "https://berkshirehistory.org/herman-melville-arrowhead/melville-in-the-berkshires/"
+        },
+        {
+          "label": "Berkshire 18th Century Trail, Melville’s letter from Arrowhead",
+          "url": "https://berkshire18thcenturytrail.org/arrowhead/"
+        },
+        {
+          "label": "Smithsonian, Moby-Dick printing and lifetime earnings",
+          "url": "https://americanhistory.si.edu/ru/collections/object/nmah_1326069"
+        },
+        {
+          "label": "Melville Electronic Library, tracking Billy Budd’s versions",
+          "url": "https://melville.electroniclibrary.org/tracking-the-versions"
+        }
+      ]
+    }
   },
   "Nathaniel Hawthorne": {
     "lifeNote": "American novelist and short-story writer known for examining Puritan history, guilt, secrecy, and moral consequence. Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
@@ -5745,18 +5857,122 @@
     }
   },
   "Henry James": {
-    "lifeNote": "American-born novelist and critic who became a central figure in transatlantic fiction and psychological realism. James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
-    "influenceNote": "James made point of view and consciousness major engines of the modern novel.",
+    "lifeNote": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
+    "influenceNote": "James makes a person’s perception part of the action. An invitation may sound harmless to one speaker, keep another awake all night and lead a third to revise everything she thought she knew about her friends.",
     "funFacts": [
       {
-        "kind": "A detail worth knowing",
-        "text": "James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
+        "kind": "He went to Oscar Wilde’s play on his own opening night",
+        "text": "Too nervous to watch the opening of Guy Domville, James went to see An Ideal Husband. He returned in time to face his own audience, where applause and jeers greeted his appearance. His account survived in a letter to his brother William.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Henry-James"
+          "label": "Time, the premiere of Guy Domville",
+          "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C798583-2%2C00.html"
+        }
+      },
+      {
+        "kind": "The woman at the typewriter was studying his sentences before he arrived",
+        "text": "Theodora Bosanquet remembers finding an earlier assistant practicing on James’s prose before she had even met him. Bosanquet’s account shows what dictation sounded like from the other side of the desk.",
+        "source": {
+          "label": "Theodora Bosanquet, Henry James at Work",
+          "url": "https://loa-shared.s3.amazonaws.com/static/pdf/Bosanquet_James-at-Work.pdf"
+        }
+      },
+      {
+        "kind": "He became British when the United States was still neutral",
+        "text": "James took British citizenship in 1915. He had already spent decades living and publishing across the Atlantic. The date puts a sharp historical edge on an author so often associated with the freedom to pass between countries.",
+        "source": {
+          "label": "Cambridge edition, chronology of James’s life and writings",
+          "url": "https://assets.cambridge.org/97811070/04030/frontmatter/9781107004030_frontmatter.pdf#page=26"
         }
       }
-    ]
+    ],
+    "born": "April 15, 1843, New York City",
+    "signatureThemes": [
+      "Perception and misreading",
+      "Money and independence",
+      "Manners and social power",
+      "The American abroad",
+      "The cost of knowing"
+    ],
+    "factSources": [
+      {
+        "label": "Cambridge edition, chronology of James’s life and writings",
+        "url": "https://assets.cambridge.org/97811070/04030/frontmatter/9781107004030_frontmatter.pdf#page=26"
+      },
+      {
+        "label": "Time, the premiere of Guy Domville",
+        "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C798583-2%2C00.html"
+      },
+      {
+        "label": "Theodora Bosanquet, Henry James at Work",
+        "url": "https://loa-shared.s3.amazonaws.com/static/pdf/Bosanquet_James-at-Work.pdf"
+      },
+      {
+        "label": "Cambridge edition, The Ambassadors chapter-order history",
+        "url": "https://assets.cambridge.org/97810096/55705/frontmatter/9781009655705_frontmatter.pdf#page=50"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Henry James",
+        "born": "April 15, 1843, New York City",
+        "died": "February 28, 1916, London",
+        "nationality": "American-born; British citizen from 1915",
+        "knownFor": "Novels, novellas, criticism and plays"
+      },
+      "concepts": [
+        {
+          "term": "Limited point of view",
+          "text": "A character may be bright and observant without being right. James keeps the evidence close enough to that person’s experience for the reader to make some of the same mistakes."
+        },
+        {
+          "term": "A phrase with a second purpose",
+          "text": "In conversation, someone may offer a compliment while testing a boundary or asking a question she does not want to say plainly. Read the reply for which part of the offer the listener heard."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Begin with The Portrait of a Lady or The Turn of the Screw. Washington Square or Daisy Miller offers a shorter route into his social comedy, and The Ambassadors introduces his late style.",
+        "works": [
+          {
+            "title": "The Portrait of a Lady",
+            "focus": "Notice who describes Isabel before she has a chance to describe herself. Later, when she considers an invitation or proposes to be independent, listen for language she has learned from the very people who want her to choose a certain way."
+          },
+          {
+            "title": "The Turn of the Screw",
+            "focus": "Write down exactly what the governess sees before taking down what she concludes. When she asks another person to agree, notice who supplies the words for what has allegedly happened."
+          },
+          {
+            "title": "Daisy Miller",
+            "focus": "Follow the words Winterbourne uses when he tries to put Daisy in a social category. When the category changes, look for what she has actually done that could justify his change of mind."
+          },
+          {
+            "title": "Washington Square",
+            "focus": "Look at how much of the book is spent discussing Catherine while she is in the room. Her silence can conceal acquiescence, dislike, resolve or a refusal to give someone the answer he wants."
+          },
+          {
+            "title": "The Ambassadors",
+            "focus": "Look for a word Strether uses twice about the same person. On the second appearance he may be taking something back without declaring that he has. The book can change his mind in a sentence that sounds like he is merely qualifying a remark."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Cambridge edition, chronology of James’s life and writings",
+          "url": "https://assets.cambridge.org/97811070/04030/frontmatter/9781107004030_frontmatter.pdf#page=26"
+        },
+        {
+          "label": "Time, the premiere of Guy Domville",
+          "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C798583-2%2C00.html"
+        },
+        {
+          "label": "Theodora Bosanquet, Henry James at Work",
+          "url": "https://loa-shared.s3.amazonaws.com/static/pdf/Bosanquet_James-at-Work.pdf"
+        },
+        {
+          "label": "Cambridge edition, The Ambassadors chapter-order history",
+          "url": "https://assets.cambridge.org/97810096/55705/frontmatter/9781009655705_frontmatter.pdf#page=50"
+        }
+      ]
+    }
   },
   "Ernest Hemingway": {
     "lifeNote": "Hemingway worked as a reporter, volunteered as an ambulance driver in Italy, and reported on the Spanish Civil War. He lived in Paris, Key West and Cuba. His movements supplied material for novels, but the manuscripts show how extensively he reshaped what he had seen.",

@@ -59,19 +59,19 @@
         "name": "Herman Melville",
         "country": "United States",
         "region": "North America",
-        "biography": "American novelist, sailor, and short-story writer whose fiction turns maritime experience into philosophical inquiry.",
-        "literary_period": "19th- and 20th-century literature",
-        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
-        "historical_context": "Moby-Dick transformed a whaling voyage into a searching novel about obsession, knowledge, nature, and the limits of human control.",
-        "why_they_matter": "Moby-Dick transformed a whaling voyage into a searching novel about obsession, knowledge, nature, and the limits of human control.",
-        "where_to_start": "Moby-Dick"
+        "biography": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
+        "literary_period": "Nineteenth-century American literature",
+        "literary_style": "Maritime detail, satire, biblical and theatrical registers, and competing forms of witness.",
+        "influences": "Pacific voyages, New York commerce, Hawthorne, maritime records and biblical language.",
+        "major_themes": "Commerce and labor, Slavery and empire, Obedience and refusal, The limits of testimony, Obsession and uncertainty",
+        "historical_context": "The American whaling economy, antebellum debates over slavery and the rising commercial world of New York.",
+        "why_they_matter": "Melville borrows the voices of the sermon, the ship’s log, legal testimony and the classification manual. Pay attention when one kind of writing interrupts another. The switch often changes who gets to speak with authority.",
+        "where_to_start": "Begin with Moby-Dick and Bartleby the Scrivener. Read Benito Cereno and Billy Budd for two very different inquiries into command at sea."
       },
       "books": [
         {
           "title": "Moby-Dick",
-          "description": "A whaling ship’s voyage becomes a consuming pursuit when Captain Ahab turns the crew toward the white whale that took his leg.",
+          "description": "Ishmael signs on to a whaling voyage and finds a crew drawn from across the world. Captain Ahab intends to use the ship for a single pursuit. Between the work of the voyage and the chase for the white whale, Ishmael keeps finding things worth looking at that Ahab barely sees.",
           "genres": [
             "Literary Fiction"
           ],
@@ -79,29 +79,29 @@
             "Emotional"
           ],
           "content": {
-            "about": "A whaling ship’s voyage becomes a consuming pursuit when Captain Ahab turns the crew toward the white whale that took his leg.",
-            "story_behind": "Before becoming a writer, Melville sailed on merchant and whaling ships; those voyages informed Moby-Dick and other sea stories.",
-            "historical_context": "The work reflects its literary period and the social world in which Herman Melville wrote.",
-            "author_bio": "American novelist, sailor, and short-story writer whose fiction turns maritime experience into philosophical inquiry.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "Ishmael can move from a description of a tool to a sermon, a play scene or a dispute with a book he has read. Each form gives him another way of questioning what a whale can mean.",
+            "story_behind": "The Smithsonian records a first American printing of 2,915 copies at $1.50 each and lifetime earnings for Melville of $556.37. The museum’s own copy is a much later illustrated edition, evidence of the readership the book acquired after his death.",
+            "historical_context": "New Bedford, Nantucket and the oceans crossed by the Pequod",
+            "author_bio": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
+            "atmosphere": "Oceanic, comic and ominous.",
+            "pacing": "Accumulates through voyages, work scenes and digressions before the chase closes in.",
+            "difficulty": "Demanding in range and scale. Chapters can be read in short stretches.",
+            "length": "Very long novel."
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Whaling and labor",
+              "description": "Tools, wages and turns at watch give the ship a working life well beyond the captain’s private pursuit."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Authority and obsession",
+              "description": "Ishmael’s appetite for competing explanations sits beside Ahab’s willingness to risk other people for a single certainty."
             }
           ]
         },
         {
           "title": "Bartleby the Scrivener",
-          "description": "A Wall Street lawyer tries to understand a copyist whose quiet refusal to work unsettles the routines of the office.",
+          "description": "A lawyer hires a copyist who works quietly behind a screen. When the employee begins to decline requests in the same mild words, the lawyer has to decide what to do with a person his rules of business and charity seem unable to explain.",
           "genres": [
             "Literary Fiction"
           ],
@@ -109,23 +109,113 @@
             "Emotional"
           ],
           "content": {
-            "about": "A Wall Street lawyer tries to understand a copyist whose quiet refusal to work unsettles the routines of the office.",
-            "story_behind": "Before becoming a writer, Melville sailed on merchant and whaling ships; those voyages informed Moby-Dick and other sea stories.",
-            "historical_context": "The work reflects its literary period and the social world in which Herman Melville wrote.",
-            "author_bio": "American novelist, sailor, and short-story writer whose fiction turns maritime experience into philosophical inquiry.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "The lawyer tells his own story of being baffled. Bartleby’s repeated phrase changes its effect as the lawyer changes the instructions that precede it.",
+            "story_behind": "Readers of Putnam’s first met Bartleby in two installments without Melville’s name attached. Three years later they could find the story under his name in The Piazza Tales.",
+            "historical_context": "A law office on Wall Street in mid-nineteenth-century New York",
+            "author_bio": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
+            "atmosphere": "Close, dryly comic and increasingly uneasy.",
+            "pacing": "Repeated requests move a very small office toward an impasse.",
+            "difficulty": "Brief and readable. The narrator’s excuses reward close attention.",
+            "length": "Short story."
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Work and refusal",
+              "description": "A polite refusal disturbs a workplace built on taking obedience for granted."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Charity and control",
+              "description": "The lawyer’s attempts to help often come with a plan for where Bartleby should go."
+            }
+          ]
+        },
+        {
+          "title": "Typee",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "description": "After months on a whaler, Tommo and Toby leave the ship in the Marquesas. Tommo tries to make sense of the valley where he finds shelter, relying on people whose intentions his seafaring companions have taught him to fear.",
+          "content": {
+            "about": "It reads in the first person and borrows from Melville’s voyage, while the narrator’s predictions and uncertainties give it the movement of a romance.",
+            "story_behind": "Richard Tobias Greene, the man behind Toby, resurfaced after the book came out. The revised American edition includes “The Story of Toby,” extending a book about an uncertain disappearance with new testimony.",
+            "historical_context": "Nuku Hiva in the Marquesas Islands",
+            "author_bio": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
+            "atmosphere": "Sensuous, curious and full of apprehension.",
+            "pacing": "Rest, observation and movement through the valley alternate with anxious questions about escape.",
+            "difficulty": "Moderate. Pay attention to nineteenth-century terms for the island and its inhabitants.",
+            "length": "Medium-length book."
+          },
+          "themes": [
+            {
+              "theme": "Colonial encounter",
+              "description": "Tommo owes his safety to people whose lives he cannot fully explain in the terms he brought to the island."
+            },
+            {
+              "theme": "Travel and testimony",
+              "description": "The revisions and Toby’s later account expose the difference between a lived journey and the book through which other people know it."
+            }
+          ]
+        },
+        {
+          "title": "Benito Cereno",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "description": "American captain Amasa Delano boards a stalled Spanish ship to offer help. Its captain, Benito Cereno, keeps close to an enslaved attendant named Babo. Delano tries to make the scene fit his assumptions about who can speak, give orders and plan a course of action.",
+          "content": {
+            "about": "A point of view that seems hospitable at first limits much of what the reader can know. The shift to documentary prose changes the terms on which the scene can be understood.",
+            "story_behind": "Amasa Delano’s 1817 narrative included papers about the seizure of the Spanish ship Tryal. Melville changed the year, people’s names and details of the encounter, then made the language of the depositions part of the fiction.",
+            "historical_context": "Off the coast of Chile, late eighteenth century",
+            "author_bio": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
+            "atmosphere": "Hushed, watchful and claustrophobic.",
+            "pacing": "One prolonged boarding builds suspense, followed by a change into documentary prose.",
+            "difficulty": "Moderate to demanding. Take time to separate what Delano sees from the story he makes of it.",
+            "length": "Novella."
+          },
+          "themes": [
+            {
+              "theme": "Racial presumption",
+              "description": "Delano’s assumptions about intelligence and authority repeatedly prevent him from seeing who can be organizing the scene."
+            },
+            {
+              "theme": "Documents and power",
+              "description": "A legal account widens the record while keeping some of the participants at a considerable distance from their own words."
+            }
+          ]
+        },
+        {
+          "title": "Billy Budd",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "description": "Billy Budd is transferred from a merchant ship to a British warship. The crew takes to him, but an accusation puts his fate in the hands of officers afraid of anything that might look like a challenge to discipline.",
+          "content": {
+            "about": "Melville’s draft grew in several stages and he left it unprepared for publication. The text’s shifts in emphasis sometimes look different as you move between editions.",
+            "story_behind": "The papers remained in the family after Melville’s death. His granddaughter shared them with Raymond Weaver in 1919, and readers first saw a transcription in 1924. The improvised storage kept an unfinished book in reach of a later generation.",
+            "historical_context": "A British naval vessel in 1797, in the shadow of recent mutinies",
+            "author_bio": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
+            "atmosphere": "Clear-eyed, severe and occasionally tender.",
+            "pacing": "A portrait of the sailor gives way to a fast crisis and its formal aftermath.",
+            "difficulty": "Moderate. The naval setting and the draft history repay an edition with notes.",
+            "length": "Novella."
+          },
+          "themes": [
+            {
+              "theme": "Command and conscience",
+              "description": "What senior officers call necessary can look different from the position of the men whose security depends on their judgment."
+            },
+            {
+              "theme": "Speech and judgment",
+              "description": "When the rules demand an immediate explanation, Billy’s difficulty speaking takes on consequences well beyond the words he cannot find."
             }
           ]
         }
@@ -399,19 +489,19 @@
         "name": "Henry James",
         "country": "United States",
         "region": "North America",
-        "biography": "American-born novelist and critic who became a central figure in transatlantic fiction and psychological realism.",
-        "literary_period": "19th- and 20th-century literature",
-        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
-        "historical_context": "James made point of view and consciousness major engines of the modern novel.",
-        "why_they_matter": "James made point of view and consciousness major engines of the modern novel.",
-        "where_to_start": "The Portrait of a Lady"
+        "biography": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
+        "literary_period": "Late nineteenth-century fiction and early modernism",
+        "literary_style": "Fine-grained point of view, indirection, shifting judgments and conversations with more than one purpose.",
+        "influences": "Transatlantic travel, European and American fiction, theatre and the art of conversation.",
+        "major_themes": "Perception and misreading, Money and independence, Manners and social power, The American abroad, The cost of knowing",
+        "historical_context": "Transatlantic tourism and migration, commercial publishing, Victorian social rules and the start of the First World War.",
+        "why_they_matter": "James makes a person’s perception part of the action. An invitation may sound harmless to one speaker, keep another awake all night and lead a third to revise everything she thought she knew about her friends.",
+        "where_to_start": "Begin with The Portrait of a Lady or The Turn of the Screw. Washington Square or Daisy Miller offers a shorter route into his social comedy, and The Ambassadors introduces his late style."
       },
       "books": [
         {
           "title": "The Portrait of a Lady",
-          "description": "Isabel Archer travels from America to Europe and must reckon with the choices made in the name of independence.",
+          "description": "American Isabel Archer travels to Europe determined to decide what her life will be. Relatives, friends and suitors open doors for her, but their interest in her future turns out to carry plans she must learn to recognize.",
           "genres": [
             "Literary Fiction"
           ],
@@ -419,29 +509,29 @@
             "Emotional"
           ],
           "content": {
-            "about": "Isabel Archer travels from America to Europe and must reckon with the choices made in the name of independence.",
-            "story_behind": "James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
-            "historical_context": "The work reflects its literary period and the social world in which Henry James wrote.",
-            "author_bio": "American-born novelist and critic who became a central figure in transatlantic fiction and psychological realism.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "James places Isabel at the center without giving her immediate access to every plan made about her. Conversation and changes of viewpoint allow the reader to learn different things at different speeds.",
+            "story_behind": "In the preface, James recalls writing in rooms on the Riva Schiavoni. The passing voices and the water outside his window were part of the conditions under which he wrote a novel that often depends on what somebody hears from another room.",
+            "historical_context": "England and Italy in the late nineteenth century",
+            "author_bio": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
+            "atmosphere": "Elegant, observant and increasingly confined.",
+            "pacing": "Social encounters establish motives before the novel begins revisiting them under pressure.",
+            "difficulty": "Moderate to demanding. Give the perspectival shifts time to settle.",
+            "length": "Long novel."
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Independence and influence",
+              "description": "Isabel’s wish to live freely gives other people a reason to present their own wishes as opportunities for her."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Money and attention",
+              "description": "An inheritance changes the way people look at Isabel, as well as the things she can afford to consider."
             }
           ]
         },
         {
           "title": "The Turn of the Screw",
-          "description": "A governess at an isolated country house becomes convinced that the children in her care are threatened by unseen visitors.",
+          "description": "A young governess takes charge of two children at a country house. When she begins seeing unfamiliar figures, she tries to decide what her employer has left unsaid and whether the children need protection. The people she questions give her little she can independently check.",
           "genres": [
             "Literary Fiction"
           ],
@@ -449,23 +539,113 @@
             "Dark"
           ],
           "content": {
-            "about": "A governess at an isolated country house becomes convinced that the children in her care are threatened by unseen visitors.",
-            "story_behind": "James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
-            "historical_context": "The work reflects its literary period and the social world in which Henry James wrote.",
-            "author_bio": "American-born novelist and critic who became a central figure in transatlantic fiction and psychological realism.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "The manuscript arrives as a story handed from one person to another. The frame tells you who is willing to believe it before the governess begins to tell you what she saw.",
+            "story_behind": "James’s notebook dates the seed of the story to an evening at Addington. Archbishop Edward White Benson told him a brief tale of children and dead servants. The uncertainty that James called attention to in his note became a condition of reading the finished story.",
+            "historical_context": "Bly, an English country estate, inside a Christmas storytelling frame",
+            "author_bio": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
+            "atmosphere": "Intimate, eerie and increasingly urgent.",
+            "pacing": "Reports and half-answers speed up as the governess becomes more certain.",
+            "difficulty": "Short and demanding. The narrative requires attention to who saw and who reported each event.",
+            "length": "Novella."
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Evidence and belief",
+              "description": "The reader receives descriptions from a speaker who is increasingly committed to the interpretation she has given them."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Responsibility and authority",
+              "description": "An employer’s distance leaves a young woman with great authority over children and very little outside support."
+            }
+          ]
+        },
+        {
+          "title": "Daisy Miller",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "description": "Winterbourne meets a young American traveler whose frankness puzzles him. Daisy’s willingness to go where she likes draws the attention of expatriates who think they know how an American woman ought to behave. Winterbourne has to decide whether he knows her any better than the people talking about her.",
+          "content": {
+            "about": "The distance between Daisy’s conduct and the stories about it grows across two places. James gives the judgments considerable room and leaves their subject more room than her critics expect.",
+            "story_behind": "Lippincott’s declined the story. Leslie Stephen accepted it for The Cornhill Magazine, whose two installments were followed almost immediately by unauthorized American reprints. The young woman one editor had passed on helped make James’s reputation.",
+            "historical_context": "Vevey, Switzerland, and Rome",
+            "author_bio": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
+            "atmosphere": "Sunny, sociable and increasingly severe.",
+            "pacing": "Two short settings let casual encounters turn quickly into questions of reputation.",
+            "difficulty": "Accessible. Much of the difficulty lies in hearing the judgments concealed by manners.",
+            "length": "Novella."
+          },
+          "themes": [
+            {
+              "theme": "Gender and reputation",
+              "description": "Daisy’s movement through public places becomes evidence in judgments people readily make about women they scarcely know."
+            },
+            {
+              "theme": "The observer’s blind spot",
+              "description": "Winterbourne’s confidence in judging what kind of person Daisy is can make him a less attentive companion."
+            }
+          ]
+        },
+        {
+          "title": "Washington Square",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "description": "Doctor Sloper suspects Morris Townsend of courting Catherine for her inheritance. Catherine has her own reasons to want the marriage. Her aunt encourages it, adding a third account of what is happening in a house where Catherine is often the last person asked.",
+          "content": {
+            "about": "The narrator moves between a doctor’s deductions, an aunt’s romances and Catherine’s quieter experience. The same marriage proposal can look like an experiment, a story, or a decision about an entire life.",
+            "story_behind": "In February 1879 James recorded an anecdote told by Fanny Kemble about a wealthy woman courted by Kemble’s brother. The tale gave him the first arrangement of people and money. Moving it to New York let him give Catherine that neighborhood and family of her own.",
+            "historical_context": "A wealthy household in nineteenth-century New York",
+            "author_bio": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
+            "atmosphere": "Dry, domestic and quietly painful.",
+            "pacing": "Tight scenes and long silences give small changes in Catherine’s conduct their force.",
+            "difficulty": "Accessible. Read dialogue for the words that disguise a demand or expectation.",
+            "length": "Short novel."
+          },
+          "themes": [
+            {
+              "theme": "Inheritance and consent",
+              "description": "Money allows Catherine’s father to exert pressure on a marriage she wants to choose for herself."
+            },
+            {
+              "theme": "Silence and agency",
+              "description": "Catherine’s refusal to supply an explanation can be the only choice other people cannot take from her."
+            }
+          ]
+        },
+        {
+          "title": "The Ambassadors",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "description": "Lambert Strether travels to Paris to bring a young American home. He finds someone who seems to have made a life worth staying for. As Strether spends time with the people he was expected to disapprove of, it becomes harder for him to tell whose wishes he is representing.",
+          "content": {
+            "about": "Most of Paris reaches the reader through Strether’s attention. The comedy follows a man who can describe an assignment quite clearly and still discover its purpose has changed while he was talking.",
+            "story_behind": "The early Methuen and Harper editions put two late chapters in opposite orders. The Cambridge editor traces how the extra chapter traveled between serial and book publication. Scholars have disagreed about which order captures James’s intention.",
+            "historical_context": "Paris and its surroundings, with New England exerting pressure from afar",
+            "author_bio": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
+            "atmosphere": "Airy, witty and full of late regrets.",
+            "pacing": "Long scenes turn on tiny adjustments in what Strether is prepared to believe.",
+            "difficulty": "Demanding. It helps to track a few repeated expressions rather than summarize every conversation.",
+            "length": "Long novel."
+          },
+          "themes": [
+            {
+              "theme": "Duty and attention",
+              "description": "The assignment to bring Chad home conflicts with the time Strether has spent finding out what life in Paris means to him."
+            },
+            {
+              "theme": "Time and regret",
+              "description": "Strether finds he has reasons to offer advice about living fully that he cannot easily follow himself."
             }
           ]
         }
