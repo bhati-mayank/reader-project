@@ -815,19 +815,19 @@
         "name": "John Steinbeck",
         "country": "United States",
         "region": "North America",
-        "biography": "John Steinbeck is a writer represented in this canon through selected works from United States.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "A distinctive voice shaped by language, place, and history.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Memory, identity, belonging, power, and social change.",
-        "historical_context": "These works offer a route into the literary history and cultural life of United States.",
-        "why_they_matter": "These works offer a route into the literary history and cultural life of United States.",
-        "where_to_start": "East of Eden"
+        "biography": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems.",
+        "literary_period": "Twentieth-century American fiction",
+        "literary_style": "Regional dialogue, precise descriptions of work and place, and shifts from private experience to public history.",
+        "influences": "California agriculture, reporting, friendship with Ed Ricketts, biblical and folk narrative.",
+        "major_themes": "Work and dignity, Cooperation and belonging, Land and ownership, Family responsibility, Ecology",
+        "historical_context": "The Depression and the Dust Bowl shaped his best-known labor fiction. His later books turned to family history, marine ecology and travel.",
+        "why_they_matter": "Read Steinbeck for the material detail that changes the scale of a moral question. A pay rate, a can of fruit or a stretch of river can tell you whose choices count.",
+        "where_to_start": "Begin with The Grapes of Wrath, East of Eden or Of Mice and Men. Try Cannery Row next for the Monterey community."
       },
       "books": [
         {
           "title": "East of Eden",
-          "description": "Two California families live through inheritance, rivalry, and the possibility of choosing a different path.",
+          "description": "The Hamilton and Trask families make very different lives in California’s Salinas Valley. Rivalries across generations invite comparison with Cain and Abel, while the people living through them still have to decide what they owe to their families and what choices are theirs.",
           "genres": [
             "Literary Fiction"
           ],
@@ -835,13 +835,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "Two California families live through inheritance, rivalry, and the possibility of choosing a different path.",
-            "historical_context": "The work reflects its literary period and the social world in which John Steinbeck wrote.",
-            "author_bio": "John Steinbeck is a writer represented in this canon through selected works from United States.",
+            "about": "The Hamilton and Trask families make very different lives in California’s Salinas Valley. Rivalries across generations invite comparison with Cain and Abel, while the people living through them still have to decide what they owe to their families and what choices are theirs.",
+            "historical_context": "The Salinas Valley, with earlier episodes in the eastern United States",
+            "author_bio": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems.",
             "atmosphere": "Vivid, character-led, and attentive to its setting.",
             "pacing": "Led by voice and the choices facing its characters.",
             "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "length": "Varies by edition.",
+            "story_behind": "While writing East of Eden, Steinbeck noted in his work journal that his pencils had worn short and celebrated by bringing out twelve new ones. His son later remembered twenty-four at the start of a morning. The two accounts capture different occasions rather than a fixed daily count."
           },
           "themes": [
             {
@@ -856,7 +857,7 @@
         },
         {
           "title": "Of Mice and Men",
-          "description": "Two migrant workers travel through Depression-era California in search of work and a more secure life.",
+          "description": "George and Lennie arrive at a California ranch hoping to earn enough to live on land of their own. Their private dream draws other workers in, but life in the bunkhouse gives them very little room to protect one another.",
           "genres": [
             "Literary Fiction"
           ],
@@ -864,13 +865,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "Two migrant workers travel through Depression-era California in search of work and a more secure life.",
-            "historical_context": "The work reflects its literary period and the social world in which John Steinbeck wrote.",
-            "author_bio": "John Steinbeck is a writer represented in this canon through selected works from United States.",
+            "about": "George and Lennie arrive at a California ranch hoping to earn enough to live on land of their own. Their private dream draws other workers in, but life in the bunkhouse gives them very little room to protect one another.",
+            "historical_context": "A ranch and a riverside clearing near Soledad, California",
+            "author_bio": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems.",
             "atmosphere": "Vivid, character-led, and attentive to its setting.",
             "pacing": "Led by voice and the choices facing its characters.",
             "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "length": "Varies by edition.",
+            "story_behind": "Steinbeck wrote that his puppy Toby had chewed up much of the manuscript. Carol saved a fragment and labeled its envelope as the bit the puppy had left behind. The fragment resurfaced at auction in 2023."
           },
           "themes": [
             {
@@ -1683,6 +1685,136 @@
             "about": "In the title story, Julian accompanies his mother on a newly integrated bus. Elsewhere a waiting-room conversation or a dispute over a tattoo gives a character occasion to judge everybody else in the room. The nine stories give those judges far less privacy than they think they have.",
             "story_behind": "Robert Fitzgerald told the scholar Forrest Ingram that O’Connor had chosen an order for most of the book. The publisher placed the last two stories, “Parker’s Back” and “Judgment Day,” after her death.",
             "historical_context": "The American South amid desegregation and social change"
+          }
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "John Steinbeck",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems.",
+        "literary_period": "Twentieth-century American fiction",
+        "literary_style": "Regional dialogue, precise descriptions of work and place, and shifts from private experience to public history.",
+        "influences": "California agriculture, reporting, friendship with Ed Ricketts, biblical and folk narrative.",
+        "major_themes": "Work and dignity, Cooperation and belonging, Land and ownership, Family responsibility, Ecology",
+        "historical_context": "The Depression and the Dust Bowl shaped his best-known labor fiction. His later books turned to family history, marine ecology and travel.",
+        "why_they_matter": "Read Steinbeck for the material detail that changes the scale of a moral question. A pay rate, a can of fruit or a stretch of river can tell you whose choices count.",
+        "where_to_start": "Begin with The Grapes of Wrath, East of Eden or Of Mice and Men. Try Cannery Row next for the Monterey community."
+      },
+      "books": [
+        {
+          "title": "Cannery Row",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "description": "A marine biologist called Doc, a grocer and a group of men led by Mack share Monterey’s canning district. Mack’s plan to do something generous for Doc sets people, animals and borrowed goods in motion through a neighborhood that looks after its own in peculiar ways.",
+          "content": {
+            "about": "A marine biologist called Doc, a grocer and a group of men led by Mack share Monterey’s canning district. Mack’s plan to do something generous for Doc sets people, animals and borrowed goods in motion through a neighborhood that looks after its own in peculiar ways.",
+            "story_behind": "Monterey renamed Ocean View Avenue in honor of the name Steinbeck had made famous. A literary address became a civic one, even as the sardine industry itself was disappearing from the waterfront.",
+            "historical_context": "The Monterey waterfront in the 1930s",
+            "author_bio": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems."
+          }
+        },
+        {
+          "title": "The Pearl",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "description": "Kino and Juana seek help for their infant son. When Kino finds an extraordinary pearl, the discovery appears to give them a way to pay for care and change their future. It also gives their neighbors, the doctor and the pearl buyers reasons to take an interest.",
+          "content": {
+            "about": "Kino and Juana seek help for their infant son. When Kino finds an extraordinary pearl, the discovery appears to give them a way to pay for care and change their future. It also gives their neighbors, the doctor and the pearl buyers reasons to take an interest.",
+            "story_behind": "Before the novella’s 1947 book publication, a version appeared in Woman’s Home Companion. The Viking first edition records the magazine title on its copyright page and includes drawings by José Clemente Orozco.",
+            "historical_context": "A pearl-diving community on the Gulf of California",
+            "author_bio": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems."
+          }
+        },
+        {
+          "title": "Travels with Charley in Search of America",
+          "genres": [
+            "Travel Writing"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "description": "Steinbeck leaves home in a camper truck with his French poodle Charley to see what a country he has spent years writing about looks like from its roads. He records encounters with strangers, old friends and places that challenge the America he expected to find.",
+          "content": {
+            "about": "Steinbeck leaves home in a camper truck with his French poodle Charley to see what a country he has spent years writing about looks like from its roads. He records encounters with strangers, old friends and places that challenge the America he expected to find.",
+            "story_behind": "The truck was Rocinante. Steinbeck gave his vehicle the name of the loyal mount from Cervantes before he set out with Charley, making his own curiosity and his tendency to see an adventure everywhere part of the joke.",
+            "historical_context": "A circuit of the United States in 1960",
+            "author_bio": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems."
+          }
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Kurt Vonnegut",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable.",
+        "literary_period": "Postwar American fiction",
+        "literary_style": "Short chapters, direct address, black comedy, drawings and abrupt shifts in time or scale.",
+        "influences": "Journalism, anthropology, wartime imprisonment, industrial public relations and science fiction.",
+        "major_themes": "War and remembrance, Technology and responsibility, Care under pressure, Free will, Pretending and belief",
+        "historical_context": "The Second World War, industrial automation and the Cold War gave his fiction problems of power and responsibility.",
+        "why_they_matter": "A short chapter or a joke can let a terrible statement land before the reader has time to excuse it. Vonnegut often gives the plainest sentence in a chapter the most work.",
+        "where_to_start": "Begin with Slaughterhouse-Five for war and memory, or Cat’s Cradle for the collision of science and belief."
+      },
+      "books": [
+        {
+          "title": "Player Piano",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "description": "Engineer Paul Proteus has a secure place in a city where machines do much of the work. When he seeks another way to live, he encounters people whose skills have been rendered unnecessary and discovers how little freedom the system affords even to one of its beneficiaries.",
+          "content": {
+            "about": "Engineer Paul Proteus has a secure place in a city where machines do much of the work. When he seeks another way to live, he encounters people whose skills have been rendered unnecessary and discovers how little freedom the system affords even to one of its beneficiaries.",
+            "story_behind": "Bantam reissued Player Piano as Utopia 14 in 1954 to appeal to science-fiction readers. The book had moved genres on the newsstand without changing the machine-run city inside.",
+            "historical_context": "Ilium, New York, in an automated postwar America",
+            "author_bio": "Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable."
+          }
+        },
+        {
+          "title": "Mother Night",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "description": "Howard W. Campbell Jr. writes his account while awaiting trial in Israel. He says his broadcasts for Nazi Germany secretly carried information for the Allies. The confession asks how anybody can weigh a hidden intention against the public work it took to carry it out.",
+          "content": {
+            "about": "Howard W. Campbell Jr. writes his account while awaiting trial in Israel. He says his broadcasts for Nazi Germany secretly carried information for the Allies. The confession asks how anybody can weigh a hidden intention against the public work it took to carry it out.",
+            "story_behind": "The novel first came out as a paperback in 1962. The later introduction supplied the sentence about pretending that became closely associated with the book. Early readers had to confront Campbell’s account without that sentence to guide them.",
+            "historical_context": "Wartime Germany, postwar New York and an Israeli prison cell",
+            "author_bio": "Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable."
+          }
+        },
+        {
+          "title": "Breakfast of Champions",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "description": "An invitation sends obscure science-fiction writer Kilgore Trout to a Midwestern arts festival. A car dealer named Dwayne Hoover is already coming apart when their paths draw close. Between their stories, a narrator interrupts with sketches and explanations of American habits.",
+          "content": {
+            "about": "An invitation sends obscure science-fiction writer Kilgore Trout to a Midwestern arts festival. A car dealer named Dwayne Hoover is already coming apart when their paths draw close. Between their stories, a narrator interrupts with sketches and explanations of American habits.",
+            "story_behind": "The drawings were part of Vonnegut’s original book, not later decorations. The Library of America edition preserves them alongside a narrator who explains everyday objects, symbols and manners as if his reader had never visited Earth.",
+            "historical_context": "The fictional Midland City and the roads leading to it",
+            "author_bio": "Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable."
           }
         }
       ]

@@ -216,7 +216,7 @@
     ]
   },
   "The Grapes of Wrath": {
-    "synopsis": "Driven from their Oklahoma home during the Dust Bowl, the Joad family travels west in search of work and a place to begin again. Their journey opens onto the lives of families facing the same displacement.",
+    "synopsis": "The Joads drive west after losing their Oklahoma farm. California’s promise grows less convincing as they join other families competing for work. Between stretches of their journey, the book steps back to show the decisions and markets that put so many people on the same road.",
     "titleNote": {
       "text": "The title comes from the line “grapes of wrath” in Julia Ward Howe’s Battle Hymn of the Republic. Steinbeck’s wife Carol suggested it for the novel.",
       "source": {
@@ -225,47 +225,55 @@
       }
     },
     "quote": {
-      "text": "There ain't no sin and there ain't no virtue.",
-      "attribution": "A line from the novel"
+      "text": "To the red country and part of the gray country of Oklahoma, the last rains came gently",
+      "attribution": "Chapter I, opening sentence",
+      "source": {
+        "label": "West Valley College, opening chapter excerpt",
+        "url": "https://instruct.westvalley.edu/kelly/Distance_Learning/History_17B/Readings/Steinbeck_Grapes.htm"
+      }
     },
     "notes": [
       {
-        "label": "A 100-day writing sprint",
-        "text": "Steinbeck’s journals trace the novel’s writing from March to October 1938; the manuscript itself took about 100 working days. He kept the diary partly to hold himself to the daily work.",
+        "label": "A copy burned in the California county it depicted",
+        "text": "A 1939 photograph preserved through the Kern County collection shows three men burning a copy. Kern County officials had also removed the novel from public libraries. The attempt to suppress it came within months of publication.",
         "source": {
-          "label": "Stanford’s Steinbeck Institute",
-          "url": "https://steinbeck.stanford.edu/grapeshistorical"
+          "label": "Virginia Tech Undergraduate Historical Review, Kern County photograph",
+          "url": "https://vtuhr.org/articles/97/files/submission/proof/97-1-270-1-10-20191002.pdf#page=1"
         }
       },
       {
-        "label": "The title carries a marching rhythm",
-        "text": "Steinbeck told his literary agent that the Battle Hymn’s march-like quality mattered to him: the novel, he said, was also “a kind of march” in an American revolutionary tradition.",
+        "label": "The book needed all the verses",
+        "text": "Steinbeck pressed editor Pascal Covici to print the complete “Battle Hymn of the Republic,” whose lyrics supplied the title. Seeing the song in full makes the political and religious force of the title more audible.",
         "source": {
-          "label": "Library of Congress catalog essay",
-          "url": "https://catdir.loc.gov/catdir/enhancements/fy1505/2005058182-s.html"
+          "label": "Penguin introduction, quoted correspondence",
+          "url": "https://ormistonhorizonacademy.co.uk/admin/wp-content/uploads/sites/19/2023/02/The-Grapes-of-Wrath-by-John-Steinbeck.pdf#page=27"
         }
-      },
-      {
-        "label": "The reporting came first",
-        "text": "Steinbeck had already published a series of newspaper reports about California migrant workers, The Harvest Gypsies, in 1936. The novel grew from that reporting and from time spent among the people it describes.",
-        "source": {
-          "label": "The Guardian on the book’s origins",
-          "url": "https://www.theguardian.com/books/2014/dec/15/robert-mcrum-100-best-novels-observer-steinbeck-grapes-wrath"
-        }
-      },
-      {
-        "label": "It was banned and burned",
-        "text": "The novel’s language and politics sparked organized backlash. Kern County, California, banned it from public schools and libraries in 1939; it was also publicly burned during the controversy.",
-        "source": {
-          "label": "Stanford’s Steinbeck Institute",
-          "url": "https://steinbeck.stanford.edu/grapeshistorical"
-        }
-      },
-      {
-        "label": "Why it matters",
-        "text": "Steinbeck made a displaced family’s story a national argument about labor, poverty, and dignity. The book’s alternation between family chapters and broader, almost journalistic passages gives that argument its scale."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1939",
+        "firstPublisher": "Viking Press",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Oklahoma, Route 66 and Depression-era California",
+      "readingNote": "Read the short chapters between the Joad chapters as changes in distance. Notice when a single tractor, car or roadside purchase first belongs to one family and then starts to stand for an industry or system.",
+      "sources": [
+        {
+          "label": "West Valley College, opening chapter excerpt",
+          "url": "https://instruct.westvalley.edu/kelly/Distance_Learning/History_17B/Readings/Steinbeck_Grapes.htm"
+        },
+        {
+          "label": "Virginia Tech Undergraduate Historical Review, Kern County photograph",
+          "url": "https://vtuhr.org/articles/97/files/submission/proof/97-1-270-1-10-20191002.pdf#page=1"
+        },
+        {
+          "label": "Penguin introduction, quoted correspondence",
+          "url": "https://ormistonhorizonacademy.co.uk/admin/wp-content/uploads/sites/19/2023/02/The-Grapes-of-Wrath-by-John-Steinbeck.pdf#page=27"
+        }
+      ]
+    }
   },
   "The Great Gatsby": {
     "synopsis": "Nick Carraway rents a small house next to Jay Gatsby’s mansion. At first Gatsby is a voice in other people’s stories. Then Nick learns why his neighbor throws such elaborate parties, and what he hopes the distance between two houses will let him undo.",
@@ -2553,7 +2561,7 @@
     }
   },
   "Slaughterhouse-Five": {
-    "synopsis": "Billy Pilgrim’s memories of war, family, and an alien planet arrive out of order in a novel that refuses a simple account of trauma.",
+    "synopsis": "Veteran and optometrist Billy Pilgrim finds that the events of his life arrive out of order. His capture and imprisonment in Germany keep returning among episodes of family life and an apparent encounter with beings who have a different idea of time.",
     "titleNote": {
       "text": "The title refers to the Dresden slaughterhouse where Vonnegut and other prisoners were held during the bombing.",
       "source": {
@@ -2562,34 +2570,46 @@
       }
     },
     "quote": {
-      "text": "All this happened, more or less",
-      "attribution": "Opening sentence",
+      "text": "All this happened, more or less.",
+      "attribution": "Chapter 1, opening sentence",
       "source": {
-        "label": "Kurt Vonnegut Museum and Library",
-        "url": "https://www.vonnegutlibrary.org/biography/"
+        "label": "Library of America, Vonnegut and Slaughterhouse-Five",
+        "url": "https://www.loa.org/writers/249-kurt-vonnegut/"
       }
     },
     "notes": [
       {
-        "label": "A war memoir turned sideways",
-        "text": "Vonnegut’s Dresden experience is transformed through science fiction, repetition, and black comedy rather than straightforward memoir.",
+        "label": "A school furnace, then a letter to the school board",
+        "text": "In Drake, North Dakota, school authorities ordered copies burned in a furnace. Vonnegut wrote to the board chairman in 1973. In a later published exchange he corrected another writer who had treated the incident as though it were an urban legend.",
         "source": {
-          "label": "Kurt Vonnegut Museum and Library",
-          "url": "https://www.vonnegutlibrary.org/biography/"
-        }
-      },
-      {
-        "label": "Banned in schools",
-        "text": "The novel has repeatedly faced challenges and removals from school libraries because of language and its treatment of war.",
-        "source": {
-          "label": "American Library Association",
-          "url": "https://www.ala.org/bbooks/frequentlychallengedbooks/classics"
+          "label": "Index on Censorship, Vonnegut’s correspondence",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/03064220221085930"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1969",
+        "firstPublisher": "Delacorte Press",
+        "genreForm": "Antiwar novel and speculative fiction",
+        "language": "English"
+      },
+      "setting": "Dresden during the Second World War, postwar America and Tralfamadore",
+      "readingNote": "Notice when the author speaks in his own name and when Billy’s time slips interrupt him. The book gives readers several explanations for repetition. The difficulty of leaving an experience behind is visible in the order of the pages.",
+      "sources": [
+        {
+          "label": "Library of America, Vonnegut and Slaughterhouse-Five",
+          "url": "https://www.loa.org/writers/249-kurt-vonnegut/"
+        },
+        {
+          "label": "Index on Censorship, Vonnegut’s correspondence",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/03064220221085930"
+        }
+      ]
+    }
   },
   "Cat’s Cradle": {
-    "synopsis": "A writer researching the atomic bomb meets a scientist’s family and discovers a substance that threatens to remake the world.",
+    "synopsis": "A writer calling himself Jonah sets out to learn what people involved in the atomic bomb were doing when Hiroshima was bombed. His interviews take him toward an improbable island religion, a family that barely understands its father’s legacy and a dangerous invention nobody knows how to take responsibility for.",
     "titleNote": {
       "text": "A cat’s cradle is a string game; the title fits a novel full of systems and patterns that look intricate but may be fragile.",
       "source": {
@@ -2598,31 +2618,43 @@
       }
     },
     "quote": {
-      "text": "Call me Jonah",
-      "attribution": "Opening words",
+      "text": "Call me Jonah.",
+      "attribution": "Chapter 1, opening sentence",
       "source": {
-        "label": "Kurt Vonnegut Museum and Library",
-        "url": "https://www.vonnegutlibrary.org/biography/"
+        "label": "Penguin Random House, Cat’s Cradle excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307567277"
       }
     },
     "notes": [
       {
-        "label": "An invented religion",
-        "text": "Vonnegut invented Bokononism as a satirical religion that offers meaning while openly warning readers about its fictions.",
+        "label": "The novel earned him a master’s degree",
+        "text": "The University of Chicago rejected his original anthropology thesis. It later accepted Cat’s Cradle in fulfillment of the thesis requirement and awarded him a master’s degree in 1971, eight years after the novel appeared.",
         "source": {
-          "label": "Kurt Vonnegut Museum and Library",
-          "url": "https://www.vonnegutlibrary.org/biography/"
-        }
-      },
-      {
-        "label": "A nuclear-age satire",
-        "text": "The novel turns Cold War anxieties about science and the atomic bomb into absurdist comedy.",
-        "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/kurt-vonnegut/"
+          "label": "University of Chicago Chronicle, degree history",
+          "url": "https://chronicle.uchicago.edu/070510/vonnegut.shtml"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1963",
+        "firstPublisher": "Holt, Rinehart and Winston",
+        "genreForm": "Satirical science-fiction novel",
+        "language": "English"
+      },
+      "setting": "The United States and the fictional Caribbean island of San Lorenzo",
+      "readingNote": "Slow down where Jonah pauses to define an invented term. Bokonon’s vocabulary can sound like a joke or a way to organize a life. The book tests how readily a good explanation gains a following.",
+      "sources": [
+        {
+          "label": "Penguin Random House, Cat’s Cradle excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307567277"
+        },
+        {
+          "label": "University of Chicago Chronicle, degree history",
+          "url": "https://chronicle.uchicago.edu/070510/vonnegut.shtml"
+        }
+      ]
+    }
   },
   "Gravity’s Rainbow": {
     "synopsis": "In the final months of World War II, a soldier and a sprawling cast follow the possible patterns around a rocket and its targets.",
@@ -20751,22 +20783,98 @@
     ]
   },
   "East of Eden": {
-    "synopsis": "Two California families live through inheritance, rivalry, and the possibility of choosing a different path.",
+    "synopsis": "The Hamilton and Trask families make very different lives in California’s Salinas Valley. Rivalries across generations invite comparison with Cain and Abel, while the people living through them still have to decide what they owe to their families and what choices are theirs.",
     "notes": [
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "Twelve fresh pencils made an occasion",
+        "text": "While writing East of Eden, Steinbeck noted in his work journal that his pencils had worn short and celebrated by bringing out twelve new ones. His son later remembered twenty-four at the start of a morning. The journal records a particular day. His son described a morning routine.",
+        "source": {
+          "label": "Excerpts from Steinbeck’s Journal of a Novel",
+          "url": "https://creativeprocessinsights.com/2017/04/24/the-creative-process-john-steinbecks-obsession-with-pencils/"
+        }
+      },
+      {
+        "label": "A letter on the left, a novel on the right",
+        "text": "Steinbeck used the facing pages of his ledger to work in two voices. He addressed a work diary to his editor, Pascal Covici, on the left and drafted the novel on the right. The warm-up pages later became Journal of a Novel.",
+        "source": {
+          "label": "Script & Print, study of Steinbeck’s ledgers",
+          "url": "https://www.bsanz.org/wp-content/uploads/simple-file-list/Script-and-Print-2004_2020/Script-and-Print_31_2007/Volume-31_No-3/SP_2007_Vol31_No3_pp172-179.pdf#page=1"
+        }
       }
-    ]
+    ],
+    "quote": {
+      "text": "It is a long narrow swale between two ranges of mountains",
+      "attribution": "Part One, Chapter 1, description of the Salinas Valley",
+      "source": {
+        "label": "Penguin Random House, East of Eden excerpt",
+        "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780593513439"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1952",
+        "firstPublisher": "Viking Press",
+        "genreForm": "Family saga",
+        "language": "English"
+      },
+      "setting": "The Salinas Valley, with earlier episodes in the eastern United States",
+      "readingNote": "Notice when someone in the family predicts what another person will do. Compare the prediction with the action. That distance becomes more useful than trying to assign everybody a permanent role in the biblical story.",
+      "sources": [
+        {
+          "label": "Penguin Random House, East of Eden excerpt",
+          "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780593513439"
+        },
+        {
+          "label": "Excerpts from Steinbeck’s Journal of a Novel",
+          "url": "https://creativeprocessinsights.com/2017/04/24/the-creative-process-john-steinbecks-obsession-with-pencils/"
+        },
+        {
+          "label": "Script & Print, study of Steinbeck’s ledgers",
+          "url": "https://www.bsanz.org/wp-content/uploads/simple-file-list/Script-and-Print-2004_2020/Script-and-Print_31_2007/Volume-31_No-3/SP_2007_Vol31_No3_pp172-179.pdf#page=1"
+        }
+      ]
+    }
   },
   "Of Mice and Men": {
-    "synopsis": "Two migrant workers travel through Depression-era California in search of work and a more secure life.",
+    "synopsis": "George and Lennie arrive at a California ranch hoping to earn enough to live on land of their own. Their private dream draws other workers in, but life in the bunkhouse gives them very little room to protect one another.",
     "notes": [
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "The dog ate the manuscript, and a scrap survived",
+        "text": "Steinbeck wrote that his puppy Toby had chewed up much of the manuscript. Carol saved a fragment and labeled its envelope as the bit the puppy had left behind. The fragment resurfaced at auction in 2023.",
+        "source": {
+          "label": "The Guardian, the surviving manuscript fragment",
+          "url": "https://www.theguardian.com/books/2023/sep/29/john-steinbeck-of-mice-and-men-draft-eaten-by-dog-up-for-auction"
+        }
       }
-    ]
+    ],
+    "quote": {
+      "text": "the Salinas River drops in close to the hillside bank and runs deep and green",
+      "attribution": "Chapter 1, opening sentence",
+      "source": {
+        "label": "Whitmore High School, Chapter 1 text",
+        "url": "https://www.whitmorehigh.org/wp-content/uploads/2020/05/1.-Of-Mice-Men-Full-Text.pdf#page=1"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1937",
+        "firstPublisher": "Covici Friede",
+        "genreForm": "Novella designed for the stage",
+        "language": "English"
+      },
+      "setting": "A ranch and a riverside clearing near Soledad, California",
+      "readingNote": "Try reading the dream of the farm aloud each time George tells it. Notice which person is listening and which parts change. Each retelling does a different job even when the words are familiar.",
+      "sources": [
+        {
+          "label": "Whitmore High School, Chapter 1 text",
+          "url": "https://www.whitmorehigh.org/wp-content/uploads/2020/05/1.-Of-Mice-Men-Full-Text.pdf#page=1"
+        },
+        {
+          "label": "The Guardian, the surviving manuscript fragment",
+          "url": "https://www.theguardian.com/books/2023/sep/29/john-steinbeck-of-mice-and-men-draft-eaten-by-dog-up-for-auction"
+        }
+      ]
+    }
   },
   "The Left Hand of Darkness": {
     "synopsis": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
@@ -26686,6 +26794,276 @@
         {
           "label": "New Yorker, review of the posthumous collection",
           "url": "https://www.newyorker.com/magazine/1965/09/11/nothing-but-the-truth"
+        }
+      ]
+    }
+  },
+  "Cannery Row": {
+    "synopsis": "A marine biologist called Doc, a grocer and a group of men led by Mack share Monterey’s canning district. Mack’s plan to do something generous for Doc sets people, animals and borrowed goods in motion through a neighborhood that looks after its own in peculiar ways.",
+    "quote": {
+      "text": "Cannery Row in Monterey in California is a poem, a stink, a grating noise",
+      "attribution": "Opening sentence",
+      "source": {
+        "label": "Penguin Random House, opening excerpt",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781101530924"
+      }
+    },
+    "notes": [
+      {
+        "label": "The novel changed Monterey’s street map",
+        "text": "Monterey renamed Ocean View Avenue in honor of the name Steinbeck had made famous. A literary address became a civic one, even as the sardine industry itself was disappearing from the waterfront.",
+        "source": {
+          "label": "City of Monterey, historic district design program",
+          "url": "https://files.monterey.org/document%20center/commdev/planning/design-standards/cannery-row-conservation-district.pdf#page=23"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1945",
+        "firstPublisher": "Viking Press",
+        "genreForm": "Episodic novel",
+        "language": "English"
+      },
+      "setting": "The Monterey waterfront in the 1930s",
+      "readingNote": "Keep an eye on how gifts and favors move around the street, especially when a plan goes wrong. The brief scenes that seem to lead away from the party show what the larger neighborhood needs.",
+      "sources": [
+        {
+          "label": "Penguin Random House, opening excerpt",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781101530924"
+        },
+        {
+          "label": "City of Monterey, historic district design program",
+          "url": "https://files.monterey.org/document%20center/commdev/planning/design-standards/cannery-row-conservation-district.pdf#page=23"
+        }
+      ]
+    }
+  },
+  "The Pearl": {
+    "synopsis": "Kino and Juana seek help for their infant son. When Kino finds an extraordinary pearl, the discovery appears to give them a way to pay for care and change their future. It also gives their neighbors, the doctor and the pearl buyers reasons to take an interest.",
+    "quote": {
+      "text": "Kino awakened in the near dark.",
+      "attribution": "Chapter I, opening line",
+      "source": {
+        "label": "South Orangetown Central School District, opening text",
+        "url": "https://bpb-us-w2.wpmucdn.com/blogs.socsd.org/dist/f/100/files/2014/11/The-Pearl-full-text-26eos9o.pdf#page=1"
+      }
+    },
+    "notes": [
+      {
+        "label": "First readers knew it as The Pearl of the World",
+        "text": "Before the novella’s 1947 book publication, a version appeared in Woman’s Home Companion. The Viking first edition records the magazine title on its copyright page and includes drawings by José Clemente Orozco.",
+        "source": {
+          "label": "Morgan Library, first edition record",
+          "url": "https://www.themorgan.org/printed-books/264063"
+        }
+      },
+      {
+        "label": "Steinbeck helped make the Mexican film",
+        "text": "He co-wrote the screenplay of La Perla, directed by Emilio Fernández and photographed by Gabriel Figueroa. It makes an unusually close companion to the novella because the story took shape on film as well as on the page.",
+        "source": {
+          "label": "Library of Congress, National Film Registry",
+          "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1947 book edition",
+        "firstPublisher": "Viking Press",
+        "genreForm": "Novella and parable",
+        "language": "English"
+      },
+      "setting": "A pearl-diving community on the Gulf of California",
+      "readingNote": "Listen for the songs Kino hears in his mind. Observe when a sound belongs to his family and when it starts to warn him that other people have entered their lives.",
+      "sources": [
+        {
+          "label": "South Orangetown Central School District, opening text",
+          "url": "https://bpb-us-w2.wpmucdn.com/blogs.socsd.org/dist/f/100/files/2014/11/The-Pearl-full-text-26eos9o.pdf#page=1"
+        },
+        {
+          "label": "Morgan Library, first edition record",
+          "url": "https://www.themorgan.org/printed-books/264063"
+        },
+        {
+          "label": "Library of Congress, National Film Registry",
+          "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays"
+        }
+      ]
+    }
+  },
+  "Travels with Charley in Search of America": {
+    "synopsis": "Steinbeck leaves home in a camper truck with his French poodle Charley to see what a country he has spent years writing about looks like from its roads. He records encounters with strangers, old friends and places that challenge the America he expected to find.",
+    "quote": {
+      "text": "When I was very young and the urge to be someplace else was on me",
+      "attribution": "Part One, opening sentence",
+      "source": {
+        "label": "Penguin centennial edition, opening excerpt",
+        "url": "https://gwroadtrip.wordpress.com/wp-content/uploads/2012/09/steinbeck-travels-with-charley-excerpt.pdf#page=1"
+      }
+    },
+    "notes": [
+      {
+        "label": "He named his camper for Don Quixote’s horse",
+        "text": "The truck was Rocinante. Steinbeck gave his vehicle the name of the loyal mount from Cervantes before he set out with Charley, making his own curiosity and his tendency to see an adventure everywhere part of the joke.",
+        "source": {
+          "label": "Steinbeck in the Schools, trip overview",
+          "url": "https://www.steinbeckintheschools.com/travels-with-charley-overview"
+        }
+      },
+      {
+        "label": "A journalist retraced the route and challenged the book",
+        "text": "Bill Steigerwald compared the story with records of Steinbeck’s itinerary. He found stretches when Elaine joined him, and hotel stays missing from the account. His findings sharpen the difference between the journey and the book Steinbeck built from it.",
+        "source": {
+          "label": "WNYC, On the Media interview",
+          "url": "https://www.wnycstudios.org/podcasts/otm/segments/133029-fact-checking-john-steinbecks-travels-with-charley"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1962",
+        "firstPublisher": "Viking Press",
+        "genreForm": "Travel narrative",
+        "language": "English"
+      },
+      "setting": "A circuit of the United States in 1960",
+      "readingNote": "Put a mark beside a conversation in which the stranger seems to arrive at just the right moment. The route was real, and the storytelling choices about who appears alone and when give the book its view of the country.",
+      "sources": [
+        {
+          "label": "Penguin centennial edition, opening excerpt",
+          "url": "https://gwroadtrip.wordpress.com/wp-content/uploads/2012/09/steinbeck-travels-with-charley-excerpt.pdf#page=1"
+        },
+        {
+          "label": "Steinbeck in the Schools, trip overview",
+          "url": "https://www.steinbeckintheschools.com/travels-with-charley-overview"
+        },
+        {
+          "label": "WNYC, On the Media interview",
+          "url": "https://www.wnycstudios.org/podcasts/otm/segments/133029-fact-checking-john-steinbecks-travels-with-charley"
+        }
+      ]
+    }
+  },
+  "Player Piano": {
+    "synopsis": "Engineer Paul Proteus has a secure place in a city where machines do much of the work. When he seeks another way to live, he encounters people whose skills have been rendered unnecessary and discovers how little freedom the system affords even to one of its beneficiaries.",
+    "quote": {
+      "text": "Ilium, New York, is divided into three parts.",
+      "attribution": "Opening sentence",
+      "source": {
+        "label": "Penguin Random House, Player Piano excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385333788"
+      }
+    },
+    "notes": [
+      {
+        "label": "The paperback put a number on the future",
+        "text": "Bantam reissued Player Piano as Utopia 14 in 1954 to appeal to science-fiction readers. The book had moved genres on the newsstand without changing the machine-run city inside.",
+        "source": {
+          "label": "The Vonnegut Collection, Utopia 14 paperback",
+          "url": "https://www.thevonnegutcollection.com/utopia-14"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1952",
+        "firstPublisher": "Charles Scribner’s Sons",
+        "genreForm": "Dystopian novel",
+        "language": "English"
+      },
+      "setting": "Ilium, New York, in an automated postwar America",
+      "readingNote": "Draw a mental map of who works where in the first pages. Paul has reasons to regard the arrangement as sensible. The people who live across the river show what the arrangement costs.",
+      "sources": [
+        {
+          "label": "Penguin Random House, Player Piano excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385333788"
+        },
+        {
+          "label": "The Vonnegut Collection, Utopia 14 paperback",
+          "url": "https://www.thevonnegutcollection.com/utopia-14"
+        }
+      ]
+    }
+  },
+  "Mother Night": {
+    "synopsis": "Howard W. Campbell Jr. writes his account while awaiting trial in Israel. He says his broadcasts for Nazi Germany secretly carried information for the Allies. The confession asks how anybody can weigh a hidden intention against the public work it took to carry it out.",
+    "quote": {
+      "text": "We are what we pretend to be, so we must be careful about what we pretend to be.",
+      "attribution": "Author’s introduction to the 1966 edition",
+      "source": {
+        "label": "University of North Texas, quotation from the 1966 introduction",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc663259/m2/1/high_res_d/1002773511-Harris.pdf#page=24"
+      }
+    },
+    "notes": [
+      {
+        "label": "The famous moral was added after the first edition",
+        "text": "The novel first came out as a paperback in 1962. The later introduction supplied the sentence about pretending that became closely associated with the book. Early readers had to confront Campbell’s account without that sentence to guide them.",
+        "source": {
+          "label": "Library of Congress, scholarly edition history",
+          "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/79/86/2019667986/2019667986.pdf#page=210"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1962 first paperback",
+        "firstPublisher": "Fawcett Publications, Gold Medal Books",
+        "genreForm": "Novel in the form of a confession",
+        "language": "English"
+      },
+      "setting": "Wartime Germany, postwar New York and an Israeli prison cell",
+      "readingNote": "Keep a separate account of what Campbell claims and what a listener heard on the radio. The novel gives the narrator a chance to describe his motives after years in which those motives were hidden from his audience.",
+      "sources": [
+        {
+          "label": "University of North Texas, quotation from the 1966 introduction",
+          "url": "https://digital.library.unt.edu/ark%3A/67531/metadc663259/m2/1/high_res_d/1002773511-Harris.pdf#page=24"
+        },
+        {
+          "label": "Library of Congress, scholarly edition history",
+          "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/79/86/2019667986/2019667986.pdf#page=210"
+        }
+      ]
+    }
+  },
+  "Breakfast of Champions": {
+    "synopsis": "An invitation sends obscure science-fiction writer Kilgore Trout to a Midwestern arts festival. A car dealer named Dwayne Hoover is already coming apart when their paths draw close. Between their stories, a narrator interrupts with sketches and explanations of American habits.",
+    "quote": {
+      "text": "I can have oodles of charm when I want to.",
+      "attribution": "Narrator, on Dwayne Hoover and charm",
+      "source": {
+        "label": "Penguin Random House, Breakfast of Champions excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385334204"
+      }
+    },
+    "notes": [
+      {
+        "label": "The author drew the things his narrator had to explain",
+        "text": "The drawings were part of Vonnegut’s original book, not later decorations. The Library of America edition preserves them alongside a narrator who explains everyday objects, symbols and manners as if his reader had never visited Earth.",
+        "source": {
+          "label": "Library of America, Novels & Stories 1963–1973",
+          "url": "https://www.loa.org/books/345-novels-amp-stories-1963-1973/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1973",
+        "firstPublisher": "Delacorte Press / Seymour Lawrence",
+        "genreForm": "Illustrated satirical novel",
+        "language": "English"
+      },
+      "setting": "The fictional Midland City and the roads leading to it",
+      "readingNote": "Read an ordinary object’s explanation as though nobody had explained it to you before. Then look at the corresponding drawings as another voice that can make a familiar thing seem stranger.",
+      "sources": [
+        {
+          "label": "Penguin Random House, Breakfast of Champions excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385334204"
+        },
+        {
+          "label": "Library of America, Novels & Stories 1963–1973",
+          "url": "https://www.loa.org/books/345-novels-amp-stories-1963-1973/"
         }
       ]
     }

@@ -369,35 +369,126 @@
     "influenceNote": "Ishiguro’s restrained narrators turn memory into a mystery: readers learn not only what happened, but how a person has learned to live with it."
   },
   "John Steinbeck": {
-    "born": "Born 27 February 1902 in Salinas, California, United States · died 20 December 1968.",
-    "lifeNote": "Steinbeck knew California’s farms and valleys firsthand, and he spent time among migrant workers while reporting on the Depression. His best-known social novels combine that field reporting with vivid, regionally grounded storytelling.",
+    "born": "February 27, 1902, Salinas, California",
+    "lifeNote": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems.",
     "funFacts": [
       {
-        "kind": "A 100-day sprint",
-        "text": "He wrote The Grapes of Wrath in about 100 working days and kept a journal to hold himself accountable. The notebooks show a writer wrestling with deadlines, illness, noise, and self-doubt.",
+        "kind": "Twenty-four pencils and two boxes",
+        "text": "Thomas Steinbeck recalled that his father started the morning by sharpening twenty-four pencils. The sharp ones went point-up in one box, and used ones went in the other. In his East of Eden journal Steinbeck also describes bringing out a fresh dozen when his pencils had grown short.",
         "source": {
-          "label": "Stanford’s Steinbeck Institute",
-          "url": "https://steinbeck.stanford.edu/grapeshistorical"
+          "label": "Thomas Steinbeck recalls his father’s two-box routine",
+          "url": "https://blackwing602.com/blogs/blackwing-blog/our-day-with-steinbeck/"
         }
       },
       {
-        "kind": "He traveled with a poodle",
-        "text": "In 1960 Steinbeck drove across the United States with his French poodle Charley. The journey became Travels with Charley, a memoir of the country he encountered on the road.",
+        "kind": "Jacqueline Kennedy asked him to write about JFK",
+        "text": "A handwritten letter from February 1964 asks Steinbeck to write a book about her husband. The surviving letter lets readers see how actively she was thinking about the way Kennedy would be remembered.",
         "source": {
-          "label": "National Steinbeck Center",
-          "url": "https://www.steinbeck.org/"
+          "label": "Sixth Floor Museum, Jacqueline Kennedy’s handwritten letter",
+          "url": "https://emuseum.jfk.org/objects/66792/handwritten-letter-from-jacqueline-kennedy-to-john-steinbeck"
         }
       },
       {
-        "kind": "The Nobel speech was self-questioning",
-        "text": "When Steinbeck received the Nobel Prize in 1962, he warned that writers should not celebrate human degradation. The speech is a useful counterpoint to the bleakness of some of his fiction.",
+        "kind": "His work earned a Nobel Prize and Oscar nominations",
+        "text": "Alongside the novels he wrote for film. He received Academy Award writing nominations for Lifeboat, A Medal for Benny and Viva Zapata!",
         "source": {
-          "label": "Nobel Prize lecture",
-          "url": "https://www.nobelprize.org/prizes/literature/1962/steinbeck/lecture/"
+          "label": "Center for Steinbeck Studies, film awards",
+          "url": "https://www.sjsu.edu/steinbeck/resources/biography/awards-won-by-steinbeck.php"
         }
       }
     ],
-    "influenceNote": "Steinbeck brought working people and labor conditions to the center of American fiction. His reporting and novels helped make economic hardship a public story, not just a private misfortune."
+    "influenceNote": "Read Steinbeck for the material detail that changes the scale of a moral question. A pay rate, a can of fruit or a stretch of river can tell you whose choices count.",
+    "signatureThemes": [
+      "Work and dignity",
+      "Cooperation and belonging",
+      "Land and ownership",
+      "Family responsibility",
+      "Ecology"
+    ],
+    "factSources": [
+      {
+        "label": "Nobel Prize, Steinbeck biography",
+        "url": "https://www.nobelprize.org/prizes/literature/1962/steinbeck/biographical/"
+      },
+      {
+        "label": "Thomas Steinbeck recalls his father’s two-box routine",
+        "url": "https://blackwing602.com/blogs/blackwing-blog/our-day-with-steinbeck/"
+      },
+      {
+        "label": "Excerpts from Steinbeck’s Journal of a Novel",
+        "url": "https://creativeprocessinsights.com/2017/04/24/the-creative-process-john-steinbecks-obsession-with-pencils/"
+      },
+      {
+        "label": "Sixth Floor Museum, Jacqueline Kennedy’s handwritten letter",
+        "url": "https://emuseum.jfk.org/objects/66792/handwritten-letter-from-jacqueline-kennedy-to-john-steinbeck"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "John Ernst Steinbeck Jr.",
+        "born": "February 27, 1902, Salinas, California",
+        "died": "December 20, 1968, New York City",
+        "nationality": "American",
+        "knownFor": "Fiction, travel writing and journalism about American life"
+      },
+      "concepts": [
+        {
+          "term": "From family to system",
+          "text": "The Joads’ losses become legible at two scales. Their own decisions matter, and the chapters between their scenes show the economic decisions they cannot make."
+        },
+        {
+          "term": "Observation as work",
+          "text": "Marine specimens, field reports and ledger pages are reminders of how much of Steinbeck’s writing begins with careful looking."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Read from the Salinas Valley outward. The ranch, the waterfront and the highway put different kinds of limits on friendship and survival.",
+        "works": [
+          {
+            "title": "The Grapes of Wrath",
+            "focus": "Read the short chapters between the Joad chapters as changes in distance. Notice when a single tractor, car or roadside purchase first belongs to one family and then starts to stand for an industry or system."
+          },
+          {
+            "title": "East of Eden",
+            "focus": "Notice when someone in the family predicts what another person will do. Compare the prediction with the action. That distance becomes more useful than trying to assign everybody a permanent role in the biblical story."
+          },
+          {
+            "title": "Of Mice and Men",
+            "focus": "Try reading the dream of the farm aloud each time George tells it. Notice which person is listening and which parts change. Each retelling does a different job even when the words are familiar."
+          },
+          {
+            "title": "Cannery Row",
+            "focus": "Keep an eye on how gifts and favors move around the street, especially when a plan goes wrong. The brief scenes that seem to lead away from the party show what the larger neighborhood needs."
+          },
+          {
+            "title": "The Pearl",
+            "focus": "Listen for the songs Kino hears in his mind. Observe when a sound belongs to his family and when it starts to warn him that other people have entered their lives."
+          },
+          {
+            "title": "Travels with Charley in Search of America",
+            "focus": "Put a mark beside a conversation in which the stranger seems to arrive at just the right moment. The route was real, and the storytelling choices about who appears alone and when give the book its view of the country."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Nobel Prize, Steinbeck biography",
+          "url": "https://www.nobelprize.org/prizes/literature/1962/steinbeck/biographical/"
+        },
+        {
+          "label": "Thomas Steinbeck recalls his father’s two-box routine",
+          "url": "https://blackwing602.com/blogs/blackwing-blog/our-day-with-steinbeck/"
+        },
+        {
+          "label": "Excerpts from Steinbeck’s Journal of a Novel",
+          "url": "https://creativeprocessinsights.com/2017/04/24/the-creative-process-john-steinbecks-obsession-with-pencils/"
+        },
+        {
+          "label": "Sixth Floor Museum, Jacqueline Kennedy’s handwritten letter",
+          "url": "https://emuseum.jfk.org/objects/66792/handwritten-letter-from-jacqueline-kennedy-to-john-steinbeck"
+        }
+      ]
+    }
   },
   "F. Scott Fitzgerald": {
     "born": "September 24, 1896, St. Paul, Minnesota. Died December 21, 1940, Hollywood, California.",
@@ -2035,35 +2126,130 @@
     }
   },
   "Kurt Vonnegut": {
-    "born": "Born 11 November 1922 in Indianapolis, Indiana, United States · died 11 April 2007.",
-    "lifeNote": "Vonnegut studied biochemistry, served in the Second World War, and survived as a prisoner of war in Dresden. His experiences became part of the imaginative world of Slaughterhouse-Five.",
+    "born": "November 11, 1922, Indianapolis, Indiana",
+    "lifeNote": "Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable.",
     "funFacts": [
       {
-        "kind": "Dresden stayed with him",
-        "text": "Captured during the Battle of the Bulge, Vonnegut was held in Dresden and survived the 1945 bombing while sheltered in an underground meat locker.",
+        "kind": "He kept the dealership letterhead",
+        "text": "Vonnegut ran a Saab dealership on Cape Cod before his breakthrough. He later reused its letterhead for self-portraits and prints. The car salesman and the writer appear on the same piece of paper.",
         "source": {
-          "label": "Kurt Vonnegut Museum and Library",
-          "url": "https://www.vonnegutlibrary.org/biography/"
+          "label": "Kurt Vonnegut Museum and Library, the Saab dealership",
+          "url": "https://www.vonnegutlibrary.org/wp-content/uploads/2009/12/MSADA-AUGUST-Vonnegut-single-pages.pdf#page=2"
         }
       },
       {
-        "kind": "A science student turned novelist",
-        "text": "Vonnegut studied chemistry and biology at Cornell before wartime service and a career that included newspaper reporting and public relations.",
+        "kind": "His family decided not to teach him German",
+        "text": "Vonnegut said his parents reacted to anti-German feeling during the First World War by raising him without the language, music and oral histories they had inherited. He later reached Germany in uniform and as a prisoner.",
         "source": {
-          "label": "Kurt Vonnegut Museum and Library",
-          "url": "https://www.vonnegutlibrary.org/biography/"
+          "label": "Indiana University, Vonnegut on his family’s language",
+          "url": "https://library.indianapolis.iu.edu/static/collections/kade/adams/chap7.html"
         }
       },
       {
-        "kind": "A recurring phrase became a signature",
-        "text": "The refrain “So it goes” in Slaughterhouse-Five turns death into a repeated, unsettling beat rather than a single dramatic event.",
+        "kind": "His papers preserve the writing behind his very plain sentences",
+        "text": "The Lilly Library holds manuscripts and correspondence from across his career. Readers can follow a writer known for short chapters through the drafts and documents that preceded them.",
         "source": {
-          "label": "Kurt Vonnegut Museum and Library",
-          "url": "https://www.vonnegutlibrary.org/biography/"
+          "label": "Indiana University Lilly Library, Vonnegut papers",
+          "url": "https://libraries.indiana.edu/lilly-library/kurt-vonnegut"
         }
       }
     ],
-    "influenceNote": "Vonnegut used science-fiction ideas and absurd humor to make the moral consequences of war and technology hard to ignore."
+    "influenceNote": "A short chapter or a joke can let a terrible statement land before the reader has time to excuse it. Vonnegut often gives the plainest sentence in a chapter the most work.",
+    "signatureThemes": [
+      "War and remembrance",
+      "Technology and responsibility",
+      "Care under pressure",
+      "Free will",
+      "Pretending and belief"
+    ],
+    "factSources": [
+      {
+        "label": "Kurt Vonnegut Museum and Library, biography",
+        "url": "https://www.vonnegutlibrary.org/biography/"
+      },
+      {
+        "label": "Indiana University Lilly Library, Vonnegut papers",
+        "url": "https://libraries.indiana.edu/lilly-library/kurt-vonnegut"
+      },
+      {
+        "label": "Library of America, Vonnegut and Slaughterhouse-Five",
+        "url": "https://www.loa.org/writers/249-kurt-vonnegut/"
+      },
+      {
+        "label": "Kurt Vonnegut Museum and Library, the Saab dealership",
+        "url": "https://www.vonnegutlibrary.org/wp-content/uploads/2009/12/MSADA-AUGUST-Vonnegut-single-pages.pdf#page=2"
+      },
+      {
+        "label": "Indiana University, Vonnegut on his family’s language",
+        "url": "https://library.indianapolis.iu.edu/static/collections/kade/adams/chap7.html"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Kurt Vonnegut Jr.",
+        "born": "November 11, 1922, Indianapolis, Indiana",
+        "died": "April 11, 2007, New York City",
+        "nationality": "American",
+        "knownFor": "Satirical novels, short fiction and essays"
+      },
+      "concepts": [
+        {
+          "term": "A joke with a second effect",
+          "text": "A stock phrase may soothe the speaker while making the violence under discussion harder for the reader to ignore."
+        },
+        {
+          "term": "Whose explanation wins?",
+          "text": "A machinist, a fictional prophet and a broadcaster can all offer useful explanations. Watch who pays when an explanation becomes a rule."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Begin with Slaughterhouse-Five or Cat’s Cradle. Then read back to Player Piano or Mother Night to see how early he was testing the relationship between language, institutions and responsibility.",
+        "works": [
+          {
+            "title": "Slaughterhouse-Five",
+            "focus": "Notice when the author speaks in his own name and when Billy’s time slips interrupt him. The book gives readers several explanations for repetition. The difficulty of leaving an experience behind is visible in the order of the pages."
+          },
+          {
+            "title": "Cat’s Cradle",
+            "focus": "Slow down where Jonah pauses to define an invented term. Bokonon’s vocabulary can sound like a joke or a way to organize a life. The book tests how readily a good explanation gains a following."
+          },
+          {
+            "title": "Player Piano",
+            "focus": "Draw a mental map of who works where in the first pages. Paul has reasons to regard the arrangement as sensible. The people who live across the river show what the arrangement costs."
+          },
+          {
+            "title": "Mother Night",
+            "focus": "Keep a separate account of what Campbell claims and what a listener heard on the radio. The novel gives the narrator a chance to describe his motives after years in which those motives were hidden from his audience."
+          },
+          {
+            "title": "Breakfast of Champions",
+            "focus": "Read an ordinary object’s explanation as though nobody had explained it to you before. Then look at the corresponding drawings as another voice that can make a familiar thing seem stranger."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Kurt Vonnegut Museum and Library, biography",
+          "url": "https://www.vonnegutlibrary.org/biography/"
+        },
+        {
+          "label": "Indiana University Lilly Library, Vonnegut papers",
+          "url": "https://libraries.indiana.edu/lilly-library/kurt-vonnegut"
+        },
+        {
+          "label": "Library of America, Vonnegut and Slaughterhouse-Five",
+          "url": "https://www.loa.org/writers/249-kurt-vonnegut/"
+        },
+        {
+          "label": "Kurt Vonnegut Museum and Library, the Saab dealership",
+          "url": "https://www.vonnegutlibrary.org/wp-content/uploads/2009/12/MSADA-AUGUST-Vonnegut-single-pages.pdf#page=2"
+        },
+        {
+          "label": "Indiana University, Vonnegut on his family’s language",
+          "url": "https://library.indianapolis.iu.edu/static/collections/kade/adams/chap7.html"
+        }
+      ]
+    }
   },
   "Thomas Pynchon": {
     "born": "Born 8 May 1937 in Glen Cove, New York, United States.",
