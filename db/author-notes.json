@@ -2103,42 +2103,188 @@
   },
   "Anne Carson": {
     "born": "Born 21 June 1950 in Toronto, Ontario, Canada.",
-    "lifeNote": "Carson trained as a classicist and has taught ancient Greek literature. Her books often combine translation, poetry, essay, images, and unconventional physical forms.",
+    "lifeNote": "Carson grew up in several Ontario towns as her father moved between bank branches. In Port Hope, her Latin teacher taught her Greek at lunch, and they read Sappho together. She earned a BA, MA and PhD at the University of Toronto and studied Greek metrics with Kenneth Dover at St Andrews. Her doctoral work on Sappho helped shape Eros the Bittersweet. She went on to teach Classics in Canada and the United States.",
+    "influenceNote": "The tools of a classicist remain visible in Carson’s creative work. She weighs words with competing meanings, makes gaps in the evidence visible and lets several historical voices share a page.",
+    "signatureThemes": [
+      "Desire and distance",
+      "Grief and memory",
+      "Language and the body",
+      "Translation",
+      "Classical myth",
+      "Limits of knowledge"
+    ],
+    "factSources": [
+      {
+        "label": "The Paris Review, The Art of Poetry No. 88",
+        "url": "https://www.theparisreview.org/interviews/5420/the-art-of-poetry-no-88-anne-carson"
+      },
+      {
+        "label": "Georgetown University, Lannan Center",
+        "url": "https://lannan.georgetown.edu/anne-carson/"
+      },
+      {
+        "label": "Academy of American Poets, Anne Carson",
+        "url": "https://poets.org/poet/anne-carson"
+      },
+      {
+        "label": "Associated Press, 2026 Nobel Prize in Literature",
+        "url": "https://apnews.com/article/05a268ffc76827d273f9d986c5a5a65e"
+      }
+    ],
     "funFacts": [
       {
-        "kind": "Classicist turned poet",
-        "text": "Carson’s scholarship on Greek literature informs her creative work, especially her rewritings of ancient myth.",
+        "kind": "Greek at lunchtime",
+        "text": "Her high-school Latin teacher, Mrs. Cowan, offered her lunchtime lessons in ancient Greek. Carson described reading Sappho with her in The Paris Review.",
         "source": {
-          "label": "Lannan Foundation",
-          "url": "https://www.lannan.org/bios/anne-carson"
+          "label": "The Paris Review, The Art of Poetry No. 88",
+          "url": "https://www.theparisreview.org/interviews/5420/the-art-of-poetry-no-88-anne-carson"
         }
       },
       {
-        "kind": "A MacArthur fellow",
-        "text": "She received a MacArthur Fellowship in 2000 for her innovative work across poetry and scholarship.",
+        "kind": "A dissertation became part of a book",
+        "text": "Carson’s academic work on Sappho fed into Eros the Bittersweet, where reading a poem helps explain why absence can intensify desire.",
         "source": {
-          "label": "Lannan Foundation",
-          "url": "https://www.lannan.org/bios/anne-carson"
+          "label": "Georgetown University, Lannan Center",
+          "url": "https://lannan.georgetown.edu/anne-carson/"
         }
       },
       {
-        "kind": "A verse novel from an ancient fragment",
-        "text": "Autobiography of Red reimagines Geryon, a brief figure in Greek myth, as a modern boy telling his own story.",
+        "kind": "A memorial made by hand",
+        "text": "Nox began as a memorial Carson made for her brother. New Directions reproduced its papers and photographs as an accordion-fold book.",
         "source": {
-          "label": "Lannan Foundation",
-          "url": "https://www.lannan.org/bios/anne-carson"
+          "label": "New Directions, Nox",
+          "url": "https://www.ndbooks.com/book/nox/"
         }
       },
       {
-        "kind": "A Nobel Prize in Literature",
-        "text": "Carson received the 2026 Nobel Prize in Literature, recognizing her genre-crossing writing and engagement with classical sources.",
+        "kind": "Subtitles describe how to read",
+        "text": "A Novel in Verse, A Fictional Essay in 29 Tangos and Poetry, Essays, Opera each tell the reader what forms will share a book.",
         "source": {
-          "label": "Associated Press",
-          "url": "https://apnews.com/article/05a268ffc76827d273f9d986c5a5a65e"
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
         }
       }
     ],
-    "influenceNote": "Carson’s genre-crossing books make translation and classical scholarship feel immediate, intimate, and formally new."
+    "dossier": {
+      "identity": {
+        "fullName": "Anne Carson",
+        "born": "21 June 1950, Toronto",
+        "nationality": "Canadian",
+        "education": "University of Toronto and University of St Andrews",
+        "knownFor": "Poetry, classical scholarship, translation and the 2026 Nobel Prize in Literature"
+      },
+      "concepts": [
+        {
+          "term": "Desire and distance",
+          "text": "A gap between wanting and having can create the structure of a poem, an argument or a love story."
+        },
+        {
+          "term": "Fragments and survival",
+          "text": "Carson gives the material losses of ancient writing visible form, most directly in the brackets of If Not, Winter."
+        },
+        {
+          "term": "Translation as reading",
+          "text": "Her translations let readers see the choices and limits that arise when a voice moves across languages or onto a stage."
+        },
+        {
+          "term": "The physical book",
+          "text": "The pages of Nox unfold from a box; the pamphlets in Float can be reordered. Each format changes the act of reading."
+        }
+      ],
+      "workHighlights": "Carson’s books move among lyric poems, verse narratives, critical essays, translations, theatrical versions and works that are partly visual. Classical figures reappear across books under different conditions, as do the problems of grief, desire and incomplete memory.",
+      "lifeDetails": [
+        {
+          "heading": "Studying meter",
+          "text": "At St Andrews Carson studied Greek meter with Kenneth Dover. Her attention to rhythm carries into work written for voices and performance.",
+          "source": {
+            "label": "Georgetown University, Lannan Center",
+            "url": "https://lannan.georgetown.edu/anne-carson/"
+          }
+        },
+        {
+          "heading": "Recognition across forms",
+          "text": "Carson received the 2026 Nobel Prize in Literature. Earlier honors include the T. S. Eliot Prize, the Griffin Poetry Prize and the 2020 Princess of Asturias Award for Literature.",
+          "source": {
+            "label": "Associated Press, 2026 Nobel Prize in Literature",
+            "url": "https://apnews.com/article/05a268ffc76827d273f9d986c5a5a65e"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "These books let readers follow one method or source across several forms.",
+        "works": [
+          {
+            "title": "Eros the Bittersweet",
+            "focus": "Close reading makes distance and desire visible in the form of a poem."
+          },
+          {
+            "title": "Autobiography of Red",
+            "focus": "A damaged ancient narrative becomes the starting point for a contemporary life."
+          },
+          {
+            "title": "Red Doc>",
+            "focus": "Older versions of the same characters carry different names and histories."
+          },
+          {
+            "title": "If Not, Winter: Fragments of Sappho",
+            "focus": "Brackets and empty space reveal the limits of the surviving text."
+          },
+          {
+            "title": "Nox",
+            "focus": "Translating Catullus becomes a parallel activity to assembling a family memorial."
+          },
+          {
+            "title": "Antigonick",
+            "focus": "Images and handwritten text offer a different reading experience from Carson’s 2015 Antigone for the stage."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Suggested reading routes",
+          "items": [
+            {
+              "label": "First route",
+              "text": "Autobiography of Red → Glass, Irony, and God → Nox → Eros the Bittersweet → Red Doc>."
+            },
+            {
+              "label": "Classical reading and translation",
+              "text": "Eros the Bittersweet → If Not, Winter → Economy of the Unlost → Grief Lessons → An Oresteia."
+            },
+            {
+              "label": "Poetry, essays and artist’s books",
+              "text": "Short Talks → Plainwater → Men in the Off Hours → Decreation → Float → Wrong Norma."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Paris Review, The Art of Poetry No. 88",
+          "url": "https://www.theparisreview.org/interviews/5420/the-art-of-poetry-no-88-anne-carson"
+        },
+        {
+          "label": "Georgetown University, Lannan Center",
+          "url": "https://lannan.georgetown.edu/anne-carson/"
+        },
+        {
+          "label": "Academy of American Poets, Anne Carson",
+          "url": "https://poets.org/poet/anne-carson"
+        },
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "Associated Press, 2026 Nobel Prize in Literature",
+          "url": "https://apnews.com/article/05a268ffc76827d273f9d986c5a5a65e"
+        },
+        {
+          "label": "Princess of Asturias Foundation, 2020 award",
+          "url": "https://www.fpa.es/en/princess-of-asturias-awards/laureates/2020-anne-carson/"
+        }
+      ]
+    }
   },
   "Juan Rulfo": {
     "born": "Born 16 May 1917 in Apulco, Jalisco, Mexico · died 7 January 1986.",

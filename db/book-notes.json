@@ -3183,60 +3183,129 @@
     ]
   },
   "Autobiography of Red": {
-    "synopsis": "The ancient red-winged monster Geryon becomes a contemporary boy and artist in this verse novel about love, adolescence, and self-description.",
-    "titleNote": {
-      "text": "The title gives a mythic figure authority to tell his own life, turning a monster traditionally known through someone else’s story into an autobiographer.",
-      "source": {
-        "label": "University of Western Australia study",
-        "url": "https://www.uwa.edu.au/limina/-/media/project/uwa/uwa/limina/pdfs/2024/291-full-volume.pdf"
-      }
+    "synopsis": "A red, winged boy named Geryon grows into an artist. His relationship with Herakles and his interest in photography give him different ways to see himself and be seen.",
+    "cover": {
+      "hidden": true
     },
-    "quote": {
-      "text": "Geryon was a monster everything about him was red",
-      "attribution": "Opening line",
-      "source": {
-        "label": "University of Western Australia study",
-        "url": "https://www.uwa.edu.au/limina/-/media/project/uwa/uwa/limina/pdfs/2024/291-full-volume.pdf"
-      }
-    },
-    "notes": [
-      {
-        "label": "An ancient fragment becomes a modern life",
-        "text": "Carson builds on Stesichorus’s fragmentary Geryoneis and gives Geryon a first-person coming-of-age story.",
-        "source": {
-          "label": "Lannan Foundation",
-          "url": "https://www.lannan.org/bios/anne-carson"
+    "dossier": {
+      "publication": {
+        "firstPublication": "1998",
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Novel in verse",
+        "language": "English",
+        "isbn": "9780375401336"
+      },
+      "distinctiveForm": "An introductory essay and versions of Stesichorus’s surviving fragments frame a modern story told in short lyric episodes. The ancient monster gets an interior life.",
+      "readingNote": "Read the opening “Fragments,” then follow Geryon’s photographs and notice what he can frame or leave outside the picture.",
+      "suggestedTags": [
+        "Novel in verse"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "University of Waterloo, 1998 Knopf edition",
+          "url": "https://unlost.uwaterloo.ca/i-a-1998-001/"
         }
-      }
-    ]
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Stesichorus",
+        "relationship": "Source of the fragmentary Geryoneis"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Stesichorus",
+              "text": "Source of the fragmentary Geryoneis.",
+              "source": {
+                "label": "University of Waterloo, 1998 Knopf edition",
+                "url": "https://unlost.uwaterloo.ca/i-a-1998-001/"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "Edition details",
+          "items": [
+            {
+              "label": "ISBN",
+              "text": "9780375401336",
+              "source": {
+                "label": "University of Waterloo, 1998 Knopf edition",
+                "url": "https://unlost.uwaterloo.ca/i-a-1998-001/"
+              }
+            }
+          ]
+        }
+      ],
+      "connections": "Read alongside Red Doc>."
+    }
   },
   "Nox": {
-    "synopsis": "Carson assembles fragments, photographs, dictionary entries, and translation to mourn an estranged brother whose life she could never fully know.",
-    "titleNote": {
-      "text": "Nox is Latin for “night.” The title sets the book’s elegy in darkness, while the boxed accordion format makes its fragments something the reader physically unfolds.",
-      "source": {
-        "label": "The Atlantic on Nox",
-        "url": "https://www.theatlantic.com/books/2026/10/anne-carson-nobel-prize-literature-autobiography-of-red/688938/"
-      }
+    "synopsis": "Carson remembers her estranged brother Michael through family photographs, letters, scraps and her attempt to translate Catullus’s elegy for his own brother.",
+    "cover": {
+      "hidden": true
     },
-    "quote": {
-      "text": "Multas per gentes et multa per aequora vectus",
-      "attribution": "Catullus 101, in Carson’s Nox",
-      "source": {
-        "label": "The Atlantic on Nox",
-        "url": "https://www.theatlantic.com/books/2026/10/anne-carson-nobel-prize-literature-autobiography-of-red/688938/"
-      }
-    },
-    "notes": [
-      {
-        "label": "A book you unfold",
-        "text": "Nox reproduces a long handmade accordion-fold memorial, including photographs, notes, and Carson’s Catullus translation.",
-        "source": {
-          "label": "The Atlantic",
-          "url": "https://www.theatlantic.com/books/2026/10/anne-carson-nobel-prize-literature-autobiography-of-red/688938/"
+    "dossier": {
+      "publication": {
+        "firstPublication": "2010",
+        "firstPublisher": "New Directions",
+        "genreForm": "Accordion-fold visual elegy and artist’s book",
+        "language": "English",
+        "isbn": "9780811218702"
+      },
+      "distinctiveForm": "New Directions reproduced a handmade memorial as an accordion fold in a box. Dictionary entries for Latin words sit alongside family materials, so translating a poem and remembering a person proceed in parallel.",
+      "readingNote": "Read the Catullus 101 word entries alongside the adjacent family fragments. Use fold or section references when citing this edition.",
+      "suggestedTags": [
+        "Accordion-fold visual elegy and artist’s book"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "New Directions, Nox",
+          "url": "https://www.ndbooks.com/book/nox/"
         }
-      }
-    ]
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Catullus",
+        "relationship": "Author of poem 101, translated within the book"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Catullus",
+              "text": "Author of poem 101, translated within the book.",
+              "source": {
+                "label": "New Directions, Nox",
+                "url": "https://www.ndbooks.com/book/nox/"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "Edition details",
+          "items": [
+            {
+              "label": "ISBN",
+              "text": "9780811218702",
+              "source": {
+                "label": "New Directions, Nox",
+                "url": "https://www.ndbooks.com/book/nox/"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "Pedro Páramo": {
     "synopsis": "A son travels to the village of Comala to find the father he has never known, and encounters a place where memory and presence refuse to stay separate.",
@@ -21333,6 +21402,797 @@
       ],
       "quotationTarget": "“Material,” the opening address and the narrator’s account of reading someone else’s fiction.",
       "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+    }
+  },
+  "Eros the Bittersweet (Anne Carson)": {
+    "synopsis": "Carson reads Sappho, Plato and other Greek writers to ask why desire can feel sweet and painful at once, and why distance makes the beloved more vivid.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1986",
+        "firstPublisher": "Princeton University Press",
+        "genreForm": "Essay and classical literary criticism",
+        "language": "English"
+      },
+      "distinctiveForm": "A series of close readings builds an argument about the space between lover and beloved. Carson tracks triangles and gaps in poems alongside the changing possibilities of reading and writing.",
+      "readingNote": "Start with the early discussion of Sappho’s word for bittersweet. Follow who looks at whom when the argument turns to the geometry of desire.",
+      "suggestedTags": [
+        "Essay and classical literary criticism",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "Project MUSE, Princeton edition",
+          "url": "https://muse.jhu.edu/book/34050"
+        }
+      ]
+    }
+  },
+  "Glass, Irony, and God (Anne Carson)": {
+    "synopsis": "In “The Glass Essay,” a speaker recovering from a breakup visits her mother and reads Emily Brontë. Other pieces take up religion, history and the way voices are heard.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1995",
+        "firstPublisher": "New Directions",
+        "genreForm": "Poetry and essay collection",
+        "language": "English",
+        "isbn": "9780811213028"
+      },
+      "distinctiveForm": "The collection shifts from long poems to an essay on sound. Reading Brontë gives the speaker a second vantage point on her own experience.",
+      "readingNote": "Start with “The Glass Essay.” Watch when the speaker turns to Brontë and how the poem moves between the moor, her mother and her own memories.",
+      "suggestedTags": [
+        "Poetry and essay collection",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "New Directions, Glass, Irony, and God",
+          "url": "https://www.ndbooks.com/book/glass-irony-and-god/"
+        },
+        {
+          "label": "Poetry Foundation, The Glass Essay (authorized text)",
+          "url": "https://www.poetryfoundation.org/poems/48636/the-glass-essay"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Edition details",
+          "items": [
+            {
+              "label": "ISBN",
+              "text": "9780811213028",
+              "source": {
+                "label": "New Directions, Glass, Irony, and God",
+                "url": "https://www.ndbooks.com/book/glass-irony-and-god/"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Plainwater: Essays and Poetry (Anne Carson)": {
+    "synopsis": "Travel, classical inquiry and close observations of bodies and places recur across poems, invented encounters and essays.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1995",
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Essays, poetry and prose sequences",
+        "language": "English"
+      },
+      "distinctiveForm": "The book changes form as it changes subject. “Short Talks” compresses a question into a few lines, while “Kinds of Water” gives travel and reflection more room.",
+      "readingNote": "Try “Mimnermos: The Brainsex Paintings” and then “Kinds of Water.” Use the internal heading to locate a passage.",
+      "suggestedTags": [
+        "Essays, poetry and prose sequences",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ]
+    }
+  },
+  "Men in the Off Hours (Anne Carson)": {
+    "synopsis": "Poems, epitaphs and script-like pieces bring private moments into contact with historical figures and literary voices.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2000",
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Poetry, verse essays and dramatic fragments",
+        "language": "English"
+      },
+      "distinctiveForm": "Carson makes juxtaposition carry the argument. Thucydides and Virginia Woolf, for instance, give the reader different accounts of war and time.",
+      "readingNote": "Read one pair of adjacent pieces slowly, or start with “TV Men.” Look for changes in speech and framing across the break.",
+      "suggestedTags": [
+        "Poetry, verse essays and dramatic fragments",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ]
+    }
+  },
+  "The Beauty of the Husband: A Fictional Essay in 29 Tangos (Anne Carson)": {
+    "synopsis": "A speaker looks back on a marriage through attraction, betrayal and the stories she tells herself about beauty.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2001",
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Verse sequence and fictional essay",
+        "language": "English"
+      },
+      "distinctiveForm": "Twenty-nine tangos give the sequence a rhythm of approach and withdrawal. Keats supplies a language for asking what beauty can make persuasive. The work won the 2001 T. S. Eliot Prize.",
+      "readingNote": "Start with the first tango and follow what the speaker changes when she returns to a memory.",
+      "suggestedTags": [
+        "Verse sequence and fictional essay",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ]
+    }
+  },
+  "If Not, Winter: Fragments of Sappho (Anne Carson)": {
+    "synopsis": "Carson translates Sappho’s surviving lyric poems and fragments. Missing words and broken lines remain visible on the page.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2002",
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Translation and scholarly edition",
+        "language": "English"
+      },
+      "distinctiveForm": "Brackets preserve places where the source is damaged or incomplete. The Greek and English allow readers to see how much the surviving evidence supports.",
+      "readingNote": "Read fragment 31 beside a much shorter fragment. When citing Carson’s English, include the fragment number and edition.",
+      "suggestedTags": [
+        "Translation and scholarly edition",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Sappho",
+        "carsonRole": "Translation"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Sappho",
+              "text": "Translation by Anne Carson.",
+              "source": {
+                "label": "Swedish Academy, Anne Carson bibliography",
+                "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Decreation: Poetry, Essays, Opera (Anne Carson)": {
+    "synopsis": "Poetry, criticism and operatic writing explore what it means for a self to relinquish its central place. Simone Weil is one of the book’s starting points.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2005",
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Hybrid collection of poetry, essays and opera",
+        "language": "English"
+      },
+      "distinctiveForm": "An idea about undoing the self changes as it moves from essay to lyric to voices written for performance.",
+      "readingNote": "Read the “Decreation” essay alongside the opera sequence. Notice how the argument changes when it has to be spoken by several voices.",
+      "suggestedTags": [
+        "Hybrid collection of poetry, essays and opera",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ]
+    }
+  },
+  "Red Doc> (Anne Carson)": {
+    "synopsis": "Geryon and Herakles return under changed names, older and carrying different histories. Their travels bring friendship, war trauma and aging into the earlier myth’s orbit.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2013",
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Verse novel and companion to Autobiography of Red",
+        "language": "English"
+      },
+      "distinctiveForm": "Narrow columns of verse alternate with differently shaped passages and with the Wife of Brain. The changed names mark a different stage of life. The book won the 2014 Griffin Poetry Prize for Canada.",
+      "readingNote": "Read Autobiography of Red first. In the early sections of Red Doc>, follow G and Sad But Great and notice how the page changes when the voice changes.",
+      "suggestedTags": [
+        "Verse novel and companion to Autobiography of Red",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ],
+      "connections": "Read alongside Autobiography of Red."
+    }
+  },
+  "Short Talks (Anne Carson)": {
+    "synopsis": "A series of brief talks takes up subjects from everyday objects to artists and myths. A single odd association can set a whole piece in motion.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1992",
+        "firstPublisher": "Brick Books",
+        "genreForm": "Prose poems",
+        "language": "English"
+      },
+      "distinctiveForm": "Each heading offers the promise of a lecture, while the prose may turn into a small story, a joke or a concentrated image.",
+      "readingNote": "Read a few talks aloud and pause between them. Compare their compact form with the sequence collected in Plainwater.",
+      "suggestedTags": [
+        "Prose poems",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ]
+    }
+  },
+  "Economy of the Unlost (Anne Carson)": {
+    "synopsis": "Carson reads the ancient Greek poet Simonides of Keos alongside Paul Celan to examine what poems keep, spend or leave unsaid.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1999",
+        "firstPublisher": "Princeton University Press",
+        "genreForm": "Scholarly monograph and comparative essay",
+        "language": "English"
+      },
+      "distinctiveForm": "The pairing lets two very different histories bring out the significance of economy, negation and memorial speech in each poet.",
+      "readingNote": "Begin with the opening account of Simonides and carry the question of what a poem saves into the discussion of Celan.",
+      "suggestedTags": [
+        "Scholarly monograph and comparative essay",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ]
+    }
+  },
+  "Antigonick (Anne Carson)": {
+    "synopsis": "Sophocles’s Antigone defies a decree withholding burial from her brother. Carson’s version makes the timing and the physical act of reading part of the conflict.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2012",
+        "firstPublisher": "New Directions",
+        "genreForm": "Illustrated adaptation of Greek tragedy",
+        "language": "English"
+      },
+      "distinctiveForm": "Hand-lettered text and Bianca Stone’s illustrations shape the original artist’s book, designed by Robert Currie. The silent figure Nick gives the adaptation its own stage presence.",
+      "readingNote": "Read the opening exchange between Antigone and Ismene with its visual surroundings. Compare Carson’s separate 2015 stage version.",
+      "suggestedTags": [
+        "Illustrated adaptation of Greek tragedy",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "New Directions, Antigonick",
+          "url": "https://www.ndbooks.com/book/antigonick/"
+        }
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Sophocles",
+        "carsonRole": "Illustrated adaptation of Antigone"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Sophocles",
+              "text": "Illustrated adaptation of Antigone by Anne Carson.",
+              "source": {
+                "label": "New Directions, Antigonick",
+                "url": "https://www.ndbooks.com/book/antigonick/"
+              }
+            }
+          ]
+        }
+      ],
+      "connections": "Read alongside Antigone (2015)."
+    }
+  },
+  "Float (Anne Carson)": {
+    "synopsis": "Separate pamphlets gather lectures, readings, poems and performance texts. Each can be read on its own or placed next to another in the box.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2016",
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Boxed pamphlet set",
+        "language": "English"
+      },
+      "distinctiveForm": "The physical package allows the reader to choose a sequence. Changing the order changes which images and arguments seem to answer one another.",
+      "readingNote": "Start with one pamphlet and choose the next by contrast. Cite a pamphlet by its own title and locator.",
+      "suggestedTags": [
+        "Boxed pamphlet set",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ]
+    }
+  },
+  "Wrong Norma (Anne Carson)": {
+    "synopsis": "Short pieces and drawings move through disparate subjects, including swimming, philosophy and troubled encounters. Their connections emerge through tone, rhythm and surprising turns of attention.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2024",
+        "firstPublisher": "New Directions",
+        "genreForm": "Poetry, prose and illustrated hybrid collection",
+        "language": "English"
+      },
+      "distinctiveForm": "The collection sets verbal pieces beside Carson’s drawings and lets them retain their different shapes. It was a National Book Award finalist and won the National Book Critics Circle Award for poetry.",
+      "readingNote": "Read in small groups. Notice when an image carries a question that the prose or verse set up elsewhere.",
+      "suggestedTags": [
+        "Poetry, prose and illustrated hybrid collection",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "New Directions, Wrong Norma",
+          "url": "https://www.ndbooks.com/book/wrong-norma/"
+        }
+      ]
+    }
+  },
+  "Electra (Anne Carson)": {
+    "synopsis": "Electra grieves her murdered father and waits for her brother Orestes to return. Her insistence on remembering puts her at odds with the household around her.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2001",
+        "firstPublisher": "Oxford University Press",
+        "genreForm": "Translation of Greek tragedy",
+        "language": "English"
+      },
+      "distinctiveForm": "Carson’s translation draws attention to cries and other sounds in Sophocles’s language. Michael Shaw contributes the introduction and notes.",
+      "readingNote": "Read the translator’s foreword and then Electra’s opening lament aloud.",
+      "suggestedTags": [
+        "Translation of Greek tragedy",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "Oxford University Press, Electra",
+          "url": "https://academic.oup.com/book/46952"
+        }
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Sophocles",
+        "carsonRole": "Translation"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Sophocles",
+              "text": "Translation by Anne Carson.",
+              "source": {
+                "label": "Oxford University Press, Electra",
+                "url": "https://academic.oup.com/book/46952"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Grief Lessons: Four Plays by Euripides (Anne Carson)": {
+    "synopsis": "Four plays bring families and communities under extreme pressure: Herakles, Hekabe, Hippolytos and Alkestis.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2006",
+        "firstPublisher": "New York Review Books",
+        "genreForm": "Translations of Greek tragedies",
+        "language": "English"
+      },
+      "distinctiveForm": "Carson’s translations allow four different dramatic structures to examine loss, divine intervention and responsibility. Her framing offers a way into each play’s particular question.",
+      "readingNote": "Read the opening of Alkestis alongside that of Herakles. Compare how each establishes a household’s vulnerability.",
+      "suggestedTags": [
+        "Translations of Greek tragedies",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Euripides",
+        "carsonRole": "Translation"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Euripides",
+              "text": "Translation by Anne Carson.",
+              "source": {
+                "label": "Swedish Academy, Anne Carson bibliography",
+                "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "An Oresteia (Anne Carson)": {
+    "synopsis": "Three plays trace connected crises in the house of Atreus through Aeschylus’s Agamemnon, Sophocles’s Elektra and Euripides’s Orestes.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2009",
+        "firstPublisher": "Faber and Faber",
+        "genreForm": "Translations assembled as a dramatic triptych",
+        "language": "English"
+      },
+      "distinctiveForm": "The volume assembles three playwrights’ treatments into a single reading sequence. Differences in tone and judgment carry across the joins.",
+      "readingNote": "Read the plays in order and compare what each opening presumes about the same family history.",
+      "suggestedTags": [
+        "Translations assembled as a dramatic triptych",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Aeschylus, Sophocles and Euripides",
+        "carsonRole": "Translation and arrangement"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Aeschylus, Sophocles and Euripides",
+              "text": "Translation and arrangement by Anne Carson.",
+              "source": {
+                "label": "Swedish Academy, Anne Carson bibliography",
+                "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Iphigenia among the Taurians (Anne Carson)": {
+    "synopsis": "Iphigenia serves Artemis among the Taurians. The arrival of two strangers from Greece brings her obligations in Tauris into conflict with a past she thought she had lost.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2014",
+        "firstPublisher": "University of Chicago Press",
+        "genreForm": "Translation of Greek tragedy",
+        "language": "English"
+      },
+      "distinctiveForm": "Carson translates Euripides’s play of exile and recognition. Glenn W. Most and Mark Griffith provide an introduction.",
+      "readingNote": "Start with Iphigenia’s opening account of how she came to Tauris, then track what each stranger knows.",
+      "suggestedTags": [
+        "Translation of Greek tragedy",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Euripides",
+        "carsonRole": "Translation"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Euripides",
+              "text": "Translation by Anne Carson.",
+              "source": {
+                "label": "Swedish Academy, Anne Carson bibliography",
+                "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Antigone (Anne Carson)": {
+    "synopsis": "Antigone challenges a ruler’s order that her brother remain unburied. The dispute forces the city and its ruling family to confront the reach of public authority.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2015",
+        "firstPublisher": "Oberon Books",
+        "genreForm": "Stage adaptation of Greek tragedy",
+        "language": "English"
+      },
+      "distinctiveForm": "This is Carson’s separate stage version published by Oberon for the 2015 production directed by Ivo van Hove.",
+      "readingNote": "Read Antigone’s first confrontation with Kreon. Compare the effect of speaking the dialogue with reading Antigonick on the page.",
+      "suggestedTags": [
+        "Stage adaptation of Greek tragedy",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "Bloomsbury, first Oberon edition",
+          "url": "https://www.bloomsbury.com/uk/antigone-9781783198740/"
+        }
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Sophocles",
+        "carsonRole": "Stage adaptation"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Sophocles",
+              "text": "Stage adaptation by Anne Carson.",
+              "source": {
+                "label": "Bloomsbury, first Oberon edition",
+                "url": "https://www.bloomsbury.com/uk/antigone-9781783198740/"
+              }
+            }
+          ]
+        }
+      ],
+      "connections": "Read alongside Antigonick (2012)."
+    }
+  },
+  "Bakkhai (Anne Carson)": {
+    "synopsis": "Dionysos returns to Thebes, where its young ruler Pentheus resists the god’s followers and their rites. The confrontation draws the city into a struggle over whose authority counts.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2015",
+        "firstPublisher": "Oberon Books",
+        "genreForm": "Stage version of Greek tragedy",
+        "language": "English"
+      },
+      "distinctiveForm": "Carson’s stage version gives the choral songs room to unsettle the rhythm and apparent certainties of the dialogue.",
+      "readingNote": "Start with Dionysos’s opening speech and the chorus’s entrance. Compare how each defines the god’s arrival.",
+      "suggestedTags": [
+        "Stage version of Greek tragedy",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        }
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Euripides",
+        "carsonRole": "Stage version of Bacchae"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Euripides",
+              "text": "Stage version of Bacchae by Anne Carson.",
+              "source": {
+                "label": "Swedish Academy, Anne Carson bibliography",
+                "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Norma Jeane Baker of Troy (Anne Carson)": {
+    "synopsis": "Helen of Troy and Marilyn Monroe are brought together through stories told about their beauty, credibility and public lives.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2019",
+        "firstPublisher": "Oberon Books",
+        "genreForm": "Spoken and sung performance adaptation",
+        "language": "English"
+      },
+      "distinctiveForm": "Carson adapts Euripides’s Helen into a performance piece mixing speech and song. The work was staged at The Shed in New York in 2019.",
+      "readingNote": "Begin with the opening speech and listen for when the text changes from telling a story to questioning how it was made.",
+      "suggestedTags": [
+        "Spoken and sung performance adaptation",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "Bloomsbury, first Oberon edition",
+          "url": "https://www.bloomsbury.com/uk/norma-jeane-baker-of-troy-9781786827593/"
+        }
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Euripides",
+        "carsonRole": "Adaptation of Helen"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Euripides",
+              "text": "Adaptation of Helen by Anne Carson.",
+              "source": {
+                "label": "Bloomsbury, first Oberon edition",
+                "url": "https://www.bloomsbury.com/uk/norma-jeane-baker-of-troy-9781786827593/"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "H of H Playbook (Anne Carson)": {
+    "synopsis": "Carson reimagines Euripides’s Herakles through fragments of writing and drawings, following the strain of bringing a celebrated warrior home.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2021",
+        "firstPublisher": "New Directions",
+        "genreForm": "Illustrated adaptation and artist’s book",
+        "language": "English"
+      },
+      "distinctiveForm": "Images, lettering and changes of register help turn a tragedy into a book for looking and reading. This Herakles comes from a different ancient play than the source myth behind Autobiography of Red.",
+      "readingNote": "Read an early sequence with the drawings in view. Notice what the image adds before turning to the next words.",
+      "suggestedTags": [
+        "Illustrated adaptation and artist’s book",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Swedish Academy, Anne Carson bibliography",
+          "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
+        },
+        {
+          "label": "New Directions, H of H Playbook",
+          "url": "https://www.ndbooks.com/book/h-of-h-playbook/"
+        }
+      ],
+      "sourceCredit": {
+        "originalAuthor": "Euripides",
+        "carsonRole": "Illustrated adaptation of Herakles"
+      },
+      "sections": [
+        {
+          "heading": "Source text and credits",
+          "items": [
+            {
+              "label": "Euripides",
+              "text": "Illustrated adaptation of Herakles by Anne Carson.",
+              "source": {
+                "label": "New Directions, H of H Playbook",
+                "url": "https://www.ndbooks.com/book/h-of-h-playbook/"
+              }
+            }
+          ]
+        }
+      ]
     }
   }
 }

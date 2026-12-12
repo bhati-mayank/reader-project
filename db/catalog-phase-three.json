@@ -806,20 +806,21 @@
         "name": "Anne Carson",
         "country": "Canada",
         "region": "North America",
-        "biography": "Anne Carson is a Canadian poet, essayist, and classicist whose books move between poetry, translation, scholarship, and visual form.",
-        "literary_period": "Contemporary poetry and literature",
-        "literary_style": "Genre-crossing forms, classical allusion, translation, fragments, and visual experimentation.",
-        "influences": "Ancient Greek literature, classical scholarship, lyric poetry, and book arts.",
-        "major_themes": "Desire, grief, translation, myth, memory, and the limits of genre.",
-        "historical_context": "Carson’s writing brings ancient texts into conversation with modern experience through unusual forms and visual design.",
-        "why_they_matter": "She has expanded expectations of what a book of poetry or literary criticism can look and sound like.",
-        "where_to_start": "Autobiography of Red for a verse novel; Nox for an experimental elegy in book-object form."
+        "biography": "Anne Carson (born 1950 in Toronto) is a Canadian poet, classicist, essayist and translator. Her writing places ancient texts alongside contemporary speech, images and experience. She received the 2026 Nobel Prize in Literature.",
+        "literary_period": "Contemporary Canadian literature",
+        "literary_style": "Lyric compression, shifts between voices, classical fragments, close reading, visual collage and changes in the physical form of a book.",
+        "influences": "Sappho, Stesichorus, Greek tragedy, Catullus, Emily Brontë, Simone Weil and Paul Celan.",
+        "major_themes": "Desire and distance, grief, memory, translation, the body, and the afterlife of myth",
+        "historical_context": "Carson studied Classics in Toronto and Greek metrics at St Andrews. Her poetry, scholarship and theatre bring ancient writing into conversation with modern genres and media.",
+        "why_they_matter": "Carson makes the uncertainty involved in transmitting a text part of what a reader experiences. A bracket, a silence, a photograph or a fold can do work that a sentence alone cannot.",
+        "where_to_start": "Read Autobiography of Red for a narrative, Nox for a visual elegy, and Eros the Bittersweet for Carson’s thinking about desire and reading."
       },
       "books": [
         {
           "title": "Autobiography of Red",
-          "description": "A red-winged monster from Greek myth becomes a modern boy and artist navigating love, adolescence, and the work of making an autobiography.",
+          "description": "A red, winged boy named Geryon grows into an artist. His relationship with Herakles and his interest in photography give him different ways to see himself and be seen.",
           "genres": [
+            "Poetry",
             "Literary Fiction",
             "Fantasy"
           ],
@@ -827,29 +828,29 @@
             "Emotional"
           ],
           "content": {
-            "about": "A novel in verse that reimagines the myth of Geryon as a contemporary coming-of-age story.",
-            "story_behind": "Carson combines a translation of fragments from the ancient poet Stesichorus with an original story about Geryon and Herakles.",
-            "historical_context": "Published in 1998, it joins classical scholarship to modern lyric and narrative forms.",
-            "author_bio": "Anne Carson is a Canadian poet, essayist, and classicist.",
-            "atmosphere": "Strange, tender, witty, and vividly red.",
-            "pacing": "Verse episodes move through time like a coming-of-age narrative.",
+            "about": "A red, winged boy named Geryon grows into an artist. His relationship with Herakles and his interest in photography give him different ways to see himself and be seen.",
+            "story_behind": "An introductory essay and versions of Stesichorus’s surviving fragments frame a modern story told in short lyric episodes. The ancient monster gets an interior life.",
+            "historical_context": "Published by Alfred A. Knopf in 1998.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
             "difficulty": "Accessible language with classical references that reward curiosity.",
-            "length": "Short novel in verse."
+            "length": "Novel in verse",
+            "atmosphere": "Strange, tender, witty, and vividly red.",
+            "pacing": "Verse episodes move through time like a coming-of-age narrative."
           },
           "themes": [
             {
-              "theme": "Myth and reinvention",
-              "description": "Carson gives a minor figure from Greek myth a voice and an inner life."
+              "theme": "Desire and difference",
+              "description": "Geryon’s wings make visible a difference he has to negotiate in intimate relationships."
             },
             {
-              "theme": "Desire and difference",
-              "description": "Geryon’s experience of love is bound up with being seen as strange."
+              "theme": "Photography and memory",
+              "description": "Making pictures gives Geryon a way to shape an account of his own life."
             }
           ]
         },
         {
           "title": "Nox",
-          "description": "A box unfolds into a long elegy as Carson reconstructs the life of her estranged brother through memory, documents, and translation.",
+          "description": "Carson remembers her estranged brother Michael through family photographs, letters, scraps and her attempt to translate Catullus’s elegy for his own brother.",
           "genres": [
             "Poetry",
             "Memoir"
@@ -858,23 +859,611 @@
             "Emotional"
           ],
           "content": {
-            "about": "An experimental book about grief, family distance, language, and the impossibility of fully recovering another person.",
-            "story_behind": "Nox reproduces Carson’s handmade memorial to her brother as an accordion-fold book, mixing photographs, notes, and translation of Catullus 101.",
-            "historical_context": "Published in 2010, it is both a book and a facsimile of an intimate art object.",
-            "author_bio": "Anne Carson is a Canadian poet and classicist whose books often combine scholarship and visual form.",
-            "atmosphere": "Fragmentary, intimate, and elegiac.",
-            "pacing": "Readers unfold and move through its fragments rather than follow a conventional linear narrative.",
+            "about": "Carson remembers her estranged brother Michael through family photographs, letters, scraps and her attempt to translate Catullus’s elegy for his own brother.",
+            "story_behind": "New Directions reproduced a handmade memorial as an accordion fold in a box. Dictionary entries for Latin words sit alongside family materials, so translating a poem and remembering a person proceed in parallel.",
+            "historical_context": "Published by New Directions in 2010.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
             "difficulty": "Best approached slowly; its physical format is part of its meaning.",
-            "length": "Artist book / accordion-fold elegy."
+            "length": "Accordion-fold visual elegy and artist’s book",
+            "atmosphere": "Fragmentary, intimate, and elegiac.",
+            "pacing": "Readers unfold and move through its fragments rather than follow a conventional linear narrative."
           },
           "themes": [
             {
-              "theme": "Grief and reconstruction",
-              "description": "The book assembles traces while acknowledging that a person cannot be restored whole."
+              "theme": "Grief",
+              "description": "Family fragments preserve the limits of what Carson can recover about Michael."
             },
             {
-              "theme": "Translation and loss",
-              "description": "Carson’s work on Catullus becomes a way to think about language, distance, and mourning."
+              "theme": "Translation",
+              "description": "Repeated approaches to a Latin word give the reader time to consider meanings that cannot all fit in one English line."
+            }
+          ]
+        },
+        {
+          "title": "Eros the Bittersweet",
+          "description": "Carson reads Sappho, Plato and other Greek writers to ask why desire can feel sweet and painful at once, and why distance makes the beloved more vivid.",
+          "genres": [
+            "Essays"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Carson reads Sappho, Plato and other Greek writers to ask why desire can feel sweet and painful at once, and why distance makes the beloved more vivid.",
+            "story_behind": "A series of close readings builds an argument about the space between lover and beloved. Carson tracks triangles and gaps in poems alongside the changing possibilities of reading and writing.",
+            "historical_context": "Published by Princeton University Press in 1986.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Essay and classical literary criticism"
+          },
+          "themes": [
+            {
+              "theme": "Distance",
+              "description": "Desire changes when a person comes within reach or moves out of it."
+            },
+            {
+              "theme": "Language and desire",
+              "description": "A poem’s arrangement of voices can make longing perceptible before anyone explains it."
+            }
+          ]
+        },
+        {
+          "title": "Glass, Irony, and God",
+          "description": "In “The Glass Essay,” a speaker recovering from a breakup visits her mother and reads Emily Brontë. Other pieces take up religion, history and the way voices are heard.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "In “The Glass Essay,” a speaker recovering from a breakup visits her mother and reads Emily Brontë. Other pieces take up religion, history and the way voices are heard.",
+            "story_behind": "The collection shifts from long poems to an essay on sound. Reading Brontë gives the speaker a second vantage point on her own experience.",
+            "historical_context": "Published by New Directions in 1995.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Poetry and essay collection"
+          },
+          "themes": [
+            {
+              "theme": "Reading and feeling",
+              "description": "Another writer’s language can give grief a form without resolving it."
+            },
+            {
+              "theme": "Voice and authority",
+              "description": "The collection asks how judgments about a voice affect whose words carry weight."
+            }
+          ]
+        },
+        {
+          "title": "Plainwater: Essays and Poetry",
+          "description": "Travel, classical inquiry and close observations of bodies and places recur across poems, invented encounters and essays.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Travel, classical inquiry and close observations of bodies and places recur across poems, invented encounters and essays.",
+            "story_behind": "The book changes form as it changes subject. “Short Talks” compresses a question into a few lines, while “Kinds of Water” gives travel and reflection more room.",
+            "historical_context": "Published by Alfred A. Knopf in 1995.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Essays, poetry and prose sequences"
+          },
+          "themes": [
+            {
+              "theme": "Travel and attention",
+              "description": "A change of place changes what the speaker notices or thinks she knows."
+            },
+            {
+              "theme": "Forms of inquiry",
+              "description": "Poetry and essay can approach the same question from different directions."
+            }
+          ]
+        },
+        {
+          "title": "Men in the Off Hours",
+          "description": "Poems, epitaphs and script-like pieces bring private moments into contact with historical figures and literary voices.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Poems, epitaphs and script-like pieces bring private moments into contact with historical figures and literary voices.",
+            "story_behind": "Carson makes juxtaposition carry the argument. Thucydides and Virginia Woolf, for instance, give the reader different accounts of war and time.",
+            "historical_context": "Published by Alfred A. Knopf in 2000.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Poetry, verse essays and dramatic fragments"
+          },
+          "themes": [
+            {
+              "theme": "Lives and epitaphs",
+              "description": "A short memorial focuses attention on the distance between a person and the account left behind."
+            },
+            {
+              "theme": "Juxtaposition",
+              "description": "Placing two voices side by side makes their different assumptions audible."
+            }
+          ]
+        },
+        {
+          "title": "The Beauty of the Husband: A Fictional Essay in 29 Tangos",
+          "description": "A speaker looks back on a marriage through attraction, betrayal and the stories she tells herself about beauty.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A speaker looks back on a marriage through attraction, betrayal and the stories she tells herself about beauty.",
+            "story_behind": "Twenty-nine tangos give the sequence a rhythm of approach and withdrawal. Keats supplies a language for asking what beauty can make persuasive. The work won the 2001 T. S. Eliot Prize.",
+            "historical_context": "Published by Alfred A. Knopf in 2001.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Verse sequence and fictional essay"
+          },
+          "themes": [
+            {
+              "theme": "Beauty and belief",
+              "description": "Attraction affects which stories the speaker is willing to accept."
+            },
+            {
+              "theme": "Desire and judgment",
+              "description": "Clear analysis of a relationship can coexist with an attachment that persists."
+            }
+          ]
+        },
+        {
+          "title": "If Not, Winter: Fragments of Sappho",
+          "description": "Carson translates Sappho’s surviving lyric poems and fragments. Missing words and broken lines remain visible on the page.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Carson translates Sappho’s surviving lyric poems and fragments. Missing words and broken lines remain visible on the page.",
+            "story_behind": "Brackets preserve places where the source is damaged or incomplete. The Greek and English allow readers to see how much the surviving evidence supports.",
+            "historical_context": "Published by Alfred A. Knopf in 2002.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Translation and scholarly edition"
+          },
+          "themes": [
+            {
+              "theme": "Textual survival",
+              "description": "What remains of a poem depends on the objects and quotations that carry it forward."
+            },
+            {
+              "theme": "Translation and uncertainty",
+              "description": "Visible gaps let a reader experience what the translator has to leave unresolved."
+            }
+          ]
+        },
+        {
+          "title": "Decreation: Poetry, Essays, Opera",
+          "description": "Poetry, criticism and operatic writing explore what it means for a self to relinquish its central place. Simone Weil is one of the book’s starting points.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Poetry, criticism and operatic writing explore what it means for a self to relinquish its central place. Simone Weil is one of the book’s starting points.",
+            "story_behind": "An idea about undoing the self changes as it moves from essay to lyric to voices written for performance.",
+            "historical_context": "Published by Alfred A. Knopf in 2005.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Hybrid collection of poetry, essays and opera"
+          },
+          "themes": [
+            {
+              "theme": "Selfhood",
+              "description": "A voice trying to loosen its hold on the world still has to speak from somewhere."
+            },
+            {
+              "theme": "Attention",
+              "description": "Different forms change who or what can occupy the centre of a scene."
+            }
+          ]
+        },
+        {
+          "title": "Red Doc>",
+          "description": "Geryon and Herakles return under changed names, older and carrying different histories. Their travels bring friendship, war trauma and aging into the earlier myth’s orbit.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Geryon and Herakles return under changed names, older and carrying different histories. Their travels bring friendship, war trauma and aging into the earlier myth’s orbit.",
+            "story_behind": "Narrow columns of verse alternate with differently shaped passages and with the Wife of Brain. The changed names mark a different stage of life. The book won the 2014 Griffin Poetry Prize for Canada.",
+            "historical_context": "Published by Alfred A. Knopf in 2013.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Verse novel and companion to Autobiography of Red"
+          },
+          "themes": [
+            {
+              "theme": "Trauma and memory",
+              "description": "The past returns in fragments, affecting what the friends can tell one another."
+            },
+            {
+              "theme": "Aging and return",
+              "description": "Recognizable figures are changed by time and can only partly revisit the past."
+            }
+          ]
+        },
+        {
+          "title": "Short Talks",
+          "description": "A series of brief talks takes up subjects from everyday objects to artists and myths. A single odd association can set a whole piece in motion.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A series of brief talks takes up subjects from everyday objects to artists and myths. A single odd association can set a whole piece in motion.",
+            "story_behind": "Each heading offers the promise of a lecture, while the prose may turn into a small story, a joke or a concentrated image.",
+            "historical_context": "Published by Brick Books in 1992.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Prose poems"
+          },
+          "themes": [
+            {
+              "theme": "Compression",
+              "description": "Small changes in diction carry much of each piece’s argument."
+            },
+            {
+              "theme": "Attention",
+              "description": "A familiar subject becomes strange when approached from an unexpected angle."
+            }
+          ]
+        },
+        {
+          "title": "Economy of the Unlost",
+          "description": "Carson reads the ancient Greek poet Simonides of Keos alongside Paul Celan to examine what poems keep, spend or leave unsaid.",
+          "genres": [
+            "Essays"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Carson reads the ancient Greek poet Simonides of Keos alongside Paul Celan to examine what poems keep, spend or leave unsaid.",
+            "story_behind": "The pairing lets two very different histories bring out the significance of economy, negation and memorial speech in each poet.",
+            "historical_context": "Published by Princeton University Press in 1999.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Scholarly monograph and comparative essay"
+          },
+          "themes": [
+            {
+              "theme": "Poetic economy",
+              "description": "Concision can hold meaning in reserve and make an omission felt."
+            },
+            {
+              "theme": "Memory and value",
+              "description": "A poem can preserve an absence without being able to restore what was lost."
+            }
+          ]
+        },
+        {
+          "title": "Antigonick",
+          "description": "Sophocles’s Antigone defies a decree withholding burial from her brother. Carson’s version makes the timing and the physical act of reading part of the conflict.",
+          "genres": [
+            "Drama"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Sophocles’s Antigone defies a decree withholding burial from her brother. Carson’s version makes the timing and the physical act of reading part of the conflict.",
+            "story_behind": "Hand-lettered text and Bianca Stone’s illustrations shape the original artist’s book, designed by Robert Currie. The silent figure Nick gives the adaptation its own stage presence.",
+            "historical_context": "Published by New Directions in 2012.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Illustrated adaptation of Greek tragedy"
+          },
+          "themes": [
+            {
+              "theme": "Burial and authority",
+              "description": "Public law collides with Antigone’s responsibility to the dead."
+            },
+            {
+              "theme": "Time and interruption",
+              "description": "Pauses, images and Nick affect how the argument reaches the reader."
+            }
+          ]
+        },
+        {
+          "title": "Float",
+          "description": "Separate pamphlets gather lectures, readings, poems and performance texts. Each can be read on its own or placed next to another in the box.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Separate pamphlets gather lectures, readings, poems and performance texts. Each can be read on its own or placed next to another in the box.",
+            "story_behind": "The physical package allows the reader to choose a sequence. Changing the order changes which images and arguments seem to answer one another.",
+            "historical_context": "Published by Alfred A. Knopf in 2016.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Boxed pamphlet set"
+          },
+          "themes": [
+            {
+              "theme": "Order and chance",
+              "description": "The set’s loose sequence gives readers a direct role in making connections."
+            },
+            {
+              "theme": "Performance and page",
+              "description": "Pieces originally associated with speech or performance take on another life as objects to handle."
+            }
+          ]
+        },
+        {
+          "title": "Wrong Norma",
+          "description": "Short pieces and drawings move through disparate subjects, including swimming, philosophy and troubled encounters. Their connections emerge through tone, rhythm and surprising turns of attention.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Short pieces and drawings move through disparate subjects, including swimming, philosophy and troubled encounters. Their connections emerge through tone, rhythm and surprising turns of attention.",
+            "story_behind": "The collection sets verbal pieces beside Carson’s drawings and lets them retain their different shapes. It was a National Book Award finalist and won the National Book Critics Circle Award for poetry.",
+            "historical_context": "Published by New Directions in 2024.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Poetry, prose and illustrated hybrid collection"
+          },
+          "themes": [
+            {
+              "theme": "Attention and interruption",
+              "description": "Abrupt changes in subject renew the reader’s sense of what deserves notice."
+            },
+            {
+              "theme": "Words and images",
+              "description": "Drawings provide a parallel way to register movement, feeling or hesitation."
+            }
+          ]
+        },
+        {
+          "title": "Electra",
+          "description": "Electra grieves her murdered father and waits for her brother Orestes to return. Her insistence on remembering puts her at odds with the household around her.",
+          "genres": [
+            "Drama"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Electra grieves her murdered father and waits for her brother Orestes to return. Her insistence on remembering puts her at odds with the household around her.",
+            "story_behind": "Carson’s translation draws attention to cries and other sounds in Sophocles’s language. Michael Shaw contributes the introduction and notes.",
+            "historical_context": "Published by Oxford University Press in 2001.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Translation of Greek tragedy"
+          },
+          "themes": [
+            {
+              "theme": "Grief and sound",
+              "description": "The rhythms of lament matter before the characters begin to argue."
+            },
+            {
+              "theme": "Memory and vengeance",
+              "description": "Keeping the past alive gives Electra purpose and places demands on the living."
+            }
+          ]
+        },
+        {
+          "title": "Grief Lessons: Four Plays by Euripides",
+          "description": "Four plays bring families and communities under extreme pressure: Herakles, Hekabe, Hippolytos and Alkestis.",
+          "genres": [
+            "Drama"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Four plays bring families and communities under extreme pressure: Herakles, Hekabe, Hippolytos and Alkestis.",
+            "story_behind": "Carson’s translations allow four different dramatic structures to examine loss, divine intervention and responsibility. Her framing offers a way into each play’s particular question.",
+            "historical_context": "Published by New York Review Books in 2006.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Translations of Greek tragedies"
+          },
+          "themes": [
+            {
+              "theme": "Loss and obligation",
+              "description": "What people owe one another changes under threat of death or exile."
+            },
+            {
+              "theme": "Speech and power",
+              "description": "Characters can make compelling arguments while lacking the power to change events."
+            }
+          ]
+        },
+        {
+          "title": "An Oresteia",
+          "description": "Three plays trace connected crises in the house of Atreus through Aeschylus’s Agamemnon, Sophocles’s Elektra and Euripides’s Orestes.",
+          "genres": [
+            "Drama"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Three plays trace connected crises in the house of Atreus through Aeschylus’s Agamemnon, Sophocles’s Elektra and Euripides’s Orestes.",
+            "story_behind": "The volume assembles three playwrights’ treatments into a single reading sequence. Differences in tone and judgment carry across the joins.",
+            "historical_context": "Published by Faber and Faber in 2009.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Translations assembled as a dramatic triptych"
+          },
+          "themes": [
+            {
+              "theme": "Inheritance and revenge",
+              "description": "A response to one generation’s injury becomes the next generation’s predicament."
+            },
+            {
+              "theme": "Competing voices",
+              "description": "Different playwrights place moral weight on different people and events."
+            }
+          ]
+        },
+        {
+          "title": "Iphigenia among the Taurians",
+          "description": "Iphigenia serves Artemis among the Taurians. The arrival of two strangers from Greece brings her obligations in Tauris into conflict with a past she thought she had lost.",
+          "genres": [
+            "Drama"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Iphigenia serves Artemis among the Taurians. The arrival of two strangers from Greece brings her obligations in Tauris into conflict with a past she thought she had lost.",
+            "story_behind": "Carson translates Euripides’s play of exile and recognition. Glenn W. Most and Mark Griffith provide an introduction.",
+            "historical_context": "Published by University of Chicago Press in 2014.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Translation of Greek tragedy"
+          },
+          "themes": [
+            {
+              "theme": "Exile and return",
+              "description": "A person’s idea of home changes when return becomes conceivable."
+            },
+            {
+              "theme": "Recognition",
+              "description": "Partial knowledge shapes what people can safely tell each other."
+            }
+          ]
+        },
+        {
+          "title": "Antigone",
+          "description": "Antigone challenges a ruler’s order that her brother remain unburied. The dispute forces the city and its ruling family to confront the reach of public authority.",
+          "genres": [
+            "Drama"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Antigone challenges a ruler’s order that her brother remain unburied. The dispute forces the city and its ruling family to confront the reach of public authority.",
+            "story_behind": "This is Carson’s separate stage version published by Oberon for the 2015 production directed by Ivo van Hove.",
+            "historical_context": "Published by Oberon Books in 2015.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Stage adaptation of Greek tragedy"
+          },
+          "themes": [
+            {
+              "theme": "Kinship and rule",
+              "description": "Antigone’s duties to family and the ruler’s decree pull in different directions."
+            },
+            {
+              "theme": "Speech and dissent",
+              "description": "An argument spoken publicly reshapes who can claim to speak for the city."
+            }
+          ]
+        },
+        {
+          "title": "Bakkhai",
+          "description": "Dionysos returns to Thebes, where its young ruler Pentheus resists the god’s followers and their rites. The confrontation draws the city into a struggle over whose authority counts.",
+          "genres": [
+            "Drama"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Dionysos returns to Thebes, where its young ruler Pentheus resists the god’s followers and their rites. The confrontation draws the city into a struggle over whose authority counts.",
+            "story_behind": "Carson’s stage version gives the choral songs room to unsettle the rhythm and apparent certainties of the dialogue.",
+            "historical_context": "Published by Oberon Books in 2015.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Stage version of Greek tragedy"
+          },
+          "themes": [
+            {
+              "theme": "Power and worship",
+              "description": "A ruler’s authority encounters forms of allegiance he cannot easily govern."
+            },
+            {
+              "theme": "Spectacle and desire",
+              "description": "The desire to see can put a character in the position of being seen."
+            }
+          ]
+        },
+        {
+          "title": "Norma Jeane Baker of Troy",
+          "description": "Helen of Troy and Marilyn Monroe are brought together through stories told about their beauty, credibility and public lives.",
+          "genres": [
+            "Drama"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Helen of Troy and Marilyn Monroe are brought together through stories told about their beauty, credibility and public lives.",
+            "story_behind": "Carson adapts Euripides’s Helen into a performance piece mixing speech and song. The work was staged at The Shed in New York in 2019.",
+            "historical_context": "Published by Oberon Books in 2019.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Spoken and sung performance adaptation"
+          },
+          "themes": [
+            {
+              "theme": "Public image",
+              "description": "The stories circulated about a woman can acquire a life beyond her control."
+            },
+            {
+              "theme": "Truth and doubles",
+              "description": "Euripides’s version of Helen gives the work a way to question which image an audience believes."
+            }
+          ]
+        },
+        {
+          "title": "H of H Playbook",
+          "description": "Carson reimagines Euripides’s Herakles through fragments of writing and drawings, following the strain of bringing a celebrated warrior home.",
+          "genres": [
+            "Drama"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Carson reimagines Euripides’s Herakles through fragments of writing and drawings, following the strain of bringing a celebrated warrior home.",
+            "story_behind": "Images, lettering and changes of register help turn a tragedy into a book for looking and reading. This Herakles comes from a different ancient play than the source myth behind Autobiography of Red.",
+            "historical_context": "Published by New Directions in 2021.",
+            "author_bio": "Anne Carson is a Canadian poet, classicist and translator.",
+            "difficulty": "The reading note offers a way into the form and source material.",
+            "length": "Illustrated adaptation and artist’s book"
+          },
+          "themes": [
+            {
+              "theme": "Violence and homecoming",
+              "description": "The qualities celebrated abroad can become frightening in a domestic setting."
+            },
+            {
+              "theme": "Images and dramatic voice",
+              "description": "Pictures affect pacing and give silence a role in the adaptation."
             }
           ]
         }
