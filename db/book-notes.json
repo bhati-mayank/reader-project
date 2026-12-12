@@ -2663,112 +2663,188 @@
     ]
   },
   "The Handmaid’s Tale": {
-    "synopsis": "In a theocratic regime, Offred tries to preserve her memory and identity while living under a system that controls women’s reproductive lives.",
-    "titleNote": {
-      "text": "The title describes the narrator’s assigned role: her story is presented as a tale belonging to a “handmaid,” even as she tries to claim it as her own.",
-      "source": {
-        "label": "Margaret Atwood official biography",
-        "url": "https://margaretatwood.ca/biography/"
-      }
-    },
-    "quote": {
-      "text": "We slept in what had once been the gymnasium",
-      "attribution": "Opening sentence",
-      "source": {
-        "label": "Publisher excerpt",
-        "url": "https://www.penguinrandomhouse.com/books/6119/the-handmaids-tale-by-margaret-atwood/"
-      }
+    "synopsis": "Offred lives in a household that has been assigned her reproductive capacity. She watches for small opportunities to learn what has happened to people she loves and whom she might safely trust.",
+    "cover": {
+      "hidden": true
     },
     "notes": [
       {
-        "label": "Built from historical precedents",
-        "text": "Atwood has said the forms of control in the novel were drawn from practices that had existed somewhere in human history.",
+        "label": "A rented typewriter in West Berlin",
+        "text": "Atwood began this novel in 1984 on yellow legal pads. She typed up the pages on a rented manual machine with a German keyboard.",
         "source": {
-          "label": "Margaret Atwood interview, The New York Times",
-          "url": "https://www.nytimes.com/2017/03/10/books/review/margaret-atwood-handmaids-tale.html"
-        }
-      },
-      {
-        "label": "A sequel arrived decades later",
-        "text": "The Testaments returned to the story world in 2019 and won that year’s Booker Prize.",
-        "source": {
-          "label": "The Booker Prizes",
-          "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
+          "label": "Atwood’s introduction, publisher excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385490818"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "We slept in what had once been the gymnasium.",
+      "attribution": "Offred",
+      "note": "Part I, “Night,” chapter 1 · publisher sample, ISBN 9780307264602.",
+      "source": {
+        "label": "Penguin Random House, edition sample",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307264602"
+      },
+      "isbn": "9780307264602"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1985 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Dystopian speculative fiction",
+        "language": "English"
+      },
+      "setting": "Gilead and Offred’s memories of the United States before it",
+      "distinctiveForm": "An intimate first-person account moves between Gilead and life before it. What Offred revises, misremembers, or cannot know affects how much of the regime a reader can see.",
+      "readingNote": "Begin with the former gymnasium. Track what happened to common words and places when the regime took control of them.",
+      "suggestedTags": [
+        "Novel",
+        "Dystopian speculative fiction"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Atwood’s introduction, publisher excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385490818"
+        },
+        {
+          "label": "Penguin Random House, edition sample",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307264602"
+        }
+      ],
+      "relatedWorks": [
+        {
+          "title": "The Testaments",
+          "relation": "followed by"
+        }
+      ],
+      "connections": "Followed by The Testaments, which returns to Gilead through three testimonies."
+    }
   },
   "Alias Grace": {
-    "synopsis": "A convicted 19th-century Canadian housekeeper tells her story to a doctor investigating the murders for which she was imprisoned.",
-    "titleNote": {
-      "text": "Alias Grace combines Grace Marks’s real name and the idea of an assumed identity, reflecting the novel’s uncertainty about memory and truth.",
-      "source": {
-        "label": "Margaret Atwood official biography",
-        "url": "https://margaretatwood.ca/biography/"
-      }
-    },
-    "quote": {
-      "text": "Out of the grave there are peonies growing",
-      "attribution": "A line from the novel",
-      "source": {
-        "label": "University of Edinburgh thesis quoting the novel",
-        "url": "https://era.ed.ac.uk/server/api/core/bitstreams/f15fd5ab-e613-4aa4-98a0-a6b0260db234/content"
-      }
+    "synopsis": "Grace Marks, an Irish immigrant and domestic servant convicted in connection with two murders, tells parts of her life story to a doctor. The case looks different depending on who is in a position to describe it.",
+    "cover": {
+      "hidden": true
     },
     "notes": [
       {
-        "label": "Based on a real case",
-        "text": "Atwood drew on the 1843 murders of Thomas Kinnear and Nancy Montgomery and the conviction of Grace Marks.",
+        "label": "The teenager who wanted to adapt it",
+        "text": "Sarah Polley wanted to adapt the novel from age seventeen. Roughly twenty years later Atwood appeared in Polley’s miniseries in period costume as Disapproving Woman.",
         "source": {
-          "label": "Margaret Atwood official biography",
-          "url": "https://margaretatwood.ca/biography/"
-        }
-      },
-      {
-        "label": "The record leaves gaps",
-        "text": "The novel invents around what historical documents cannot establish, making uncertainty part of the reading experience.",
-        "source": {
-          "label": "University of Edinburgh research",
-          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/f15fd5ab-e613-4aa4-98a0-a6b0260db234/content"
+          "label": "Virago, interview with Margaret Atwood",
+          "url": "https://www.virago.co.uk/author-post/2017/10/31/qa-margaret-atwood/"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "Out of the gravel there are peonies growing.",
+      "attribution": "Grace Marks",
+      "note": "Chapter 1, opening. The linked teaching excerpt reproduces the line from Atwood’s manuscript.",
+      "source": {
+        "label": "Margaret Atwood’s MasterClass workbook, manuscript excerpt",
+        "url": "https://dawnbrightsu.ca/download/MasterClass-Workbooks/Margaret%20Atwood%20Teaches%20Creative%20Writing/Class%20Workbook.pdf#page=29"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1996 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Historical fiction and Gothic mystery",
+        "language": "English"
+      },
+      "setting": "Nineteenth-century Canada West, including Kingston and the Kinnear household",
+      "distinctiveForm": "Historical documents, domestic observation and conflicting accounts create several kinds of evidence. Quilt patterns organize sections and give the joining of fragments a material image.",
+      "readingNote": "Try Grace’s opening and the early interviews with Dr. Jordan. Distinguish what Grace remembers from what the people interpreting her want to hear.",
+      "suggestedTags": [
+        "Novel",
+        "Historical fiction and Gothic mystery"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Virago, interview with Margaret Atwood",
+          "url": "https://www.virago.co.uk/author-post/2017/10/31/qa-margaret-atwood/"
+        },
+        {
+          "label": "Margaret Atwood’s MasterClass workbook, manuscript excerpt",
+          "url": "https://dawnbrightsu.ca/download/MasterClass-Workbooks/Margaret%20Atwood%20Teaches%20Creative%20Writing/Class%20Workbook.pdf#page=29"
+        },
+        {
+          "label": "Penguin Random House Canada, Alias Grace reading guide",
+          "url": "https://www.penguinrandomhouse.ca/books/6090/alias-grace-by-margaret-atwood/9780771008825/reading-guide"
+        }
+      ],
+      "reception": "Winner of the 1996 Giller Prize."
+    }
   },
   "The Blind Assassin": {
-    "synopsis": "An older woman’s memoir of her family is interwoven with a novel-within-the-novel, gradually changing how the past looks.",
-    "titleNote": {
-      "text": "The Blind Assassin is the title of a fictional story embedded within the larger novel; the nested book becomes part of the mystery.",
-      "source": {
-        "label": "The Booker Prizes",
-        "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
-      }
-    },
-    "quote": {
-      "text": "Ten days after the war ended, my sister Laura",
-      "attribution": "Opening fragment",
-      "source": {
-        "label": "BookBrowse excerpt",
-        "url": "https://www.bookbrowse.com/excerpts/index.cfm/book_number/614/page_number/1/the-blind-assassin"
-      }
+    "synopsis": "In old age, Iris Chase Griffen returns to the family history surrounding her sister Laura’s death. Alongside Iris’s memories are newspaper reports and a novel published under Laura’s name.",
+    "cover": {
+      "hidden": true
     },
     "notes": [
       {
-        "label": "A Booker Prize winner",
-        "text": "The Blind Assassin won the 2000 Booker Prize.",
+        "label": "Iris first had a younger relative in the frame",
+        "text": "Atwood tried approaching the story through a younger relative of Iris and considered a suitcase and an album. One photograph survived in changed form.",
         "source": {
-          "label": "The Booker Prizes",
-          "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
-        }
-      },
-      {
-        "label": "A nested novel",
-        "text": "The book contains a science-fiction story attributed to fictional lovers, folded inside the narrator’s account of her sister.",
-        "source": {
-          "label": "BookBrowse excerpt",
-          "url": "https://www.bookbrowse.com/excerpts/index.cfm/book_number/614/page_number/1/the-blind-assassin"
+          "label": "Atwood on writing The Blind Assassin",
+          "url": "https://www.theguardian.com/books/2013/aug/09/blind-assassin-atwood-book-club"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "one look at a banana and you can tell it came from outer space.",
+      "attribution": "The unnamed storyteller, in the novel within the novel",
+      "note": "The embedded story’s account of Zycron · publisher sample, ISBN 9780307428172.",
+      "source": {
+        "label": "Penguin Random House, edition sample",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307428172"
+      },
+      "isbn": "9780307428172"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2000 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Historical fiction with nested narratives",
+        "language": "English"
+      },
+      "setting": "Twentieth-century Ontario and the invented world of Zycron",
+      "distinctiveForm": "The book moves among memoir, newsprint, intimate fiction and an invented pulp tale. Each layer changes how readers understand the others and the authority of the person telling them.",
+      "readingNote": "Notice which text you’re reading when the book changes register. The embedded tale’s tone and circumstances can tell you as much as its plot.",
+      "suggestedTags": [
+        "Novel",
+        "Historical fiction with nested narratives"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Atwood on writing The Blind Assassin",
+          "url": "https://www.theguardian.com/books/2013/aug/09/blind-assassin-atwood-book-club"
+        },
+        {
+          "label": "Penguin Random House, edition sample",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307428172"
+        },
+        {
+          "label": "The Booker Prizes, Margaret Atwood",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
+        }
+      ],
+      "reception": "Winner of the 2000 Booker Prize."
+    }
   },
   "Runaway": {
     "synopsis": "Carla’s neighbour offers her a way out of a troubled marriage. In three other stories, a chance encounter on a train sends the young teacher Juliet down a path the collection revisits at widely separated moments.",
@@ -23095,6 +23171,788 @@
         "url": "https://www.jstor.org/stable/j.ctt80qxg.19"
       },
       "status": "attributed"
+    }
+  },
+  "The Edible Woman (Margaret Atwood)": {
+    "synopsis": "Marian McAlpin works in market research and expects to marry Peter. As the engagement proceeds, food becomes unfamiliar and the life she is expected to want begins to feel like somebody else’s.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "Readers sent her pictures of cakes",
+        "text": "Atwood told a Minnesota audience that readers had taken to making cakes in the shape of women, posing with them and sending her the photographs.",
+        "source": {
+          "label": "Minnesota Public Radio, Atwood book talk",
+          "url": "https://archive.mpr.org/stories/2001/01/31/margaret-atwood-on-latest-book"
+        }
+      }
+    ],
+    "quote": {
+      "text": "I know I was all right on Friday when I got up; if anything I was feeling more stolid than usual.",
+      "attribution": "Marian McAlpin",
+      "note": "Chapter 1, opening. Virago Press, 2009, p. 3, as cited by the study.",
+      "source": {
+        "label": "Ca’ Foscari University of Venice, edition quotation",
+        "url": "https://unitesi.unive.it/retrieve/01faa1c2-7328-4e2c-866a-7f3e8e193c11/871873-1235908.pdf#page=29"
+      },
+      "status": "attributed"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1969 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Social satire",
+        "language": "English"
+      },
+      "setting": "A Canadian city in the 1960s",
+      "distinctiveForm": "Shifts in narrative person accompany changes in Marian’s sense of agency. Atwood brings the language of advertising and consumption into meetings, meals and relationships.",
+      "readingNote": "Compare Marian’s early work on consumer surveys with a scene where she has to decide what she can eat.",
+      "suggestedTags": [
+        "Novel",
+        "Social satire",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Minnesota Public Radio, Atwood book talk",
+          "url": "https://archive.mpr.org/stories/2001/01/31/margaret-atwood-on-latest-book"
+        },
+        {
+          "label": "Ca’ Foscari University of Venice, edition quotation",
+          "url": "https://unitesi.unive.it/retrieve/01faa1c2-7328-4e2c-866a-7f3e8e193c11/871873-1235908.pdf#page=29"
+        }
+      ]
+    }
+  },
+  "Surfacing (Margaret Atwood)": {
+    "synopsis": "An unnamed narrator returns with three companions to search for her missing father. The familiar route brings childhood memories back as she notices damage and change in the landscape.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "From the page to a Canadian film",
+        "text": "Director Claude Jutra adapted the novel as a 1981 film starring Kathleen Beller. The film gives an external view of a story told largely from inside one consciousness.",
+        "source": {
+          "label": "Surfacing film and credits",
+          "url": "https://en.wikipedia.org/wiki/Surfacing_%28film%29"
+        }
+      }
+    ],
+    "quote": {
+      "text": "I can’t believe I’m on this road again",
+      "attribution": "The unnamed narrator",
+      "note": "Chapter 1, opening, in the publisher’s McClelland & Stewart sample.",
+      "source": {
+        "label": "Penguin Random House Canada, edition sample",
+        "url": "https://www.penguinrandomhouse.ca/books/6120/surfacing-by-margaret-atwood/9780771008887/excerpt"
+      },
+      "isbn": "9780771008887"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1972 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Psychological and environmental fiction",
+        "language": "English"
+      },
+      "setting": "A remote lake in northern Quebec",
+      "distinctiveForm": "First-person narration becomes more fragmented as the search proceeds. The narrator’s memories and her reading of the land are both open to revision.",
+      "readingNote": "Read the first drive closely and notice which landmarks are remembered and which have physically changed.",
+      "suggestedTags": [
+        "Novel",
+        "Psychological and environmental fiction",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Surfacing film and credits",
+          "url": "https://en.wikipedia.org/wiki/Surfacing_%28film%29"
+        },
+        {
+          "label": "Penguin Random House Canada, edition sample",
+          "url": "https://www.penguinrandomhouse.ca/books/6120/surfacing-by-margaret-atwood/9780771008887/excerpt"
+        }
+      ]
+    }
+  },
+  "Lady Oracle (Margaret Atwood)": {
+    "synopsis": "Joan Foster, a writer of Gothic romances, has built separate lives under different names. After staging her disappearance, she tries to understand why those lives have grown so difficult to keep apart.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "The screenplay papers",
+        "text": "The University of Toronto’s Atwood papers include correspondence about a Lady Oracle movie project. Joan’s invented lives thus generated another set of adaptation drafts.",
+        "source": {
+          "label": "University of Toronto, Margaret Atwood papers",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/atwood717.pdf"
+        }
+      }
+    ],
+    "quote": {
+      "text": "I planned my death carefully; unlike my life, which meandered along from one thing to another",
+      "attribution": "Joan Foster",
+      "note": "Chapter 1, opening. Permissioned sample tied to ISBN 9780771008948.",
+      "source": {
+        "label": "AbeBooks, permissioned excerpt",
+        "url": "https://www.abebooks.co.uk/9780771008948/Lady-Oracle-Atwood-Margaret-0771008945/plp"
+      },
+      "isbn": "9780771008948"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1976 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Comic Gothic fiction",
+        "language": "English"
+      },
+      "setting": "Canada and a town in Italy",
+      "distinctiveForm": "Joan’s memories interrupt her attempt to hide, and passages about writing popular romances let Atwood play with the same plots Joan uses to make a living.",
+      "readingNote": "Pair the opening in Italy with a scene where Joan writes a Gothic romance. Notice which escapes work on paper.",
+      "suggestedTags": [
+        "Novel",
+        "Comic Gothic fiction",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "University of Toronto, Margaret Atwood papers",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/atwood717.pdf"
+        },
+        {
+          "label": "AbeBooks, permissioned excerpt",
+          "url": "https://www.abebooks.co.uk/9780771008948/Lady-Oracle-Atwood-Margaret-0771008945/plp"
+        }
+      ]
+    }
+  },
+  "Cat’s Eye (Margaret Atwood)": {
+    "synopsis": "Painter Elaine Risley returns to Toronto for a retrospective and revisits memories of three girls who taught her how friendship could become an instrument of control.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A screenplay with handwritten revisions",
+        "text": "The papers at the University of Toronto include a Cat’s Eye adaptation by Peter Pearson with handwritten revisions, dated February 1993.",
+        "source": {
+          "label": "University of Toronto, Margaret Atwood papers",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/atwood717.pdf"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Time is not a line but a dimension, like the dimensions of space.",
+      "attribution": "Elaine Risley",
+      "note": "Chapter 1, opening · publisher sample, ISBN 9780385491020.",
+      "source": {
+        "label": "Penguin Random House, edition sample",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385491020"
+      },
+      "isbn": "9780385491020"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1988 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Psychological and artistic coming-of-age fiction",
+        "language": "English"
+      },
+      "setting": "Toronto, with memories of travel in northern Canada",
+      "distinctiveForm": "The exhibition gives childhood scenes a second life in Elaine’s pictures. The cat’s-eye marble becomes a way to think about looking, distance and what an observer misses.",
+      "readingNote": "Follow the adult Elaine through the city before returning to the childhood scenes. Compare what appears in her paintings with what she can say about those experiences.",
+      "suggestedTags": [
+        "Novel",
+        "Psychological and artistic coming-of-age fiction",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "University of Toronto, Margaret Atwood papers",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/atwood717.pdf"
+        },
+        {
+          "label": "Penguin Random House, edition sample",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385491020"
+        },
+        {
+          "label": "The Booker Prizes, Margaret Atwood",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
+        }
+      ],
+      "reception": "Shortlisted for the 1989 Booker Prize."
+    }
+  },
+  "The Robber Bride (Margaret Atwood)": {
+    "synopsis": "Tony, Charis and Roz believe Zenia is dead, until they encounter her again at lunch. Each woman has a different history with Zenia, and each has different reasons for wanting to believe what she was told.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A Grimm tale changes gender",
+        "text": "Atwood’s novel takes a cue from the Grimms’ “The Robber Bridegroom.” Changing the bridegroom to a bride helped shift the story toward how women tell each other’s histories.",
+        "source": {
+          "label": "Associated Press interview with Margaret Atwood",
+          "url": "https://apnews.com/article/f6fc117b1b19c411c6970c5477b881ee"
+        }
+      }
+    ],
+    "quote": {
+      "text": "The story of Zenia ought to begin when Zenia began.",
+      "attribution": "Narration following Tony",
+      "note": "“Onset,” chapter 1. Knopf Doubleday ebook preview, ISBN 9780307797971.",
+      "source": {
+        "label": "Everand, publisher ebook preview",
+        "url": "https://www.everand.com/book/769876174/The-Robber-Bride"
+      },
+      "isbn": "9780307797971"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1993 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Contemporary fiction and fairy-tale revision",
+        "language": "English"
+      },
+      "setting": "Toronto and the remembered lives of three women",
+      "distinctiveForm": "Rotating points of view give three different accounts of the same disruptive person. The book takes its title and some of its menace from a familiar fairy-tale pattern and puts it in a contemporary social world.",
+      "readingNote": "Start with “Onset” and the women’s lunch. When the narration changes focus, notice what each person takes to be the beginning of Zenia’s story.",
+      "suggestedTags": [
+        "Novel",
+        "Contemporary fiction and fairy-tale revision",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Associated Press interview with Margaret Atwood",
+          "url": "https://apnews.com/article/f6fc117b1b19c411c6970c5477b881ee"
+        },
+        {
+          "label": "Everand, publisher ebook preview",
+          "url": "https://www.everand.com/book/769876174/The-Robber-Bride"
+        }
+      ]
+    }
+  },
+  "Oryx and Crake (Margaret Atwood)": {
+    "synopsis": "Snowman tries to survive in a drastically changed world beside the Children of Crake. He remembers his earlier life as Jimmy, his friendship with Crake, and what he thought he knew about Oryx.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "Oryx was nearly an emu",
+        "text": "Atwood recalled writing an early page under the title Emu and Crake after a birdwatching trip. Later notes and pages used the title readers know.",
+        "source": {
+          "label": "Atwood at Chicago Humanities, Book of Lives",
+          "url": "https://www.chicagohumanities.org/media/podcast-margaret-atwood"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Snowman wakes before dawn.",
+      "attribution": "Margaret Atwood, Oryx and Crake",
+      "note": "Chapter 1, “Mango” · publisher sample, ISBN 9781415945384.",
+      "source": {
+        "label": "Penguin Random House, edition sample",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781415945384"
+      },
+      "isbn": "9781415945384"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2003 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Speculative fiction and ecological satire",
+        "language": "English"
+      },
+      "setting": "A coast after a catastrophe and remembered corporate compounds",
+      "distinctiveForm": "A post-catastrophe present alternates with memories of consumer culture, social inequality and corporate control over research. Satirical product names show who was able to sell a version of the future.",
+      "readingNote": "Start with “Mango.” Track the change from Snowman’s inventory of the landscape to Jimmy’s memories of daily life.",
+      "suggestedTags": [
+        "Novel",
+        "Speculative fiction and ecological satire",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Atwood at Chicago Humanities, Book of Lives",
+          "url": "https://www.chicagohumanities.org/media/podcast-margaret-atwood"
+        },
+        {
+          "label": "Penguin Random House, edition sample",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781415945384"
+        },
+        {
+          "label": "The Booker Prizes, Margaret Atwood",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
+        }
+      ],
+      "series": {
+        "name": "MaddAddam trilogy",
+        "position": 1,
+        "works": [
+          "Oryx and Crake",
+          "The Year of the Flood",
+          "MaddAddam"
+        ]
+      },
+      "connections": "Book 1 of the MaddAddam trilogy. Reading order: Oryx and Crake → The Year of the Flood → MaddAddam.",
+      "reception": "Shortlisted for the 2003 Booker Prize."
+    }
+  },
+  "The Year of the Flood (Margaret Atwood)": {
+    "synopsis": "Toby and Ren survive apart and look back on their involvement with the God’s Gardeners, an ecological religious community with its own rituals and skills for living outside the corporate order.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "Atwood sang a Gardener hymn in public",
+        "text": "At a Harvard appearance Atwood sang the hymn for Mole Day, one of the fictional holidays she created for the Gardeners.",
+        "source": {
+          "label": "The Harvard Crimson, Atwood’s reading",
+          "url": "https://www.thecrimson.com/article/2013/9/24/atwood_apocalypse/"
+        }
+      }
+    ],
+    "quote": {
+      "text": "In the early morning Toby climbs up to the rooftop to watch the sunrise.",
+      "attribution": "Margaret Atwood, The Year of the Flood",
+      "note": "Toby, “Year Twenty-five, the Year of the Flood,” opening prose scene.",
+      "source": {
+        "label": "Penguin Random House, edition sample",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780307455475"
+      },
+      "isbn": "9780307455475"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2009 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Ecological speculative fiction",
+        "language": "English"
+      },
+      "setting": "The city’s poorer districts, the God’s Gardeners community and the world after the Waterless Flood",
+      "distinctiveForm": "The catastrophe is approached from other social positions than in Oryx and Crake. Sermons and original hymns establish the Gardeners’ calendar and give their beliefs a public language.",
+      "readingNote": "Read Oryx and Crake first, then compare Toby’s opening vigil with the Gardeners’ first sermon.",
+      "suggestedTags": [
+        "Novel",
+        "Ecological speculative fiction",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "The Harvard Crimson, Atwood’s reading",
+          "url": "https://www.thecrimson.com/article/2013/9/24/atwood_apocalypse/"
+        },
+        {
+          "label": "Penguin Random House, edition sample",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780307455475"
+        }
+      ],
+      "series": {
+        "name": "MaddAddam trilogy",
+        "position": 2,
+        "works": [
+          "Oryx and Crake",
+          "The Year of the Flood",
+          "MaddAddam"
+        ]
+      },
+      "connections": "Book 2 of the MaddAddam trilogy. Reading order: Oryx and Crake → The Year of the Flood → MaddAddam."
+    }
+  },
+  "MaddAddam (Margaret Atwood)": {
+    "synopsis": "Characters from the earlier books try to make a community with the Children of Crake. Their practical arrangements depend in part on which past events they can explain, and how.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "The trilogy became a three-act ballet",
+        "text": "Choreographer Wayne McGregor and composer Max Richter turned the trilogy into a ballet. The conclusion supplies the title of the adaptation.",
+        "source": {
+          "label": "Wayne McGregor and Max Richter on the adaptation",
+          "url": "https://www.wallpaper.com/art/wayne-mcgregor-on-turning-a-post-apocalyptic-trilogy-by-margaret-atwood-into-a-three-act-ballet-with-max-richter"
+        }
+      }
+    ],
+    "quote": {
+      "text": "In the beginning, you lived inside the Egg. That is where Crake made you.",
+      "attribution": "The story told to the Children of Crake",
+      "note": "“Egg,” opening · publisher sample, ISBN 9780385537834.",
+      "source": {
+        "label": "Penguin Random House, edition sample",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385537834"
+      },
+      "isbn": "9780385537834"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2013 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Post-catastrophe speculative fiction",
+        "language": "English"
+      },
+      "setting": "A settlement pieced together after the Waterless Flood",
+      "distinctiveForm": "Stories are told to different audiences inside the novel. Questions from listeners interrupt the narratives and change what can be taken for granted.",
+      "readingNote": "Read the earlier MaddAddam books first. In “Egg,” notice what the teller has to explain about everyday things and how that explanation becomes part of an origin story.",
+      "suggestedTags": [
+        "Novel",
+        "Post-catastrophe speculative fiction",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Wayne McGregor and Max Richter on the adaptation",
+          "url": "https://www.wallpaper.com/art/wayne-mcgregor-on-turning-a-post-apocalyptic-trilogy-by-margaret-atwood-into-a-three-act-ballet-with-max-richter"
+        },
+        {
+          "label": "Penguin Random House, edition sample",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385537834"
+        }
+      ],
+      "series": {
+        "name": "MaddAddam trilogy",
+        "position": 3,
+        "works": [
+          "Oryx and Crake",
+          "The Year of the Flood",
+          "MaddAddam"
+        ]
+      },
+      "connections": "Book 3 of the MaddAddam trilogy. Reading order: Oryx and Crake → The Year of the Flood → MaddAddam."
+    }
+  },
+  "The Testaments (Margaret Atwood)": {
+    "synopsis": "Three women give accounts from different positions inside and outside Gilead. Their testimonies show how a regime controls evidence and what people risk to leave a record behind.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A real sculptor’s head in the cellar",
+        "text": "When asked about the statue in the opening, Atwood recalled a plaster head of herself. The cast was in her cellar and the original was at McMaster University.",
+        "source": {
+          "label": "The Guardian, interview on The Testaments",
+          "url": "https://www.theguardian.com/books/2019/sep/20/margaret-atwood-moving-away-from-gilead-testaments"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Only dead people are allowed to have statues, but I have been given one while still alive.",
+      "attribution": "Aunt Lydia",
+      "note": "Chapter 1, “The Ardua Hall Holograph,” opening. Permissioned 2019 excerpt.",
+      "source": {
+        "label": "WBUR, authorized book excerpt",
+        "url": "https://www.wbur.org/hereandnow/2020/09/02/margaret-atwood-the-testaments"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2019 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "subgenre": "Dystopian speculative fiction",
+        "language": "English"
+      },
+      "setting": "Gilead and its Canadian borderlands, years after The Handmaid’s Tale",
+      "distinctiveForm": "A private manuscript and two witness testimonies create a wider documentary frame than Offred’s account. The three voices have different reasons for keeping or revealing what they know.",
+      "readingNote": "Read The Handmaid’s Tale first. Compare the openings of the manuscript and witness accounts before drawing conclusions about which narrator has more authority.",
+      "suggestedTags": [
+        "Novel",
+        "Dystopian speculative fiction",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "The Guardian, interview on The Testaments",
+          "url": "https://www.theguardian.com/books/2019/sep/20/margaret-atwood-moving-away-from-gilead-testaments"
+        },
+        {
+          "label": "WBUR, authorized book excerpt",
+          "url": "https://www.wbur.org/hereandnow/2020/09/02/margaret-atwood-the-testaments"
+        },
+        {
+          "label": "The Booker Prizes, Margaret Atwood",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
+        }
+      ],
+      "relatedWorks": [
+        {
+          "title": "The Handmaid’s Tale",
+          "relation": "sequel to"
+        }
+      ],
+      "connections": "Sequel to The Handmaid’s Tale.",
+      "reception": "Joint winner of the 2019 Booker Prize with Bernardine Evaristo’s Girl, Woman, Other."
+    }
+  },
+  "Survival: A Thematic Guide to Canadian Literature (Margaret Atwood)": {
+    "synopsis": "Atwood offers a thematic account of Canadian fiction and poetry, organizing examples around survival, the natural world and ways characters understand constraint.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A guide that outgrew its original moment",
+        "text": "The book was written for a small Canadian press. Its thematic shorthand became widely assigned and debated as its reprints reached readers beyond the literary circles it came from.",
+        "source": {
+          "label": "Athabasca University, a critique of Survival",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/matwood/survival.html"
+        }
+      }
+    ],
+    "quote": {
+      "text": "the view of Nature as Monster so prevalent in Canadian literature",
+      "attribution": "Margaret Atwood, Survival",
+      "note": "From the discussion of Canadian animal stories, in the linked anthology selection.",
+      "source": {
+        "label": "Library of Congress, anthology selection",
+        "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/76/47/2019667647/2019667647.pdf#page=415"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1972 (Canada)",
+        "firstPublisher": "House of Anansi Press, Toronto",
+        "genreForm": "Literary criticism",
+        "subgenre": "Thematic survey",
+        "language": "English"
+      },
+      "setting": "Canadian writing and publishing",
+      "distinctiveForm": "The book makes a direct critical argument using short readings across a national literature. Its broad patterns became influential and have been challenged for compressing very different writers into one scheme.",
+      "readingNote": "Read a discussion beside one of the original works, then ask which details the theme brings forward and which details it leaves out.",
+      "suggestedTags": [
+        "Literary criticism",
+        "Thematic survey",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Athabasca University, a critique of Survival",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/matwood/survival.html"
+        },
+        {
+          "label": "Library of Congress, anthology selection",
+          "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/76/47/2019667647/2019667647.pdf#page=415"
+        }
+      ]
+    }
+  },
+  "Dearly (Margaret Atwood)": {
+    "synopsis": "Poems about aging, ordinary objects, missing people and vulnerable animals sit beside wry imaginings of monsters and the future.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A poem started on a back street",
+        "text": "Atwood checked her journal and traced the title poem to a back street in Stratford, Ontario, in August 2017. She could place the week more confidently than the kind of paper she used.",
+        "source": {
+          "label": "Margaret Atwood on writing “Dearly,” with poem",
+          "url": "https://www.theguardian.com/books/ng-interactive/2020/nov/07/caught-in-times-current-margaret-atwood-on-grief-poetry-and-the-past-four-years"
+        }
+      }
+    ],
+    "quote": {
+      "text": "It’s an old word, fading now.",
+      "attribution": "Margaret Atwood, “Dearly”",
+      "note": "Opening line of the title poem, printed alongside Atwood’s essay and reading.",
+      "source": {
+        "label": "Margaret Atwood on writing “Dearly,” with poem",
+        "url": "https://www.theguardian.com/books/ng-interactive/2020/nov/07/caught-in-times-current-margaret-atwood-on-grief-poetry-and-the-past-four-years"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2020 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Poetry collection",
+        "subgenre": "Lyric, elegy and satire",
+        "language": "English"
+      },
+      "setting": "Remembered places, daily life and the natural world",
+      "distinctiveForm": "The voice changes from elegy to absurdity and back. A half-remembered word or familiar object can bring whole periods of a life into view.",
+      "readingNote": "Start with the title poem, then try another poem in a sharply different register. Listen to what the shift does to the collection’s treatment of loss.",
+      "suggestedTags": [
+        "Poetry collection",
+        "Lyric, elegy and satire",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Margaret Atwood on writing “Dearly,” with poem",
+          "url": "https://www.theguardian.com/books/ng-interactive/2020/nov/07/caught-in-times-current-margaret-atwood-on-grief-poetry-and-the-past-four-years"
+        }
+      ]
+    }
+  },
+  "Old Babes in the Wood (Margaret Atwood)": {
+    "synopsis": "The marriage and memories of Tig and Nell frame stories that range from daily mishaps to fairy-tale rewritings and impossible changes of identity.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "The first-aid class had a real counterpart",
+        "text": "Atwood said she and Graeme Gibson took a class much like the one Tig and Nell attend. She remembered them laughing because they were by far the oldest people in the room.",
+        "source": {
+          "label": "WNYC, Atwood on Old Babes in the Wood",
+          "url": "https://www.wnycstudios.org/podcasts/all-of-it/segments/margaret-atwoods-new-short-story-collection"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Nell came home one day just before dinnertime and found the front door open.",
+      "attribution": "Margaret Atwood, “First Aid”",
+      "note": "“Tig & Nell,” first story · publisher sample, ISBN 9780593677940.",
+      "source": {
+        "label": "Penguin Random House, edition sample",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780593677940"
+      },
+      "isbn": "9780593677940"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2023 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Short story collection",
+        "subgenre": "Linked domestic fiction and speculative short fiction",
+        "language": "English"
+      },
+      "setting": "Contemporary Canada and invented settings",
+      "distinctiveForm": "Linked domestic pieces surround independent stories with much stranger premises. The arrangement allows different kinds of humour to sit beside the consequences of loss.",
+      "readingNote": "Begin with “First Aid.” Return to the Tig and Nell stories after trying one of the independent pieces in the middle.",
+      "suggestedTags": [
+        "Short story collection",
+        "Linked domestic fiction and speculative short fiction",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "WNYC, Atwood on Old Babes in the Wood",
+          "url": "https://www.wnycstudios.org/podcasts/all-of-it/segments/margaret-atwoods-new-short-story-collection"
+        },
+        {
+          "label": "Penguin Random House, edition sample",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780593677940"
+        }
+      ]
+    }
+  },
+  "Book of Lives: A Memoir of Sorts (Margaret Atwood)": {
+    "synopsis": "Atwood recalls growing up in a field scientist’s family, finding her way into publishing and living and travelling with Graeme Gibson. She follows how specific places and exchanges surface in her books.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "The memoir opens with her parents’ voices",
+        "text": "In the opening chapter, Atwood places her mother’s account of a childhood taunt next to her father’s problem about fruit flies. The two recollections establish different kinds of family wit.",
+        "source": {
+          "label": "Penguin Random House, memoir sample",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9798217166725"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Pooh. I wouldn’t give them the satisfaction.",
+      "attribution": "Atwood’s mother, as remembered by Atwood",
+      "note": "Chapter 1, “Farewell to Nova Scotia” · publisher sample, ISBN 9798217166725.",
+      "source": {
+        "label": "Penguin Random House, edition sample",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9798217166725"
+      },
+      "isbn": "9798217166725"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2025 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Memoir",
+        "subgenre": "Literary autobiography",
+        "language": "English"
+      },
+      "setting": "Canada, Britain and other places Atwood lived and travelled",
+      "distinctiveForm": "Family dialogue, remembered scenes and writing history coexist. The subtitle signals the gaps and changes of scale that result when a novelist uses her own life as a source.",
+      "readingNote": "Start with “Farewell to Nova Scotia” and follow a later chapter about a novel you already know. Watch for the transformations between event and fiction.",
+      "suggestedTags": [
+        "Memoir",
+        "Literary autobiography",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Penguin Random House, edition sample",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9798217166725"
+        }
+      ]
     }
   }
 }

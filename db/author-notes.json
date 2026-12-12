@@ -1682,34 +1682,237 @@
   },
   "Margaret Atwood": {
     "born": "Born 18 November 1939 in Ottawa, Ontario, Canada.",
-    "lifeNote": "Atwood grew up between Ottawa and northern Quebec, where her father studied insects. She is a prolific poet, novelist, essayist, and critic whose books have been translated widely.",
+    "lifeNote": "Margaret Eleanor Atwood grew up between Ottawa, Toronto and the forests of northern Ontario and Quebec, where her father carried out entomological research. Her mother trained as a nutritionist. Atwood graduated from Victoria College at the University of Toronto in 1961 and earned a master’s at Radcliffe in 1962, then pursued graduate work at Harvard. She taught at Canadian universities as her poetry, criticism and fiction reached a wider audience. She has served in the Writers’ Union of Canada and PEN Canada.",
+    "influenceNote": "Atwood’s account of growing up with a scientist gives context to the attention she pays to animals and environments. Her fiction also borrows forms from diaries, crime records, advertisements, fairy tales and political speeches.",
+    "signatureThemes": [
+      "Power and language",
+      "Gender and bodily autonomy",
+      "Environmental change",
+      "Memory",
+      "Storytelling",
+      "Survival"
+    ],
     "funFacts": [
       {
-        "kind": "A broad body of work",
-        "text": "Atwood has published more than fifty books across fiction, poetry, criticism, and graphic storytelling.",
+        "kind": "A book signing from another country",
+        "text": "Atwood’s LongPen reproduced a signature remotely. Alice Munro used it to sign books at the 2007 Edinburgh International Book Festival without making the trip.",
         "source": {
-          "label": "Margaret Atwood official biography",
+          "label": "Cambridge University Press, introduction to Margaret Atwood",
+          "url": "https://www.cambridge.org/core/books/abs/margaret-atwood/introduction/4C3A4BEA7F383C57C69D7367939CF617"
+        }
+      },
+      {
+        "kind": "An entomologist’s family",
+        "text": "Atwood’s father’s field research took the family into the forests of northern Ontario and Quebec. She grew up moving between the woods and cities, a contrast that shaped what she noticed as a writer.",
+        "source": {
+          "label": "Margaret Atwood, official biography",
           "url": "https://margaretatwood.ca/biography/"
         }
       },
       {
-        "kind": "Two Booker-winning novels",
-        "text": "The Blind Assassin won the Booker Prize in 2000, and The Testaments won in 2019.",
+        "kind": "Two Booker wins from very different books",
+        "text": "The Blind Assassin won in 2000. Atwood shared the 2019 award for The Testaments with Bernardine Evaristo, who won for Girl, Woman, Other.",
         "source": {
-          "label": "The Booker Prizes",
+          "label": "The Booker Prizes, Margaret Atwood",
           "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
         }
       },
       {
-        "kind": "The Handmaid’s Tale has a sequel",
-        "text": "Atwood returned to the world of The Handmaid’s Tale decades later with The Testaments, shaped in part by readers’ questions about what came next.",
+        "kind": "A career that began with verse",
+        "text": "Atwood published poetry before her first novel. Her later work also includes graphic novels, illustration and libretti.",
         "source": {
-          "label": "The Booker Prizes",
-          "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
+          "label": "Margaret Atwood Society bibliography",
+          "url": "https://atwoodsociety.org/bibliography/"
+        }
+      },
+      {
+        "kind": "A practice for imagining Gilead",
+        "text": "While writing The Handmaid’s Tale, Atwood drew on historical practices for what Gilead imposes. She has used speculative fiction to discuss stories that extrapolate from possibilities already present in the world.",
+        "source": {
+          "label": "Atwood on the origins of The Handmaid’s Tale",
+          "url": "https://www.nytimes.com/2017/03/10/books/review/margaret-atwood-handmaids-tale.html"
         }
       }
     ],
-    "influenceNote": "Atwood brought feminist, historical, and ecological concerns into popular literary fiction, while moving freely between poetry, essays, and novels."
+    "factSources": [
+      {
+        "label": "Margaret Atwood, official biography",
+        "url": "https://margaretatwood.ca/biography/"
+      },
+      {
+        "label": "Margaret Atwood, full bibliography",
+        "url": "https://margaretatwood.ca/full-bibliography-2/"
+      },
+      {
+        "label": "The Booker Prizes, Margaret Atwood",
+        "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
+      },
+      {
+        "label": "Margaret Atwood Society bibliography",
+        "url": "https://atwoodsociety.org/bibliography/"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Margaret Eleanor Atwood",
+        "born": "18 November 1939, Ottawa",
+        "nationality": "Canadian",
+        "education": "Victoria College, University of Toronto; Radcliffe College; graduate study at Harvard",
+        "knownFor": "Poetry, speculative and historical fiction, and two Booker Prize wins"
+      },
+      "concepts": [
+        {
+          "term": "Speculative fiction",
+          "text": "Atwood uses the term for stories that extend recognizable practices and possibilities. Her distinction from some uses of science fiction is a way of describing her method, and readers use the genre terms in overlapping ways."
+        },
+        {
+          "term": "Testimony and authority",
+          "text": "An interview, newspaper or manuscript has a history of its own. In Alias Grace and The Blind Assassin the form of the record affects whose reading of events seems credible."
+        },
+        {
+          "term": "Rewriting familiar tales",
+          "text": "Atwood shifts point of view in familiar stories so that the motives and choices assigned to women can be examined from another angle."
+        },
+        {
+          "term": "Ecology and power",
+          "text": "The MaddAddam novels look at what ownership and profit do to the living world, and how those decisions affect people with different access to power."
+        }
+      ],
+      "workHighlights": "Atwood moves from social satire and psychological realism to Canadian historical fiction, imagined futures, poems and criticism. Questions about who controls a word, a body or a written record connect these forms.",
+      "lifeDetails": [
+        {
+          "heading": "Canadian literary institutions",
+          "text": "Atwood was one of the founding writers of the Writers’ Trust of Canada in 1976, alongside Margaret Laurence, Pierre Berton, Graeme Gibson and David Young.",
+          "source": {
+            "label": "Writers’ Trust of Canada, founding history",
+            "url": "https://www.writerstrust.com/about"
+          }
+        },
+        {
+          "heading": "Writing across media",
+          "text": "The University of Toronto’s archive includes artworks, drafts, correspondence and screenplay material. Atwood’s work also extends to comics, where credits include illustrators and colourists.",
+          "source": {
+            "label": "Penguin Random House Canada, Atwood’s comics and collaborators",
+            "url": "https://www.penguinrandomhouse.ca/authors/2136457/margaret-atwood"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "The reading routes move between kinds of evidence, imagined institutions, and shifts in who is able to speak.",
+        "works": [
+          {
+            "title": "Alias Grace",
+            "focus": "The historical record and an individual’s account leave different kinds of gaps."
+          },
+          {
+            "title": "Cat’s Eye",
+            "focus": "A painter’s return to Toronto changes how she remembers childhood."
+          },
+          {
+            "title": "The Blind Assassin",
+            "focus": "Public records and private narratives alter the authority of each other’s accounts."
+          },
+          {
+            "title": "The Handmaid’s Tale",
+            "focus": "One narrator reconstructs a life in a regime designed to control speech."
+          },
+          {
+            "title": "The Testaments",
+            "focus": "Three accounts widen the documentary frame around Gilead."
+          },
+          {
+            "title": "Dearly",
+            "focus": "The sounds and histories of everyday words become an intimate subject."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Suggested reading routes",
+          "items": [
+            {
+              "label": "First route",
+              "text": "Alias Grace → The Handmaid’s Tale → Cat’s Eye → The Blind Assassin."
+            },
+            {
+              "label": "Gilead and ecological speculation",
+              "text": "Read The Handmaid’s Tale before The Testaments. Start the separate MaddAddam trilogy with Oryx and Crake, then The Year of the Flood and MaddAddam."
+            },
+            {
+              "label": "Canadian literary route",
+              "text": "The Edible Woman → Surfacing → Cat’s Eye → Alias Grace → The Blind Assassin."
+            }
+          ]
+        },
+        {
+          "heading": "Further reading across forms",
+          "items": [
+            {
+              "label": "Poetry",
+              "text": "The Circle Game, The Animals in That Country, The Journals of Susanna Moodie, Power Politics, You Are Happy, True Stories, Morning in the Burned House, The Door and Paper Boat.",
+              "source": {
+                "label": "Margaret Atwood, full bibliography",
+                "url": "https://margaretatwood.ca/full-bibliography-2/"
+              }
+            },
+            {
+              "label": "Short fiction",
+              "text": "Dancing Girls and Other Stories, Bluebeard’s Egg, Wilderness Tips, Good Bones, Moral Disorder and Stone Mattress.",
+              "source": {
+                "label": "Margaret Atwood Society bibliography",
+                "url": "https://atwoodsociety.org/bibliography/"
+              }
+            },
+            {
+              "label": "Essays and criticism",
+              "text": "Second Words, Strange Things, Negotiating with the Dead, Payback, In Other Worlds and Burning Questions.",
+              "source": {
+                "label": "Margaret Atwood, full bibliography",
+                "url": "https://margaretatwood.ca/full-bibliography-2/"
+              }
+            },
+            {
+              "label": "Other novels and retellings",
+              "text": "Life Before Man, Bodily Harm, The Penelopiad, The Heart Goes Last and Hag-Seed. The last revisits The Tempest in the Hogarth Shakespeare series.",
+              "source": {
+                "label": "Margaret Atwood, full bibliography",
+                "url": "https://margaretatwood.ca/full-bibliography-2/"
+              }
+            },
+            {
+              "label": "Comics",
+              "text": "Angel Catbird pairs Atwood with artist Johnnie Christmas and colourist Tamra Bonvillain. War Bears is illustrated by Ken Steacy.",
+              "source": {
+                "label": "Penguin Random House Canada, comics",
+                "url": "https://www.penguinrandomhouse.ca/authors/2136457/margaret-atwood"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Margaret Atwood, official biography",
+          "url": "https://margaretatwood.ca/biography/"
+        },
+        {
+          "label": "Margaret Atwood, full bibliography",
+          "url": "https://margaretatwood.ca/full-bibliography-2/"
+        },
+        {
+          "label": "Margaret Atwood Society bibliography",
+          "url": "https://atwoodsociety.org/bibliography/"
+        },
+        {
+          "label": "The Booker Prizes, Margaret Atwood",
+          "url": "https://thebookerprizes.com/the-booker-library/authors/margaret-atwood"
+        },
+        {
+          "label": "University of Toronto, Margaret Atwood papers",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/atwood717.pdf"
+        }
+      ]
+    }
   },
   "Alice Munro": {
     "born": "Born 10 July 1931 in Wingham, Ontario, Canada · died 13 May 2024.",
