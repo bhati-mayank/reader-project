@@ -2071,35 +2071,210 @@
     "influenceNote": "Ondaatje brought poetic compression and collage to historical fiction, making migration and overlooked lives central to the narrative."
   },
   "Margaret Laurence": {
-    "born": "Born 18 July 1926 in Neepawa, Manitoba, Canada · died 5 January 1987.",
-    "lifeNote": "Laurence lived and worked in Ghana before returning to Canada. She drew on prairie towns and African experience, writing fiction, essays, and memoir.",
+    "born": "Born 18 July 1926 in Neepawa, Manitoba, Canada · died 5 January 1987 in Lakefield, Ontario.",
+    "lifeNote": "Born Jean Margaret Wemyss, Laurence lost both parents as a child and was brought up by family, including her aunt and stepmother. She studied English at United College in Winnipeg and worked for the Winnipeg Citizen. She and Jack Laurence lived in Britain, Somaliland and the Gold Coast before returning to Canada. She later moved with her children to England, where she began publishing the Manawaka books. After returning permanently to Canada in 1973, she made her home in Lakefield and served as chancellor of Trent University from 1981 to 1983.",
+    "influenceNote": "The childhood geography of Neepawa gave Laurence a starting point for Manawaka. Living abroad and working with Somali literature gave her further ways to think about regional writing, the power of inherited stories and the limits of an outsider’s view.",
+    "signatureThemes": [
+      "Memory and narration",
+      "Gender and care",
+      "Pride and dependence",
+      "Class and respectability",
+      "Colonialism and translation",
+      "Home and distance"
+    ],
     "funFacts": [
       {
-        "kind": "Manawaka is based on home",
-        "text": "The fictional town of Manawaka is patterned after Neepawa, where Laurence grew up.",
+        "kind": "A teenager’s Manawaka",
+        "text": "Laurence used the name Manawaka in “The Land of Our Fathers,” a story she submitted to a newspaper competition while still a teenager.",
         "source": {
-          "label": "Penguin Random House",
-          "url": "https://www.penguinrandomhouse.com/authors/16845/margaret-laurence/"
-        }
-      },
-      {
-        "kind": "A novel written in England",
-        "text": "Laurence wrote The Stone Angel while living in England, far from the Manitoba setting she was rebuilding in fiction.",
-        "source": {
-          "label": "Parks Canada",
+          "label": "Parks Canada, biographical backgrounder",
           "url": "https://www.canada.ca/en/parks-canada/news/2023/01/margaret-laurence-1926-1987.html"
         }
       },
       {
-        "kind": "A Jest of God became a film",
-        "text": "The novel won the Governor General’s Award and was adapted into Rachel, Rachel, directed by Paul Newman.",
+        "kind": "Homesickness sent her to the BBC",
+        "text": "Laurence told Al Purdy that homesickness led her to drop into a friend’s office at the BBC in London. She traced a Canada Council grant and a summer trip home back to that visit.",
         "source": {
-          "label": "Margaret Laurence Home",
-          "url": "https://www.margaretlaurencehome.ca/biography.html"
+          "label": "John Lennox, Laurence and Al Purdy’s correspondence",
+          "url": "https://www.persee.fr/doc/ranam_0557-6989_1991_num_24_1_1237"
+        }
+      },
+      {
+        "kind": "A friendship preserved in letters",
+        "text": "Her correspondence with Adele Wiseman began when Laurence was still writing from Neepawa. York later held both writers’ papers, allowing editors to bring both sides of the exchange together.",
+        "source": {
+          "label": "York University Gazette, the Laurence–Wiseman letters",
+          "url": "https://www.yorku.ca/yul/gazette/past/archive/022598.htm"
+        }
+      },
+      {
+        "kind": "Building a place for other writers",
+        "text": "Laurence was one of the five writers who started the Writers’ Trust of Canada in 1976, alongside Margaret Atwood, Pierre Berton, Graeme Gibson and David Young.",
+        "source": {
+          "label": "Writers’ Trust of Canada, founding history",
+          "url": "https://www.writerstrust.com/about"
+        }
+      },
+      {
+        "kind": "Her first book grew out of listening",
+        "text": "Laurence regarded working on Somali poems and tales as the beginning of her serious writing. The translations reached print years before her first novel.",
+        "source": {
+          "label": "Parks Canada, Margaret Laurence",
+          "url": "https://www.parks.canada.ca/culture/designation/personnage-person/margaret-laurence"
         }
       }
     ],
-    "influenceNote": "Laurence created a sustained fictional map of prairie life and gave complex interior lives to women often overlooked in public stories."
+    "factSources": [
+      {
+        "label": "Parks Canada, Margaret Laurence",
+        "url": "https://www.parks.canada.ca/culture/designation/personnage-person/margaret-laurence"
+      },
+      {
+        "label": "York University, Margaret Laurence archives",
+        "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+      },
+      {
+        "label": "Athabasca University, bibliography",
+        "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+      },
+      {
+        "label": "John Lennox, Laurence and Al Purdy’s correspondence",
+        "url": "https://www.persee.fr/doc/ranam_0557-6989_1991_num_24_1_1237"
+      },
+      {
+        "label": "Writers’ Trust of Canada, founding history",
+        "url": "https://www.writerstrust.com/about"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Jean Margaret Wemyss Laurence",
+        "born": "18 July 1926, Neepawa, Manitoba",
+        "died": "5 January 1987, Lakefield, Ontario",
+        "nationality": "Canadian",
+        "education": "United College, Winnipeg",
+        "knownFor": "The Manawaka books and two Governor General’s fiction awards"
+      },
+      "concepts": [
+        {
+          "term": "Manawaka",
+          "text": "Four novels and one linked story collection return to a prairie town and the people shaped by it. Several narrators leave town, which changes what they remember and how they tell it."
+        },
+        {
+          "term": "The present inside memory",
+          "text": "A detail in a room or on a journey can release a memory. The memory then changes how the narrator understands the decision in front of her."
+        },
+        {
+          "term": "Care and independence",
+          "text": "Laurence’s characters often depend on people they also struggle against. The friction shows how family duty, gender and class distribute the freedom to choose."
+        },
+        {
+          "term": "Translation and point of view",
+          "text": "The African books include fiction, memoir, translations and criticism. Each form gives Laurence a different relation to the people and writing she describes."
+        }
+      ],
+      "workHighlights": "The Manawaka books follow Hagar Shipley, Rachel Cameron, Stacey MacAindra, Vanessa MacLeod and Morag Gunn at different stages of life. Laurence’s Somali translations, African-set fiction and criticism of Nigerian literature show how much of her career took place outside that cycle.",
+      "lifeDetails": [
+        {
+          "heading": "Journalism before the novels",
+          "text": "Laurence worked for the Winnipeg Citizen after graduating from United College in 1947.",
+          "source": {
+            "label": "York University, Margaret Laurence archives",
+            "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+          }
+        },
+        {
+          "heading": "A prairie setting written from England",
+          "text": "Laurence wrote The Stone Angel while living in England. Its fictional landscape draws on the Manitoba town she knew growing up.",
+          "source": {
+            "label": "Parks Canada, Margaret Laurence",
+            "url": "https://www.parks.canada.ca/culture/designation/personnage-person/margaret-laurence"
+          }
+        },
+        {
+          "heading": "Support for younger writers",
+          "text": "York’s archival profile records her financial help for emerging artists through the Three Guineas Foundation and her involvement in disarmament and other public causes.",
+          "source": {
+            "label": "York University, Margaret Laurence archives",
+            "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "The Manawaka cycle is tied together by family connections and a shared social world. These pages can be read in publication order or approached through the characters and forms that interest you.",
+        "works": [
+          {
+            "title": "The Stone Angel",
+            "focus": "Hagar’s account of aging brings a family’s claims to status under pressure."
+          },
+          {
+            "title": "A Jest of God",
+            "focus": "Rachel’s public restraint and richly observant inner voice tell different stories about the same small town."
+          },
+          {
+            "title": "The Fire-Dwellers",
+            "focus": "Rachel’s sister Stacey carries Manawaka into her family life in Vancouver."
+          },
+          {
+            "title": "A Bird in the House",
+            "focus": "Vanessa’s childhood gives the series another angle on class and on what families remember."
+          },
+          {
+            "title": "The Diviners",
+            "focus": "Morag’s work as a writer makes the responsibility of telling inherited stories explicit."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Reading routes",
+          "items": [
+            {
+              "label": "All five Manawaka books",
+              "text": "The Stone Angel → A Jest of God → The Fire-Dwellers → A Bird in the House → The Diviners."
+            },
+            {
+              "label": "A shorter route through Manawaka",
+              "text": "The Stone Angel → A Bird in the House → The Diviners."
+            },
+            {
+              "label": "Africa, translation and criticism",
+              "text": "A Tree for Poverty → The Prophet’s Camel Bell → The Tomorrow-Tamer and Other Stories → This Side Jordan → Long Drums and Cannons."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Parks Canada, Margaret Laurence",
+          "url": "https://www.parks.canada.ca/culture/designation/personnage-person/margaret-laurence"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "McMaster University, Margaret Laurence fonds",
+          "url": "https://library.mcmaster.ca/finding-aid/laurence"
+        },
+        {
+          "label": "Donez Xiques, Canadian Literature, Laurence’s Somali translations",
+          "url": "https://ojs.library.ubc.ca/index.php/canlit/article/download/193548/189861/225237"
+        },
+        {
+          "label": "John Lennox, Laurence and Al Purdy’s correspondence",
+          "url": "https://www.persee.fr/doc/ranam_0557-6989_1991_num_24_1_1237"
+        },
+        {
+          "label": "Writers’ Trust of Canada, founding history",
+          "url": "https://www.writerstrust.com/about"
+        }
+      ]
+    }
   },
   "Anne Carson": {
     "born": "Born 21 June 1950 in Toronto, Ontario, Canada.",

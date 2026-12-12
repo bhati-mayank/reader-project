@@ -729,19 +729,19 @@
         "name": "Margaret Laurence",
         "country": "Canada",
         "region": "North America",
-        "biography": "Margaret Laurence was a Canadian novelist and essayist whose Manawaka books explored prairie life, family memory, and women’s constrained choices.",
-        "literary_period": "20th-century Canadian literature",
-        "literary_style": "Psychological realism, first-person narration, regional detail, and moral complexity.",
-        "influences": "Manitoba prairie towns, travel and work in Africa, and Canadian oral histories.",
-        "major_themes": "Memory, gender, family, aging, faith, and community.",
-        "historical_context": "Laurence wrote during the emergence of a confident Canadian literary culture and drew on both prairie experience and years in Ghana.",
-        "why_they_matter": "Her Manawaka fiction made a small prairie community a deep and interconnected literary world.",
-        "where_to_start": "The Stone Angel for Hagar Shipley; A Jest of God for Rachel Cameron."
+        "biography": "Margaret Laurence (1926–1987) was a Canadian novelist, short story writer, translator and essayist. Neepawa, Manitoba, helped shape her fictional town of Manawaka. Her early books grew out of years in Somaliland and Ghana.",
+        "literary_period": "Twentieth-century Canadian literature",
+        "literary_style": "Realism attentive to ordinary speech, changing points of view, interior monologue and memories that interrupt the present.",
+        "influences": "Prairie towns, family stories, journalism, Somali oral literature and West African writing.",
+        "major_themes": "Memory, gender and care, pride, class, religious authority, colonialism, and the responsibilities of storytelling",
+        "historical_context": "Laurence began publishing during the decolonization of the territories where she had lived. Her Manawaka books helped give Canadian fiction a wider readership during the literary renaissance of the 1960s and 1970s.",
+        "why_they_matter": "Laurence built a fictional town that changes with the person who remembers it. Her work across fiction, translation and memoir gives readers several ways to examine whose version of a place becomes familiar.",
+        "where_to_start": "Begin with The Stone Angel for Manawaka, A Bird in the House for the linked stories, or The Prophet’s Camel Bell for the Somaliland years."
       },
       "books": [
         {
           "title": "The Stone Angel",
-          "description": "Ninety-year-old Hagar Shipley looks back on a life shaped by pride, family conflict, and a longing for independence.",
+          "description": "At ninety, Hagar Shipley resists plans that would take away her independence. Conflict with her family brings back memories of marriage, motherhood, and the prairie town where she grew up.",
           "genres": [
             "Literary Fiction"
           ],
@@ -749,29 +749,29 @@
             "Emotional"
           ],
           "content": {
-            "about": "A first-person novel about aging, memory, pride, and the cost of refusing vulnerability.",
-            "story_behind": "Laurence has said the title came from the first line she wrote, describing a stone angel above the fictional town.",
-            "historical_context": "Published in 1964, it is one of the Manawaka novels, set in a fictional Manitoba community.",
-            "author_bio": "Margaret Laurence was a Canadian novelist whose fiction often returned to prairie communities.",
+            "about": "At ninety, Hagar Shipley resists plans that would take away her independence. Conflict with her family brings back memories of marriage, motherhood, and the prairie town where she grew up.",
+            "story_behind": "Laurence and her publisher considered Old Lady Shipley and Sword in My Bones before she found the title in the opening line of her manuscript.",
+            "historical_context": "McClelland & Stewart, Toronto, 1964.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Novel",
             "atmosphere": "Reflective, unsparing, and deeply human.",
             "pacing": "Moves between Hagar’s present and remembered past.",
-            "difficulty": "Moderate; the narrator’s self-understanding shifts over time.",
-            "length": "Medium."
+            "difficulty": "Moderate; the narrator’s self-understanding shifts over time."
           },
           "themes": [
             {
-              "theme": "Pride and vulnerability",
-              "description": "Hagar’s independence protects her and isolates her."
+              "theme": "Pride and dependence",
+              "description": "The independence that sustained Hagar can make accepting care feel like surrender."
             },
             {
-              "theme": "Aging and memory",
-              "description": "The novel examines how a person revisits choices near the end of life."
+              "theme": "Family memory",
+              "description": "Hagar’s voice makes a remembered incident vivid while leaving other people’s motives open."
             }
           ]
         },
         {
           "title": "A Jest of God",
-          "description": "A schoolteacher in Manawaka lives with her mother and struggles to imagine a life beyond the roles others expect of her.",
+          "description": "Schoolteacher Rachel Cameron lives with her mother in Manawaka. A relationship with a former schoolmate gives her a chance to imagine a life beyond the routines of home and school.",
           "genres": [
             "Literary Fiction"
           ],
@@ -779,23 +779,385 @@
             "Emotional"
           ],
           "content": {
-            "about": "A psychological novel about loneliness, desire, family duty, and the possibility of change.",
-            "story_behind": "The novel is narrated in Rachel Cameron’s close first-person voice; its adaptation became the film Rachel, Rachel.",
-            "historical_context": "Published in 1966, it won the Governor General’s Award and belongs to Laurence’s Manawaka cycle.",
-            "author_bio": "Margaret Laurence was a Canadian novelist and essayist.",
+            "about": "Schoolteacher Rachel Cameron lives with her mother in Manawaka. A relationship with a former schoolmate gives her a chance to imagine a life beyond the routines of home and school.",
+            "story_behind": "Paul Newman directed Joanne Woodward in the 1968 screen adaptation Rachel, Rachel. A US tie-in edition also used that title.",
+            "historical_context": "McClelland & Stewart, Toronto and Montreal, 1966.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Novel",
             "atmosphere": "Intimate, tense, and quietly hopeful.",
             "pacing": "Interior and measured, shaped by Rachel’s thoughts and daily routines.",
-            "difficulty": "Accessible prose with close psychological focus.",
-            "length": "Medium."
+            "difficulty": "Accessible prose with close psychological focus."
           },
           "themes": [
             {
-              "theme": "Voice and selfhood",
-              "description": "Rachel’s narration reveals the distance between how she speaks publicly and what she wants."
+              "theme": "Public speech and private thought",
+              "description": "The way Rachel speaks in company can conceal how sharply she reads a room."
             },
             {
-              "theme": "Family duty and freedom",
-              "description": "The novel asks what it takes to make a life beyond inherited expectations."
+              "theme": "Desire and respectability",
+              "description": "A small-town reputation shapes the risks she takes in adult life."
+            }
+          ]
+        },
+        {
+          "title": "The Fire-Dwellers",
+          "description": "Stacey MacAindra, Rachel Cameron’s sister, lives in Vancouver with her husband and children. Family work and fears about the world beyond the house press on her at once.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Stacey MacAindra, Rachel Cameron’s sister, lives in Vancouver with her husband and children. Family work and fears about the world beyond the house press on her at once.",
+            "story_behind": "York University holds Sandy Stern’s screenplay draft based on the novel under the title And After This Summer.",
+            "historical_context": "McClelland & Stewart, Toronto, 1969.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Novel"
+          },
+          "themes": [
+            {
+              "theme": "Care and selfhood",
+              "description": "Stacey’s commitment to her family coexists with anger at having so little time of her own."
+            },
+            {
+              "theme": "Private and public fear",
+              "description": "News and urban anxieties interrupt the ordinary rhythm of a household."
+            }
+          ]
+        },
+        {
+          "title": "A Bird in the House",
+          "description": "Eight connected stories follow Vanessa MacLeod as she grows up among relatives and neighbours whose lives are more complicated than she first understands.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Eight connected stories follow Vanessa MacLeod as she grows up among relatives and neighbours whose lives are more complicated than she first understands.",
+            "story_behind": "McMaster holds manuscript material for “The Loons” alongside papers for the collection. York also holds a television script adapted from the book.",
+            "historical_context": "McClelland & Stewart, Toronto, 1970.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Linked short story collection"
+          },
+          "themes": [
+            {
+              "theme": "Childhood and hindsight",
+              "description": "Growing up changes which parts of a family story Vanessa can see."
+            },
+            {
+              "theme": "Social exclusion",
+              "description": "The town’s treatment of Métis families shapes an encounter Vanessa initially reads through her own expectations."
+            }
+          ]
+        },
+        {
+          "title": "The Diviners",
+          "description": "Writer Morag Gunn looks back on growing up in Manawaka as she considers the stories she has inherited, the people she has loved, and her relationship with her daughter.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Writer Morag Gunn looks back on growing up in Manawaka as she considers the stories she has inherited, the people she has loved, and her relationship with her daughter.",
+            "story_behind": "Laurence wrote The Diviners at a cabin overlooking the Otonabee River. Morag, too, begins the novel near a river, a setting that gives the book its opening image.",
+            "historical_context": "McClelland & Stewart, Toronto, 1974.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Novel"
+          },
+          "themes": [
+            {
+              "theme": "Storytelling and responsibility",
+              "description": "Morag must decide how to handle histories that other people have entrusted to her."
+            },
+            {
+              "theme": "Inheritance and identity",
+              "description": "Scottish Canadian family lore and Métis histories enter the novel through distinct voices."
+            }
+          ]
+        },
+        {
+          "title": "This Side Jordan",
+          "description": "Ghanaian teacher Nathaniel Amegbe and British expatriate Johnnie Kestoe navigate work, family and uncertainty as colonial authority begins to loosen.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Ghanaian teacher Nathaniel Amegbe and British expatriate Johnnie Kestoe navigate work, family and uncertainty as colonial authority begins to loosen.",
+            "story_behind": "This Side Jordan won the Beta Sigma Phi Award, which the sorority’s Canadian chapters established for a Canadian author’s first novel.",
+            "historical_context": "McClelland & Stewart, Toronto (Canadian edition), 1960.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Novel"
+          },
+          "themes": [
+            {
+              "theme": "Decolonization",
+              "description": "A political transition brings different risks and opportunities to people whose work ties them to colonial institutions."
+            },
+            {
+              "theme": "Work and authority",
+              "description": "Access to education and employment gives characters different ways to imagine a future."
+            }
+          ]
+        },
+        {
+          "title": "The Tomorrow-Tamer and Other Stories",
+          "description": "Independent stories portray people living through changes in work, religion and community under colonial rule and around independence.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Independent stories portray people living through changes in work, religion and community under colonial rule and around independence.",
+            "story_behind": "The title story makes a bridge project a point of contact between people with sharply different stakes in it, a concrete problem through which the collection approaches change.",
+            "historical_context": "McClelland & Stewart, Toronto, 1963.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Short story collection"
+          },
+          "themes": [
+            {
+              "theme": "Change and belonging",
+              "description": "Political change also alters the ordinary terms on which neighbours, workers and outsiders meet."
+            },
+            {
+              "theme": "Technology and authority",
+              "description": "A new piece of infrastructure can mean different things to the people who plan, build and live alongside it."
+            }
+          ]
+        },
+        {
+          "title": "The Prophet’s Camel Bell",
+          "description": "Laurence recounts living in the British Somaliland Protectorate while her husband worked on reservoirs. She writes about travel, hospitality, work, and her attempts to understand Somali poetry and stories.",
+          "genres": [
+            "Memoir"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Laurence recounts living in the British Somaliland Protectorate while her husband worked on reservoirs. She writes about travel, hospitality, work, and her attempts to understand Somali poetry and stories.",
+            "story_behind": "The American edition appeared in 1964 from Alfred A. Knopf as New Wind in a Dry Land.",
+            "historical_context": "McClelland & Stewart, Toronto (Canadian edition), 1963.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Travel memoir"
+          },
+          "themes": [
+            {
+              "theme": "Hospitality and power",
+              "description": "Personal relationships take place within the unequal conditions of a British protectorate."
+            },
+            {
+              "theme": "Limits of observation",
+              "description": "The narrator’s experiences reveal both what she could learn and what remained beyond her viewpoint."
+            }
+          ]
+        },
+        {
+          "title": "A Tree for Poverty",
+          "description": "This collection brings Somali poems and traditional tales into English. It includes prose and verse from oral sources and was Laurence’s first book.",
+          "genres": [
+            "Nonfiction"
+          ],
+          "moods": [],
+          "content": {
+            "about": "This collection brings Somali poems and traditional tales into English. It includes prose and verse from oral sources and was Laurence’s first book.",
+            "story_behind": "Research by Donez Xiques traces versions prepared with Somali scholar Musa Galaal and linguist B. W. Andrzejewski. Laurence worked from such material when shaping some of the book’s English versions.",
+            "historical_context": "Eagle Press, Nairobi, for the Somaliland Protectorate, 1954.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Translations of Somali poetry and prose"
+          },
+          "themes": [
+            {
+              "theme": "Oral transmission",
+              "description": "A work changes medium when a performance becomes a written English text."
+            },
+            {
+              "theme": "Translation and credit",
+              "description": "The book’s history invites attention to Somali tellers and linguistic collaborators."
+            }
+          ]
+        },
+        {
+          "title": "Long Drums and Cannons: Nigerian Dramatists and Novelists 1952–1966",
+          "description": "Laurence reads novels and plays by writers including Chinua Achebe, Wole Soyinka, and Flora Nwapa, with attention to the legacies of colonialism and the forms of the works themselves.",
+          "genres": [
+            "Essays"
+          ],
+          "moods": [],
+          "content": {
+            "about": "Laurence reads novels and plays by writers including Chinua Achebe, Wole Soyinka, and Flora Nwapa, with attention to the legacies of colonialism and the forms of the works themselves.",
+            "story_behind": "The title comes from Christopher Okigbo’s poetry. In her author’s note Laurence reflected on how differently it sounded after Okigbo’s death during the Nigerian Civil War.",
+            "historical_context": "Macmillan, London, 1968.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Literary criticism"
+          },
+          "themes": [
+            {
+              "theme": "Language and inheritance",
+              "description": "Writers draw on oral forms, local histories and English in different ways."
+            },
+            {
+              "theme": "Reading across cultures",
+              "description": "The critic’s historical position affects the patterns she notices and the comparisons she makes."
+            }
+          ]
+        },
+        {
+          "title": "Heart of a Stranger",
+          "description": "Essays and talks revisit places Laurence lived and travelled and consider how those journeys altered her understanding of Canada and her work.",
+          "genres": [
+            "Essays"
+          ],
+          "moods": [],
+          "content": {
+            "about": "Essays and talks revisit places Laurence lived and travelled and consider how those journeys altered her understanding of Canada and her work.",
+            "story_behind": "McMaster’s finding aid identifies books Laurence used or may have used while preparing commissioned articles about Egypt. Two of those articles appear in this collection.",
+            "historical_context": "McClelland & Stewart, Toronto, 1976.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Essay collection"
+          },
+          "themes": [
+            {
+              "theme": "Home and distance",
+              "description": "A familiar place can become newly legible from abroad."
+            },
+            {
+              "theme": "Travel and self-understanding",
+              "description": "Encounters elsewhere affect the questions Laurence brings back to her own writing."
+            }
+          ]
+        },
+        {
+          "title": "Jason’s Quest",
+          "description": "Jason, a young mole, goes in search of a remedy for the illness threatening his underground city. His journey takes him beyond the small world he knows.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [],
+          "content": {
+            "about": "Jason, a young mole, goes in search of a remedy for the illness threatening his underground city. His journey takes him beyond the small world he knows.",
+            "story_behind": "Molanium’s fictional history links its founding to moles who travelled with the Roman legions.",
+            "historical_context": "McClelland & Stewart, Toronto, 1970.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Children’s fantasy novel"
+          },
+          "themes": [
+            {
+              "theme": "Courage and help",
+              "description": "The quest asks Jason to act before he knows whether he can succeed."
+            },
+            {
+              "theme": "Home and responsibility",
+              "description": "Leaving the city is a way of taking responsibility for what happens to it."
+            }
+          ]
+        },
+        {
+          "title": "Six Darn Cows",
+          "description": "When the family’s cows wander off, Tod and Jen Bean and their dog Zip set out to bring them home.",
+          "genres": [
+            "Fiction"
+          ],
+          "moods": [],
+          "content": {
+            "about": "When the family’s cows wander off, Tod and Jen Bean and their dog Zip set out to bring them home.",
+            "story_behind": "Lorimer first published the story in its Kids of Canada series. The illustrations are by Ann Blades.",
+            "historical_context": "James Lorimer & Company, Toronto, 1979.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Illustrated children’s book"
+          },
+          "themes": [
+            {
+              "theme": "Shared work",
+              "description": "A farm chore becomes something the children have to solve together."
+            },
+            {
+              "theme": "Words and consequences",
+              "description": "Tod learns that getting exactly what he wished for creates a new problem."
+            }
+          ]
+        },
+        {
+          "title": "The Olden Days Coat",
+          "description": "Sal is disappointed to spend Christmas at her grandmother’s house. Finding an old coat gives her a chance to encounter another generation’s Christmas firsthand.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [],
+          "content": {
+            "about": "Sal is disappointed to spend Christmas at her grandmother’s house. Finding an old coat gives her a chance to encounter another generation’s Christmas firsthand.",
+            "story_behind": "Wood illustrated the 1979 edition. Laurence later revised the story, and York’s bibliography distinguishes the 1979 and 1982 versions.",
+            "historical_context": "McClelland & Stewart, Toronto, 1979.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Illustrated children’s fantasy"
+          },
+          "themes": [
+            {
+              "theme": "Objects and memory",
+              "description": "A garment carries a family history that Sal has a chance to experience."
+            },
+            {
+              "theme": "Generational perspective",
+              "description": "The trip changes how Sal thinks about the adults in her own life."
+            }
+          ]
+        },
+        {
+          "title": "The Christmas Birthday Story",
+          "description": "Laurence retells the story of Jesus’s birth in direct language for young readers, with illustrations by Helen Lucas.",
+          "genres": [
+            "Fiction"
+          ],
+          "moods": [],
+          "content": {
+            "about": "Laurence retells the story of Jesus’s birth in direct language for young readers, with illustrations by Helen Lucas.",
+            "story_behind": "York’s Helen Lucas fonds preserves fourteen original drawings or collages for the book, alongside proof sheets and letters from Laurence.",
+            "historical_context": "Alfred A. Knopf, New York, 1980.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Illustrated children’s retelling"
+          },
+          "themes": [
+            {
+              "theme": "Hospitality",
+              "description": "The story asks readers to notice how travellers in need are received."
+            },
+            {
+              "theme": "Retelling",
+              "description": "Word choice and illustrations make an inherited story accessible to children."
+            }
+          ]
+        },
+        {
+          "title": "Dance on the Earth: A Memoir",
+          "description": "Laurence looks back on family, motherhood, travel, writing and public commitments. Three women she regarded as mothers help give the memoir its shape.",
+          "genres": [
+            "Memoir"
+          ],
+          "moods": [],
+          "content": {
+            "about": "Laurence looks back on family, motherhood, travel, writing and public commitments. Three women she regarded as mothers help give the memoir its shape.",
+            "story_behind": "A note in the surviving draft explicitly grants Jocelyn Laurence final approval over the publisher’s editing.",
+            "historical_context": "McClelland & Stewart, Toronto, 1989.",
+            "author_bio": "Margaret Laurence was a Canadian writer and translator.",
+            "length": "Posthumous memoir"
+          },
+          "themes": [
+            {
+              "theme": "Mothers and daughters",
+              "description": "The women who helped raise and sustain Laurence give her a way to organize a life story."
+            },
+            {
+              "theme": "Writing and public life",
+              "description": "The memoir places literary work beside family and civic responsibilities."
             }
           ]
         }

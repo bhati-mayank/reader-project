@@ -3127,60 +3127,123 @@
     ]
   },
   "The Stone Angel": {
-    "synopsis": "At ninety, Hagar Shipley looks back on a life marked by fierce pride, family conflict, and a need for independence.",
+    "synopsis": "At ninety, Hagar Shipley resists plans that would take away her independence. Conflict with her family brings back memories of marriage, motherhood, and the prairie town where she grew up.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "Two titles she turned down",
+        "text": "Laurence and her publisher considered Old Lady Shipley and Sword in My Bones before she found the title in the opening line of her manuscript.",
+        "source": {
+          "label": "National Film Board, The Stone Angel and Beyond",
+          "url": "https://blog.nfb.ca/blog/2015/10/05/margaret-laurence-stone-angel-beyond/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1964",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Manawaka, Manitoba, and coastal British Columbia",
+      "distinctiveForm": "Hagar tells her story in a sharp first-person voice. The narration moves in and out of her memories as she defends decisions that look different to the people around her.",
+      "readingNote": "Start with Hagar’s description of the cemetery monument. Notice how her judgments reveal the habits of a family proud of its place in town.",
+      "suggestedTags": [
+        "Novel",
+        "Manawaka sequence"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "National Film Board, The Stone Angel and Beyond",
+          "url": "https://blog.nfb.ca/blog/2015/10/05/margaret-laurence-stone-angel-beyond/"
+        }
+      ],
+      "connections": "Part 1 of the five-book Manawaka cycle in publication order. Each volume can be read on its own."
+    },
     "titleNote": {
-      "text": "The title comes from the stone angel monument above the fictional town; Laurence said it appeared in the very first line she wrote.",
+      "text": "The angel stands in the cemetery above Manawaka, where Hagar’s father commissioned it for her mother’s grave. Laurence also understood the statue as an image of Hagar herself.",
       "source": {
-        "label": "National Film Board of Canada on Laurence",
+        "label": "National Film Board, The Stone Angel and Beyond",
         "url": "https://blog.nfb.ca/blog/2015/10/05/margaret-laurence-stone-angel-beyond/"
       }
     },
     "quote": {
-      "text": "Above the town, on the hill brow, the stone angel used to stand",
-      "attribution": "Opening sentence",
+      "text": "Above the town, on the hill brow, the stone angel used to stand.",
+      "attribution": "Hagar Shipley",
+      "note": "Opening line, Apollo Library ebook, ISBN 9781784977689.",
       "source": {
-        "label": "National Film Board of Canada on Laurence",
-        "url": "https://blog.nfb.ca/blog/2015/10/05/margaret-laurence-stone-angel-beyond/"
-      }
-    },
-    "notes": [
-      {
-        "label": "The Manawaka books",
-        "text": "Hagar’s story is part of Laurence’s connected novels set in the fictional Manitoba town of Manawaka.",
-        "source": {
-          "label": "Parks Canada",
-          "url": "https://www.canada.ca/en/parks-canada/news/2023/01/margaret-laurence-1926-1987.html"
-        }
-      }
-    ]
+        "label": "Bloomsbury, Apollo Library edition",
+        "url": "https://www.bloomsbury.com/uk/stone-angel-9781784977689/"
+      },
+      "isbn": "9781784977689"
+    }
   },
   "A Jest of God": {
-    "synopsis": "Rachel Cameron, a schoolteacher in Manawaka, navigates family duty, loneliness, and a private longing for change.",
-    "titleNote": {
-      "text": "The title echoes Rachel’s closing image of “reluctant jesters,” blending self-mockery with religious doubt. The novel later inspired the film Rachel, Rachel.",
-      "source": {
-        "label": "Studies in Canadian Literature",
-        "url": "https://journals.lib.unb.ca/index.php/SCL/article/download/11213/11954?inline=1"
-      }
-    },
-    "quote": {
-      "text": "I will ask myself if I am going mad",
-      "attribution": "A line from the novel",
-      "source": {
-        "label": "Studies in Canadian Literature",
-        "url": "https://journals.lib.unb.ca/index.php/SCL/article/download/11213/11954?inline=1"
-      }
+    "synopsis": "Schoolteacher Rachel Cameron lives with her mother in Manawaka. A relationship with a former schoolmate gives her a chance to imagine a life beyond the routines of home and school.",
+    "cover": {
+      "hidden": true
     },
     "notes": [
       {
-        "label": "A prize-winning novel",
-        "text": "The book received the Governor General’s Award and inspired the film Rachel, Rachel.",
+        "label": "Rachel on screen",
+        "text": "Paul Newman directed Joanne Woodward in the 1968 screen adaptation Rachel, Rachel. A US tie-in edition also used that title.",
         "source": {
-          "label": "Margaret Laurence Home",
-          "url": "https://www.margaretlaurencehome.ca/biography.html"
+          "label": "Contemporary Authors, Laurence bibliography",
+          "url": "https://www.encyclopedia.com/arts/culture-magazines/laurence-margaret-1926-1987"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1966",
+        "firstPublisher": "McClelland & Stewart, Toronto and Montreal",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Manawaka, Manitoba",
+      "distinctiveForm": "Rachel’s closely observed first-person narration gives equal weight to what she says, what she imagines saying, and what she holds back. The novel won the 1966 Governor General’s Award for fiction.",
+      "readingNote": "Compare an early school scene with Rachel alone at home. Listen for the sentences her private voice lets her complete.",
+      "suggestedTags": [
+        "Novel",
+        "Manawaka sequence"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Contemporary Authors, Laurence bibliography",
+          "url": "https://www.encyclopedia.com/arts/culture-magazines/laurence-margaret-1926-1987"
+        }
+      ],
+      "connections": "Part 2 of the five-book Manawaka cycle in publication order. Each volume can be read on its own."
+    },
+    "quote": {
+      "text": "should suddenly lose his mind and speak of God with anguish or joy",
+      "attribution": "Rachel Cameron, imagining the minister departing from his routine",
+      "note": "McClelland, 1988, p. 10, as cited by the source.",
+      "source": {
+        "label": "Studies in Canadian Literature, Rachel’s narrative voice",
+        "url": "https://journals.lib.unb.ca/index.php/SCL/article/download/11213/11954?inline=1"
+      },
+      "status": "attributed"
+    }
   },
   "Autobiography of Red": {
     "synopsis": "A red, winged boy named Geryon grows into an artist. His relationship with Herakles and his interest in photography give him different ways to see himself and be seen.",
@@ -3243,6 +3306,15 @@
         }
       ],
       "connections": "Read alongside Red Doc>."
+    },
+    "quote": {
+      "text": "Geryon learned about justice from his brother quite early.",
+      "attribution": "Anne Carson, Autobiography of Red",
+      "note": "Opening line of “I. Justice,” p. 23 in the linked scan.",
+      "source": {
+        "label": "Dickinson College, Autobiography of Red selection",
+        "url": "https://blogs.dickinson.edu/everythinginbetween/files/2021/02/Carson-Autobiography-of-Red-Part-1.pdf#page=14"
+      }
     }
   },
   "Nox": {
@@ -3305,6 +3377,17 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "I wanted to fill my elegy with light of all kinds.",
+      "attribution": "Anne Carson, Nox",
+      "note": "Opening numbered prose sequence, New Directions accordion-fold edition, ISBN 9780811218702.",
+      "source": {
+        "label": "Anne Carson: The Glass Essayist, introduction",
+        "url": "https://dokumen.pub/anne-carson-the-glass-essayist-0197680917-9780197680919.html"
+      },
+      "isbn": "9780811218702",
+      "status": "attributed"
     }
   },
   "Pedro Páramo": {
@@ -21482,6 +21565,16 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "I can hear little clicks inside my dream.",
+      "attribution": "Anne Carson, “The Glass Essay”",
+      "note": "Opening line of section I, New Directions, 1995.",
+      "source": {
+        "label": "Poetry Foundation, authorized text",
+        "url": "https://www.poetryfoundation.org/poems/48636/the-glass-essay"
+      },
+      "isbn": "9780811213028"
     }
   },
   "Plainwater: Essays and Poetry (Anne Carson)": {
@@ -21605,6 +21698,16 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "thin fire … racing under skin",
+      "attribution": "Sappho, fragment 31, translated by Anne Carson",
+      "note": "Excerpt as printed by the publisher for Vintage, 2003, ISBN 9780375724510.",
+      "source": {
+        "label": "Penguin Random House, If Not, Winter",
+        "url": "https://www.penguinrandomhouse.com/books/160692/if-not-winter-by-sappho-translated-by-anne-carson/9780375724510/"
+      },
+      "isbn": "9780375724510"
     }
   },
   "Decreation: Poetry, Essays, Opera (Anne Carson)": {
@@ -22193,6 +22296,805 @@
           ]
         }
       ]
+    }
+  },
+  "The Fire-Dwellers (Margaret Laurence)": {
+    "synopsis": "Stacey MacAindra, Rachel Cameron’s sister, lives in Vancouver with her husband and children. Family work and fears about the world beyond the house press on her at once.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A novel that turned into a screenplay draft",
+        "text": "York University holds Sandy Stern’s screenplay draft based on the novel under the title And After This Summer.",
+        "source": {
+          "label": "York University, Laurence fonds finding aid",
+          "url": "https://www.library.yorku.ca/web/archives/finding-aids/canadian-literary-papers_intro/laurence-margaret/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1969",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Vancouver, with memories of Manawaka",
+      "distinctiveForm": "Shifts in typography and voice put Stacey’s private commentary beside spoken dialogue and outside voices. The city changes the scale of the Manawaka sequence.",
+      "readingNote": "Find an early domestic scene where Stacey’s thoughts and spoken words diverge. The white space is part of the pacing.",
+      "suggestedTags": [
+        "Novel",
+        "Manawaka sequence",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "York University, Laurence fonds finding aid",
+          "url": "https://www.library.yorku.ca/web/archives/finding-aids/canadian-literary-papers_intro/laurence-margaret/"
+        }
+      ],
+      "connections": "Part 3 of the five-book Manawaka cycle in publication order. Each volume can be read on its own."
+    },
+    "quote": {
+      "text": "Stacey in scarlet dressmaker suit, fussy lace blouse.",
+      "attribution": "Margaret Laurence, The Fire-Dwellers",
+      "note": "The remembered departure from Manawaka, in the ebook preview.",
+      "source": {
+        "label": "Everand, publisher ebook preview",
+        "url": "https://www.everand.com/book/769255649/The-Fire-Dwellers"
+      }
+    }
+  },
+  "A Bird in the House (Margaret Laurence)": {
+    "synopsis": "Eight connected stories follow Vanessa MacLeod as she grows up among relatives and neighbours whose lives are more complicated than she first understands.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A story in the archives",
+        "text": "McMaster holds manuscript material for “The Loons” alongside papers for the collection. York also holds a television script adapted from the book.",
+        "source": {
+          "label": "McMaster University, Margaret Laurence fonds",
+          "url": "https://library.mcmaster.ca/finding-aid/laurence"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1970",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Linked short story collection",
+        "language": "English"
+      },
+      "setting": "Manawaka, Manitoba, and nearby communities",
+      "distinctiveForm": "Vanessa’s remembered childhood makes room for two perspectives at once. The adult reader can recognize the assumptions that Vanessa inherited even as she begins to question them.",
+      "readingNote": "Read the collection in order, then return to the Diamond Lake visit in “The Loons.” Compare what Vanessa hopes to understand about Piquette with what Piquette says for herself.",
+      "suggestedTags": [
+        "Linked short story collection",
+        "Manawaka sequence",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "McMaster University, Margaret Laurence fonds",
+          "url": "https://library.mcmaster.ca/finding-aid/laurence"
+        }
+      ],
+      "connections": "Part 4 of the five-book Manawaka cycle in publication order. Each volume can be read on its own."
+    },
+    "quote": {
+      "text": "That house in Manawaka is the one which, more than any other, I carry with me.",
+      "attribution": "Vanessa MacLeod, “The Sound of the Singing”",
+      "note": "Opening sentence in the Penguin Modern Classics sample, ISBN 9780735252820.",
+      "source": {
+        "label": "Penguin Random House, story excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780735252820"
+      },
+      "isbn": "9780735252820"
+    }
+  },
+  "The Diviners (Margaret Laurence)": {
+    "synopsis": "Writer Morag Gunn looks back on growing up in Manawaka as she considers the stories she has inherited, the people she has loved, and her relationship with her daughter.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "Writing beside the Otonabee",
+        "text": "Laurence wrote The Diviners at a cabin overlooking the Otonabee River. Morag, too, begins the novel near a river, a setting that gives the book its opening image.",
+        "source": {
+          "label": "Recognition and Revelation, editorial introduction",
+          "url": "https://dokumen.pub/recognition-and-revelation-short-nonfiction-writings-9780228004752.html"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1974",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Ontario and remembered Manawaka, Manitoba",
+      "distinctiveForm": "Snapshots, memory sequences, songs and embedded stories make Morag’s account a visible act of composition. The book won the 1974 Governor General’s Award for fiction.",
+      "readingNote": "Start with “The River of Now and Then,” then follow one of the early “Snapshots” or memory sequences. Notice when Morag can speak from experience and when she depends on other people’s testimony.",
+      "suggestedTags": [
+        "Novel",
+        "Manawaka sequence",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Recognition and Revelation, editorial introduction",
+          "url": "https://dokumen.pub/recognition-and-revelation-short-nonfiction-writings-9780228004752.html"
+        }
+      ],
+      "connections": "Part 5 of the five-book Manawaka cycle in publication order. Each volume can be read on its own."
+    },
+    "quote": {
+      "text": "The river flowed both ways.",
+      "attribution": "Margaret Laurence, The Diviners",
+      "note": "Opening line of “The River of Now and Then.”",
+      "source": {
+        "label": "Studies in Canadian Literature, opening of The Diviners",
+        "url": "https://journals.lib.unb.ca/index.php/SCL/article/download/7874/8931?inline=1"
+      },
+      "status": "attributed"
+    }
+  },
+  "This Side Jordan (Margaret Laurence)": {
+    "synopsis": "Ghanaian teacher Nathaniel Amegbe and British expatriate Johnnie Kestoe navigate work, family and uncertainty as colonial authority begins to loosen.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "An award designed for a first novel",
+        "text": "This Side Jordan won the Beta Sigma Phi Award, which the sorority’s Canadian chapters established for a Canadian author’s first novel.",
+        "source": {
+          "label": "Statistics Canada, literary awards record",
+          "url": "https://publications.gc.ca/collections/collection_2016/statcan/81-407/CS81-407-1973.pdf#page=88"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1960",
+        "firstPublisher": "McClelland & Stewart, Toronto (Canadian edition)",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Gold Coast in the years preceding Ghanaian independence",
+      "distinctiveForm": "Laurence moves between Ghanaian and British perspectives. The novel’s changes of viewpoint offer a way to read its treatment of authority alongside the limits of Laurence’s expatriate position.",
+      "readingNote": "Compare the introduction of Nathaniel with an early scene centred on Johnnie. Ask whose expectations about the country the narrative has made visible.",
+      "suggestedTags": [
+        "Novel",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Statistics Canada, literary awards record",
+          "url": "https://publications.gc.ca/collections/collection_2016/statcan/81-407/CS81-407-1973.pdf#page=88"
+        }
+      ]
+    },
+    "quote": {
+      "text": "I belong between yesterday and today",
+      "attribution": "Nathaniel Amegbe",
+      "note": "Quoted in Divining Margaret Laurence, which cites p. 106 of the novel.",
+      "source": {
+        "label": "Nora Foster Stovel, “The Face of Africa”",
+        "url": "https://dokumen.pub/divining-margaret-laurence-a-study-of-her-complete-writings-9780773575035.html"
+      },
+      "status": "attributed"
+    }
+  },
+  "The Tomorrow-Tamer and Other Stories (Margaret Laurence)": {
+    "synopsis": "Independent stories portray people living through changes in work, religion and community under colonial rule and around independence.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A bridge at the centre",
+        "text": "The title story makes a bridge project a point of contact between people with sharply different stakes in it, a concrete problem through which the collection approaches change.",
+        "source": {
+          "label": "Nora Foster Stovel, Divining Margaret Laurence",
+          "url": "https://www.jstor.org/stable/j.ctt80qxg"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1963",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English"
+      },
+      "setting": "Ghana and other West African settings",
+      "distinctiveForm": "The collection shifts the social position of its central characters from story to story. Read these perspectives in the context of Laurence’s residence in Ghana and her position as a Canadian expatriate.",
+      "readingNote": "Start with the bridge project in the title story, then compare its perspective with “The Drummer of All the World.”",
+      "suggestedTags": [
+        "Short story collection",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Nora Foster Stovel, Divining Margaret Laurence",
+          "url": "https://www.jstor.org/stable/j.ctt80qxg"
+        }
+      ]
+    },
+    "quote": {
+      "text": "And it was to be the biggest bridge any man had ever seen",
+      "attribution": "Margaret Laurence, “The Tomorrow-Tamer”",
+      "note": "Publisher’s sample of the New Canadian Library edition, ISBN 9780771046308, opening of the title story.",
+      "source": {
+        "label": "Penguin Random House, story excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780771046308"
+      },
+      "isbn": "9780771046308"
+    }
+  },
+  "The Prophet’s Camel Bell (Margaret Laurence)": {
+    "synopsis": "Laurence recounts living in the British Somaliland Protectorate while her husband worked on reservoirs. She writes about travel, hospitality, work, and her attempts to understand Somali poetry and stories.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A different title in the United States",
+        "text": "The American edition appeared in 1964 from Alfred A. Knopf as New Wind in a Dry Land.",
+        "source": {
+          "label": "Donez Xiques, Canadian Literature, Laurence’s Somali translations",
+          "url": "https://ojs.library.ubc.ca/index.php/canlit/article/download/193548/189861/225237"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1963",
+        "firstPublisher": "McClelland & Stewart, Toronto (Canadian edition)",
+        "genreForm": "Travel memoir",
+        "language": "English"
+      },
+      "setting": "British Somaliland, early 1950s",
+      "distinctiveForm": "Daily encounters and retrospective reflection give the memoir different kinds of evidence. Its account of translation is especially revealing about what Laurence learned through help from other people.",
+      "readingNote": "Read the reflections on Somali oral literature and compare them with the introduction to A Tree for Poverty.",
+      "suggestedTags": [
+        "Travel memoir",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Donez Xiques, Canadian Literature, Laurence’s Somali translations",
+          "url": "https://ojs.library.ubc.ca/index.php/canlit/article/download/193548/189861/225237"
+        }
+      ]
+    },
+    "quote": {
+      "text": "But sometimes your destination turns out to be quite other than you expected.",
+      "attribution": "Margaret Laurence, “Innocent Voyage”",
+      "note": "Opening chapter in the publisher sample, ISBN 9780771007408.",
+      "source": {
+        "label": "Penguin Random House, memoir excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780771007408"
+      },
+      "isbn": "9780771007408"
+    }
+  },
+  "A Tree for Poverty (Margaret Laurence)": {
+    "synopsis": "This collection brings Somali poems and traditional tales into English. It includes prose and verse from oral sources and was Laurence’s first book.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "The collaborators behind the English",
+        "text": "Research by Donez Xiques traces versions prepared with Somali scholar Musa Galaal and linguist B. W. Andrzejewski. Laurence worked from such material when shaping some of the book’s English versions.",
+        "source": {
+          "label": "Donez Xiques, Canadian Literature, Laurence’s Somali translations",
+          "url": "https://ojs.library.ubc.ca/index.php/canlit/article/download/193548/189861/225237"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1954",
+        "firstPublisher": "Eagle Press, Nairobi, for the Somaliland Protectorate",
+        "genreForm": "Translations of Somali poetry and prose",
+        "language": "English translation from Somali"
+      },
+      "setting": "Somali oral traditions in the Horn of Africa",
+      "distinctiveForm": "The English versions reflect collaboration and the passage from oral performance to a printed collection. Somali oral traditions are the source, and Laurence is credited for the English renderings.",
+      "readingNote": "Read the introduction and one tale or lyric together. Use any original speaker or source details the edition supplies.",
+      "suggestedTags": [
+        "Translations of Somali poetry and prose",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Donez Xiques, Canadian Literature, Laurence’s Somali translations",
+          "url": "https://ojs.library.ubc.ca/index.php/canlit/article/download/193548/189861/225237"
+        }
+      ],
+      "sourceCredit": {
+        "originalSource": "Somali oral traditions",
+        "translator": "Margaret Laurence",
+        "contributors": [
+          "Musa Galaal",
+          "B. W. Andrzejewski"
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Source tradition and translation",
+          "items": [
+            {
+              "label": "Somali oral traditions",
+              "text": "English renderings by Margaret Laurence, with assistance documented from Musa Galaal and B. W. Andrzejewski.",
+              "source": {
+                "label": "Donez Xiques, Canadian Literature, Laurence’s Somali translations",
+                "url": "https://ojs.library.ubc.ca/index.php/canlit/article/download/193548/189861/225237"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "text": "I long for you, as one\nWhose dhow in summer winds\nIs blown adrift and lost,",
+      "attribution": "Somali love lyric, translated into English by Margaret Laurence",
+      "note": "Opening three lines of the lyric quoted by Donez Xiques in Canadian Literature.",
+      "source": {
+        "label": "Donez Xiques, Canadian Literature, Laurence’s Somali translations",
+        "url": "https://ojs.library.ubc.ca/index.php/canlit/article/download/193548/189861/225237"
+      },
+      "status": "attributed"
+    }
+  },
+  "Long Drums and Cannons: Nigerian Dramatists and Novelists 1952–1966 (Margaret Laurence)": {
+    "synopsis": "Laurence reads novels and plays by writers including Chinua Achebe, Wole Soyinka, and Flora Nwapa, with attention to the legacies of colonialism and the forms of the works themselves.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A poem behind the title",
+        "text": "The title comes from Christopher Okigbo’s poetry. In her author’s note Laurence reflected on how differently it sounded after Okigbo’s death during the Nigerian Civil War.",
+        "source": {
+          "label": "Nora Foster Stovel, Divining Margaret Laurence",
+          "url": "https://www.jstor.org/stable/j.ctt80qxg"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1968",
+        "firstPublisher": "Macmillan, London",
+        "genreForm": "Literary criticism",
+        "language": "English"
+      },
+      "setting": "Nigeria and Nigerian writing in English, 1952–1966",
+      "distinctiveForm": "The study records a Canadian writer’s sustained reading of Nigerian literature during a period of decolonization and growing international readership.",
+      "readingNote": "Pick one chapter and read it beside the work it discusses. Starting with Achebe or Nwapa makes it easier to compare Laurence’s reading with your own.",
+      "suggestedTags": [
+        "Literary criticism",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Nora Foster Stovel, Divining Margaret Laurence",
+          "url": "https://www.jstor.org/stable/j.ctt80qxg"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Nigerian writers have already built up a body of work which is of interest and value not only in Africa",
+      "attribution": "Margaret Laurence, Long Drums and Cannons",
+      "note": "From the conclusion, p. 181 as cited by Nora Foster Stovel.",
+      "source": {
+        "label": "Nora Foster Stovel, “The Other Voices”",
+        "url": "https://dokumen.pub/divining-margaret-laurence-a-study-of-her-complete-writings-9780773575035.html"
+      },
+      "status": "attributed"
+    }
+  },
+  "Heart of a Stranger (Margaret Laurence)": {
+    "synopsis": "Essays and talks revisit places Laurence lived and travelled and consider how those journeys altered her understanding of Canada and her work.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "From magazine commissions to book essays",
+        "text": "McMaster’s finding aid identifies books Laurence used or may have used while preparing commissioned articles about Egypt. Two of those articles appear in this collection.",
+        "source": {
+          "label": "McMaster University, Margaret Laurence fonds",
+          "url": "https://library.mcmaster.ca/finding-aid/laurence"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1976",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Essay collection",
+        "language": "English"
+      },
+      "setting": "Canada, Britain, Africa and other places Laurence visited",
+      "distinctiveForm": "The collection combines travel writing, personal recollection and literary reflection. Connections emerge through repeatedly departing, looking back and testing what it means to belong.",
+      "readingNote": "Read “Where the World Began” alongside “The Poem and the Spear” and compare the roles of place and literature in each.",
+      "suggestedTags": [
+        "Essay collection",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "McMaster University, Margaret Laurence fonds",
+          "url": "https://library.mcmaster.ca/finding-aid/laurence"
+        }
+      ]
+    },
+    "quote": {
+      "text": "if we are really to know the reality of another, we must communicate",
+      "attribution": "Margaret Laurence, Heart of a Stranger",
+      "note": "Quoted in Divining Margaret Laurence, which cites p. 159 of the collection.",
+      "source": {
+        "label": "Nora Foster Stovel, Heart of a Stranger chapter",
+        "url": "https://dokumen.pub/divining-margaret-laurence-a-study-of-her-complete-writings-9780773575035.html"
+      },
+      "status": "attributed"
+    }
+  },
+  "Jason’s Quest (Margaret Laurence)": {
+    "synopsis": "Jason, a young mole, goes in search of a remedy for the illness threatening his underground city. His journey takes him beyond the small world he knows.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A mole city with a Roman past",
+        "text": "Molanium’s fictional history links its founding to moles who travelled with the Roman legions.",
+        "source": {
+          "label": "Margaret Laurence: Critical Reflections",
+          "url": "https://www.academia.edu/47952721/Margaret_Laurence_Critical_Reflections"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1970",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Children’s fantasy novel",
+        "language": "English"
+      },
+      "setting": "The imaginary mole city of Molanium and the world beyond it",
+      "distinctiveForm": "The animal adventure gives Jason an entire underground society to leave behind. The quest makes discovery and responsibility part of the same action.",
+      "readingNote": "Start with the account of Molanium, then notice what Jason learns when he has to depend on companions outside it.",
+      "suggestedTags": [
+        "Children’s fantasy novel",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Margaret Laurence: Critical Reflections",
+          "url": "https://www.academia.edu/47952721/Margaret_Laurence_Critical_Reflections"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Four for One and One for Four,\nTogether til the journey’s o’er",
+      "attribution": "Jason and his travelling companions",
+      "note": "Song quoted by Janet Lunn in Margaret Laurence: Critical Reflections, citing p. 26 of Jason’s Quest.",
+      "source": {
+        "label": "Janet Lunn, Laurence’s writing for children",
+        "url": "https://www.academia.edu/47952721/Margaret_Laurence_Critical_Reflections"
+      },
+      "status": "attributed"
+    }
+  },
+  "Six Darn Cows (Margaret Laurence)": {
+    "synopsis": "When the family’s cows wander off, Tod and Jen Bean and their dog Zip set out to bring them home.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A first reader with farm animals",
+        "text": "Lorimer first published the story in its Kids of Canada series. The illustrations are by Ann Blades.",
+        "source": {
+          "label": "Lorimer, Six Darn Cows",
+          "url": "https://lorimer.ca/childrens/product/six-darn-cows-2/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1979",
+        "firstPublisher": "James Lorimer & Company, Toronto",
+        "genreForm": "Illustrated children’s book",
+        "language": "English"
+      },
+      "setting": "A Canadian farm",
+      "distinctiveForm": "The story uses the repetition and clear movement of an early reader. Ann Blades’s pictures give the search a landscape children can follow.",
+      "readingNote": "Read the moment Tod wishes the cows would disappear and the scene when the children realize they have gone.",
+      "suggestedTags": [
+        "Illustrated children’s book",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Lorimer, Six Darn Cows",
+          "url": "https://lorimer.ca/childrens/product/six-darn-cows-2/"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Those darn cows!",
+      "attribution": "Tod Bean",
+      "note": "Opening complaint, quoted on the Lorimer edition page.",
+      "source": {
+        "label": "Lorimer, Six Darn Cows",
+        "url": "https://lorimer.ca/childrens/product/six-darn-cows-2/"
+      }
+    }
+  },
+  "The Olden Days Coat (Margaret Laurence)": {
+    "synopsis": "Sal is disappointed to spend Christmas at her grandmother’s house. Finding an old coat gives her a chance to encounter another generation’s Christmas firsthand.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "The first coat was illustrated by Muriel Wood",
+        "text": "Wood illustrated the 1979 edition. Laurence later revised the story, and York’s bibliography distinguishes the 1979 and 1982 versions.",
+        "source": {
+          "label": "Books in Canada, contemporary review of Laurence’s children’s books",
+          "url": "https://www.booksincanada.com/pdfs/79/dec79.pdf#page=14"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1979",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Illustrated children’s fantasy",
+        "language": "English"
+      },
+      "setting": "A grandmother’s home at Christmas and an earlier family Christmas",
+      "distinctiveForm": "An ordinary garment takes the place of a long explanation about family history. The change of time gives Sal a child’s perspective on a world she knows only from adults.",
+      "readingNote": "Follow Sal from finding the coat to the first scene in the past. Watch which objects let her recognize where she is.",
+      "suggestedTags": [
+        "Illustrated children’s fantasy",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "Books in Canada, contemporary review of Laurence’s children’s books",
+          "url": "https://www.booksincanada.com/pdfs/79/dec79.pdf#page=14"
+        }
+      ]
+    },
+    "quote": {
+      "text": "What a strange thing Time was.",
+      "attribution": "Sal, The Olden Days Coat",
+      "note": "From Sal’s reflection on growing older, quoted in the linked study.",
+      "source": {
+        "label": "Durham University thesis, Laurence’s children’s fiction",
+        "url": "https://etheses.dur.ac.uk/7109/1/7109_4291.PDF#page=30"
+      },
+      "status": "attributed"
+    }
+  },
+  "The Christmas Birthday Story (Margaret Laurence)": {
+    "synopsis": "Laurence retells the story of Jesus’s birth in direct language for young readers, with illustrations by Helen Lucas.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "Collages in the archive",
+        "text": "York’s Helen Lucas fonds preserves fourteen original drawings or collages for the book, alongside proof sheets and letters from Laurence.",
+        "source": {
+          "label": "York University, Helen Lucas fonds",
+          "url": "https://atom.library.yorku.ca/uploads/r/york-university-archives-special-collections/b/9/7/b976984625b97f85bc137c53cd241a3c74babafbca637ee8c35eb9b2def3db5e/F100.pdf#page=12"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1980",
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Illustrated children’s retelling",
+        "language": "English"
+      },
+      "setting": "Bethlehem and the world of the Nativity",
+      "distinctiveForm": "A familiar religious narrative becomes a picture book designed to be read aloud, with the visual sequence carrying part of the retelling.",
+      "readingNote": "Read the opening journey and compare what the text tells with what Lucas establishes in the pictures.",
+      "suggestedTags": [
+        "Illustrated children’s retelling",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "York University, Helen Lucas fonds",
+          "url": "https://atom.library.yorku.ca/uploads/r/york-university-archives-special-collections/b/9/7/b976984625b97f85bc137c53cd241a3c74babafbca637ee8c35eb9b2def3db5e/F100.pdf#page=12"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Joseph and Mary were happy because soon they were going to have a baby.",
+      "attribution": "Margaret Laurence, The Christmas Birthday Story",
+      "note": "Opening scene of the 1980 Knopf edition, quoted in the contemporary review.",
+      "source": {
+        "label": "Kirkus Reviews, 1980 review",
+        "url": "https://www.kirkusreviews.com/book-reviews/a/margaret-laurence-3/the-christmas-birthday-story/"
+      },
+      "status": "attributed"
+    }
+  },
+  "Dance on the Earth: A Memoir (Margaret Laurence)": {
+    "synopsis": "Laurence looks back on family, motherhood, travel, writing and public commitments. Three women she regarded as mothers help give the memoir its shape.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "Laurence left instructions for her daughter",
+        "text": "A note in the surviving draft explicitly grants Jocelyn Laurence final approval over the publisher’s editing.",
+        "source": {
+          "label": "McMaster University, Margaret Laurence fonds",
+          "url": "https://library.mcmaster.ca/finding-aid/laurence"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1989",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Posthumous memoir",
+        "language": "English",
+        "posthumous": true,
+        "editor": "Jocelyn Laurence"
+      },
+      "setting": "Manitoba, Ontario, Britain and Africa",
+      "distinctiveForm": "The book brings personal recollection together with photographs and other writing. Her daughter Jocelyn Laurence edited it after the author’s death.",
+      "readingNote": "Read Jocelyn’s introductory account of the manuscript and Laurence’s opening family recollections together.",
+      "suggestedTags": [
+        "Posthumous memoir",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Athabasca University, bibliography",
+          "url": "https://canadian-writers.athabascau.ca/english/writers/mlaurence/biblio_by.php"
+        },
+        {
+          "label": "York University, Margaret Laurence archives",
+          "url": "https://www.library.yorku.ca/web/archives/whats-new/margaretlaurence/"
+        },
+        {
+          "label": "McMaster University, Margaret Laurence fonds",
+          "url": "https://library.mcmaster.ca/finding-aid/laurence"
+        }
+      ]
+    },
+    "quote": {
+      "text": "I have tried over the past years to write another novel.",
+      "attribution": "Margaret Laurence, Dance on the Earth",
+      "note": "From Laurence’s forewords, quoted by Nora Foster Stovel.",
+      "source": {
+        "label": "Nora Foster Stovel, Laurence’s unfinished novel",
+        "url": "https://www.jstor.org/stable/j.ctt80qxg.19"
+      },
+      "status": "attributed"
     }
   }
 }
