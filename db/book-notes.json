@@ -1892,112 +1892,307 @@
     ]
   },
   "Go Tell It on the Mountain": {
-    "synopsis": "On his fourteenth birthday, John Grimes faces the weight of family history, Harlem life, and the religious world that has shaped him.",
-    "titleNote": {
-      "text": "The title echoes the spiritual “Go Tell It on the Mountain,” connecting the novel’s private struggle to a shared tradition of Black religious song.",
-      "source": {
-        "label": "Library of Congress",
-        "url": "https://www.loc.gov/item/n79076619/james-baldwin/"
-      }
-    },
-    "quote": {
-      "text": "Everyone had always said that John would be a preacher",
-      "attribution": "Opening fragment",
-      "source": {
-        "label": "Literary study quoting the novel",
-        "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=muhonors1146345025&disposition=inline"
-      }
-    },
+    "synopsis": "On his fourteenth birthday, John Grimes confronts the religious world that shaped him and the complicated family history surrounding his place in it.",
     "notes": [
       {
-        "label": "Baldwin’s first novel",
-        "text": "Published in 1953, it draws on Harlem and Baldwin’s own experience of growing up in a religious household.",
+        "label": "First published in 1953",
+        "text": "Baldwin’s first novel draws on Harlem, Black Pentecostal life, and his youth without being straightforward autobiography. Its day-long present widens through memories of John’s family.",
         "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/item/n79076619/james-baldwin/"
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
         }
       },
       {
-        "label": "A story built around one day",
-        "text": "The book’s present action centers on John’s fourteenth birthday, while memories widen the family story across generations.",
+        "label": "Form and reading experience",
+        "text": "Novel. Lyrical, biblical in cadence, intimate, spiritually charged. One day opens into extended memories and prayer."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "A novel of faith, doubt, family inheritance, shame, hope, and a young person’s search for a voice.",
         "source": {
-          "label": "National Museum of African American History and Culture",
-          "url": "https://nmaahc.si.edu/james-baldwin"
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1953",
+        "firstPublisher": "Knopf",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Harlem, New York, in the 1930s",
+      "creationStory": "Baldwin’s first novel draws on Harlem, Black Pentecostal life, and his youth without being straightforward autobiography. Its day-long present widens through memories of John’s family.",
+      "distinctiveForm": "A novel of faith, doubt, family inheritance, shame, hope, and a young person’s search for a voice.",
+      "themes": [
+        "Faith and doubt",
+        "Family inheritance",
+        "Coming of age",
+        "Race and community"
+      ],
+      "reception": "First published in 1953. Baldwin’s first novel draws on Harlem, Black Pentecostal life, and his youth without being straightforward autobiography. Its day-long present widens through memories of John’s family.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "A novel of faith, doubt, family inheritance, shame, hope, and a young person’s search for a voice. Baldwin’s first novel draws on Harlem, Black Pentecostal life, and his youth without being straightforward autobiography. Its day-long present widens through memories of John’s family.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "The dossier locates the featured passage on pp. 20–21 of the edition represented in the PRH educator guide; pagination varies.",
+      "quotationContext": "The dossier locates the featured passage on pp. 20–21 of the edition represented in the PRH educator guide; pagination varies.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "See quote attribution and locator below.",
+      "suggestedTags": [
+        "Novel",
+        "Faith and doubt",
+        "Family inheritance",
+        "Coming of age",
+        "Race and community"
+      ],
+      "sources": [
+        {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "A novel of faith, doubt, family inheritance, shame, hope, and a young person’s search for a voice.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1953 · Knopf · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Lyrical, biblical in cadence, intimate, spiritually charged. One day opens into extended memories and prayer."
+            },
+            {
+              "label": "Themes",
+              "text": "Faith and doubt; Family inheritance; Coming of age; Race and community"
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "text": "He stared at his face as though it were, as indeed it soon appeared to be, the face of a stranger",
+      "attribution": "Narration",
+      "note": "The dossier locates this passage on pp. 20–21 in the edition represented in the PRH educator guide. Pagination varies by edition.",
+      "source": {
+        "label": "Penguin Random House educator guide",
+        "url": "https://assetbucketpublic.7169.prh.com/9781/101/908/471/sales-assets/9781101908471_Baldwin%20TG%20241213a.pdf"
+      }
+    }
   },
   "Giovanni’s Room": {
-    "synopsis": "In Paris, David looks back on a relationship that forces him to confront love, shame, and the life he has chosen.",
-    "titleNote": {
-      "text": "The title points to the small room where much of the emotional story converges; a private space becomes both refuge and trap.",
-      "source": {
-        "label": "Library of Congress",
-        "url": "https://www.loc.gov/item/n79076619/james-baldwin/"
-      }
-    },
-    "quote": {
-      "text": "I stand at the window of this great house",
-      "attribution": "Opening words",
-      "source": {
-        "label": "Novel text",
-        "url": "https://theallfreenovel.com/6616/1/giovanni_s_room"
-      }
-    },
+    "synopsis": "An American in Paris looks back on a relationship and choices that expose the distance between desire, shame, and the self he presents to others.",
     "notes": [
       {
-        "label": "A bold change of focus",
-        "text": "Baldwin chose a white American narrator for this novel, taking on sexuality and shame from a different narrative position.",
+        "label": "First published in 1956",
+        "text": "Baldwin centers a white American narrator, examining sexuality and shame from a different narrative position than his first novel.",
         "source": {
-          "label": "National Museum of African American History and Culture",
-          "url": "https://nmaahc.si.edu/james-baldwin"
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
         }
       },
       {
-        "label": "Published in 1956",
-        "text": "The novel appeared when open depictions of gay life were often censored or condemned.",
+        "label": "Form and reading experience",
+        "text": "Novel. Intimate, reflective, lucid, increasingly claustrophobic. Retrospective narration moves toward a crisis already shadowing the opening."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "A psychological novel about desire, self-deception, masculinity, belonging, and the cost of refusing intimacy.",
         "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/item/n79076619/james-baldwin/"
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1956",
+        "firstPublisher": "Dial Press",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Paris, France",
+      "creationStory": "Baldwin centers a white American narrator, examining sexuality and shame from a different narrative position than his first novel.",
+      "distinctiveForm": "A psychological novel about desire, self-deception, masculinity, belonging, and the cost of refusing intimacy.",
+      "themes": [
+        "Desire and shame",
+        "Exile and belonging",
+        "Masculinity",
+        "Self-deception"
+      ],
+      "reception": "First published in 1956. Baldwin centers a white American narrator, examining sexuality and shame from a different narrative position than his first novel.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "A psychological novel about desire, self-deception, masculinity, belonging, and the cost of refusing intimacy. Baldwin centers a white American narrator, examining sexuality and shame from a different narrative position than his first novel.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "A short line is available in the publisher synopsis; no edition-specific page locator is supplied.",
+      "quotationContext": "A short line is available in the publisher synopsis; no edition-specific page locator is supplied.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "See quote attribution and locator below.",
+      "suggestedTags": [
+        "Novel",
+        "Desire and shame",
+        "Exile and belonging",
+        "Masculinity",
+        "Self-deception"
+      ],
+      "sources": [
+        {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "A psychological novel about desire, self-deception, masculinity, belonging, and the cost of refusing intimacy.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1956 · Dial Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Intimate, reflective, lucid, increasingly claustrophobic. Retrospective narration moves toward a crisis already shadowing the opening."
+            },
+            {
+              "label": "Themes",
+              "text": "Desire and shame; Exile and belonging; Masculinity; Self-deception"
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "text": "the night which is leading me to the most terrible morning of my life",
+      "attribution": "David, the narrator",
+      "note": "Short excerpt in publisher synopsis; no edition page locator supplied.",
+      "source": {
+        "label": "Penguin Random House, Giovanni’s Room",
+        "url": "https://www.penguinrandomhouse.com/books/669847/giovannis-room-by-james-baldwin-introduction-by-colm-toibin/"
+      }
+    }
   },
   "Another Country": {
-    "synopsis": "The death of a musician reverberates through a circle of friends whose loves and loyalties cross Harlem, Greenwich Village, and France.",
-    "titleNote": {
-      "text": "The title’s “another country” suggests the distance between people and the difficulty of fully knowing someone else.",
-      "source": {
-        "label": "Library of Congress",
-        "url": "https://www.loc.gov/item/n79076619/james-baldwin/"
-      }
-    },
-    "quote": {
-      "text": "Abysmal the mystery of what they think",
-      "attribution": "Epigraph by Henry James",
-      "source": {
-        "label": "Oxford University research",
-        "url": "https://ora.ox.ac.uk/objects/uuid%3A8800c851-4315-4701-a274-a4be037f6ed2/files/rvt150k58x"
-      }
-    },
+    "synopsis": "After a musician’s death, friends and lovers attempt to build lives across racial, sexual, and personal divisions.",
     "notes": [
       {
-        "label": "Finished in Istanbul",
-        "text": "Baldwin completed the novel while living in Istanbul after working on it for years.",
+        "label": "First published in 1962",
+        "text": "Baldwin worked on it for years and completed it in Istanbul. Its shifting focus lets private relationships expose wider social arrangements.",
         "source": {
-          "label": "Le Monde",
-          "url": "https://www.lemonde.fr/en/m-le-mag/article/2025/07/27/retracing-james-baldwin-s-footsteps-in-istanbul-the-city-that-saved-his-life_6743763_117.html"
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
         }
       },
       {
-        "label": "An ensemble rather than a single hero",
-        "text": "The novel moves among several characters and relationships, widening the lens beyond one person’s private story.",
+        "label": "Form and reading experience",
+        "text": "Novel. Lyrical, searching, sensual, unsettled. Long and panoramic, moving among characters and relationships."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "An ensemble novel about love, race, sexuality, art, grief, and the difficulty of knowing another person.",
         "source": {
-          "label": "National Museum of African American History and Culture",
-          "url": "https://nmaahc.si.edu/james-baldwin"
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1962",
+        "firstPublisher": "Dial Press",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Harlem, Greenwich Village, and France",
+      "creationStory": "Baldwin worked on it for years and completed it in Istanbul. Its shifting focus lets private relationships expose wider social arrangements.",
+      "distinctiveForm": "An ensemble novel about love, race, sexuality, art, grief, and the difficulty of knowing another person.",
+      "themes": [
+        "Intimacy and difference",
+        "Race and belonging",
+        "Grief",
+        "Art and desire"
+      ],
+      "reception": "First published in 1962. Baldwin worked on it for years and completed it in Istanbul. Its shifting focus lets private relationships expose wider social arrangements.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "An ensemble novel about love, race, sexuality, art, grief, and the difficulty of knowing another person. Baldwin worked on it for years and completed it in Istanbul. Its shifting focus lets private relationships expose wider social arrangements.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "Chicago Public Library lists a short quotation, but does not supply an edition or page locator.",
+      "quotationContext": "Chicago Public Library lists a short quotation, but does not supply an edition or page locator.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "See quote attribution and locator below.",
+      "suggestedTags": [
+        "Novel",
+        "Intimacy and difference",
+        "Race and belonging",
+        "Grief",
+        "Art and desire"
+      ],
+      "sources": [
+        {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "An ensemble novel about love, race, sexuality, art, grief, and the difficulty of knowing another person.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1962 · Dial Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Lyrical, searching, sensual, unsettled. Long and panoramic, moving among characters and relationships."
+            },
+            {
+              "label": "Themes",
+              "text": "Intimacy and difference; Race and belonging; Grief; Art and desire"
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "text": "Love was a country he knew nothing about.",
+      "attribution": "James Baldwin",
+      "note": "Listed by Chicago Public Library; edition and page locator are not supplied.",
+      "source": {
+        "label": "Chicago Public Library quotation catalogue",
+        "url": "https://chipublib.bibliocommons.com/v2/record/S126C1879285/quotations"
+      }
+    }
   },
   "Blood Meridian": {
     "synopsis": "A teenage runaway travels through the violent U.S.-Mexico borderlands with a band of scalp hunters in the 1840s.",
@@ -19800,6 +19995,834 @@
       "distinctiveForm": "The sleeping princess’s imagined awakenings and the old fairy’s stories run alongside the prince’s struggle through the briars.",
       "whyItMatters": "Coover gives the princess’s years of sleep an interior life and turns the prince’s rescue into a question about ambition and enchantment.",
       "readingNote": "Read the Grimm tale first if it’s unfamiliar. The novella’s repetitions and shifts in perspective are easier to follow when the inherited story is in view."
+    }
+  },
+  "Notes of a Native Son": {
+    "synopsis": "Personal essays move from family memory and racial violence to literature, expatriation, and the public meanings of being Black in America.",
+    "notes": [
+      {
+        "label": "First published in 1955",
+        "text": "The title essay brings together his father’s death, a Harlem riot, and Baldwin’s experience of racism; the collection also includes “Stranger in the Village.”",
+        "source": {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        }
+      },
+      {
+        "label": "Form and reading experience",
+        "text": "Essay collection. Controlled but passionate; intimate recollection opens into public argument. Self-contained essays; recurring questions build across the collection."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "A landmark collection joining autobiography, cultural criticism, literary criticism, and political argument.",
+        "source": {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1955",
+        "firstPublisher": "Beacon Press",
+        "genreForm": "Essay collection",
+        "language": "English"
+      },
+      "setting": "Harlem, the United States, and Europe",
+      "creationStory": "The title essay brings together his father’s death, a Harlem riot, and Baldwin’s experience of racism; the collection also includes “Stranger in the Village.”",
+      "distinctiveForm": "A landmark collection joining autobiography, cultural criticism, literary criticism, and political argument.",
+      "themes": [
+        "Race and history",
+        "Family",
+        "Exile",
+        "Literary criticism"
+      ],
+      "reception": "First published in 1955. The title essay brings together his father’s death, a Harlem riot, and Baldwin’s experience of racism; the collection also includes “Stranger in the Village.”",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "A landmark collection joining autobiography, cultural criticism, literary criticism, and political argument. The title essay brings together his father’s death, a Harlem riot, and Baldwin’s experience of racism; the collection also includes “Stranger in the Village.”",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "The dossier suggests “Autobiographical Notes” and the title essay; it supplies no edition-specific locator.",
+      "quotationContext": "The dossier suggests “Autobiographical Notes” and the title essay; it supplies no edition-specific locator.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "suggestedTags": [
+        "Essay collection",
+        "Race and history",
+        "Family",
+        "Exile",
+        "Literary criticism"
+      ],
+      "sources": [
+        {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "A landmark collection joining autobiography, cultural criticism, literary criticism, and political argument.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1955 · Beacon Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Controlled but passionate; intimate recollection opens into public argument. Self-contained essays; recurring questions build across the collection."
+            },
+            {
+              "label": "Themes",
+              "text": "Race and history; Family; Exile; Literary criticism"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Nobody Knows My Name": {
+    "synopsis": "Essays on race, identity, literature, and travel trace how the United States sees Black people and how that history shapes the nation.",
+    "notes": [
+      {
+        "label": "First published in 1961",
+        "text": "Includes “Stranger in the Village,” alongside essays on American race relations and writers.",
+        "source": {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        }
+      },
+      {
+        "label": "Form and reading experience",
+        "text": "Essay collection. Reflective, direct, intellectually searching; shifts between scene and argument. A sequence of essays that can be read in order or by topic."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "Baldwin’s second essay collection deepens his inquiries into American identity, artistic responsibility, and life abroad.",
+        "source": {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1961",
+        "firstPublisher": "Dial Press",
+        "genreForm": "Essay collection",
+        "language": "English"
+      },
+      "setting": "The United States and Europe, including the American South and Switzerland",
+      "creationStory": "Includes “Stranger in the Village,” alongside essays on American race relations and writers.",
+      "distinctiveForm": "Baldwin’s second essay collection deepens his inquiries into American identity, artistic responsibility, and life abroad.",
+      "themes": [
+        "Race and belonging",
+        "Exile",
+        "History",
+        "Artistic responsibility"
+      ],
+      "reception": "First published in 1961. Includes “Stranger in the Village,” alongside essays on American race relations and writers.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "Baldwin’s second essay collection deepens his inquiries into American identity, artistic responsibility, and life abroad. Includes “Stranger in the Village,” alongside essays on American race relations and writers.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "The suggested essay is a locator only; no page-specific quotation was supplied.",
+      "quotationContext": "The suggested essay is a locator only; no page-specific quotation was supplied.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "suggestedTags": [
+        "Essay collection",
+        "Race and belonging",
+        "Exile",
+        "History",
+        "Artistic responsibility"
+      ],
+      "sources": [
+        {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "Baldwin’s second essay collection deepens his inquiries into American identity, artistic responsibility, and life abroad.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1961 · Dial Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Reflective, direct, intellectually searching; shifts between scene and argument. A sequence of essays that can be read in order or by topic."
+            },
+            {
+              "label": "Themes",
+              "text": "Race and belonging; Exile; History; Artistic responsibility"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "The Fire Next Time": {
+    "synopsis": "Two linked essays address a young relative and the nation, joining family counsel to an account of race, religion, and the possibility of change.",
+    "notes": [
+      {
+        "label": "First published in 1963",
+        "text": "“My Dungeon Shook” takes the form of a letter to Baldwin’s nephew; “Down at the Cross” reflects on his religious upbringing and encounters with religious communities.",
+        "source": {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        }
+      },
+      {
+        "label": "Form and reading experience",
+        "text": "Two linked essays. Urgent, intimate, eloquent, argumentative. Two long essays build from personal address toward national reckoning."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "A compact work about racial history, Christianity, Black Muslim thought, and the moral choices facing the United States.",
+        "source": {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1963",
+        "firstPublisher": "Dial Press",
+        "genreForm": "Two linked essays",
+        "language": "English"
+      },
+      "setting": "The United States, especially Harlem and the South",
+      "creationStory": "“My Dungeon Shook” takes the form of a letter to Baldwin’s nephew; “Down at the Cross” reflects on his religious upbringing and encounters with religious communities.",
+      "distinctiveForm": "A compact work about racial history, Christianity, Black Muslim thought, and the moral choices facing the United States.",
+      "themes": [
+        "Race and history",
+        "Religion",
+        "Family",
+        "Freedom and responsibility"
+      ],
+      "reception": "First published in 1963. “My Dungeon Shook” takes the form of a letter to Baldwin’s nephew; “Down at the Cross” reflects on his religious upbringing and encounters with religious communities.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "A compact work about racial history, Christianity, Black Muslim thought, and the moral choices facing the United States. “My Dungeon Shook” takes the form of a letter to Baldwin’s nephew; “Down at the Cross” reflects on his religious upbringing and encounters with religious communities.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "The dossier recommends the opening of “My Dungeon Shook”; no edition-specific page locator is supplied.",
+      "quotationContext": "The dossier recommends the opening of “My Dungeon Shook”; no edition-specific page locator is supplied.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "suggestedTags": [
+        "Two linked essays",
+        "Race and history",
+        "Religion",
+        "Family",
+        "Freedom and responsibility"
+      ],
+      "sources": [
+        {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "A compact work about racial history, Christianity, Black Muslim thought, and the moral choices facing the United States.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1963 · Dial Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Urgent, intimate, eloquent, argumentative. Two long essays build from personal address toward national reckoning."
+            },
+            {
+              "label": "Themes",
+              "text": "Race and history; Religion; Family; Freedom and responsibility"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Going to Meet the Man": {
+    "synopsis": "Eight stories follow people negotiating racism, family, sexuality, work, and violence across different moments of Black American life.",
+    "notes": [
+      {
+        "label": "First published in 1965",
+        "text": "The stories first appeared separately; together they range from family and artistic ambition to the inheritance of racial violence.",
+        "source": {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        }
+      },
+      {
+        "label": "Form and reading experience",
+        "text": "Short-story collection. Varied in voice and setting; lyrical, tense, often unsparing. Eight independent stories; “Sonny’s Blues” is a strong entry point."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "Baldwin’s only short-story collection, including “Sonny’s Blues” and the title story.",
+        "source": {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1965",
+        "firstPublisher": "Dial Press",
+        "genreForm": "Short-story collection",
+        "language": "English"
+      },
+      "setting": "Black communities in the United States, especially the South and Harlem",
+      "creationStory": "The stories first appeared separately; together they range from family and artistic ambition to the inheritance of racial violence.",
+      "distinctiveForm": "Baldwin’s only short-story collection, including “Sonny’s Blues” and the title story.",
+      "themes": [
+        "Race and violence",
+        "Family",
+        "Music",
+        "Art and survival"
+      ],
+      "reception": "First published in 1965. The stories first appeared separately; together they range from family and artistic ambition to the inheritance of racial violence.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "Baldwin’s only short-story collection, including “Sonny’s Blues” and the title story. The stories first appeared separately; together they range from family and artistic ambition to the inheritance of racial violence.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "The dossier recommends the music scene in “Sonny’s Blues”; no verified excerpt or edition locator is supplied.",
+      "quotationContext": "The dossier recommends the music scene in “Sonny’s Blues”; no verified excerpt or edition locator is supplied.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "suggestedTags": [
+        "Short-story collection",
+        "Race and violence",
+        "Family",
+        "Music",
+        "Art and survival"
+      ],
+      "sources": [
+        {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "Baldwin’s only short-story collection, including “Sonny’s Blues” and the title story.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1965 · Dial Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Varied in voice and setting; lyrical, tense, often unsparing. Eight independent stories; “Sonny’s Blues” is a strong entry point."
+            },
+            {
+              "label": "Themes",
+              "text": "Race and violence; Family; Music; Art and survival"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Tell Me How Long the Train’s Been Gone": {
+    "synopsis": "Actor Leo Proudhammer looks back on his Harlem childhood, artistic life, relationships, and the experiences shaping public success and private conflict.",
+    "notes": [
+      {
+        "label": "First published in 1968",
+        "text": "Baldwin completed it while living in Turkey. Its actor-narrator connects the public stage to roles people are asked to play in family and society.",
+        "source": {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        }
+      },
+      {
+        "label": "Form and reading experience",
+        "text": "Novel. Reflective, intimate, dramatic; attentive to performance and memory. Long retrospective narration moves between childhood, work, and adult relationships."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "A novel about Black artistic identity, sexuality, memory, love, and performance.",
+        "source": {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1968",
+        "firstPublisher": "Dial Press",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Harlem, New York, and the world of theater",
+      "creationStory": "Baldwin completed it while living in Turkey. Its actor-narrator connects the public stage to roles people are asked to play in family and society.",
+      "distinctiveForm": "A novel about Black artistic identity, sexuality, memory, love, and performance.",
+      "themes": [
+        "Art and identity",
+        "Race",
+        "Sexuality",
+        "Memory"
+      ],
+      "reception": "First published in 1968. Baldwin completed it while living in Turkey. Its actor-narrator connects the public stage to roles people are asked to play in family and society.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "A novel about Black artistic identity, sexuality, memory, love, and performance. Baldwin completed it while living in Turkey. Its actor-narrator connects the public stage to roles people are asked to play in family and society.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "The dossier suggests Leo’s opening frame but gives no exact text or edition locator.",
+      "quotationContext": "The dossier suggests Leo’s opening frame but gives no exact text or edition locator.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "suggestedTags": [
+        "Novel",
+        "Art and identity",
+        "Race",
+        "Sexuality",
+        "Memory"
+      ],
+      "sources": [
+        {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "A novel about Black artistic identity, sexuality, memory, love, and performance.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1968 · Dial Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Reflective, intimate, dramatic; attentive to performance and memory. Long retrospective narration moves between childhood, work, and adult relationships."
+            },
+            {
+              "label": "Themes",
+              "text": "Art and identity; Race; Sexuality; Memory"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "No Name in the Street": {
+    "synopsis": "Baldwin revisits political defeats, assassinations, friendships, and personal costs that altered his understanding of the United States.",
+    "notes": [
+      {
+        "label": "First published in 1972",
+        "text": "Includes Baldwin’s recollections of Malcolm X, Martin Luther King Jr., and the movement’s changing conditions.",
+        "source": {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        }
+      },
+      {
+        "label": "Form and reading experience",
+        "text": "Essay collection. Fragmentary, elegiac, forceful, openly personal. Associative rather than strictly chronological; memory and public events interweave."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "A personal and political reckoning with racial violence, memory, and the aftermath of the civil-rights era.",
+        "source": {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1972",
+        "firstPublisher": "Dial Press",
+        "genreForm": "Essay collection",
+        "language": "English"
+      },
+      "setting": "The United States, including the South, Harlem, and the civil-rights movement",
+      "creationStory": "Includes Baldwin’s recollections of Malcolm X, Martin Luther King Jr., and the movement’s changing conditions.",
+      "distinctiveForm": "A personal and political reckoning with racial violence, memory, and the aftermath of the civil-rights era.",
+      "themes": [
+        "Political memory",
+        "Race and violence",
+        "Friendship",
+        "Disillusionment"
+      ],
+      "reception": "First published in 1972. Includes Baldwin’s recollections of Malcolm X, Martin Luther King Jr., and the movement’s changing conditions.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "A personal and political reckoning with racial violence, memory, and the aftermath of the civil-rights era. Includes Baldwin’s recollections of Malcolm X, Martin Luther King Jr., and the movement’s changing conditions.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "The dossier recommends the opening; no precise quotation or edition locator is supplied.",
+      "quotationContext": "The dossier recommends the opening; no precise quotation or edition locator is supplied.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "suggestedTags": [
+        "Essay collection",
+        "Political memory",
+        "Race and violence",
+        "Friendship",
+        "Disillusionment"
+      ],
+      "sources": [
+        {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "A personal and political reckoning with racial violence, memory, and the aftermath of the civil-rights era.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1972 · Dial Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Fragmentary, elegiac, forceful, openly personal. Associative rather than strictly chronological; memory and public events interweave."
+            },
+            {
+              "label": "Themes",
+              "text": "Political memory; Race and violence; Friendship; Disillusionment"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "If Beale Street Could Talk": {
+    "synopsis": "Tish tells the story of her love for Fonny and a family’s effort to protect their future after he is imprisoned for a crime he did not commit.",
+    "notes": [
+      {
+        "label": "First published in 1974",
+        "text": "Baldwin centers Tish’s direct voice; the family’s struggle exposes racism in the justice system.",
+        "source": {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        }
+      },
+      {
+        "label": "Form and reading experience",
+        "text": "Novel. Tender, plainspoken, intimate, quietly urgent. Moves between Tish’s present and memories of her relationship with Fonny."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "A love story and family narrative about racial injustice, wrongful accusation, care, and endurance.",
+        "source": {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1974",
+        "firstPublisher": "Dial Press",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Harlem and New York City",
+      "creationStory": "Baldwin centers Tish’s direct voice; the family’s struggle exposes racism in the justice system.",
+      "distinctiveForm": "A love story and family narrative about racial injustice, wrongful accusation, care, and endurance.",
+      "themes": [
+        "Love and family",
+        "Injustice",
+        "Pregnancy and future",
+        "Community"
+      ],
+      "reception": "First published in 1974. Baldwin centers Tish’s direct voice; the family’s struggle exposes racism in the justice system.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "A love story and family narrative about racial injustice, wrongful accusation, care, and endurance. Baldwin centers Tish’s direct voice; the family’s struggle exposes racism in the justice system.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "The dossier points to Tish’s opening narration, without an exact quote or edition locator.",
+      "quotationContext": "The dossier points to Tish’s opening narration, without an exact quote or edition locator.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "suggestedTags": [
+        "Novel",
+        "Love and family",
+        "Injustice",
+        "Pregnancy and future",
+        "Community"
+      ],
+      "sources": [
+        {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "A love story and family narrative about racial injustice, wrongful accusation, care, and endurance.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1974 · Dial Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Tender, plainspoken, intimate, quietly urgent. Moves between Tish’s present and memories of her relationship with Fonny."
+            },
+            {
+              "label": "Themes",
+              "text": "Love and family; Injustice; Pregnancy and future; Community"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "The Devil Finds Work": {
+    "synopsis": "Baldwin revisits movies that shaped his childhood and adulthood, using the screen to examine race, representation, desire, and American self-image.",
+    "notes": [
+      {
+        "label": "First published in 1976",
+        "text": "The essay begins in childhood moviegoing and widens into a critique of Hollywood conventions and racial imagination.",
+        "source": {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        }
+      },
+      {
+        "label": "Form and reading experience",
+        "text": "Book-length essay. Conversational, autobiographical, sharp, polemical. An essay-length movement from remembered scenes to broader criticism."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "Personal film criticism and cultural analysis.",
+        "source": {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1976",
+        "firstPublisher": "Dial Press",
+        "genreForm": "Book-length essay",
+        "language": "English"
+      },
+      "setting": "The United States, through moviegoing and film culture",
+      "creationStory": "The essay begins in childhood moviegoing and widens into a critique of Hollywood conventions and racial imagination.",
+      "distinctiveForm": "Personal film criticism and cultural analysis.",
+      "themes": [
+        "Film and representation",
+        "Race",
+        "Memory",
+        "Popular culture"
+      ],
+      "reception": "First published in 1976. The essay begins in childhood moviegoing and widens into a critique of Hollywood conventions and racial imagination.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "Personal film criticism and cultural analysis. The essay begins in childhood moviegoing and widens into a critique of Hollywood conventions and racial imagination.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "The dossier suggests the childhood moviegoing opening; it is not a verified quotation.",
+      "quotationContext": "The dossier suggests the childhood moviegoing opening; it is not a verified quotation.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "suggestedTags": [
+        "Book-length essay",
+        "Film and representation",
+        "Race",
+        "Memory",
+        "Popular culture"
+      ],
+      "sources": [
+        {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "Personal film criticism and cultural analysis.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1976 · Dial Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Conversational, autobiographical, sharp, polemical. An essay-length movement from remembered scenes to broader criticism."
+            },
+            {
+              "label": "Themes",
+              "text": "Film and representation; Race; Memory; Popular culture"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Just Above My Head": {
+    "synopsis": "Hall Montana remembers his brother Arthur, a gospel singer, and the family, friendships, love, and loss around a life shaped by music.",
+    "notes": [
+      {
+        "label": "First published in 1979",
+        "text": "Baldwin’s final novel gathers recurring concerns into a multigenerational story, with music and a surviving brother’s narration carrying its memories.",
+        "source": {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        }
+      },
+      {
+        "label": "Form and reading experience",
+        "text": "Novel. Lyrical, expansive, intimate, elegiac. A long retrospective narrative with a broad cast and slow accumulation of remembered lives."
+      },
+      {
+        "label": "Place in Baldwin’s work",
+        "text": "A large family novel about gospel, sexuality, Black artistic life, memory, and grief.",
+        "source": {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1979",
+        "firstPublisher": "Dial Press",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Harlem, the United States, and the gospel and touring world",
+      "creationStory": "Baldwin’s final novel gathers recurring concerns into a multigenerational story, with music and a surviving brother’s narration carrying its memories.",
+      "distinctiveForm": "A large family novel about gospel, sexuality, Black artistic life, memory, and grief.",
+      "themes": [
+        "Music and faith",
+        "Family",
+        "Sexuality",
+        "Memory and grief"
+      ],
+      "reception": "First published in 1979. Baldwin’s final novel gathers recurring concerns into a multigenerational story, with music and a surviving brother’s narration carrying its memories.",
+      "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
+      "whyItMatters": "A large family novel about gospel, sexuality, Black artistic life, memory, and grief. Baldwin’s final novel gathers recurring concerns into a multigenerational story, with music and a surviving brother’s narration carrying its memories.",
+      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "quotationKind": "passage",
+      "quotationCandidate": "The dossier suggests early descriptions of Arthur and gospel; no text or edition locator is supplied.",
+      "quotationContext": "The dossier suggests early descriptions of Arthur and gospel; no text or edition locator is supplied.",
+      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
+      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "suggestedTags": [
+        "Novel",
+        "Music and faith",
+        "Family",
+        "Sexuality",
+        "Memory and grief"
+      ],
+      "sources": [
+        {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        },
+        {
+          "label": "Cornell University Library, James Baldwin guide",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        },
+        {
+          "label": "Morgan State University, A Century of James Baldwin",
+          "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Publication, form, and reading",
+          "text": "A large family novel about gospel, sexuality, Black artistic life, memory, and grief.",
+          "items": [
+            {
+              "label": "First publication",
+              "text": "1979 · Dial Press · English."
+            },
+            {
+              "label": "What to expect",
+              "text": "Lyrical, expansive, intimate, elegiac. A long retrospective narrative with a broad cast and slow accumulation of remembered lives."
+            },
+            {
+              "label": "Themes",
+              "text": "Music and faith; Family; Sexuality; Memory and grief"
+            }
+          ]
+        }
+      ]
     }
   }
 }

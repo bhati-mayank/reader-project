@@ -1238,35 +1238,261 @@
     "influenceNote": "Ellison brought jazz-like structure, social satire, and modernist experimentation into a searching account of American identity."
   },
   "James Baldwin": {
-    "born": "Born 2 August 1924 in Harlem, New York, United States · died 1 December 1987.",
-    "lifeNote": "Baldwin grew up in Harlem in a large family and was a teenage preacher. He moved to Paris in 1948, where distance helped him write about the United States with unusual clarity.",
+    "born": "Born 2 August 1924 in Harlem, New York, United States · died 1 December 1987 in Saint-Paul-de-Vence, France.",
+    "lifeNote": "James Arthur Baldwin grew up in Harlem as the eldest of nine children. His mother, Emma Berdis Jones, and stepfather, David Baldwin, shaped a childhood marked by family responsibility and the Pentecostal church. From ages 14 to 17 he preached in a Harlem church. After leaving school he worked and wrote in New York; support from Richard Wright helped make possible a move to Paris in 1948. He lived and worked in France and spent important periods in Istanbul, but remained focused on the United States: its racial history, family life, faith, sexuality, violence, and possibilities for change.",
     "funFacts": [
       {
-        "kind": "A preacher before a novelist",
-        "text": "Baldwin preached in a Harlem church from his teens, an experience that later shaped the rhythms and conflicts of Go Tell It on the Mountain.",
+        "kind": "A teenage preacher",
+        "text": "Baldwin preached in Harlem between the ages of 14 and 17; church language and performance later informed the cadence and conflicts of his fiction.",
         "source": {
-          "label": "National Museum of African American History and Culture",
+          "label": "NMAAHC, “The Makings of a Man”",
           "url": "https://nmaahc.si.edu/explore/stories/makings-man"
         }
       },
       {
-        "kind": "Paris gave him distance",
-        "text": "He moved to Paris in 1948, seeking room to write outside the racial constraints of the United States; he completed his first novel there.",
+        "kind": "A mentor in Greenwich Village",
+        "text": "Painter Beauford Delaney became an important mentor and helped Baldwin encounter an artistic community beyond his childhood church and neighborhood.",
         "source": {
-          "label": "Library of Congress",
+          "label": "NMAAHC, An Introduction to James Baldwin",
+          "url": "https://nmaahc.si.edu/explore/stories/introduction-james-baldwin"
+        }
+      },
+      {
+        "kind": "Paris and a wider view",
+        "text": "Baldwin moved to Paris in 1948. Living abroad gave him distance from the United States while his writing remained rooted in its history and politics.",
+        "source": {
+          "label": "Library of Congress, James Baldwin",
           "url": "https://www.loc.gov/item/n79076619/james-baldwin/"
         }
       },
       {
-        "kind": "A novelist and movement voice",
-        "text": "Baldwin’s friendships with civil rights leaders and artists connected his literary work to public debates about race, sexuality, and justice.",
+        "kind": "Istanbul and Another Country",
+        "text": "Baldwin completed Another Country while living in Istanbul, after years of work on the novel.",
         "source": {
-          "label": "National Museum of African American History and Culture",
-          "url": "https://nmaahc.si.edu/james-baldwin"
+          "label": "The New Yorker, “Another Country”",
+          "url": "https://www.newyorker.com/magazine/2009/02/09/another-country"
+        }
+      },
+      {
+        "kind": "More than novels",
+        "text": "Alongside six novels, Baldwin wrote essays, stories, plays, poetry, and cultural criticism, including a book-length study of film.",
+        "source": {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
         }
       }
     ],
-    "influenceNote": "Baldwin connected intimate literary lives to urgent public questions, helping shape modern writing about race, sexuality, and belonging."
+    "influenceNote": "Baldwin drew on Harlem, Black church traditions, spirituals, jazz and blues, European literature, and the artistic community around Beauford Delaney. His voice joins musical rhythm and psychological intimacy to public moral argument.",
+    "period": "1924–1987 · novelist, essayist, playwright, and public intellectual",
+    "style": "Musical, lucid prose moves between confession, dialogue, memory, and argument. Intimate relationships carry the pressure of history without simple moral answers.",
+    "influences": [
+      "Harlem and Black church traditions",
+      "The Bible and spirituals",
+      "Jazz and blues",
+      "Beauford Delaney and the New York art world",
+      "European and African American literature"
+    ],
+    "signatureThemes": [
+      "Race and American history",
+      "Faith, doubt, and the church",
+      "Sexuality, shame, and love",
+      "Family and inherited pain",
+      "Exile, belonging, and home",
+      "Art, violence, and responsibility"
+    ],
+    "historicalContext": "Baldwin wrote through segregation, the civil-rights movement, and its aftermath. Time in France and Turkey gave perspective on American life without removing his work from the country’s political struggles.",
+    "literarySignificance": "One of the defining American prose stylists of the twentieth century, Baldwin brought the novel and personal essay into direct conversation with race, religion, sexuality, family, and national identity.",
+    "readingStart": "Start with Giovanni’s Room for desire and self-deception; continue with Go Tell It on the Mountain for faith and family, then Another Country for an expansive ensemble. Read The Fire Next Time for his essay voice.",
+    "factSources": [
+      {
+        "label": "NMAAHC Baldwin collection finding aid",
+        "url": "https://www.si.edu/media/NMAAHC/NMAAHC-A2017_47_FindingAid.pdf"
+      },
+      {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/n79076619/james-baldwin/"
+      },
+      {
+        "label": "PBS American Masters bibliography",
+        "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+      },
+      {
+        "label": "Library of America, Collected Essays",
+        "url": "https://www.loa.org/books/121-collected-essays/"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "James Arthur Baldwin",
+        "born": "2 August 1924",
+        "died": "1 December 1987",
+        "birthplace": "Harlem, New York City, United States",
+        "nationality": "American",
+        "fields": "Novelist, essayist, playwright, poet, and public intellectual"
+      },
+      "whyMatters": "Baldwin joined the emotional precision of fiction to public argument. His work insists that race, sexuality, religion, family, and love shape the conditions under which people can recognize themselves and one another.",
+      "concepts": [
+        {
+          "term": "Witness and responsibility",
+          "text": "He asks readers to look directly at history and accept responsibility for what has been inherited and what is being made."
+        },
+        {
+          "term": "Faith and doubt",
+          "text": "Church language shaped his ear even as his writing examined religious institutions and belief critically."
+        },
+        {
+          "term": "Love as recognition",
+          "text": "Intimacy requires meeting another person’s reality; it does not erase history or difference."
+        },
+        {
+          "term": "Exile and home",
+          "text": "Life abroad offered perspective, but the United States remained central to his writing."
+        }
+      ],
+      "workHighlights": "Baldwin wrote six novels, landmark essay collections, a short-story collection, plays, poetry, film criticism, and collaborative works. He repeatedly showed how public structures enter private life: families, churches, friendships, bedrooms, stages, and streets.",
+      "lifeDetails": [
+        {
+          "heading": "Harlem and family",
+          "text": "Raised in Harlem, he was the eldest of nine children. Family and neighborhood recur in transformed, fictional form.",
+          "source": {
+            "label": "NMAAHC, family upbringing",
+            "url": "https://nmaahc.si.edu/explore/stories/family-upbringing"
+          }
+        },
+        {
+          "heading": "The pulpit and the page",
+          "text": "He preached as a teenager. The experience informed his ear for biblical cadence and public speech; the church remains a complex subject in his writing.",
+          "source": {
+            "label": "NMAAHC, “The Makings of a Man”",
+            "url": "https://nmaahc.si.edu/explore/stories/makings-man"
+          }
+        },
+        {
+          "heading": "Beauford Delaney",
+          "text": "The painter became a mentor and friend, opening a path into New York’s artistic world.",
+          "source": {
+            "label": "NMAAHC, An Introduction to James Baldwin",
+            "url": "https://nmaahc.si.edu/explore/stories/introduction-james-baldwin"
+          }
+        },
+        {
+          "heading": "Paris and Istanbul",
+          "text": "Baldwin moved to Paris in 1948 and spent significant time in Istanbul. Distance gave perspective without making his writing less American in subject or urgency.",
+          "source": {
+            "label": "PBS American Masters bibliography",
+            "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "Across novels and essays, Baldwin moves from family, faith, and coming of age toward interracial relationships, sexuality, political memory, popular culture, and the moral demands of love. Forms change, while the question of how people can see one another clearly persists.",
+        "items": [
+          {
+            "label": "Faith, family, inheritance",
+            "focus": "Go Tell It on the Mountain and later family narratives examine how belief and pain travel between generations."
+          },
+          {
+            "label": "Desire and belonging",
+            "focus": "Giovanni’s Room, Another Country, and If Beale Street Could Talk explore intimacy under social pressure."
+          },
+          {
+            "label": "Public witness",
+            "focus": "The Fire Next Time, No Name in the Street, and The Devil Finds Work extend his personal voice into politics and cultural criticism."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "NMAAHC, James Baldwin",
+          "url": "https://nmaahc.si.edu/james-baldwin"
+        },
+        {
+          "label": "NMAAHC, An Introduction to James Baldwin",
+          "url": "https://nmaahc.si.edu/explore/stories/introduction-james-baldwin"
+        },
+        {
+          "label": "Library of Congress, James Baldwin",
+          "url": "https://www.loc.gov/item/n79076619/james-baldwin/"
+        },
+        {
+          "label": "PBS American Masters bibliography",
+          "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+        },
+        {
+          "label": "Library of America, Collected Essays",
+          "url": "https://www.loa.org/books/121-collected-essays/"
+        },
+        {
+          "label": "Cornell University Library, Baldwin novels",
+          "url": "https://guides.library.cornell.edu/Baldwin/novels"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Selected works beyond these book pages",
+          "text": "These additional books and collaborations belong in Baldwin’s wider bibliography and are useful next steps.",
+          "items": [
+            {
+              "label": "The Amen Corner (play, 1968)",
+              "text": "A drama rooted in a Harlem storefront church and the private costs of religious authority."
+            },
+            {
+              "label": "Blues for Mister Charlie (play, 1964)",
+              "text": "A drama confronting racial violence and its aftermath in a Southern community."
+            },
+            {
+              "label": "Little Man, Little Man (1976)",
+              "text": "A children’s book about neighborhood life, illustrated by Yoran Cazac."
+            },
+            {
+              "label": "Nothing Personal (1964)",
+              "text": "A collaborative book pairing Baldwin’s text with photographs by Richard Avedon."
+            },
+            {
+              "label": "A Rap on Race (1971)",
+              "text": "A dialogue between Baldwin and anthropologist Margaret Mead."
+            },
+            {
+              "label": "A Dialogue (1973)",
+              "text": "A conversation between Baldwin and poet Nikki Giovanni."
+            },
+            {
+              "label": "The Evidence of Things Not Seen (1985)",
+              "text": "A book-length investigation of the Atlanta child murders and the racial climate around them."
+            },
+            {
+              "label": "The Price of the Ticket (1985)",
+              "text": "A major collection of Baldwin’s nonfiction from 1948 to 1985."
+            },
+            {
+              "label": "The Cross of Redemption (2010)",
+              "text": "Posthumous collection of uncollected writings, edited by Randall Kenan; essays were written during Baldwin’s lifetime."
+            }
+          ],
+          "source": {
+            "label": "PBS American Masters bibliography",
+            "url": "https://www.pbs.org/wnet/americanmasters/james-baldwin-bibliography/2651/"
+          }
+        },
+        {
+          "heading": "Suggested reading routes",
+          "items": [
+            {
+              "label": "Novels and intimate life",
+              "text": "Giovanni’s Room → Go Tell It on the Mountain → Another Country → If Beale Street Could Talk."
+            },
+            {
+              "label": "Essays and public voice",
+              "text": "Notes of a Native Son → Nobody Knows My Name → The Fire Next Time → No Name in the Street."
+            },
+            {
+              "label": "Music, performance, and culture",
+              "text": "Go Tell It on the Mountain → Going to Meet the Man → Tell Me How Long the Train’s Been Gone → The Devil Finds Work."
+            }
+          ]
+        }
+      ]
+    }
   },
   "Cormac McCarthy": {
     "born": "Born 20 July 1933 in Providence, Rhode Island, United States · died 13 June 2023.",
