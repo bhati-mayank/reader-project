@@ -1713,42 +1713,238 @@
   },
   "Alice Munro": {
     "born": "Born 10 July 1931 in Wingham, Ontario, Canada · died 13 May 2024.",
-    "lifeNote": "Munro grew up in rural Ontario, a landscape she returned to throughout her fiction. She published short stories for decades, making the form her life’s work.",
+    "lifeNote": "Born Alice Ann Laidlaw, Munro grew up near Wingham, where her father farmed and raised foxes and mink and her mother had worked as a schoolteacher. She published her first story while studying at the University of Western Ontario. She moved to British Columbia after marrying Jim Munro, and the two opened Munro’s Books in Victoria in 1963. She returned to southwestern Ontario in the 1970s. Her debut won the Governor General’s Award in 1968, and her last collection of new work, Dear Life, appeared in 2012.",
+    "influenceNote": "Munro’s farms, shops and kitchens often show exactly who owns property, does the work, or gets to leave. The geography of southwestern Ontario gives these choices a particular social and economic setting.",
+    "signatureThemes": [
+      "Memory",
+      "Class and respectability",
+      "Women’s choices",
+      "Family",
+      "Aging",
+      "Chance and consequence"
+    ],
+    "factSources": [
+      {
+        "label": "Government of Canada, Alice Munro",
+        "url": "https://www.canada.ca/en/women-gender-equality/commemorations-celebrations/women-impact/arts/alice-munro.html"
+      },
+      {
+        "label": "Associated Press, Alice Munro obituary",
+        "url": "https://apnews.com/article/f2311484b33c450ab16331aef6548631"
+      },
+      {
+        "label": "The Paris Review, The Art of Fiction No. 137",
+        "url": "https://www.theparisreview.org/interviews/1791/the-art-of-fiction-no-137-alice-munro"
+      },
+      {
+        "label": "Nobel Prize, Munro in her own words",
+        "url": "https://www.nobelprize.org/uploads/2018/06/munro-lecture.pdf"
+      }
+    ],
     "funFacts": [
       {
-        "kind": "A Nobel first",
-        "text": "Munro received the 2013 Nobel Prize in Literature, recognized for her contemporary short fiction.",
+        "kind": "Writing with young children",
+        "text": "Munro remembered writing while caring for her children, including working with a baby in a crib beside her.",
         "source": {
-          "label": "Nobel Prize biography",
-          "url": "https://www.nobelprize.org/prizes/literature/2013/munro/biographical/"
+          "label": "The Paris Review, The Art of Fiction No. 137",
+          "url": "https://www.theparisreview.org/interviews/1791/the-art-of-fiction-no-137-alice-munro"
         }
       },
       {
-        "kind": "Her stories returned to Ontario",
-        "text": "Wingham and the surrounding region informed the settings of many stories, including autobiographical pieces in Dear Life.",
+        "kind": "A plot could change in the writing",
+        "text": "In her Nobel interview, Munro described starting with a plan and discovering as she wrote that the story was headed somewhere else.",
         "source": {
-          "label": "Associated Press obituary",
-          "url": "https://apnews.com/article/f2311484b33c450ab16331aef6548631"
+          "label": "Nobel Prize, Munro in her own words",
+          "url": "https://www.nobelprize.org/uploads/2018/06/munro-lecture.pdf"
         }
       },
       {
-        "kind": "A first collection won a major award",
-        "text": "Dance of the Happy Shades, her first story collection, received Canada’s Governor General’s Award in 1968.",
+        "kind": "Revising a published story",
+        "text": "Munro recalled altering a paragraph of “Carried Away” for an anthology and worried that such changes could upset the rhythm she had already established.",
         "source": {
-          "label": "TIME obituary",
-          "url": "https://time.com/6977937/alice-munro-dies/"
+          "label": "The Paris Review, The Art of Fiction No. 137",
+          "url": "https://www.theparisreview.org/interviews/1791/the-art-of-fiction-no-137-alice-munro"
         }
       },
       {
-        "kind": "A painful family account",
-        "text": "After Munro’s death, her daughter Andrea Robin Skinner publicly described childhood sexual abuse by her stepfather and said Munro stayed with him after learning of the abuse. This is Skinner’s account; her stepfather was later convicted of indecent assault.",
+        "kind": "Room to work",
+        "text": "Munro said that living in a town with few other writers gave her freedom from the pressure of measuring herself against a literary scene.",
         "source": {
-          "label": "The Atlantic report on Skinner’s account",
-          "url": "https://www.theatlantic.com/politics/archive/2024/07/alice-munro-daughter-stepfather-sexual-abuse/678950/"
+          "label": "Nobel Prize, Munro in her own words",
+          "url": "https://www.nobelprize.org/uploads/2018/06/munro-lecture.pdf"
+        }
+      },
+      {
+        "kind": "A separate ending to Dear Life",
+        "text": "Munro grouped the last four pieces as “Finale,” introducing them as close to her life in feeling while allowing for factual uncertainty.",
+        "source": {
+          "label": "Penguin Random House, Dear Life reading guide",
+          "url": "https://www.penguinrandomhouse.com/books/209867/dear-life-by-alice-munro/readers-guide/"
         }
       }
     ],
-    "influenceNote": "Munro demonstrated how the short story could carry the scope, emotional depth, and temporal reach often associated with the novel."
+    "dossier": {
+      "identity": {
+        "fullName": "Alice Ann Munro, born Alice Ann Laidlaw",
+        "born": "10 July 1931, Wingham, Ontario",
+        "died": "13 May 2024",
+        "nationality": "Canadian",
+        "education": "University of Western Ontario",
+        "knownFor": "Short fiction and the 2013 Nobel Prize in Literature"
+      },
+      "concepts": [
+        {
+          "term": "Time and omission",
+          "text": "A scene set decades after the opening can supply one detail that changes how a reader understands the entire story."
+        },
+        {
+          "term": "Partial knowledge",
+          "text": "A character can be certain about a memory while seeing only one part of the event. Munro lets other versions coexist."
+        },
+        {
+          "term": "Regional detail",
+          "text": "A kitchen, shop or farm can establish a household’s resources and the work expected of each person before the story makes those expectations explicit."
+        },
+        {
+          "term": "Linked stories",
+          "text": "Returning to Del or Rose after an interval gives a life continuity while allowing individual episodes to keep their own shape."
+        }
+      ],
+      "workHighlights": "The early Ontario stories give young observers partial access to adult experience. The linked books follow Del Jordan and Rose through longer arcs. Later fiction revisits lives from several distances, while The View from Castle Rock and Dear Life ask how family records and personal memories become stories.",
+      "lifeDetails": [
+        {
+          "heading": "From Wingham to Victoria",
+          "text": "After studying at Western, Munro moved to British Columbia. She and Jim Munro founded the Victoria bookshop that still bears their name.",
+          "source": {
+            "label": "Munro’s Books, store history",
+            "url": "https://www.munrobooks.com/about-munro-s/about-munro-s"
+          }
+        },
+        {
+          "heading": "Recognition across her career",
+          "text": "Munro won three Governor General’s Awards, two Giller Prizes, the 2009 Man Booker International Prize, and the 2013 Nobel Prize in Literature.",
+          "source": {
+            "label": "Government of Canada, Alice Munro",
+            "url": "https://www.canada.ca/en/women-gender-equality/commemorations-celebrations/women-impact/arts/alice-munro.html"
+          }
+        },
+        {
+          "heading": "Andrea Robin Skinner’s account",
+          "text": "In 2024, Munro’s daughter Andrea Robin Skinner publicly wrote about being sexually abused as a child by her stepfather, Gerald Fremlin, and about Munro remaining with him after learning of the abuse. Munro’s Books and members of the family issued statements supporting Skinner.",
+          "source": {
+            "label": "Munro’s Books and family statements",
+            "url": "https://munrobooks.com/i/7600348/sitecontent/Statement_regarding_Andrea_Robin_Skinner.pdf"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "These books offer different ways into Munro’s handling of time, place and restricted choices.",
+        "works": [
+          {
+            "title": "Dance of the Happy Shades",
+            "focus": "Child observers pick up on adult rules before they can explain them."
+          },
+          {
+            "title": "Lives of Girls and Women",
+            "focus": "A linked sequence follows Del as she learns to tell stories about the town she knows."
+          },
+          {
+            "title": "Who Do You Think You Are?",
+            "focus": "Rose’s ideas about Flo and class change each time the cycle returns to her."
+          },
+          {
+            "title": "Runaway",
+            "focus": "The Juliet sequence makes the missing years between episodes part of the reading experience."
+          },
+          {
+            "title": "Dear Life",
+            "focus": "Four closing pieces give the author’s own memories a place beside the fiction."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Reading routes",
+          "items": [
+            {
+              "label": "First route",
+              "text": "Runaway → Dear Life → The Moons of Jupiter → Lives of Girls and Women → Who Do You Think You Are?"
+            },
+            {
+              "label": "In publication order",
+              "text": "Dance of the Happy Shades → Lives of Girls and Women → Something I’ve Been Meaning to Tell You → Who Do You Think You Are? → The Moons of Jupiter → The Progress of Love → Friend of My Youth → Open Secrets → The Love of a Good Woman → Hateship, Friendship, Courtship, Loveship, Marriage → Runaway → The View from Castle Rock → Too Much Happiness → Dear Life."
+            },
+            {
+              "label": "Family records and memory",
+              "text": "Friend of My Youth → The View from Castle Rock → Dear Life."
+            }
+          ]
+        },
+        {
+          "heading": "Selected editions and anthologies",
+          "items": [
+            {
+              "label": "Selected Stories (1996)",
+              "text": "A retrospective selection of stories through Open Secrets.",
+              "source": {
+                "label": "Cambridge Companion to Alice Munro, Canadian editions",
+                "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+              }
+            },
+            {
+              "label": "No Love Lost (2003)",
+              "text": "Jane Urquhart selected the stories and wrote the afterword.",
+              "source": {
+                "label": "Cambridge Companion to Alice Munro, Canadian editions",
+                "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+              }
+            },
+            {
+              "label": "Carried Away (2006)",
+              "text": "A US selection with an introduction by Margaret Atwood. “Carried Away” is also the title of an individual story in Open Secrets.",
+              "source": {
+                "label": "Penguin Random House, Alice Munro bibliography",
+                "url": "https://www.penguinrandomhouse.com/authors/21567/alice-munro/"
+              }
+            },
+            {
+              "label": "Family Furnishings (2014)",
+              "text": "A selection of later work drawn from the original collections.",
+              "source": {
+                "label": "Cambridge Companion to Alice Munro, Canadian editions",
+                "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Government of Canada, Alice Munro",
+          "url": "https://www.canada.ca/en/women-gender-equality/commemorations-celebrations/women-impact/arts/alice-munro.html"
+        },
+        {
+          "label": "Associated Press, Alice Munro obituary",
+          "url": "https://apnews.com/article/f2311484b33c450ab16331aef6548631"
+        },
+        {
+          "label": "The Paris Review, The Art of Fiction No. 137",
+          "url": "https://www.theparisreview.org/interviews/1791/the-art-of-fiction-no-137-alice-munro"
+        },
+        {
+          "label": "Nobel Prize, Munro in her own words",
+          "url": "https://www.nobelprize.org/uploads/2018/06/munro-lecture.pdf"
+        },
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "The Giller Prize, Munro’s two winning collections",
+          "url": "https://gillerprize.ca/celebrating-women-authors-who-have-won-the-scotiabank-giller-prize/"
+        }
+      ]
+    }
   },
   "Robertson Davies": {
     "born": "Born 28 August 1913 in Thamesville, Ontario, Canada · died 2 December 1995.",

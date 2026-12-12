@@ -6,19 +6,19 @@
         "name": "Alice Munro",
         "country": "Canada",
         "region": "North America",
-        "biography": "Alice Munro was a Canadian short-story writer whose precise, quietly daring fiction follows ordinary lives across years and generations.",
-        "literary_period": "20th-century and contemporary literature",
-        "literary_style": "Psychological realism, shifts in chronology, precise detail, and open-ended conclusions.",
-        "influences": "Rural Ontario, family life, modern short fiction, and the rhythms of small-town communities.",
-        "major_themes": "Memory, love, time, class, family, and the hidden turns of ordinary lives.",
-        "historical_context": "Munro wrote during a period when the short story was often treated as secondary to the novel, demonstrating its capacity for large-scale emotional and social portraits.",
-        "why_they_matter": "She transformed the modern short story through narrative compression, temporal shifts, and intimate social observation.",
-        "where_to_start": "Runaway for stories of choice and consequence; Dear Life for a late-career collection that includes autobiographical sketches."
+        "biography": "Alice Munro (1931–2024) was a Canadian writer who followed ordinary lives across decades in short fiction. Raised near Wingham, Ontario, she wrote about how work, class, family, and chance shape the choices available to people. She received the 2013 Nobel Prize in Literature.",
+        "literary_period": "Late twentieth- and early twenty-first-century Canadian literature",
+        "literary_style": "Precise domestic detail, shifts in chronology and point of view, and endings that make earlier scenes read differently.",
+        "influences": "Southwestern Ontario, family stories, regional speech, and early reading that included Hans Christian Andersen.",
+        "major_themes": "Memory and omission, class and respectability, women’s choices, aging, family loyalty, chance and consequence",
+        "historical_context": "Munro’s stories follow twentieth-century changes in work, marriage, and mobility through the lives of people in Canadian towns and rural communities. She published many stories in magazines before collecting them in books.",
+        "why_they_matter": "Munro made the short story a form capable of holding decades of change. Readers often discover that what they understood on the first page depends on who remembers it and when.",
+        "where_to_start": "Start with Runaway for mature fiction, Dear Life for her late work, or Dance of the Happy Shades for early Ontario stories."
       },
       "books": [
         {
           "title": "Runaway",
-          "description": "A collection of stories about women facing difficult choices, quiet ruptures, and the complicated pull of home.",
+          "description": "Carla’s neighbour offers her a way out of a troubled marriage. In three other stories, a chance encounter on a train sends the young teacher Juliet down a path the collection revisits at widely separated moments.",
           "genres": [
             "Literary Fiction"
           ],
@@ -27,29 +27,29 @@
             "Mind-Bending"
           ],
           "content": {
-            "about": "A story collection about love, freedom, regret, and the lives people imagine they might have lived.",
-            "story_behind": "Munro’s stories often leap forward and backward in time, letting small moments acquire new meanings as a life unfolds.",
-            "historical_context": "Published in 2004, the collection reflects Munro’s continuing focus on rural Ontario and women’s interior lives.",
-            "author_bio": "Alice Munro was a Canadian short-story writer and Nobel laureate.",
-            "atmosphere": "Quiet, intimate, and emotionally surprising.",
-            "pacing": "Measured stories with sudden shifts in time and perspective.",
-            "difficulty": "Approachable prose with subtle structural turns.",
-            "length": "Story collection."
+            "about": "Carla’s neighbour offers her a way out of a troubled marriage. In three other stories, a chance encounter on a train sends the young teacher Juliet down a path the collection revisits at widely separated moments.",
+            "story_behind": "The eight stories create suspense by shifting what readers know about a character. “Chance,” “Soon,” and “Silence” return to Juliet at different ages, letting years of her life pass between stories.",
+            "historical_context": "Winner of the 2004 Giller Prize. The original Canadian edition was issued by McClelland & Stewart / Douglas Gibson Books.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Intimate and tense",
+            "pacing": "Measured, with abrupt shifts in time",
+            "difficulty": "Moderate",
+            "length": "One volume of short fiction"
           },
           "themes": [
             {
-              "theme": "Choice and consequence",
-              "description": "A decision that looks small in the moment can redirect an entire life."
+              "theme": "Escape and attachment",
+              "description": "Carla’s chance to leave makes the obligations and fears that bind her visible."
             },
             {
-              "theme": "Home and escape",
-              "description": "The stories examine both the desire to leave and the ties that pull people back."
+              "theme": "Chance and consequence",
+              "description": "Juliet’s encounter on a train starts a chain of choices whose effects emerge across decades."
             }
           ]
         },
         {
           "title": "Dear Life",
-          "description": "Munro’s final story collection moves between invented lives and four autobiographical pieces that revisit the places and relationships of her childhood.",
+          "description": "Munro’s final collection of new stories follows characters whose futures turn on ordinary encounters. Its closing group, “Finale,” takes up childhood, family, illness, and the remembered landscape around Wingham.",
           "genres": [
             "Literary Fiction"
           ],
@@ -57,29 +57,29 @@
             "Emotional"
           ],
           "content": {
-            "about": "A late collection about memory, family, aging, and how a life becomes a story.",
-            "story_behind": "The book closes with four pieces Munro called “not quite stories,” drawing directly on childhood and family memories.",
-            "historical_context": "Published in 2012, it was her last collection of new stories.",
-            "author_bio": "Alice Munro was a Canadian short-story writer whose work often returned to rural Ontario.",
-            "atmosphere": "Reflective, lucid, and quietly moving.",
-            "pacing": "Stories move through time by association rather than strict chronology.",
-            "difficulty": "Accessible prose with emotional and temporal complexity.",
-            "length": "Story collection."
+            "about": "Munro’s final collection of new stories follows characters whose futures turn on ordinary encounters. Its closing group, “Finale,” takes up childhood, family, illness, and the remembered landscape around Wingham.",
+            "story_behind": "The four pieces in “Finale” draw openly on Munro’s memories. The preceding stories also move between past and present, but the closing pieces ask readers to think directly about what memory changes.",
+            "historical_context": "The publisher’s guide discusses Munro’s note to “Finale,” which distinguishes its autobiographical feeling from strict factual reconstruction.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Spare and reflective",
+            "pacing": "Associative, with leaps between periods",
+            "difficulty": "Moderate",
+            "length": "One volume of short fiction"
           },
           "themes": [
             {
               "theme": "Memory and invention",
-              "description": "The book lets remembered experience sit beside fiction without making the boundary simple."
+              "description": "The closing pieces hold onto the emotional force of moments even where exact details are uncertain."
             },
             {
-              "theme": "Family and time",
-              "description": "Childhood relationships are reconsidered from the distance of later life."
+              "theme": "Aging and family",
+              "description": "Adult narrators return to childhood relationships with knowledge they lacked at the time."
             }
           ]
         },
         {
           "title": "The Moons of Jupiter",
-          "description": "A celebrated collection of stories follows people through family change, aging, romance, and the uneasy work of understanding one another.",
+          "description": "Eleven stories follow people whose loyalties change with age. In the title story, a writer visits her father in a Toronto hospital and later goes to a planetarium as she waits for news about him.",
           "genres": [
             "Literary Fiction"
           ],
@@ -87,23 +87,356 @@
             "Emotional"
           ],
           "content": {
-            "about": "A story collection about relationships, time, and the fragile ways people make sense of each other.",
-            "story_behind": "The title story follows a daughter visiting her aging father in hospital and uses a view of Jupiter’s moons to widen a family conversation.",
-            "historical_context": "First published in 1982, the book helped consolidate Munro’s international reputation.",
-            "author_bio": "Alice Munro was a Canadian short-story writer and Nobel laureate.",
-            "atmosphere": "Patient, domestic, and quietly expansive.",
-            "pacing": "Varied; each story builds toward a shift in understanding.",
-            "difficulty": "Approachable language, with subtle emotional turns.",
-            "length": "Story collection."
+            "about": "Eleven stories follow people whose loyalties change with age. In the title story, a writer visits her father in a Toronto hospital and later goes to a planetarium as she waits for news about him.",
+            "story_behind": "The stories give substantial attention to middle and later life. In the title story, the planetarium introduces a scale of time and distance that changes how the narrator thinks about her father.",
+            "historical_context": "First issued in Canada by Macmillan in 1982. The Cambridge Companion includes a chapter devoted to rereading this collection.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Patient and quietly expansive",
+            "pacing": "Varies by story, with changes in perspective",
+            "difficulty": "Moderate",
+            "length": "One volume of short fiction"
           },
           "themes": [
             {
               "theme": "Generational distance",
-              "description": "Parents and children struggle to see each other clearly."
+              "description": "A routine hospital visit exposes what parents and adult children still misunderstand about each other."
             },
             {
-              "theme": "The ordinary and the cosmic",
-              "description": "Small domestic scenes open onto questions of time and scale."
+              "theme": "Intimacy and scale",
+              "description": "Astronomical distance offers the narrator another way to think about a particular family worry."
+            }
+          ]
+        },
+        {
+          "title": "Dance of the Happy Shades",
+          "description": "Children and teenagers encounter adult secrets and rules they are only beginning to understand. The collection moves from a fox farm in “Boys and Girls” to a piano recital in the title story.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Children and teenagers encounter adult secrets and rules they are only beginning to understand. The collection moves from a fox farm in “Boys and Girls” to a piano recital in the title story.",
+            "story_behind": "A young observer often notices what adults overlook while missing some of the history behind it. Household chores, a sales route, and a recital carry the social weight.",
+            "historical_context": "Munro’s debut won the 1968 Governor General’s Award. In The Paris Review she recalled writing its stories across roughly fifteen years.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Wry and observant",
+            "pacing": "Compact individual stories",
+            "difficulty": "Accessible to moderate",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Gender and work",
+              "description": "A child discovers how apparently ordinary assignments divide the work considered appropriate for boys and girls."
+            },
+            {
+              "theme": "Class and belonging",
+              "description": "Who gets heard in a neighbourhood can depend on money, property and reputation."
+            }
+          ]
+        },
+        {
+          "title": "Lives of Girls and Women",
+          "description": "Del Jordan grows up listening to family stories, testing what she has been taught about religion and desire, and wondering what kind of life she might make as a writer.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Del Jordan grows up listening to family stories, testing what she has been taught about religion and desire, and wondering what kind of life she might make as a writer.",
+            "story_behind": "Each episode is shaped like a story, while the sequence tracks Del’s widening attention. As she grows older, her account of Jubilee becomes less certain and more attentive to other lives.",
+            "historical_context": "Often published and discussed as Munro’s only novel. Its episodes also make it a central example of her linked fiction.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Curious and unsentimental",
+            "pacing": "Episodic, with cumulative development",
+            "difficulty": "Moderate",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Women’s choices",
+              "description": "Del observes how religion, family and reputation limit what people expect women to want."
+            },
+            {
+              "theme": "Learning to write",
+              "description": "Her ambitions change as she discovers how much a familiar town still conceals."
+            }
+          ]
+        },
+        {
+          "title": "Who Do You Think You Are?",
+          "description": "Rose grows up poor with her stepmother Flo, leaves home to study, and enters relationships that sharpen her awareness of class. Later stories return to earlier experiences from new vantage points.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Rose grows up poor with her stepmother Flo, leaves home to study, and enters relationships that sharpen her awareness of class. Later stories return to earlier experiences from new vantage points.",
+            "story_behind": "The gaps between episodes let Rose change without explaining each transition. Flo keeps reappearing in Rose’s life and memories as both a source of friction and a measure of how far Rose has moved.",
+            "historical_context": "Winner of the 1978 Governor General’s Award. Knopf published the US edition as The Beggar Maid: Stories of Flo and Rose in 1979.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Sharp, funny, and uneasy",
+            "pacing": "Large gaps between episodes",
+            "difficulty": "Moderate",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Class and shame",
+              "description": "Rose learns that leaving poverty does not change how easily other people can make her feel out of place."
+            },
+            {
+              "theme": "Family memory",
+              "description": "Rose’s changing view of Flo complicates her account of childhood."
+            }
+          ]
+        },
+        {
+          "title": "The Progress of Love",
+          "description": "The title story moves from a daughter’s bereavement into stories about her mother and grandmother. Elsewhere, acts of loyalty and resentment change meaning as people retell them.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "The title story moves from a daughter’s bereavement into stories about her mother and grandmother. Elsewhere, acts of loyalty and resentment change meaning as people retell them.",
+            "story_behind": "A narrator may confidently describe a scene received from someone else. Changes in who is telling the story make the reader reconsider what actually happened and what a person needs to believe.",
+            "historical_context": "Winner of Munro’s third Governor General’s Award for fiction, in 1986.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Intimate and uneasy",
+            "pacing": "Layered recollections that change direction late",
+            "difficulty": "Moderate to demanding",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Inherited memory",
+              "description": "Stories passed between generations can acquire the vividness of firsthand experience."
+            },
+            {
+              "theme": "Family loyalty",
+              "description": "How a character remembers the past may depend on whom they want to protect."
+            }
+          ]
+        },
+        {
+          "title": "Friend of My Youth",
+          "description": "A daughter tries to piece together her mother’s earlier life and her connection to a strict religious community. Other stories revisit friendships, marriages, and rivalries that have outlasted their original circumstances.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A daughter tries to piece together her mother’s earlier life and her connection to a strict religious community. Other stories revisit friendships, marriages, and rivalries that have outlasted their original circumstances.",
+            "story_behind": "In the title story the mother’s account and the daughter’s reconstruction offer different versions of the same people. Each version reflects the teller’s own needs.",
+            "historical_context": "The collection won Ontario’s Trillium Award for fiction and was a finalist for the Governor General’s Award.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Reflective and quietly unsettled",
+            "pacing": "Moves through several layers of recollection",
+            "difficulty": "Moderate",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Mothers and daughters",
+              "description": "Trying to understand her mother exposes the limits of the narrator’s own perspective."
+            },
+            {
+              "theme": "Faith and community",
+              "description": "Religious commitments shape how events are interpreted and which accounts are passed on."
+            }
+          ]
+        },
+        {
+          "title": "Open Secrets",
+          "description": "A young woman vanishes on a hiking trip in the title story, and competing accounts circulate in the town. The collection also includes letters, long absences, and secrets sustained across generations.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Dark"
+          ],
+          "content": {
+            "about": "A young woman vanishes on a hiking trip in the title story, and competing accounts circulate in the town. The collection also includes letters, long absences, and secrets sustained across generations.",
+            "story_behind": "Munro borrows the questions of a mystery story and leaves the evidence uneven. Point of view matters because what one person sees can become something quite different by the time it reaches another.",
+            "historical_context": "The collection won the W. H. Smith Book Award. The publisher’s guide discusses its unusual points of view and long time spans.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Dark and open-ended",
+            "pacing": "Long time spans, with information arriving out of order",
+            "difficulty": "Demanding",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Rumour and evidence",
+              "description": "A community builds stories around events it only partly understands."
+            },
+            {
+              "theme": "Absence and uncertainty",
+              "description": "Questions can remain open even after the emotional consequences become clear."
+            }
+          ]
+        },
+        {
+          "title": "The Love of a Good Woman",
+          "description": "Boys discover a local optometrist’s body in the title story. The discovery is one beginning for a collection about what people know, what they suspect, and what they can bear to say.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Boys discover a local optometrist’s body in the title story. The discovery is one beginning for a collection about what people know, what they suspect, and what they can bear to say.",
+            "story_behind": "The title story distributes knowledge among children, neighbours and caregivers. Its mystery moves into the ordinary work of care, where knowing something may create an obligation to act.",
+            "historical_context": "Winner of the 1998 Giller Prize, the first of Munro’s two wins.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Tense and morally unsettled",
+            "pacing": "Slow accumulation across changes of viewpoint",
+            "difficulty": "Moderate to demanding",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Knowledge and obligation",
+              "description": "What a person learns can leave them with competing ethical duties."
+            },
+            {
+              "theme": "Care and secrecy",
+              "description": "The apparent privacy of domestic care makes it possible for some stories to stay hidden."
+            }
+          ]
+        },
+        {
+          "title": "Hateship, Friendship, Courtship, Loveship, Marriage",
+          "description": "A practical joke sends a housekeeper into a correspondence and journey she takes seriously. In other stories, aging, desire, and illness put apparently settled relationships under pressure.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A practical joke sends a housekeeper into a correspondence and journey she takes seriously. In other stories, aging, desire, and illness put apparently settled relationships under pressure.",
+            "story_behind": "Munro lets cruel intentions and unexpected outcomes coexist. The title story’s letters give several characters incompatible ideas of what is about to happen.",
+            "historical_context": "Sarah Polley adapted “The Bear Came Over the Mountain” as Away from Her, which premiered in 2006.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Tender, dryly funny, and uneasy",
+            "pacing": "Measured, with sharp changes in expectation",
+            "difficulty": "Moderate",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Desire and deception",
+              "description": "A joke depends on a narrow idea of what someone else can want or do."
+            },
+            {
+              "theme": "Care and aging",
+              "description": "Illness and faltering memory change the obligations people feel toward partners."
+            }
+          ]
+        },
+        {
+          "title": "The View from Castle Rock",
+          "description": "Munro follows her paternal ancestors from Scotland toward Canada and later generations into the places she knew growing up. Family records provide some of the starting points for imagined lives.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Munro follows her paternal ancestors from Scotland toward Canada and later generations into the places she knew growing up. Family records provide some of the starting points for imagined lives.",
+            "story_behind": "The book moves from genealogical materials and migration stories toward memories closer to Munro’s own experience. Gaps in the record are part of what the book asks readers to notice.",
+            "historical_context": "First published in 2006. Its treatment of life writing is discussed in the Cambridge Companion.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Searching and reflective",
+            "pacing": "Generational, from ancestry toward personal memory",
+            "difficulty": "Moderate to demanding",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Migration and inheritance",
+              "description": "Movement across the Atlantic helps shape which family stories later generations tell."
+            },
+            {
+              "theme": "Evidence and imagination",
+              "description": "Documented facts and fictional scenes have different roles in making a past legible."
+            }
+          ]
+        },
+        {
+          "title": "Too Much Happiness",
+          "description": "The title story follows the Russian mathematician and writer Sofia Kovalevskaya in nineteenth-century Europe. The other stories approach family, sexuality, aging, and sudden violence from widely different settings.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Dark"
+          ],
+          "content": {
+            "about": "The title story follows the Russian mathematician and writer Sofia Kovalevskaya in nineteenth-century Europe. The other stories approach family, sexuality, aging, and sudden violence from widely different settings.",
+            "story_behind": "The historically grounded title story extends Munro’s attention to the private costs of public ambition. Its larger geographical range sits alongside intimate contemporary narratives.",
+            "historical_context": "Published in 2009, four years before the Nobel Prize and before Munro’s final collection, Dear Life.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Widely varied, often unsettling",
+            "pacing": "Measured stories with sudden ruptures; an expansive title story",
+            "difficulty": "Moderate",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Intellectual independence",
+              "description": "Kovalevskaya’s work depends on access to institutions that limit women’s participation."
+            },
+            {
+              "theme": "Violence and aftermath",
+              "description": "Several stories concentrate on how characters live with the effects of an abrupt rupture."
+            }
+          ]
+        },
+        {
+          "title": "Something I’ve Been Meaning to Tell You",
+          "description": "Thirteen stories follow sisters, mothers, daughters, friends, and former partners reckoning with shared histories. Confidences and withheld remarks can carry consequences long after the moment for speaking has passed.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Thirteen stories follow sisters, mothers, daughters, friends, and former partners reckoning with shared histories. Confidences and withheld remarks can carry consequences long after the moment for speaking has passed.",
+            "story_behind": "Between Munro’s two early linked books, this collection shifts among independent lives. Stories such as “Material” and “The Ottawa Valley” ask how much of someone else’s life a narrator can make into a story.",
+            "historical_context": "The original Canadian volume was published in 1974 under the subtitle Thirteen Stories.",
+            "author_bio": "Alice Munro was a Canadian short story writer and the 2013 Nobel laureate in literature.",
+            "atmosphere": "Direct, intimate, and sharply observant",
+            "pacing": "Varied across thirteen independent stories",
+            "difficulty": "Moderate",
+            "length": "One volume of short fiction"
+          },
+          "themes": [
+            {
+              "theme": "Silence and disclosure",
+              "description": "A withheld remark can protect a relationship or keep an injury in place."
+            },
+            {
+              "theme": "Ownership of a story",
+              "description": "A narrator’s authority to tell another person’s experience becomes part of the subject."
             }
           ]
         }

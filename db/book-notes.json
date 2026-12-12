@@ -2771,88 +2771,164 @@
     ]
   },
   "Runaway": {
-    "synopsis": "A collection of stories follows characters facing decisions that send their lives in unexpected directions.",
-    "titleNote": {
-      "text": "The title story follows a runaway goat, but the word also describes people who try to flee a role, relationship, or past.",
-      "source": {
-        "label": "The New Yorker story text",
-        "url": "https://www.newyorker.com/magazine/2003/08/11/runaway-4"
-      }
+    "synopsis": "Carla’s neighbour offers her a way out of a troubled marriage. In three other stories, a chance encounter on a train sends the young teacher Juliet down a path the collection revisits at widely separated moments.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2004 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English",
+        "firstEditionIsbn": "9780771065064"
+      },
+      "setting": "Rural Ontario and other Canadian settings",
+      "distinctiveForm": "The eight stories create suspense by shifting what readers know about a character. “Chance,” “Soon,” and “Silence” return to Juliet at different ages, letting years of her life pass between stories.",
+      "reception": "Winner of the 2004 Giller Prize. The original Canadian edition was issued by McClelland & Stewart / Douglas Gibson Books.",
+      "readingNote": "Read the three Juliet stories in sequence. Notice which details return and how much you have to infer from the time between them.",
+      "suggestedTags": [
+        "Short story collection",
+        "Escape and attachment",
+        "Chance and consequence"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "The Giller Prize, Munro’s two winning collections",
+          "url": "https://gillerprize.ca/celebrating-women-authors-who-have-won-the-scotiabank-giller-prize/"
+        }
+      ]
     },
     "quote": {
-      "text": "Carla heard the car coming before it topped",
-      "attribution": "Opening words of the title story",
+      "text": "Carla heard the car coming before it topped the little rise in the road",
+      "attribution": "Alice Munro, “Runaway”",
+      "note": "The New Yorker, August 11, 2003 issue, opening sentence (excerpt).",
       "source": {
-        "label": "The New Yorker story text",
+        "label": "The New Yorker, story text",
         "url": "https://www.newyorker.com/magazine/2003/08/11/runaway-4"
+      },
+      "edition": {
+        "description": "The New Yorker, August 11, 2003 issue, opening sentence (excerpt).",
+        "locator": "Opening sentence"
       }
     },
-    "notes": [
-      {
-        "label": "A story collection with a recurring runaway",
-        "text": "The title story’s goat becomes a focal point for its characters’ choices and loyalties.",
-        "source": {
-          "label": "The New Yorker",
-          "url": "https://www.newyorker.com/magazine/2003/08/11/runaway"
-        }
+    "titleNote": {
+      "text": "In the title story both Carla and a missing goat give the word a concrete meaning. Its echo through the collection draws attention to what characters think they can leave behind.",
+      "source": {
+        "label": "The New Yorker, story text",
+        "url": "https://www.newyorker.com/magazine/2003/08/11/runaway-4"
       }
-    ]
+    }
   },
   "Dear Life": {
-    "synopsis": "Munro’s final collection combines short fiction with four autobiographical pieces about family and childhood.",
-    "titleNote": {
-      "text": "The title names the book’s final autobiographical sequence, in which Munro looks directly at the life behind the stories.",
-      "source": {
-        "label": "Dawn review of Dear Life",
-        "url": "https://www.dawn.com/news/1020004/review-of-alice-munros-dear-life"
-      }
+    "synopsis": "Munro’s final collection of new stories follows characters whose futures turn on ordinary encounters. Its closing group, “Finale,” takes up childhood, family, illness, and the remembered landscape around Wingham.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2012 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Short story collection with autobiographical sketches",
+        "language": "English"
+      },
+      "setting": "Ontario towns and other Canadian settings, across the twentieth century",
+      "distinctiveForm": "The four pieces in “Finale” draw openly on Munro’s memories. The preceding stories also move between past and present, but the closing pieces ask readers to think directly about what memory changes.",
+      "reception": "The publisher’s guide discusses Munro’s note to “Finale,” which distinguishes its autobiographical feeling from strict factual reconstruction.",
+      "readingNote": "Read “Finale” after the fiction. Compare how “The Eye” and “Dear Life” handle memories the narrator can only partly recover.",
+      "suggestedTags": [
+        "Short story collection with autobiographical sketches",
+        "Memory and invention",
+        "Aging and family"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "Penguin Random House, Dear Life reading guide",
+          "url": "https://www.penguinrandomhouse.com/books/209867/dear-life-by-alice-munro/readers-guide/"
+        }
+      ]
     },
     "quote": {
-      "text": "On the bench outside the station I sat and waited",
-      "attribution": "Opening of “Amundsen”",
+      "text": "On the bench outside the station, I sat and waited.",
+      "attribution": "Alice Munro, “Amundsen”",
+      "note": "The New Yorker, August 27, 2012 issue, opening sentence.",
       "source": {
-        "label": "Dawn review of Dear Life",
-        "url": "https://www.dawn.com/news/1020004/review-of-alice-munros-dear-life"
+        "label": "The New Yorker, story text",
+        "url": "https://www.newyorker.com/magazine/2012/08/27/amundsen"
+      },
+      "edition": {
+        "description": "The New Yorker, August 27, 2012 issue, opening sentence.",
+        "locator": "Opening sentence"
       }
     },
-    "notes": [
-      {
-        "label": "Munro’s final collection",
-        "text": "The 2012 book was Munro’s final story collection; its last four pieces are autobiographical sketches.",
-        "source": {
-          "label": "Associated Press",
-          "url": "https://apnews.com/article/f2311484b33c450ab16331aef6548631"
-        }
+    "titleNote": {
+      "text": "“Dear Life” names both the collection and the prose piece that closes “Finale.” Its place at the end gives it a different weight from the title of an individual story.",
+      "source": {
+        "label": "Penguin Random House, Dear Life reading guide",
+        "url": "https://www.penguinrandomhouse.com/books/209867/dear-life-by-alice-munro/readers-guide/"
       }
-    ]
+    }
   },
   "The Moons of Jupiter": {
-    "synopsis": "A collection of stories explores family relationships, aging, romance, and the ways people revise their understanding of one another.",
-    "titleNote": {
-      "text": "The title story takes its name from Jupiter’s moons, seen by a father and daughter during a hospital visit; their cosmic scale gives a family conversation new perspective.",
-      "source": {
-        "label": "The New Yorker story text",
-        "url": "https://www.newyorker.com/magazine/1978/05/22/the-moons-of-jupiter"
-      }
+    "synopsis": "Eleven stories follow people whose loyalties change with age. In the title story, a writer visits her father in a Toronto hospital and later goes to a planetarium as she waits for news about him.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1982 (Canada)",
+        "firstPublisher": "Macmillan of Canada, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English"
+      },
+      "setting": "Toronto, rural Ontario, and other Canadian settings",
+      "distinctiveForm": "The stories give substantial attention to middle and later life. In the title story, the planetarium introduces a scale of time and distance that changes how the narrator thinks about her father.",
+      "reception": "First issued in Canada by Macmillan in 1982. The Cambridge Companion includes a chapter devoted to rereading this collection.",
+      "readingNote": "Start with the title story or “The Turkey Season.” Notice how objects and places carry part of a relationship’s history before it is explained.",
+      "suggestedTags": [
+        "Short story collection",
+        "Generational distance",
+        "Intimacy and scale"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "Cambridge Companion to Alice Munro",
+          "url": "https://www.cambridge.org/core/books/cambridge-companion-to-alice-munro/294C9ABE6B5B3DB7D2D0AC07899FDEE2"
+        }
+      ]
     },
     "quote": {
-      "text": "I found my father in the heart wing",
-      "attribution": "Opening sentence of the title story",
+      "text": "I found my father in the heart wing, on the eighth floor of Toronto General Hospital.",
+      "attribution": "Alice Munro, “The Moons of Jupiter”",
+      "note": "The New Yorker, May 22, 1978 issue, opening sentence.",
       "source": {
-        "label": "The New Yorker story text",
+        "label": "The New Yorker, story text",
         "url": "https://www.newyorker.com/magazine/1978/05/22/the-moons-of-jupiter"
+      },
+      "edition": {
+        "description": "The New Yorker, May 22, 1978 issue, opening sentence.",
+        "locator": "Opening sentence"
       }
     },
-    "notes": [
-      {
-        "label": "A story and a scientific image",
-        "text": "The title story brings a father and daughter to a Toronto hospital, where a conversation about Jupiter’s moons opens a larger reflection.",
-        "source": {
-          "label": "Nobel Prize bibliography",
-          "url": "https://www.nobelprize.org/prizes/literature/2013/munro/biographical/"
-        }
+    "titleNote": {
+      "text": "The title image comes from the narrator’s visit to a planetarium while her father is in hospital. She later talks to him about Jupiter’s moons.",
+      "source": {
+        "label": "The New Yorker, story text",
+        "url": "https://www.newyorker.com/magazine/1978/05/22/the-moons-of-jupiter"
       }
-    ]
+    }
   },
   "Fifth Business": {
     "synopsis": "Dunstan Ramsay recounts how an accident in a small Ontario town shaped his life and the lives around him.",
@@ -20823,6 +20899,440 @@
           ]
         }
       ]
+    }
+  },
+  "Dance of the Happy Shades": {
+    "synopsis": "Children and teenagers encounter adult secrets and rules they are only beginning to understand. The collection moves from a fox farm in “Boys and Girls” to a piano recital in the title story.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1968 (Canada)",
+        "firstPublisher": "Ryerson Press, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English"
+      },
+      "setting": "Small towns, farms, and the outskirts of towns in Ontario",
+      "distinctiveForm": "A young observer often notices what adults overlook while missing some of the history behind it. Household chores, a sales route, and a recital carry the social weight.",
+      "reception": "Munro’s debut won the 1968 Governor General’s Award. In The Paris Review she recalled writing its stories across roughly fifteen years.",
+      "readingNote": "Pair “Boys and Girls” with “The Shining Houses.” Watch how what counts as useful work varies with gender, age, and who owns the land.",
+      "suggestedTags": [
+        "Short story collection",
+        "Gender and work",
+        "Class and belonging",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "Government of Canada, Alice Munro",
+          "url": "https://www.canada.ca/en/women-gender-equality/commemorations-celebrations/women-impact/arts/alice-munro.html"
+        }
+      ],
+      "quotationTarget": "“Boys and Girls,” early descriptions of work on the farm, or “The Shining Houses,” the neighbourhood discussion.",
+      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+    }
+  },
+  "Lives of Girls and Women": {
+    "synopsis": "Del Jordan grows up listening to family stories, testing what she has been taught about religion and desire, and wondering what kind of life she might make as a writer.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1971 (Canada)",
+        "firstPublisher": "McGraw-Hill Ryerson, Toronto",
+        "genreForm": "Linked story sequence / coming-of-age novel",
+        "language": "English"
+      },
+      "setting": "Jubilee, a fictional Ontario town",
+      "distinctiveForm": "Each episode is shaped like a story, while the sequence tracks Del’s widening attention. As she grows older, her account of Jubilee becomes less certain and more attentive to other lives.",
+      "reception": "Often published and discussed as Munro’s only novel. Its episodes also make it a central example of her linked fiction.",
+      "readingNote": "Read in order. Compare the kinds of lives Del imagines for herself with the ones she learns to notice around her.",
+      "suggestedTags": [
+        "Linked story sequence / coming-of-age novel",
+        "Women’s choices",
+        "Learning to write",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "The Guardian, a brief survey of Munro’s short fiction",
+          "url": "https://www.theguardian.com/books/2011/nov/11/brief-survey-short-story-alice-munro"
+        }
+      ],
+      "quotationTarget": "“Epilogue: The Photographer,” Del’s description of lives in Jubilee. The Guardian identifies the passage without print pagination.",
+      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+    }
+  },
+  "Who Do You Think You Are?": {
+    "synopsis": "Rose grows up poor with her stepmother Flo, leaves home to study, and enters relationships that sharpen her awareness of class. Later stories return to earlier experiences from new vantage points.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1978 (Canada)",
+        "firstPublisher": "Macmillan of Canada, Toronto",
+        "genreForm": "Linked short story cycle",
+        "language": "English"
+      },
+      "setting": "Fictional Hanratty, Ontario, and the places Rose lives after leaving",
+      "distinctiveForm": "The gaps between episodes let Rose change without explaining each transition. Flo keeps reappearing in Rose’s life and memories as both a source of friction and a measure of how far Rose has moved.",
+      "reception": "Winner of the 1978 Governor General’s Award. Knopf published the US edition as The Beggar Maid: Stories of Flo and Rose in 1979.",
+      "readingNote": "Begin with “Royal Beatings,” then read the cycle in order. Notice when Rose tells a story about home for someone else’s benefit.",
+      "suggestedTags": [
+        "Linked short story cycle",
+        "Class and shame",
+        "Family memory",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "CanLit Guides, editions of the Rose and Flo stories",
+          "url": "https://canlitguides.ca/nadine-fladd/an-introduction-to-the-short-story-in-canada-reading-alice-munros-who-do-you-think-you-are/activities-and-resources-on-the-short-story/"
+        }
+      ],
+      "titleVariants": [
+        {
+          "title": "The Beggar Maid: Stories of Flo and Rose",
+          "market": "United States",
+          "publisher": "Alfred A. Knopf",
+          "year": 1979
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Alternate title",
+          "items": [
+            {
+              "label": "The Beggar Maid: Stories of Flo and Rose",
+              "text": "United States · Alfred A. Knopf · 1979. The Canadian edition appeared as Who Do You Think You Are? in 1978.",
+              "source": {
+                "label": "CanLit Guides, editions of the Rose and Flo stories",
+                "url": "https://canlitguides.ca/nadine-fladd/an-introduction-to-the-short-story-in-canada-reading-alice-munros-who-do-you-think-you-are/activities-and-resources-on-the-short-story/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "text": "Royal beating. That was Flo’s promise. You are going to get one Royal Beating.",
+      "attribution": "Alice Munro, “Royal Beatings”",
+      "note": "Vintage UK, 2021 reissue, ISBN 9780099458357. Opening paragraph, publisher sample PDF p. 12.",
+      "source": {
+        "label": "Penguin Books UK, edition sample",
+        "url": "https://cdn.penguin.co.uk/dam-assets/books/9781529115451/9781529115451-sample.pdf#page=12"
+      },
+      "edition": {
+        "description": "Vintage UK, 2021 reissue, ISBN 9780099458357. Opening paragraph, publisher sample PDF p. 12.",
+        "locator": "Opening paragraph, sample PDF page 12",
+        "isbn": "9780099458357"
+      }
+    },
+    "titleNote": {
+      "text": "The Canadian title echoes a rebuke about stepping outside one’s place. The US title points to the story about Rose’s courtship and the class assumptions within it.",
+      "source": {
+        "label": "CanLit Guides, editions of the Rose and Flo stories",
+        "url": "https://canlitguides.ca/nadine-fladd/an-introduction-to-the-short-story-in-canada-reading-alice-munros-who-do-you-think-you-are/activities-and-resources-on-the-short-story/"
+      }
+    }
+  },
+  "The Progress of Love": {
+    "synopsis": "The title story moves from a daughter’s bereavement into stories about her mother and grandmother. Elsewhere, acts of loyalty and resentment change meaning as people retell them.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1986 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English"
+      },
+      "setting": "Rural Ontario and other Canadian settings",
+      "distinctiveForm": "A narrator may confidently describe a scene received from someone else. Changes in who is telling the story make the reader reconsider what actually happened and what a person needs to believe.",
+      "reception": "Winner of Munro’s third Governor General’s Award for fiction, in 1986.",
+      "readingNote": "Follow who supplies each remembered scene in the title story. A contradiction can reveal as much about a family as a settled account would.",
+      "suggestedTags": [
+        "Short story collection",
+        "Inherited memory",
+        "Family loyalty",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "Cambridge Companion to Alice Munro, chronology",
+          "url": "https://assets.cambridge.org/97811070/93270/frontmatter/9781107093270_frontmatter.pdf"
+        }
+      ],
+      "quotationTarget": "“The Progress of Love,” the narrator’s account of her mother’s childhood recollection.",
+      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+    }
+  },
+  "Friend of My Youth": {
+    "synopsis": "A daughter tries to piece together her mother’s earlier life and her connection to a strict religious community. Other stories revisit friendships, marriages, and rivalries that have outlasted their original circumstances.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1990 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English"
+      },
+      "setting": "Ontario and other North American settings",
+      "distinctiveForm": "In the title story the mother’s account and the daughter’s reconstruction offer different versions of the same people. Each version reflects the teller’s own needs.",
+      "reception": "The collection won Ontario’s Trillium Award for fiction and was a finalist for the Governor General’s Award.",
+      "readingNote": "Read the title story with an eye to quotation and retelling. Ask who could have witnessed each scene and where imagination takes over.",
+      "suggestedTags": [
+        "Short story collection",
+        "Mothers and daughters",
+        "Faith and community",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "Cambridge Companion to Alice Munro, chronology",
+          "url": "https://assets.cambridge.org/97811070/93270/frontmatter/9781107093270_frontmatter.pdf"
+        }
+      ],
+      "quotationTarget": "“Friend of My Youth,” the opening dream and the approach to the mother’s story.",
+      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+    }
+  },
+  "Open Secrets": {
+    "synopsis": "A young woman vanishes on a hiking trip in the title story, and competing accounts circulate in the town. The collection also includes letters, long absences, and secrets sustained across generations.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1994 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English"
+      },
+      "setting": "Small-town Ontario and settings farther afield",
+      "distinctiveForm": "Munro borrows the questions of a mystery story and leaves the evidence uneven. Point of view matters because what one person sees can become something quite different by the time it reaches another.",
+      "reception": "The collection won the W. H. Smith Book Award. The publisher’s guide discusses its unusual points of view and long time spans.",
+      "readingNote": "Try “Carried Away” alongside the title story. Keep track of what a character sees, what they infer, and what comes from somebody else.",
+      "suggestedTags": [
+        "Short story collection",
+        "Rumour and evidence",
+        "Absence and uncertainty",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "Penguin Random House, Open Secrets reading guide",
+          "url": "https://www.penguinrandomhouse.com/books/118614/open-secrets-by-alice-munro/9780307814616/readers-guide/"
+        }
+      ],
+      "quotationTarget": "“Open Secrets,” the hiking group’s early account of the disappearance.",
+      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+    }
+  },
+  "The Love of a Good Woman": {
+    "synopsis": "Boys discover a local optometrist’s body in the title story. The discovery is one beginning for a collection about what people know, what they suspect, and what they can bear to say.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1998 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English"
+      },
+      "setting": "Ontario communities and other settings",
+      "distinctiveForm": "The title story distributes knowledge among children, neighbours and caregivers. Its mystery moves into the ordinary work of care, where knowing something may create an obligation to act.",
+      "reception": "Winner of the 1998 Giller Prize, the first of Munro’s two wins.",
+      "readingNote": "Read the opening inventory and discovery closely. Reconsider why those objects are described once the story changes perspective.",
+      "suggestedTags": [
+        "Short story collection",
+        "Knowledge and obligation",
+        "Care and secrecy",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "The Giller Prize, Munro’s two winning collections",
+          "url": "https://gillerprize.ca/celebrating-women-authors-who-have-won-the-scotiabank-giller-prize/"
+        }
+      ],
+      "quotationTarget": "“The Love of a Good Woman,” the museum display and the boys’ discovery.",
+      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+    }
+  },
+  "Hateship, Friendship, Courtship, Loveship, Marriage": {
+    "synopsis": "A practical joke sends a housekeeper into a correspondence and journey she takes seriously. In other stories, aging, desire, and illness put apparently settled relationships under pressure.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2001 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English"
+      },
+      "setting": "Small-town Ontario, western Canada, and other settings",
+      "distinctiveForm": "Munro lets cruel intentions and unexpected outcomes coexist. The title story’s letters give several characters incompatible ideas of what is about to happen.",
+      "reception": "Sarah Polley adapted “The Bear Came Over the Mountain” as Away from Her, which premiered in 2006.",
+      "readingNote": "Start with the title story and then read “The Bear Came Over the Mountain.” Compare the weight a promise carries in each.",
+      "suggestedTags": [
+        "Short story collection",
+        "Desire and deception",
+        "Care and aging",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "Associated Press, Alice Munro obituary",
+          "url": "https://apnews.com/article/f2311484b33c450ab16331aef6548631"
+        }
+      ],
+      "quotationTarget": "The title story’s forged correspondence, or the opening of “The Bear Came Over the Mountain.”",
+      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+    }
+  },
+  "The View from Castle Rock": {
+    "synopsis": "Munro follows her paternal ancestors from Scotland toward Canada and later generations into the places she knew growing up. Family records provide some of the starting points for imagined lives.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2006 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Linked stories / family-history fiction",
+        "language": "English"
+      },
+      "setting": "The Scottish Borders, the Atlantic crossing, and Ontario",
+      "distinctiveForm": "The book moves from genealogical materials and migration stories toward memories closer to Munro’s own experience. Gaps in the record are part of what the book asks readers to notice.",
+      "reception": "First published in 2006. Its treatment of life writing is discussed in the Cambridge Companion.",
+      "readingNote": "Begin with “No Advantages.” Notice when the narrator can point to a record and when she has to imagine a conversation or motive.",
+      "suggestedTags": [
+        "Linked stories / family-history fiction",
+        "Migration and inheritance",
+        "Evidence and imagination",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "Cambridge Companion to Alice Munro",
+          "url": "https://www.cambridge.org/core/books/cambridge-companion-to-alice-munro/294C9ABE6B5B3DB7D2D0AC07899FDEE2"
+        }
+      ],
+      "quotationTarget": "“No Advantages,” the opening treatment of the Laidlaw family and the Scottish Borders.",
+      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+    }
+  },
+  "Too Much Happiness": {
+    "synopsis": "The title story follows the Russian mathematician and writer Sofia Kovalevskaya in nineteenth-century Europe. The other stories approach family, sexuality, aging, and sudden violence from widely different settings.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2009 (Canada)",
+        "firstPublisher": "McClelland & Stewart, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English"
+      },
+      "setting": "Canada and nineteenth-century Europe",
+      "distinctiveForm": "The historically grounded title story extends Munro’s attention to the private costs of public ambition. Its larger geographical range sits alongside intimate contemporary narratives.",
+      "reception": "Published in 2009, four years before the Nobel Prize and before Munro’s final collection, Dear Life.",
+      "readingNote": "Read the title story after a contemporary story such as “Dimensions.” Notice how differently the constraints on each central character are made visible.",
+      "suggestedTags": [
+        "Short story collection",
+        "Intellectual independence",
+        "Violence and aftermath",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        }
+      ],
+      "quotationTarget": "“Too Much Happiness,” the early portrait of Kovalevskaya and the demands of an academic career.",
+      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+    }
+  },
+  "Something I’ve Been Meaning to Tell You": {
+    "synopsis": "Thirteen stories follow sisters, mothers, daughters, friends, and former partners reckoning with shared histories. Confidences and withheld remarks can carry consequences long after the moment for speaking has passed.",
+    "cover": {
+      "hidden": true
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1974 (Canada)",
+        "firstPublisher": "McGraw-Hill Ryerson, Toronto",
+        "genreForm": "Short story collection",
+        "language": "English"
+      },
+      "setting": "Ontario, British Columbia, and other Canadian settings",
+      "distinctiveForm": "Between Munro’s two early linked books, this collection shifts among independent lives. Stories such as “Material” and “The Ottawa Valley” ask how much of someone else’s life a narrator can make into a story.",
+      "reception": "The original Canadian volume was published in 1974 under the subtitle Thirteen Stories.",
+      "readingNote": "Pair “Material” with “The Ottawa Valley” to follow how acts of remembering and writing affect the people being remembered.",
+      "suggestedTags": [
+        "Short story collection",
+        "Silence and disclosure",
+        "Ownership of a story",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Cambridge Companion to Alice Munro, Canadian editions",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "Penguin Random House, Something I’ve Been Meaning to Tell You",
+          "url": "https://www.penguinrandomhouse.com/books/118618/something-ive-been-meaning-to-tell-you-by-alice-munro/"
+        }
+      ],
+      "quotationTarget": "“Material,” the opening address and the narrator’s account of reading someone else’s fiction.",
+      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
     }
   }
 }
