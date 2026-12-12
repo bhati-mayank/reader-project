@@ -226,19 +226,19 @@
         "name": "Nathaniel Hawthorne",
         "country": "United States",
         "region": "North America",
-        "biography": "American novelist and short-story writer known for examining Puritan history, guilt, secrecy, and moral consequence.",
-        "literary_period": "19th- and 20th-century literature",
-        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
-        "historical_context": "His stories and novels turned New England’s Puritan past into psychologically complex fiction.",
-        "why_they_matter": "His stories and novels turned New England’s Puritan past into psychologically complex fiction.",
+        "biography": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
+        "literary_period": "Nineteenth-century American Romanticism and the American Renaissance",
+        "literary_style": "Historical romances, Gothic settings, symbolic objects and narrators who qualify their own versions of events.",
+        "influences": "New England history, Puritan accounts, reform communities and the classical tales he adapted for young readers.",
+        "major_themes": "Public shame, moral certainty, inherited property and the survival of old wrongs.",
+        "historical_context": "Hawthorne wrote about colonial New England from the antebellum United States, living in Salem, Concord and the Berkshires before serving in Liverpool.",
+        "why_they_matter": "His fiction shows what happens when an institution’s official story becomes the explanation for someone’s private life.",
         "where_to_start": "The Scarlet Letter"
       },
       "books": [
         {
           "title": "The Scarlet Letter",
-          "description": "In a Puritan settlement, Hester Prynne faces public punishment and private scrutiny after giving birth outside marriage.",
+          "description": "After giving birth in Puritan Boston, Hester Prynne must wear a scarlet A in public. She earns a living with her needle and raises her daughter Pearl under the town’s gaze, while people bound to her by secrets contend with the private costs of her punishment.",
           "genres": [
             "Literary Fiction"
           ],
@@ -246,29 +246,28 @@
             "Dark"
           ],
           "content": {
-            "about": "In a Puritan settlement, Hester Prynne faces public punishment and private scrutiny after giving birth outside marriage.",
-            "story_behind": "Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
-            "historical_context": "The work reflects its literary period and the social world in which Nathaniel Hawthorne wrote.",
-            "author_bio": "American novelist and short-story writer known for examining Puritan history, guilt, secrecy, and moral consequence.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "about": "After giving birth in Puritan Boston, Hester Prynne must wear a scarlet A in public. She earns a living with her needle and raises her daughter Pearl under the town’s gaze, while people bound to her by secrets contend with the private costs of her punishment.",
+            "story_behind": "The Custom-House sketch drew complaints about Hawthorne’s portraits of his former colleagues. In the second-edition preface he joked that the response could hardly have been worse if he had burned the building down.",
+            "historical_context": "Seventeenth-century Boston, framed by a nineteenth-century Salem Custom House sketch",
+            "author_bio": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
+            "atmosphere": "Public scenes on a scaffold punctuate the story, and the meanings people attach to a single embroidered letter change as Hester’s place in the town changes.",
+            "pacing": "Read the Custom-House sketch for its mixture of bureaucratic satire and storytelling. When the crowd first sees Hester, pay attention to how quickly it disagrees about the punishment.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Public shame and private responsibility",
+              "description": "The town makes Hester’s punishment visible. Those whose decisions helped put her on the scaffold can still keep their stories private."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Interpretation and authority",
+              "description": "As the scarlet letter acquires new meanings, the town has to negotiate how much control it has over a symbol it imposed."
             }
           ]
         },
         {
           "title": "The House of the Seven Gables",
-          "description": "A New England family lives beneath the shadow of an old house and the history attached to its land.",
+          "description": "Hepzibah Pyncheon opens a little shop in her family’s decaying house and hopes the income will support her household. Her young cousin Phoebe and a lodger named Holgrave bring new company, while the property’s disputed history bears down on the people still living there.",
           "genres": [
             "Literary Fiction"
           ],
@@ -276,23 +275,111 @@
             "Dark"
           ],
           "content": {
-            "about": "A New England family lives beneath the shadow of an old house and the history attached to its land.",
-            "story_behind": "Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
-            "historical_context": "The work reflects its literary period and the social world in which Nathaniel Hawthorne wrote.",
-            "author_bio": "American novelist and short-story writer known for examining Puritan history, guilt, secrecy, and moral consequence.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "about": "Hepzibah Pyncheon opens a little shop in her family’s decaying house and hopes the income will support her household. Her young cousin Phoebe and a lodger named Holgrave bring new company, while the property’s disputed history bears down on the people still living there.",
+            "story_behind": "Caroline Emmerton bought and restored Salem’s Turner–Ingersoll Mansion, which is associated with the novel. Admission fees supported her settlement program, which provided educational and social services to immigrant families. A Gothic literary landmark helped fund a neighborhood institution.",
+            "historical_context": "A Massachusetts town modeled in part on Salem, with roots in a seventeenth-century property dispute",
+            "author_bio": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
+            "atmosphere": "A family portrait, an old story about a curse and the new medium of daguerreotype photography offer different ways to see the same family.",
+            "pacing": "Watch for who can afford to stay idle and who has to take in money at the shop counter. The house’s social rank depends on everyday work the family would prefer to leave invisible.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Inherited property",
+              "description": "The Pyncheon house preserves the consequences of earlier claims to land and rank."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Work and social standing",
+              "description": "Hepzibah’s shop gives the family a practical reason to rethink its pride in remaining above paid labor."
+            }
+          ]
+        },
+        {
+          "title": "Mosses from an Old Manse",
+          "description": "An essay about an old Concord parsonage opens a collection in which a Salem villager goes into the forest at dusk, a physician raises a daughter among poisonous plants and an inventor tries to make an object of pure beauty. The stories let desires for knowledge and improvement reach disturbing extremes.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "An essay about an old Concord parsonage opens a collection in which a Salem villager goes into the forest at dusk, a physician raises a daughter among poisonous plants and an inventor tries to make an object of pure beauty. The stories let desires for knowledge and improvement reach disturbing extremes.",
+            "story_behind": "Melville reviewed the collection in 1850 under the guise of a Virginian visiting Vermont. His own copy still bears a piece of seaweed gathered at Salem, which he attached inside the front cover as a play on Hawthorne’s title.",
+            "historical_context": "Concord, Salem, an imagined Padua and other places shaped by each story’s experiment",
+            "atmosphere": "The collection moves between local sketches, historical tales and fables about art or science. Concrete details such as Faith’s ribbons leave room for incompatible readings.",
+            "pacing": "Read ‘Young Goodman Brown’ beside ‘Rappaccini’s Daughter.’ Both contain a man certain he can interpret a woman’s actions, and both reward checking what he actually saw.",
+            "author_bio": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Moral certainty",
+              "description": "The stories return to people whose determination to judge or improve others can outstrip their knowledge."
+            },
+            {
+              "theme": "Art and experiment",
+              "description": "Inventors, artists and physicians test the cost of treating a living subject as material."
+            }
+          ]
+        },
+        {
+          "title": "The Blithedale Romance",
+          "description": "Poet Miles Coverdale joins a farming commune where people hope to live and work on equal terms. His fascination with the reformer Hollingsworth, the outspoken Zenobia and the guarded Priscilla turns the commune into a study in what happens when other people’s lives become raw material for a spectator.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Poet Miles Coverdale joins a farming commune where people hope to live and work on equal terms. His fascination with the reformer Hollingsworth, the outspoken Zenobia and the guarded Priscilla turns the commune into a study in what happens when other people’s lives become raw material for a spectator.",
+            "story_behind": "Hawthorne briefly joined Brook Farm in 1841. In a letter he complained that he could not bear being a cow’s chambermaid. The work of keeping the real commune alive gave his fictional reformers something to contend with besides one another.",
+            "historical_context": "A fictional rural Massachusetts commune and a nearby city",
+            "atmosphere": "Coverdale narrates in retrospect. His habit of watching from a distance makes his own intrusions and guesses part of the story.",
+            "pacing": "Separate what Coverdale actually hears from what he decides it means. He becomes most revealing when he insists he is only observing.",
+            "author_bio": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "The limits of reform",
+              "description": "A commitment to collective life leaves ample room for private ambition and rivalry."
+            },
+            {
+              "theme": "Observation as power",
+              "description": "Coverdale’s guesses about Zenobia and Priscilla tell us as much about him as they do about the people he watches."
+            }
+          ]
+        },
+        {
+          "title": "A Wonder-Book for Girls and Boys",
+          "description": "In the Berkshire hills, college student Eustace Bright tells a group of children six Greek myths. Medusa, King Midas and the old couple with the miraculous pitcher belong to the tales, while the children listening supply questions, objections and requests for the next story.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Cozy"
+          ],
+          "content": {
+            "about": "In the Berkshire hills, college student Eustace Bright tells a group of children six Greek myths. Medusa, King Midas and the old couple with the miraculous pitcher belong to the tales, while the children listening supply questions, objections and requests for the next story.",
+            "story_behind": "Hawthorne dated the preface at Lenox, Massachusetts, in July 1851. He describes the summer work as a pleasure and makes a point of letting the tales range as far as their subjects will carry them, even with young listeners in view.",
+            "historical_context": "The Berkshires and the worlds of six Greek myths",
+            "atmosphere": "Hawthorne sets each myth inside a loosely connected episode about an audience. The first edition includes illustrations designed by Hammatt Billings and engraved by William Jay Baker.",
+            "pacing": "Read the Berkshire scenes along with the tales. Eustace’s audience gives him someone to amuse and occasionally someone to answer back.",
+            "author_bio": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "The cost of a wish",
+              "description": "Midas turns a delight in wealth into an inability to touch the ordinary things he needs."
+            },
+            {
+              "theme": "Storytelling as play",
+              "description": "The Berkshire frames let young listeners question what happened and change the rhythm of the telling."
             }
           ]
         }
@@ -1996,6 +2083,173 @@
             "historical_context": "The fictional Midland City and the roads leading to it",
             "author_bio": "Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable."
           }
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Philip K. Dick",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
+        "literary_period": "Postwar American science fiction",
+        "literary_style": "Speculative plots, anxious shifts in viewpoint, dark comedy and recurring objects that change meaning as the story proceeds.",
+        "influences": "American pulp science fiction, Cold War politics and the I Ching, with religious speculation especially prominent in the later fiction.",
+        "major_themes": "Empathy, counterfeit objects, surveillance, addiction and the fragility of shared reality.",
+        "historical_context": "Dick published from the 1950s magazine era through the rise of New Wave science fiction. His later novels absorbed his private investigations into experiences he reported in 1974.",
+        "why_they_matter": "Dick made bureaucracies, consumer goods and workplace rules central to questions about consciousness and identity.",
+        "where_to_start": "Do Androids Dream of Electric Sheep?"
+      },
+      "books": [
+        {
+          "title": "Do Androids Dream of Electric Sheep?",
+          "description": "In a San Francisco thinned by radioactive fallout, bounty hunter Rick Deckard takes on a hunt for fugitive androids. The money could buy a live animal to replace his electric sheep, but the assignment forces him to decide whether empathy can be measured and who gets to judge it.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "In a San Francisco thinned by radioactive fallout, bounty hunter Rick Deckard takes on a hunt for fugitive androids. The money could buy a live animal to replace his electric sheep, but the assignment forces him to decide whether empathy can be measured and who gets to judge it.",
+            "story_behind": "The film’s title traveled through two unrelated books: Alan E. Nourse used it for a novel about medical smugglers, and William S. Burroughs used it for his adaptation of that novel. Ridley Scott’s film took the title while adapting Dick’s story.",
+            "historical_context": "A depopulated San Francisco after World War Terminus",
+            "atmosphere": "Dick shifts between Deckard’s investigation and the life of John Isidore, a man pushed to society’s margins. The overlapping stories turn the official tests of empathy into questions about the people doing the testing.",
+            "pacing": "Watch who is allowed to own a live animal, who has to settle for a replica and who cares for someone with nothing to offer in return.",
+            "author_bio": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Empathy as evidence",
+              "description": "An official test treats empathy as measurable, while the lives of Deckard and Isidore repeatedly complicate the score."
+            },
+            {
+              "theme": "The status of a living animal",
+              "description": "Buying a real animal can express care and purchase standing in the same transaction."
+            }
+          ]
+        },
+        {
+          "title": "The Man in the High Castle",
+          "description": "In an America divided after an Axis victory, a San Francisco antiques dealer, a Japanese trade official and a woman traveling through the neutral buffer zone find their assumptions unsettled by fragile alliances, fake relics and a forbidden novel about a different outcome to the war.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "In an America divided after an Axis victory, a San Francisco antiques dealer, a Japanese trade official and a woman traveling through the neutral buffer zone find their assumptions unsettled by fragile alliances, fake relics and a forbidden novel about a different outcome to the war.",
+            "story_behind": "Characters consult the I Ching for guidance. So did Dick as he wrote the novel, using the oracle’s responses in developing the story. The characters’ uncertainties became part of his working method.",
+            "historical_context": "A divided former United States, mainly Japanese-controlled San Francisco and the Rocky Mountain States",
+            "atmosphere": "An ensemble plot gives different characters access to different parts of the occupation. A novel within the novel introduces another history for them to argue over.",
+            "pacing": "Follow the antiques and their certificates. The details of who made an object and who calls it genuine carry much of the book’s argument about history.",
+            "author_bio": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Authenticity and empire",
+              "description": "Antiques travel through an occupied economy where owners, dealers and collectors tell different stories about an object’s value."
+            },
+            {
+              "theme": "Alternate histories",
+              "description": "A forbidden novel offers its readers an alternative to what their rulers insist was inevitable."
+            }
+          ]
+        },
+        {
+          "title": "Ubik",
+          "description": "Joe Chip works for a company that sells protection from psychic intrusion. After a job on the Moon goes wrong, ordinary objects start to age backward and messages arrive in places they should never be. Joe has to work out which changes are clues before his own supplies run out.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Joe Chip works for a company that sells protection from psychic intrusion. After a job on the Moon goes wrong, ordinary objects start to age backward and messages arrive in places they should never be. Joe has to work out which changes are clues before his own supplies run out.",
+            "story_behind": "In 1974 director Jean-Pierre Gorin asked Dick to adapt Ubik. Dick wrote the screenplay himself. The movie went unmade, but the script eventually appeared in book form.",
+            "historical_context": "The future United States, a lunar installation and a world of deteriorating objects",
+            "atmosphere": "The chapters open with mock advertisements that promise comfort even as things grow harder to explain. Dick turns purchasing, storage and upkeep into ways to register what time is doing.",
+            "pacing": "Keep track of the condition of a coin or a machine. The smallest thing on the page can tell you more about where Joe is than a character’s explanation.",
+            "author_bio": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Goods and dependence",
+              "description": "The more uncertain the world becomes, the more Joe depends on objects someone else has made or sold him."
+            },
+            {
+              "theme": "Time and physical evidence",
+              "description": "Changes to merchandise and machinery turn decay into an everyday test of memory."
+            }
+          ]
+        },
+        {
+          "title": "A Scanner Darkly",
+          "description": "In a Southern California drug investigation, undercover officer Bob Arctor lives among the people he is assigned to watch. A disguise obscures his identity at work, and surveillance of his house makes him a target of his own investigation just as Substance D begins to alter what he can perceive.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "In a Southern California drug investigation, undercover officer Bob Arctor lives among the people he is assigned to watch. A disguise obscures his identity at work, and surveillance of his house makes him a target of his own investigation just as Substance D begins to alter what he can perceive.",
+            "story_behind": "Dick ends the book with a list of people close to him who died or suffered lasting harm associated with drug use. Richard Linklater carried the memorial into the closing credits of his 2006 adaptation. In the film, animation drawn over live action turns the scramble suit into a shifting crowd of faces.",
+            "historical_context": "A near-future Orange County household and its network of dealers, police and clinics",
+            "atmosphere": "Household jokes and compulsive conversations run alongside police reports. The scramble suit blurs the wearer’s face, while the surveillance footage leaves plenty of room for an investigator to misread a life.",
+            "pacing": "Notice how often the housemates make each other laugh. Their jokes and failures of communication give the book its affection as well as its dread.",
+            "author_bio": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Surveillance and intimacy",
+              "description": "Recording someone continuously gives the police a great deal of evidence and very little understanding of what a household means."
+            },
+            {
+              "theme": "Addiction and mutual care",
+              "description": "The housemates take one another in, joke and quarrel even as they lose the ability to help."
+            }
+          ]
+        },
+        {
+          "title": "VALIS",
+          "description": "Horselover Fat tries to account for an experience that seems to have sent information directly into his mind. He and his friends pursue explanations in ancient religion, philosophy and a strange film, while the narrator’s relation to Fat complicates what counts as independent testimony.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "Horselover Fat tries to account for an experience that seems to have sent information directly into his mind. He and his friends pursue explanations in ancient religion, philosophy and a strange film, while the narrator’s relation to Fat complicates what counts as independent testimony.",
+            "story_behind": "The story draws on experiences Dick reported in 1974. He returned to them repeatedly in private writings that later appeared in an edited selection as The Exegesis of Philip K. Dick.",
+            "historical_context": "1970s California, with excursions into early Christianity and film culture",
+            "atmosphere": "Diary-like narrative takes turns with arguments about time and divine communication. The search is personal, and several of its explanations compete within the same voice.",
+            "pacing": "Keep Fat’s distress and his theories in view together. His friends’ responses give the conceptual puzzles a human scale.",
+            "author_bio": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Belief after grief",
+              "description": "Fat’s theories grow alongside his attempts to understand loss and sustain friendship."
+            },
+            {
+              "theme": "Who gets to corroborate a vision?",
+              "description": "The unstable relationship between investigator and narrator puts the idea of a second witness under strain."
+            }
+          ]
         }
       ]
     }

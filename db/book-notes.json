@@ -558,41 +558,58 @@
     ]
   },
   "Do Androids Dream of Electric Sheep?": {
-    "synopsis": "In a damaged future where real animals are rare and androids look increasingly human, bounty hunter Rick Deckard faces a job that tests the meaning of empathy and identity.",
+    "synopsis": "In a San Francisco thinned by radioactive fallout, bounty hunter Rick Deckard takes on a hunt for fugitive androids. The money could buy a live animal to replace his electric sheep, but the assignment forces him to decide whether empathy can be measured and who gets to judge it.",
     "quote": {
-      "text": "The electric things have their lives, too.",
-      "attribution": "A line from the novel"
+      "text": "A merry little surge of electricity piped by automatic alarm from the mood organ beside his bed awakened Rick Deckard.",
+      "attribution": "Philip K. Dick, chapter 1",
+      "source": {
+        "label": "Penguin Random House, chapter 1 excerpt",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780345404473"
+      }
     },
     "notes": [
       {
-        "label": "The animals are the emotional center",
-        "text": "In the novel’s damaged world, owning a real animal is a status symbol and caring for one is a moral obligation. The electric sheep makes the line between genuine care and imitation deliberately uncomfortable.",
+        "label": "How Blade Runner got its name",
+        "text": "The film’s title traveled through two unrelated books: Alan E. Nourse used it for a novel about medical smugglers, and William S. Burroughs used it for his adaptation of that novel. Ridley Scott’s film took the title while adapting Dick’s story.",
         "source": {
-          "label": "TIME on Dick’s animal theme",
-          "url": "https://time.com/3834604/blade-runner-ridley-scott-harrison-ford/"
+          "label": "Cornell University Library, from novel to screen",
+          "url": "https://exhibits.library.cornell.edu/androids/feature/from-novel-to-screen-and-beyond"
         }
       },
       {
-        "label": "Blade Runner borrowed a different book’s title",
-        "text": "Ridley Scott’s film is an adaptation of Dick’s novel, but “Blade Runner” is not Dick’s title. The film name came from Alan Nourse’s unrelated novel and William Burroughs’s adaptation of it.",
+        "label": "The tie-in Dick turned down",
+        "text": "Dick was offered the chance to write a novelization of the film. He declined, and his original book remained available alongside the adaptation.",
         "source": {
-          "label": "TIME on Blade Runner’s title",
-          "url": "https://time.com/3834604/blade-runner-ridley-scott-harrison-ford/"
-        }
-      },
-      {
-        "label": "One of its building blocks was an earlier story",
-        "text": "Dick reworked ideas from his 1964 short story The Little Black Box, including the empathy box and Mercerism, into a different context for this novel.",
-        "source": {
-          "label": "Cornell University Library exhibit",
+          "label": "Cornell University Library, Do Androids Dream of Electric Sheep?",
           "url": "https://exhibits.library.cornell.edu/androids/feature/do-androids-dream-of-electric-sheep"
         }
-      },
-      {
-        "label": "Why it matters",
-        "text": "Dick makes empathy toward animals a test of what “human” means. That moral question survived the film adaptation and remains central to debates about artificial life."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1968",
+        "firstPublisher": "Doubleday",
+        "genreForm": "Dystopian science-fiction novel",
+        "language": "English"
+      },
+      "setting": "A depopulated San Francisco after World War Terminus",
+      "distinctiveForm": "Dick shifts between Deckard’s investigation and the life of John Isidore, a man pushed to society’s margins. The overlapping stories turn the official tests of empathy into questions about the people doing the testing.",
+      "readingNote": "Watch who is allowed to own a live animal, who has to settle for a replica and who cares for someone with nothing to offer in return.",
+      "sources": [
+        {
+          "label": "Penguin Random House, chapter 1 excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780345404473"
+        },
+        {
+          "label": "Cornell University Library, from novel to screen",
+          "url": "https://exhibits.library.cornell.edu/androids/feature/from-novel-to-screen-and-beyond"
+        },
+        {
+          "label": "Cornell University Library, Do Androids Dream of Electric Sheep?",
+          "url": "https://exhibits.library.cornell.edu/androids/feature/do-androids-dream-of-electric-sheep"
+        }
+      ]
+    }
   },
   "The Big Sleep": {
     "synopsis": "Private detective Philip Marlowe takes a case for a wealthy Los Angeles family and finds himself navigating blackmail, secrets, and shifting loyalties in a city that hides its trouble behind polished surfaces.",
@@ -20360,42 +20377,84 @@
     }
   },
   "The Scarlet Letter": {
-    "synopsis": "In a Puritan settlement, Hester Prynne faces public punishment and private scrutiny after giving birth outside marriage.",
+    "synopsis": "After giving birth in Puritan Boston, Hester Prynne must wear a scarlet A in public. She earns a living with her needle and raises her daughter Pearl under the town’s gaze, while people bound to her by secrets contend with the private costs of her punishment.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
+        "label": "The preface that provoked Salem",
+        "text": "The Custom-House sketch drew complaints about Hawthorne’s portraits of his former colleagues. In the second-edition preface he joked that the response could hardly have been worse if he had burned the building down.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Nathaniel-Hawthorne"
+          "label": "Project Gutenberg, The Scarlet Letter and second-edition preface",
+          "url": "https://www.gutenberg.org/cache/epub/25344/pg25344-images.html"
         }
       }
     ],
     "quote": {
-      "text": "A throng of bearded men, in sad-colored garments, and gray, steeple-crowned hats.",
-      "attribution": "Opening line",
+      "text": "A throng of bearded men, in sad-colored garments, and gray, steeple-crowned hats",
+      "attribution": "Nathaniel Hawthorne, chapter 1, ‘The Prison-Door’",
       "source": {
-        "label": "Public-domain text",
-        "url": "https://www.gutenberg.org/ebooks/33"
+        "label": "Project Gutenberg, The Scarlet Letter and second-edition preface",
+        "url": "https://www.gutenberg.org/cache/epub/25344/pg25344-images.html"
       }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1850",
+        "firstPublisher": "Ticknor, Reed, and Fields",
+        "genreForm": "Historical romance",
+        "language": "English"
+      },
+      "setting": "Seventeenth-century Boston, framed by a nineteenth-century Salem Custom House sketch",
+      "distinctiveForm": "Public scenes on a scaffold punctuate the story, and the meanings people attach to a single embroidered letter change as Hester’s place in the town changes.",
+      "readingNote": "Read the Custom-House sketch for its mixture of bureaucratic satire and storytelling. When the crowd first sees Hester, pay attention to how quickly it disagrees about the punishment.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, The Scarlet Letter and second-edition preface",
+          "url": "https://www.gutenberg.org/cache/epub/25344/pg25344-images.html"
+        }
+      ]
     }
   },
   "The House of the Seven Gables": {
-    "synopsis": "A New England family lives beneath the shadow of an old house and the history attached to its land.",
+    "synopsis": "Hepzibah Pyncheon opens a little shop in her family’s decaying house and hopes the income will support her household. Her young cousin Phoebe and a lodger named Holgrave bring new company, while the property’s disputed history bears down on the people still living there.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
+        "label": "A haunted house paid for social services",
+        "text": "Caroline Emmerton bought and restored Salem’s Turner–Ingersoll Mansion, which is associated with the novel. Admission fees supported her settlement program, which provided educational and social services to immigrant families. A Gothic literary landmark helped fund a neighborhood institution.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Nathaniel-Hawthorne"
+          "label": "The House of the Seven Gables, organization history",
+          "url": "https://7gables.org/organization-history/"
         }
-      },
-      {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
       }
-    ]
+    ],
+    "quote": {
+      "text": "Half-way down a by-street of one of our New England towns",
+      "attribution": "Nathaniel Hawthorne, chapter 1, ‘The Old Pyncheon Family’",
+      "source": {
+        "label": "Project Gutenberg, The House of the Seven Gables",
+        "url": "https://www.gutenberg.org/files/77/77-h/77-h.htm"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1851",
+        "firstPublisher": "Ticknor, Reed, and Fields",
+        "genreForm": "Gothic romance",
+        "language": "English"
+      },
+      "setting": "A Massachusetts town modeled in part on Salem, with roots in a seventeenth-century property dispute",
+      "distinctiveForm": "A family portrait, an old story about a curse and the new medium of daguerreotype photography offer different ways to see the same family.",
+      "readingNote": "Watch for who can afford to stay idle and who has to take in money at the shop counter. The house’s social rank depends on everyday work the family would prefer to leave invisible.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, The House of the Seven Gables",
+          "url": "https://www.gutenberg.org/files/77/77-h/77-h.htm"
+        },
+        {
+          "label": "The House of the Seven Gables, organization history",
+          "url": "https://7gables.org/organization-history/"
+        }
+      ]
+    }
   },
   "Adventures of Huckleberry Finn": {
     "synopsis": "Huck travels down the Mississippi with Jim, encountering a society whose laws and customs test his sense of right and wrong.",
@@ -27481,6 +27540,312 @@
         {
           "label": "Cambridge edition, The Ambassadors chapter-order history",
           "url": "https://assets.cambridge.org/97810096/55705/frontmatter/9781009655705_frontmatter.pdf#page=50"
+        }
+      ]
+    }
+  },
+  "The Man in the High Castle": {
+    "synopsis": "In an America divided after an Axis victory, a San Francisco antiques dealer, a Japanese trade official and a woman traveling through the neutral buffer zone find their assumptions unsettled by fragile alliances, fake relics and a forbidden novel about a different outcome to the war.",
+    "quote": {
+      "text": "For a week Mr. R. Childan had been anxiously watching the mail",
+      "attribution": "Philip K. Dick, chapter 1",
+      "source": {
+        "label": "Comparative Literature: East & West, the I Ching in High Castle",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/cwl-2024-2010/html"
+      }
+    },
+    "notes": [
+      {
+        "label": "The oracle helped write the book",
+        "text": "Characters consult the I Ching for guidance. So did Dick as he wrote the novel, using the oracle’s responses in developing the story. The characters’ uncertainties became part of his working method.",
+        "source": {
+          "label": "Comparative Literature: East & West, the I Ching in High Castle",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/cwl-2024-2010/html"
+        }
+      },
+      {
+        "label": "The 1963 Hugo",
+        "text": "The World Science Fiction Society lists The Man in the High Castle as the winner of the 1963 Hugo Award for Best Novel.",
+        "source": {
+          "label": "World Science Fiction Society, 1963 Hugo Awards",
+          "url": "https://www.thehugoawards.org/hugo-history/1963-hugo-awards/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1962",
+        "firstPublisher": "G. P. Putnam’s Sons",
+        "genreForm": "Alternate-history novel",
+        "language": "English"
+      },
+      "setting": "A divided former United States, mainly Japanese-controlled San Francisco and the Rocky Mountain States",
+      "distinctiveForm": "An ensemble plot gives different characters access to different parts of the occupation. A novel within the novel introduces another history for them to argue over.",
+      "readingNote": "Follow the antiques and their certificates. The details of who made an object and who calls it genuine carry much of the book’s argument about history.",
+      "sources": [
+        {
+          "label": "Comparative Literature: East & West, the I Ching in High Castle",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/cwl-2024-2010/html"
+        },
+        {
+          "label": "World Science Fiction Society, 1963 Hugo Awards",
+          "url": "https://www.thehugoawards.org/hugo-history/1963-hugo-awards/"
+        }
+      ]
+    }
+  },
+  "Ubik": {
+    "synopsis": "Joe Chip works for a company that sells protection from psychic intrusion. After a job on the Moon goes wrong, ordinary objects start to age backward and messages arrive in places they should never be. Joe has to work out which changes are clues before his own supplies run out.",
+    "quote": {
+      "text": "the top telepath in the Sol System fell off the map",
+      "attribution": "Philip K. Dick, chapter 1",
+      "source": {
+        "label": "Open Library, Ubik edition and opening line",
+        "url": "https://openlibrary.org/books/OL1566183M/Ubik"
+      }
+    },
+    "notes": [
+      {
+        "label": "The movie Dick wrote himself",
+        "text": "In 1974 director Jean-Pierre Gorin asked Dick to adapt Ubik. Dick wrote the screenplay himself. The movie went unmade, but the script eventually appeared in book form.",
+        "source": {
+          "label": "Philip K. Dick bibliography, Ubik screenplay",
+          "url": "https://philipdick.com/mirror/websites/pkdweb/UbikScreenplay.htm"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1969",
+        "firstPublisher": "Doubleday",
+        "genreForm": "Science-fiction novel",
+        "language": "English"
+      },
+      "setting": "The future United States, a lunar installation and a world of deteriorating objects",
+      "distinctiveForm": "The chapters open with mock advertisements that promise comfort even as things grow harder to explain. Dick turns purchasing, storage and upkeep into ways to register what time is doing.",
+      "readingNote": "Keep track of the condition of a coin or a machine. The smallest thing on the page can tell you more about where Joe is than a character’s explanation.",
+      "sources": [
+        {
+          "label": "Open Library, Ubik edition and opening line",
+          "url": "https://openlibrary.org/books/OL1566183M/Ubik"
+        },
+        {
+          "label": "Philip K. Dick bibliography, Ubik screenplay",
+          "url": "https://philipdick.com/mirror/websites/pkdweb/UbikScreenplay.htm"
+        }
+      ]
+    }
+  },
+  "A Scanner Darkly": {
+    "synopsis": "In a Southern California drug investigation, undercover officer Bob Arctor lives among the people he is assigned to watch. A disguise obscures his identity at work, and surveillance of his house makes him a target of his own investigation just as Substance D begins to alter what he can perceive.",
+    "quote": {
+      "text": "Once a guy stood all day shaking bugs from his hair.",
+      "attribution": "Philip K. Dick, chapter 1",
+      "source": {
+        "label": "Penguin Random House, A Scanner Darkly excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780739353899"
+      }
+    },
+    "notes": [
+      {
+        "label": "Real names at the end",
+        "text": "Dick ends the book with a list of people close to him who died or suffered lasting harm associated with drug use. Richard Linklater carried the memorial into the closing credits of his 2006 adaptation. In the film, animation drawn over live action turns the scramble suit into a shifting crowd of faces.",
+        "source": {
+          "label": "Fresh Air, Richard Linklater interview",
+          "url": "https://freshairarchive.org/segments/richard-linklaters-scanner-darkly"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1977",
+        "firstPublisher": "Doubleday",
+        "genreForm": "Science-fiction novel",
+        "language": "English"
+      },
+      "setting": "A near-future Orange County household and its network of dealers, police and clinics",
+      "distinctiveForm": "Household jokes and compulsive conversations run alongside police reports. The scramble suit blurs the wearer’s face, while the surveillance footage leaves plenty of room for an investigator to misread a life.",
+      "readingNote": "Notice how often the housemates make each other laugh. Their jokes and failures of communication give the book its affection as well as its dread.",
+      "sources": [
+        {
+          "label": "Penguin Random House, A Scanner Darkly excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780739353899"
+        },
+        {
+          "label": "Fresh Air, Richard Linklater interview",
+          "url": "https://freshairarchive.org/segments/richard-linklaters-scanner-darkly"
+        }
+      ]
+    }
+  },
+  "VALIS": {
+    "synopsis": "Horselover Fat tries to account for an experience that seems to have sent information directly into his mind. He and his friends pursue explanations in ancient religion, philosophy and a strange film, while the narrator’s relation to Fat complicates what counts as independent testimony.",
+    "quote": {
+      "text": "Horselover Fat's nervous breakdown began the day he got the phonecall from Gloria asking if he had any Nembutals.",
+      "attribution": "Philip K. Dick, chapter 1",
+      "source": {
+        "label": "Open Library, VALIS edition and opening line",
+        "url": "https://openlibrary.org/books/OL22448414M/Valis"
+      }
+    },
+    "notes": [
+      {
+        "label": "A novel alongside a private investigation",
+        "text": "The story draws on experiences Dick reported in 1974. He returned to them repeatedly in private writings that later appeared in an edited selection as The Exegesis of Philip K. Dick.",
+        "source": {
+          "label": "The Guardian, publication of Dick’s Exegesis",
+          "url": "https://www.theguardian.com/books/2010/apr/30/philip-k-dick-visionary-journals-published"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1981",
+        "firstPublisher": "Bantam Books",
+        "genreForm": "Metafictional science-fiction novel",
+        "language": "English"
+      },
+      "setting": "1970s California, with excursions into early Christianity and film culture",
+      "distinctiveForm": "Diary-like narrative takes turns with arguments about time and divine communication. The search is personal, and several of its explanations compete within the same voice.",
+      "readingNote": "Keep Fat’s distress and his theories in view together. His friends’ responses give the conceptual puzzles a human scale.",
+      "sources": [
+        {
+          "label": "Open Library, VALIS edition and opening line",
+          "url": "https://openlibrary.org/books/OL22448414M/Valis"
+        },
+        {
+          "label": "The Guardian, publication of Dick’s Exegesis",
+          "url": "https://www.theguardian.com/books/2010/apr/30/philip-k-dick-visionary-journals-published"
+        }
+      ]
+    }
+  },
+  "Mosses from an Old Manse": {
+    "synopsis": "An essay about an old Concord parsonage opens a collection in which a Salem villager goes into the forest at dusk, a physician raises a daughter among poisonous plants and an inventor tries to make an object of pure beauty. The stories let desires for knowledge and improvement reach disturbing extremes.",
+    "quote": {
+      "text": "Young Goodman Brown came forth at sunset into the street at Salem village",
+      "attribution": "Nathaniel Hawthorne, ‘Young Goodman Brown’",
+      "source": {
+        "label": "Project Gutenberg, Mosses from an Old Manse",
+        "url": "https://www.gutenberg.org/files/512/512-h/512-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "Melville stuck seaweed inside his copy",
+        "text": "Melville reviewed the collection in 1850 under the guise of a Virginian visiting Vermont. His own copy still bears a piece of seaweed gathered at Salem, which he attached inside the front cover as a play on Hawthorne’s title.",
+        "source": {
+          "label": "Melville’s Marginalia Online, Melville’s copy of Mosses",
+          "url": "https://melvillesmarginalia.org/intro.aspx?id=16"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1846",
+        "firstPublisher": "Wiley and Putnam",
+        "genreForm": "Short fiction and sketches",
+        "language": "English"
+      },
+      "setting": "Concord, Salem, an imagined Padua and other places shaped by each story’s experiment",
+      "distinctiveForm": "The collection moves between local sketches, historical tales and fables about art or science. Concrete details such as Faith’s ribbons leave room for incompatible readings.",
+      "readingNote": "Read ‘Young Goodman Brown’ beside ‘Rappaccini’s Daughter.’ Both contain a man certain he can interpret a woman’s actions, and both reward checking what he actually saw.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, Mosses from an Old Manse",
+          "url": "https://www.gutenberg.org/files/512/512-h/512-h.htm"
+        },
+        {
+          "label": "Melville’s Marginalia Online, Melville’s copy of Mosses",
+          "url": "https://melvillesmarginalia.org/intro.aspx?id=16"
+        },
+        {
+          "label": "Harvard Library, Melville’s review of Mosses",
+          "url": "https://takenote.library.harvard.edu/21-living-note"
+        }
+      ]
+    }
+  },
+  "The Blithedale Romance": {
+    "synopsis": "Poet Miles Coverdale joins a farming commune where people hope to live and work on equal terms. His fascination with the reformer Hollingsworth, the outspoken Zenobia and the guarded Priscilla turns the commune into a study in what happens when other people’s lives become raw material for a spectator.",
+    "quote": {
+      "text": "The evening before my departure for Blithedale",
+      "attribution": "Nathaniel Hawthorne, chapter 1",
+      "source": {
+        "label": "Project Gutenberg, The Blithedale Romance",
+        "url": "https://www.gutenberg.org/files/2081/2081-h/2081-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "A cow soured the experiment",
+        "text": "Hawthorne briefly joined Brook Farm in 1841. In a letter he complained that he could not bear being a cow’s chambermaid. The work of keeping the real commune alive gave his fictional reformers something to contend with besides one another.",
+        "source": {
+          "label": "Commonwealth Museum, Brook Farm",
+          "url": "https://www.sec.state.ma.us/divisions/commonwealth-museum/exhibits/online/brook/phalanx.htm"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1852",
+        "firstPublisher": "Ticknor, Reed, and Fields",
+        "genreForm": "Romance of a reform community",
+        "language": "English"
+      },
+      "setting": "A fictional rural Massachusetts commune and a nearby city",
+      "distinctiveForm": "Coverdale narrates in retrospect. His habit of watching from a distance makes his own intrusions and guesses part of the story.",
+      "readingNote": "Separate what Coverdale actually hears from what he decides it means. He becomes most revealing when he insists he is only observing.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, The Blithedale Romance",
+          "url": "https://www.gutenberg.org/files/2081/2081-h/2081-h.htm"
+        },
+        {
+          "label": "Commonwealth Museum, Brook Farm",
+          "url": "https://www.sec.state.ma.us/divisions/commonwealth-museum/exhibits/online/brook/phalanx.htm"
+        }
+      ]
+    }
+  },
+  "A Wonder-Book for Girls and Boys": {
+    "synopsis": "In the Berkshire hills, college student Eustace Bright tells a group of children six Greek myths. Medusa, King Midas and the old couple with the miraculous pitcher belong to the tales, while the children listening supply questions, objections and requests for the next story.",
+    "quote": {
+      "text": "for it has been really a task fit for hot weather",
+      "attribution": "Nathaniel Hawthorne, author’s preface",
+      "source": {
+        "label": "Project Gutenberg, A Wonder-Book and author’s preface",
+        "url": "https://www.gutenberg.org/files/35377/35377-h/35377-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "A summer project with an audience in mind",
+        "text": "Hawthorne dated the preface at Lenox, Massachusetts, in July 1851. He describes the summer work as a pleasure and makes a point of letting the tales range as far as their subjects will carry them, even with young listeners in view.",
+        "source": {
+          "label": "Project Gutenberg, A Wonder-Book and author’s preface",
+          "url": "https://www.gutenberg.org/files/35377/35377-h/35377-h.htm"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1852",
+        "firstPublisher": "Ticknor, Reed, and Fields",
+        "genreForm": "Children’s myth retellings with frame narratives",
+        "language": "English"
+      },
+      "setting": "The Berkshires and the worlds of six Greek myths",
+      "distinctiveForm": "Hawthorne sets each myth inside a loosely connected episode about an audience. The first edition includes illustrations designed by Hammatt Billings and engraved by William Jay Baker.",
+      "readingNote": "Read the Berkshire scenes along with the tales. Eustace’s audience gives him someone to amuse and occasionally someone to answer back.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, A Wonder-Book and author’s preface",
+          "url": "https://www.gutenberg.org/files/35377/35377-h/35377-h.htm"
+        },
+        {
+          "label": "Library of Congress, 1852 first edition facsimile",
+          "url": "https://www.loc.gov/item/07003867/"
         }
       ]
     }

@@ -887,35 +887,122 @@
     "influenceNote": "Le Guin made anthropology, ecology, gender, and political imagination central to speculative fiction. Writers across genres cite her as proof that imagined worlds can sharpen our view of the real one."
   },
   "Philip K. Dick": {
-    "born": "Born 16 December 1928 in Chicago, Illinois, United States · died 2 March 1982.",
-    "lifeNote": "Dick spent much of his career writing fast for the paperback science-fiction market, often under financial pressure. His fiction kept worrying at the same question: how can a person tell what is real when institutions, memories, and machines can all deceive them?",
+    "born": "December 16, 1928, Chicago, Illinois",
+    "lifeNote": "Dick was born in Chicago and spent much of his life in California. He made a living writing for the science-fiction magazines before publishing novels that turn familiar things into problems: a pet becomes proof of moral standing, an antique needs papers to prove its past, and an apartment door demands a fee to open. A series of experiences he reported in 1974 became the subject of years of private inquiry and fed the fiction he wrote at the end of his life.",
     "funFacts": [
       {
-        "kind": "The film title is not from the book",
-        "text": "Blade Runner was taken from an unrelated novel by Alan Nourse and a William Burroughs adaptation. Ridley Scott’s film is based on Dick’s Androids novel, but the famous title came from elsewhere.",
+        "kind": "The novelist in the same school",
+        "text": "Dick and Ursula K. Le Guin were contemporaries at Berkeley High School. Le Guin later said they never met and she could not find him in the yearbook. Decades later, readers asked her about Dick’s influence on The Lathe of Heaven.",
         "source": {
-          "label": "TIME on Blade Runner’s title",
-          "url": "https://time.com/3834604/blade-runner-ridley-scott-harrison-ford/"
+          "label": "Ursula K. Le Guin interviewed by Public Books",
+          "url": "https://www.publicbooks.org/the-storys-where-i-go-an-interview-with-ursula-k-le-guin/"
         }
       },
       {
-        "kind": "His books became a screen universe",
-        "text": "Adaptations of Dick’s work include Blade Runner, Total Recall, Minority Report, A Scanner Darkly, and The Man in the High Castle. The adaptations often take different routes through his ideas rather than reproducing his plots.",
+        "kind": "Years of notes about a flash of light",
+        "text": "After experiences he reported in early 1974, including one he described as a beam of pink light conveying information, Dick spent years testing explanations in private notes. Those pages eventually became the basis of the posthumously edited Exegesis.",
         "source": {
-          "label": "Philip K. Dick official site",
-          "url": "https://www.philipkdick.com/"
-        }
-      },
-      {
-        "kind": "He was writing about empathy as technology accelerated",
-        "text": "In a 1972 speech, Dick argued that machines and artificial systems were increasingly being treated as if they were alive. That concern is visible throughout his fiction about androids and simulated worlds.",
-        "source": {
-          "label": "Philip K. Dick speech archive",
-          "url": "https://www.philipdick.com/"
+          "label": "The Guardian, publication of Dick’s Exegesis",
+          "url": "https://www.theguardian.com/books/2010/apr/30/philip-k-dick-visionary-journals-published"
         }
       }
     ],
-    "influenceNote": "Dick’s unstable realities, artificial identities, and ethical questions became foundational to philosophical science fiction and its screen adaptations."
+    "influenceNote": "Blade Runner made Dick a touchstone for later stories about artificial people, but his books are also about who can afford to count as human. His influence reaches from Ursula K. Le Guin’s fiction about reality to Richard Linklater’s film about addiction and police surveillance.",
+    "signatureThemes": [
+      "Empathy and its measurement",
+      "Counterfeits and authenticity",
+      "Surveillance",
+      "The manufacture of reality",
+      "Belief under pressure"
+    ],
+    "factSources": [
+      {
+        "label": "Penguin Random House, chapter 1 excerpt",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780345404473"
+      },
+      {
+        "label": "Cornell University Library, Do Androids Dream of Electric Sheep?",
+        "url": "https://exhibits.library.cornell.edu/androids/feature/do-androids-dream-of-electric-sheep"
+      },
+      {
+        "label": "Cornell University Library, from novel to screen",
+        "url": "https://exhibits.library.cornell.edu/androids/feature/from-novel-to-screen-and-beyond"
+      },
+      {
+        "label": "Ursula K. Le Guin interviewed by Public Books",
+        "url": "https://www.publicbooks.org/the-storys-where-i-go-an-interview-with-ursula-k-le-guin/"
+      },
+      {
+        "label": "The Guardian, publication of Dick’s Exegesis",
+        "url": "https://www.theguardian.com/books/2010/apr/30/philip-k-dick-visionary-journals-published"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Philip Kindred Dick",
+        "born": "December 16, 1928, Chicago, Illinois",
+        "died": "March 2, 1982, Santa Ana, California",
+        "nationality": "American",
+        "knownFor": "Science fiction, alternate history, and novels about perceived reality"
+      },
+      "concepts": [
+        {
+          "term": "The price of being real",
+          "text": "A manufactured sheep, a reproduction pistol and a coin-operated door make big philosophical questions tangible. Keep an eye on who asks for payment and who decides whether the object counts."
+        },
+        {
+          "term": "An unreliable world",
+          "text": "Dick often gives several characters coherent explanations for the same event. The differences tell you which evidence each character can see and which explanation they need to believe."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Start with Electric Sheep for the moral puzzle, then read High Castle for a world built out of competing histories. Ubik pushes the uncertainty into the storytelling itself. Scanner puts that uncertainty to work in an intimate story of addiction, and VALIS turns the inquiry inward.",
+        "works": [
+          {
+            "title": "Do Androids Dream of Electric Sheep?",
+            "focus": "Watch who is allowed to own a live animal, who has to settle for a replica and who cares for someone with nothing to offer in return."
+          },
+          {
+            "title": "The Man in the High Castle",
+            "focus": "Follow the antiques and their certificates. The details of who made an object and who calls it genuine carry much of the book’s argument about history."
+          },
+          {
+            "title": "Ubik",
+            "focus": "Keep track of the condition of a coin or a machine. The smallest thing on the page can tell you more about where Joe is than a character’s explanation."
+          },
+          {
+            "title": "A Scanner Darkly",
+            "focus": "Notice how often the housemates make each other laugh. Their jokes and failures of communication give the book its affection as well as its dread."
+          },
+          {
+            "title": "VALIS",
+            "focus": "Keep Fat’s distress and his theories in view together. His friends’ responses give the conceptual puzzles a human scale."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Penguin Random House, chapter 1 excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780345404473"
+        },
+        {
+          "label": "Cornell University Library, Do Androids Dream of Electric Sheep?",
+          "url": "https://exhibits.library.cornell.edu/androids/feature/do-androids-dream-of-electric-sheep"
+        },
+        {
+          "label": "Cornell University Library, from novel to screen",
+          "url": "https://exhibits.library.cornell.edu/androids/feature/from-novel-to-screen-and-beyond"
+        },
+        {
+          "label": "Ursula K. Le Guin interviewed by Public Books",
+          "url": "https://www.publicbooks.org/the-storys-where-i-go-an-interview-with-ursula-k-le-guin/"
+        },
+        {
+          "label": "The Guardian, publication of Dick’s Exegesis",
+          "url": "https://www.theguardian.com/books/2010/apr/30/philip-k-dick-visionary-journals-published"
+        }
+      ]
+    }
   },
   "Raymond Chandler": {
     "born": "Born 23 July 1888 in Chicago, Illinois, United States · died 26 March 1959.",
@@ -5687,18 +5774,114 @@
     }
   },
   "Nathaniel Hawthorne": {
-    "lifeNote": "American novelist and short-story writer known for examining Puritan history, guilt, secrecy, and moral consequence. Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
-    "influenceNote": "His stories and novels turned New England’s Puritan past into psychologically complex fiction.",
+    "lifeNote": "Hawthorne grew up in Salem and graduated from Bowdoin College, where he befriended future president Franklin Pierce. He joined Brook Farm, lived with the artist Sophia Peabody Hawthorne at the Old Manse in Concord, and worked at the Salem Custom House. Those places gave him settings for stories about tightly knit groups and the costs they impose on people who fall outside their rules.",
+    "influenceNote": "Herman Melville’s review of Mosses from an Old Manse helped identify the depth behind Hawthorne’s allegories. Hawthorne’s fiction remains a starting point for writers asking how family property, civic institutions and reputations pass the past down to people who did not choose it.",
     "funFacts": [
       {
-        "kind": "A detail worth knowing",
-        "text": "Hawthorne added the “w” to his family name; one ancestor had served as a judge during the Salem witch trials, a history he later confronted in fiction.",
+        "kind": "A painting signed on a window",
+        "text": "At the Old Manse, Sophia used her diamond ring to scratch the date she finished Endymion into her studio window. Another mark on the glass records her young daughter Una’s delight at sunlit icicles. Both inscriptions survive.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Nathaniel-Hawthorne"
+          "label": "The Trustees, Sophia Hawthorne’s window etchings",
+          "url": "https://thetrustees.org/wp-content/uploads/2020/11/Lessons-from-an-Old-Manse-SOPHIA-HAWTHORNE.pdf#page=1"
+        }
+      },
+      {
+        "kind": "A campaign book for a college friend",
+        "text": "Hawthorne wrote a biography for Franklin Pierce’s presidential campaign in 1852. Pierce had been his friend since Bowdoin. After winning the election, Pierce appointed Hawthorne U.S. consul in Liverpool.",
+        "source": {
+          "label": "Concord Free Public Library, Hawthorne family library",
+          "url": "https://concordlibrary.org/special-collections/fin_aids/hawthornebooks"
         }
       }
-    ]
+    ],
+    "born": "July 4, 1804, Salem, Massachusetts",
+    "signatureThemes": [
+      "Public judgment",
+      "Inherited wealth and guilt",
+      "The limits of reform",
+      "Narrators who leave evidence open",
+      "Myth and storytelling"
+    ],
+    "factSources": [
+      {
+        "label": "National Park Service, Nathaniel Hawthorne at the Wayside",
+        "url": "https://www.nps.gov/mima/learn/historyculture/thewaysidenathanielhawthorne.htm"
+      },
+      {
+        "label": "Concord Free Public Library, Hawthorne family library",
+        "url": "https://concordlibrary.org/special-collections/fin_aids/hawthornebooks"
+      },
+      {
+        "label": "The Trustees, Sophia Hawthorne’s window etchings",
+        "url": "https://thetrustees.org/wp-content/uploads/2020/11/Lessons-from-an-Old-Manse-SOPHIA-HAWTHORNE.pdf#page=1"
+      },
+      {
+        "label": "Harvard Library, Melville’s review of Mosses",
+        "url": "https://takenote.library.harvard.edu/21-living-note"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Nathaniel Hawthorne",
+        "born": "July 4, 1804, Salem, Massachusetts",
+        "died": "May 19, 1864, Plymouth, New Hampshire",
+        "nationality": "American",
+        "knownFor": "American romances, short fiction, and myth retellings"
+      },
+      "concepts": [
+        {
+          "term": "Romance and historical evidence",
+          "text": "Hawthorne uses historical places and institutions while allowing unusual events and coincidences into his tales. When one of them seems to explain everything, see who in the story has a stake in that explanation."
+        },
+        {
+          "term": "Who is entitled to watch?",
+          "text": "Scaffolds, windows and rumors keep turning up. The decision to look, and the power to interpret what is seen, often belong to different people."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Start with Hester Prynne on the scaffold or dip into Mosses for shorter experiments. Move from the disputed inheritance in Seven Gables to the reform community in Blithedale. The Wonder-Book shows what Hawthorne does with an audience of children and material that has already survived centuries of retellings.",
+        "works": [
+          {
+            "title": "The Scarlet Letter",
+            "focus": "Read the Custom-House sketch for its mixture of bureaucratic satire and storytelling. When the crowd first sees Hester, pay attention to how quickly it disagrees about the punishment."
+          },
+          {
+            "title": "The House of the Seven Gables",
+            "focus": "Watch for who can afford to stay idle and who has to take in money at the shop counter. The house’s social rank depends on everyday work the family would prefer to leave invisible."
+          },
+          {
+            "title": "Mosses from an Old Manse",
+            "focus": "Read ‘Young Goodman Brown’ beside ‘Rappaccini’s Daughter.’ Both contain a man certain he can interpret a woman’s actions, and both reward checking what he actually saw."
+          },
+          {
+            "title": "The Blithedale Romance",
+            "focus": "Separate what Coverdale actually hears from what he decides it means. He becomes most revealing when he insists he is only observing."
+          },
+          {
+            "title": "A Wonder-Book for Girls and Boys",
+            "focus": "Read the Berkshire scenes along with the tales. Eustace’s audience gives him someone to amuse and occasionally someone to answer back."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "National Park Service, Nathaniel Hawthorne at the Wayside",
+          "url": "https://www.nps.gov/mima/learn/historyculture/thewaysidenathanielhawthorne.htm"
+        },
+        {
+          "label": "Concord Free Public Library, Hawthorne family library",
+          "url": "https://concordlibrary.org/special-collections/fin_aids/hawthornebooks"
+        },
+        {
+          "label": "The Trustees, Sophia Hawthorne’s window etchings",
+          "url": "https://thetrustees.org/wp-content/uploads/2020/11/Lessons-from-an-Old-Manse-SOPHIA-HAWTHORNE.pdf#page=1"
+        },
+        {
+          "label": "Harvard Library, Melville’s review of Mosses",
+          "url": "https://takenote.library.harvard.edu/21-living-note"
+        }
+      ]
+    }
   },
   "Mark Twain": {
     "lifeNote": "American novelist, humorist, lecturer, and travel writer whose work drew on the Mississippi River and vernacular speech. “Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
