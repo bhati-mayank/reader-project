@@ -1495,35 +1495,235 @@
     }
   },
   "Cormac McCarthy": {
-    "born": "Born 20 July 1933 in Providence, Rhode Island, United States · died 13 June 2023.",
-    "lifeNote": "McCarthy avoided the literary celebrity circuit for much of his career and lived for many years in the American Southwest. His spare punctuation and biblical cadence became instantly recognizable.",
+    "born": "Born 20 July 1933 in Providence, Rhode Island, United States · died 13 June 2023 in Santa Fe, New Mexico.",
+    "lifeNote": "Born Charles McCarthy Jr., he grew up around Knoxville after his father took a job with the Tennessee Valley Authority. He attended the University of Tennessee before and after service in the U.S. Air Force, published fiction in the student magazine The Phoenix, and left without a degree. Albert Erskine edited his 1965 debut and remained his editor for more than two decades. After years in Tennessee, McCarthy moved west and lived in El Paso. Later he worked among scientists at the Santa Fe Institute. His last two novels appeared separately in 2022.",
+    "influenceNote": "Faulkner and Melville give useful points of comparison for the density, humour and reach of McCarthy’s fiction. His prose also absorbs the rhythms of scripture, regional speech and technical language, from the terms of a bootlegger or a ranch hand to the words of a mathematician.",
+    "signatureThemes": [
+      "Violence and history",
+      "Place and landscape",
+      "Inheritance",
+      "Witness",
+      "Care under pressure",
+      "Language and knowledge"
+    ],
     "funFacts": [
       {
-        "kind": "A late breakthrough",
-        "text": "All the Pretty Horses brought McCarthy broad recognition and won the National Book Award in 1992, after decades of writing.",
+        "kind": "An Alaska radio voice",
+        "text": "During part of his four years in the U.S. Air Force, McCarthy was stationed in Alaska and hosted a radio programme.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/cormac-mccarthy/"
+          "label": "Wittliff Collections, McCarthy’s author archive",
+          "url": "https://archivesspace.library.txstate.edu/agents/people/302"
         }
       },
       {
-        "kind": "A Pulitzer for The Road",
-        "text": "The Road received the 2007 Pulitzer Prize for Fiction, bringing his stark post-apocalyptic novel to a wide readership.",
+        "kind": "A debut sent to the publisher he knew by name",
+        "text": "McCarthy said he submitted The Orchard Keeper to Random House because it was the only publisher he knew of. The manuscript found an advocate in Albert Erskine, who had edited William Faulkner.",
         "source": {
-          "label": "The Pulitzer Prizes",
-          "url": "https://www.pulitzer.org/winners/cormac-mccarthy"
+          "label": "Wittliff Collections, McCarthy’s author archive",
+          "url": "https://archivesspace.library.txstate.edu/agents/people/302"
         }
       },
       {
-        "kind": "Science alongside fiction",
-        "text": "McCarthy spent years connected to the Santa Fe Institute, where scientists and writers discuss complex systems and ideas across disciplines.",
+        "kind": "A $50 machine with a $254,500 sale price",
+        "text": "McCarthy used a secondhand Olivetti for decades. In 2009 it sold at auction for $254,500, with proceeds benefiting the Santa Fe Institute. A friend helped find a replacement manual typewriter.",
         "source": {
-          "label": "Santa Fe Institute",
-          "url": "https://www.santafe.edu/people/profile/cormac-mccarthy"
+          "label": "Santa Fe Institute, typewriter auction",
+          "url": "https://sfi-edu.s3.amazonaws.com/sfi-edu/production/uploads/publication/2017/03/20/JanuaryFebruary_2010.pdf#page=2"
+        }
+      },
+      {
+        "kind": "A novelist who read scientists’ drafts",
+        "text": "At the Santa Fe Institute he discussed mathematics and physics with researchers and sometimes helped edit their writing. The interest became public in his 2017 Nautilus essay about dreams, language and the unconscious.",
+        "source": {
+          "label": "Nautilus, McCarthy and scientific inquiry",
+          "url": "https://nautil.us/cormac-mccarthy-took-us-beneath-the-surface-311275"
+        }
+      },
+      {
+        "kind": "An interview you can now trace to its tapes",
+        "text": "The Wittliff acquired Richard B. Woodward’s recorded interviews with McCarthy, including material behind the prominent 1992 profile. Researchers can compare the published conversation with its archival record.",
+        "source": {
+          "label": "Texas State University, Woodward interview acquisition",
+          "url": "https://news.txst.edu/inside-txst/2023/wittliff-collections-acquires-cormac-mccarthy-audio-interviews.html"
         }
       }
     ],
-    "influenceNote": "McCarthy’s lean, lyrical sentences renewed the western and survival novel, combining physical danger with questions about history and moral choice."
+    "factSources": [
+      {
+        "label": "Wittliff Collections, McCarthy’s author archive",
+        "url": "https://archivesspace.library.txstate.edu/agents/people/302"
+      },
+      {
+        "label": "Santa Fe Institute, remembrance of McCarthy",
+        "url": "https://santafe.edu/news-center/news/memoriam-cormac-mccarthy"
+      },
+      {
+        "label": "Penguin Random House, career and publication history",
+        "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+      },
+      {
+        "label": "Cormac McCarthy Society, author biography and works",
+        "url": "https://www.cormacmccarthysociety.com/about-cormac-mccarthy"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Cormac McCarthy, born Charles McCarthy Jr.",
+        "born": "20 July 1933, Providence, Rhode Island",
+        "died": "13 June 2023, Santa Fe, New Mexico",
+        "nationality": "American",
+        "education": "University of Tennessee, Knoxville",
+        "knownFor": "Appalachian novels, the Border Trilogy, Blood Meridian and The Road"
+      },
+      "concepts": [
+        {
+          "term": "A voice that can change registers",
+          "text": "McCarthy can spend a full sentence getting a riverbank or a herd of horses into view, then let a few words of dialogue change the meaning of the scene."
+        },
+        {
+          "term": "The Western and its archives",
+          "text": "Blood Meridian puts adventure conventions beside historical documents about conquest and the payment for violence. Readers can ask what happens when those conventions carry the record of a real trade."
+        },
+        {
+          "term": "Practical knowledge",
+          "text": "People in McCarthy’s books can recognize horse behaviour, locate food or repair something with great skill while remaining uncertain about what to do for one another."
+        },
+        {
+          "term": "The ethics of listening",
+          "text": "Different kinds of speakers give orders, offer testimony, tell jokes or pose impossible questions. The narration often leaves readers to work out what a voice knows and what it has reason to hide."
+        }
+      ],
+      "workHighlights": "The early books find several kinds of community in Appalachia, from the rural triad of The Orchard Keeper to the crowded city of Suttree. The Border Trilogy revisits a shrinking ranching world through several young men and the people who receive them. The Road condenses questions of obligation into a father and son, while the late paired novels open them out into arguments about mind, memory and science.",
+      "lifeDetails": [
+        {
+          "heading": "The people around the book",
+          "text": "McCarthy’s correspondence and successive drafts show how much editorial work his novels went through. The newly enlarged Wittliff archive includes material useful for following those changes.",
+          "source": {
+            "label": "Wittliff Collections, second McCarthy acquisition",
+            "url": "https://www.thewittliffcollections.txst.edu/about/news/mccarthy-acquisition-2.html"
+          }
+        },
+        {
+          "heading": "What could pass from page to screen",
+          "text": "He worked in fiction and in scripts throughout his career. The archive contains script versions of several works better known now as novels, including Cities of the Plain and No Country for Old Men.",
+          "source": {
+            "label": "The Cambridge Companion to Cormac McCarthy",
+            "url": "https://www.cambridge.org/core/books/cambridge-companion-to-cormac-mccarthy/0B1FF22CEF786B8D90ECFB8A5C994F13"
+          }
+        }
+      ],
+      "crossBookView": {
+        "summary": "Stories about attention, skill and loyalty recur as McCarthy changes landscapes and forms. These books give contrasting ways to follow them.",
+        "works": [
+          {
+            "title": "Suttree",
+            "focus": "Knoxville as a crowded, funny city seen from its edges."
+          },
+          {
+            "title": "Blood Meridian",
+            "focus": "The history of paid frontier violence placed against the form of an epic Western."
+          },
+          {
+            "title": "All the Pretty Horses",
+            "focus": "Practical skill and loyalty tested against the social world of a ranch."
+          },
+          {
+            "title": "The Road",
+            "focus": "The work of caring for one person when almost everything else has failed."
+          },
+          {
+            "title": "The Passenger",
+            "focus": "An apparent investigation that leaves room for grief, friendship and scientific inquiry."
+          },
+          {
+            "title": "Stella Maris",
+            "focus": "A voice first heard at a distance takes charge of an entire dialogue."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Reading routes",
+          "items": [
+            {
+              "label": "Start here",
+              "text": "All the Pretty Horses → The Road → Blood Meridian."
+            },
+            {
+              "label": "Appalachia and Knoxville",
+              "text": "The Orchard Keeper → Outer Dark → Child of God → Suttree."
+            },
+            {
+              "label": "The Border Trilogy",
+              "text": "All the Pretty Horses → The Crossing → Cities of the Plain."
+            },
+            {
+              "label": "The late pair",
+              "text": "The Passenger → Stella Maris. The books share characters, and the second gives Alicia her own sustained voice."
+            }
+          ]
+        },
+        {
+          "heading": "Beyond the novels",
+          "items": [
+            {
+              "label": "The Gardener’s Son",
+              "text": "A television screenplay set around a South Carolina textile mill. It aired in 1977 and was published as a book in 1996.",
+              "source": {
+                "label": "The Cambridge Companion to Cormac McCarthy",
+                "url": "https://www.cambridge.org/core/books/cambridge-companion-to-cormac-mccarthy/0B1FF22CEF786B8D90ECFB8A5C994F13"
+              }
+            },
+            {
+              "label": "The Stonemason",
+              "text": "A play about four generations of a Black family of stone workers in Louisville, published in 1994.",
+              "source": {
+                "label": "Cormac McCarthy Society, author biography and works",
+                "url": "https://www.cormacmccarthysociety.com/about-cormac-mccarthy"
+              }
+            },
+            {
+              "label": "The Sunset Limited",
+              "text": "A dialogue written for the stage and published in 2006, often read alongside McCarthy’s later experiments in dialogue.",
+              "source": {
+                "label": "Cormac McCarthy Society, author biography and works",
+                "url": "https://www.cormacmccarthysociety.com/about-cormac-mccarthy"
+              }
+            },
+            {
+              "label": "The Kekulé Problem",
+              "text": "A 2017 essay on language and the unconscious that opens another route into the late novels.",
+              "source": {
+                "label": "Nautilus, McCarthy’s essay in context",
+                "url": "https://nautil.us/cormac-mccarthy-took-us-beneath-the-surface-311275"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wittliff Collections, McCarthy’s author archive",
+          "url": "https://archivesspace.library.txstate.edu/agents/people/302"
+        },
+        {
+          "label": "Santa Fe Institute, remembrance of McCarthy",
+          "url": "https://santafe.edu/news-center/news/memoriam-cormac-mccarthy"
+        },
+        {
+          "label": "The Cambridge Companion to Cormac McCarthy",
+          "url": "https://www.cambridge.org/core/books/cambridge-companion-to-cormac-mccarthy/0B1FF22CEF786B8D90ECFB8A5C994F13"
+        },
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "Cormac McCarthy Society, author biography and works",
+          "url": "https://www.cormacmccarthysociety.com/about-cormac-mccarthy"
+        }
+      ]
+    }
   },
   "Kurt Vonnegut": {
     "born": "Born 11 November 1922 in Indianapolis, Indiana, United States · died 11 April 2007.",

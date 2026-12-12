@@ -2195,112 +2195,248 @@
     }
   },
   "Blood Meridian": {
-    "synopsis": "A teenage runaway travels through the violent U.S.-Mexico borderlands with a band of scalp hunters in the 1840s.",
-    "titleNote": {
-      "text": "The title joins “blood” and “meridian” to evoke violence mapped across a landscape; the subtitle names its western setting, the evening redness in the west.",
-      "source": {
-        "label": "Pulitzer Prize archive",
-        "url": "https://www.pulitzer.org/archive/for-the-record?page=13"
-      }
-    },
-    "quote": {
-      "text": "See the child",
-      "attribution": "Opening sentence",
-      "source": {
-        "label": "Literary study of the novel",
-        "url": "https://digitallibrary.vassar.edu/sites/default/files/2022-01/_Blood_and_time_Cormac_McCarthy_s_Writing_of_the_American_Epic_in_Blood_Meridian_Or_The_Evening_Redness_in_the_West_0.pdf"
-      }
+    "synopsis": "A runaway teenager known as the kid falls in with John Joel Glanton’s gang of scalp hunters. Their crossings expose a frontier shaped by paid violence, while Judge Holden makes sweeping claims about history and humanity that the novel leaves readers to assess.",
+    "cover": {
+      "hidden": true
     },
     "notes": [
       {
-        "label": "History beneath the fiction",
-        "text": "McCarthy drew on historical scalp-hunting expeditions in the 19th-century borderlands, transforming records into a stark novel.",
+        "label": "Red marks for the Spanish",
+        "text": "McCarthy sent editorial notes to Albert Erskine explaining that red marks in the margin flagged manuscript pages with Spanish. The Wittliff finding aid also lists vocabulary notes and translation queries.",
         "source": {
-          "label": "Pulitzer Prize archive",
-          "url": "https://www.pulitzer.org/archive/for-the-record?page=13"
-        }
-      },
-      {
-        "label": "A modern western",
-        "text": "The novel has become a major example of the western used to question conquest and national mythology.",
-        "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/cormac-mccarthy/"
+          "label": "Wittliff finding aid, Blood Meridian editorial notes",
+          "url": "https://docs.gato.txst.edu/343597/McCarthy_Cormac-091.pdf#page=24"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "See the child.",
+      "attribution": "Cormac McCarthy, Blood Meridian",
+      "note": "Chapter I, opening sentence. Modern Library ebook, ISBN 9780679641049.",
+      "source": {
+        "label": "Penguin Random House, official excerpt",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780679641049"
+      },
+      "isbn": "9780679641049"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1985",
+        "firstPublisher": "Random House, New York",
+        "genreForm": "Novel",
+        "subgenre": "Historical anti-Western",
+        "language": "English",
+        "subtitle": "Or, The Evening Redness in the West"
+      },
+      "setting": "U.S.–Mexico borderlands and northern Mexico, chiefly 1849–1850",
+      "distinctiveForm": "McCarthy joins historically traceable incidents to invented episodes and landscapes of almost epic scale. Brief commands, long descriptions and the judge’s extended speeches make very different claims on the reader’s attention.",
+      "readingNote": "Demanding and graphically violent. Begin with the opening address and ask who is being told to look. Track where the judge gets to explain a scene and whose account of it the reader never receives.",
+      "suggestedTags": [
+        "Historical anti-Western",
+        "Core selection"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "Wittliff finding aid, Blood Meridian editorial notes",
+          "url": "https://docs.gato.txst.edu/343597/McCarthy_Cormac-091.pdf#page=24"
+        },
+        {
+          "label": "Penguin Random House, official excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780679641049"
+        }
+      ],
+      "quotationContext": "The first sentence asks the reader to look at the kid before offering a name or explanation. That act of looking becomes a question the novel keeps bringing back.",
+      "sections": [
+        {
+          "heading": "History behind the novel",
+          "items": [
+            {
+              "label": "Start with Samuel Chamberlain",
+              "text": "The novel draws on Chamberlain’s nineteenth-century memoir My Confession for figures including Glanton and an account of the judge. Amy Hungerford’s Yale lecture compares the illustrated memoir with McCarthy’s version.",
+              "source": {
+                "label": "Open Yale Courses, Amy Hungerford on Blood Meridian",
+                "url": "https://oyc.yale.edu/english/engl-291/lecture-17"
+              }
+            },
+            {
+              "label": "The frontier had more than one history",
+              "text": "Read the gang’s point of view beside the longer histories of Mexican communities and Indigenous nations. This essay asks what McCarthy’s racial and colonial imagery makes visible and what it leaves at the edge.",
+              "source": {
+                "label": "Cambridge Journal of Postcolonial Literary Inquiry",
+                "url": "https://www.cambridge.org/core/journals/cambridge-journal-of-postcolonial-literary-inquiry/article/cormac-mccarthys-racial-fictions-race-in-blood-meridians-colonial-imagination/4937932BF2B6D6C6F698AE12244C50B7"
+              }
+            },
+            {
+              "label": "The archive of one novel",
+              "text": "The Wittliff documented more than five thousand pages connected to the book, including drafts, fragments, proofs and galleys.",
+              "source": {
+                "label": "Texas State University, Blood Meridian archive overview",
+                "url": "https://gato-docs.its.txst.edu/jcr%3A9608638c-12b8-4c0d-828b-73736fd6a375/11KeystoneFall08.pdf#page=7"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "titleNote": {
+      "text": "The full title is Blood Meridian; or, The Evening Redness in the West. The subtitle can be read as a sunset image and as a way of tying the landscape to the violence the novel depicts.",
+      "source": {
+        "label": "Penguin Random House, official excerpt",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780679641049"
+      }
+    }
   },
   "The Road": {
-    "synopsis": "A father and son cross a burned landscape, relying on one another as they search for safety and a reason to keep going.",
-    "titleNote": {
-      "text": "The plain title gives the journey itself the central place, turning the road into a symbol of survival without revealing where it leads.",
-      "source": {
-        "label": "The Pulitzer Prizes",
-        "url": "https://www.pulitzer.org/winners/cormac-mccarthy"
-      }
-    },
-    "quote": {
-      "text": "When he woke in the woods in the dark",
-      "attribution": "Opening words",
-      "source": {
-        "label": "The Pulitzer Prizes",
-        "url": "https://www.pulitzer.org/winners/cormac-mccarthy"
-      }
+    "synopsis": "A father and son push a shopping cart through a burned landscape, hoping to reach the coast. The father wants to keep the boy alive. The boy keeps asking what they owe to people they meet.",
+    "cover": {
+      "hidden": true
     },
     "notes": [
       {
-        "label": "A father-and-son seed",
-        "text": "McCarthy said the image of his young son helped spark the novel’s central relationship.",
+        "label": "The novel began at a hotel window",
+        "text": "McCarthy told Oprah Winfrey he had been looking out of an El Paso hotel at night while his young son slept. Imagining the city decades into the future gave him an image he returned to when the book took shape.",
         "source": {
-          "label": "The Oprah Winfrey Show interview archive",
-          "url": "https://www.oprah.com/own-oprahsbookclub/cormac-mccarthy-interview"
+          "label": "Los Angeles Times, report on McCarthy’s interview",
+          "url": "https://www.latimes.com/archives/la-xpm-2007-jun-06-et-mccarthy6-story.html"
         }
       },
       {
-        "label": "Pulitzer Prize winner",
-        "text": "The Road won the 2007 Pulitzer Prize for Fiction.",
+        "label": "The story became a graphic novel",
+        "text": "French cartoonist Manu Larcenet adapted the book into a graphic novel. In an interview he discussed the long, demanding work of giving McCarthy’s world visual form.",
         "source": {
-          "label": "The Pulitzer Prizes",
+          "label": "Le Monde, interview with Manu Larcenet",
+          "url": "https://www.lemonde.fr/livres/article/2024/04/01/manu-larcenet-auteur-de-bd-sur-la-route-j-ai-passe-un-an-et-demi-d-enfer_6225470_3260.html"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Nights dark beyond darkness and the days more gray each one than what had gone before.",
+      "attribution": "Cormac McCarthy, The Road",
+      "note": "Opening paragraph, in the publisher-authorized sample reproduced by BookBrowse.",
+      "source": {
+        "label": "BookBrowse, novel excerpt",
+        "url": "https://www.bookbrowse.com/excerpts/index.cfm/book_number/1964/page_number/1/the-road"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2006",
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Novel",
+        "subgenre": "Post-apocalyptic fiction and moral parable",
+        "language": "English"
+      },
+      "setting": "An unnamed, devastated United States",
+      "distinctiveForm": "Short exchanges and gaps in the narration keep the focus on daily decisions. The catastrophe goes unnamed, while words such as good and fire acquire meaning through repetition and action.",
+      "readingNote": "Direct to read and emotionally difficult. Keep an eye on where the boy asks a question the father cannot easily answer. Notice how much care is expressed through a task rather than a speech.",
+      "suggestedTags": [
+        "Post-apocalyptic fiction and moral parable",
+        "Core selection"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "Los Angeles Times, report on McCarthy’s interview",
+          "url": "https://www.latimes.com/archives/la-xpm-2007-jun-06-et-mccarthy6-story.html"
+        },
+        {
+          "label": "BookBrowse, novel excerpt",
+          "url": "https://www.bookbrowse.com/excerpts/index.cfm/book_number/1964/page_number/1/the-road"
+        },
+        {
+          "label": "The Pulitzer Prizes, Cormac McCarthy",
           "url": "https://www.pulitzer.org/winners/cormac-mccarthy"
         }
-      }
-    ]
+      ],
+      "reception": "Winner of the 2007 Pulitzer Prize for Fiction.",
+      "quotationContext": "The sentence’s repetitions let the darkness accumulate before the paragraph returns to the movement of the child’s breathing."
+    }
   },
   "All the Pretty Horses": {
-    "synopsis": "A young Texan rides into Mexico with a friend, drawn toward a life of freedom that proves more complicated than the romantic ideal.",
-    "titleNote": {
-      "text": "The title comes from a traditional lullaby; its gentle sound sits against the dangers and losses in the story.",
-      "source": {
-        "label": "National Book Foundation",
-        "url": "https://www.nationalbook.org/people/cormac-mccarthy/"
-      }
-    },
-    "quote": {
-      "text": "The candleflame and the image of the candleflame",
-      "attribution": "Opening words",
-      "source": {
-        "label": "Novel excerpt",
-        "url": "https://www.penguinrandomhouse.com/books/117504/all-the-pretty-horses-by-cormac-mccarthy/"
-      }
+    "synopsis": "After his grandfather dies, sixteen-year-old John Grady Cole rides into Mexico with his friend Lacey Rawlins. Work with horses earns John Grady a place on a ranch, where his sense of honour meets obligations and hierarchies he has little power to change.",
+    "cover": {
+      "hidden": true
     },
     "notes": [
       {
-        "label": "A trilogy opener",
-        "text": "The novel begins McCarthy’s Border Trilogy, followed by The Crossing and Cities of the Plain.",
+        "label": "A moment with the horses reached print early",
+        "text": "Esquire ran an advance excerpt in March 1992. Its scene about whether a horse’s soul could exist without horses shows just how much of the novel’s argument grows out of talk about animals.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/cormac-mccarthy/"
+          "label": "Esquire, March 1992 excerpt",
+          "url": "https://www.esquire.com/entertainment/books/a41711906/all-the-pretty-horses-cormac-mccarthy/"
         }
       },
       {
-        "label": "National Book Award winner",
-        "text": "All the Pretty Horses won the 1992 National Book Award for Fiction.",
+        "label": "A breakthrough five novels into his career",
+        "text": "McCarthy had already published five novels before this one. The award-winning sixth brought a much larger readership to his work.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/cormac-mccarthy/"
+          "label": "National Book Foundation, 1992 Fiction winner",
+          "url": "https://www.nationalbook.org/books/all-the-pretty-horses/"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "You cant outride a thunderstorm",
+      "attribution": "Cormac McCarthy, All the Pretty Horses",
+      "note": "Opening words of the selected passage, Pan Macmillan, 2010, p. 71. The wording follows McCarthy’s punctuation.",
+      "source": {
+        "label": "Victorian Curriculum and Assessment Authority, 2015 exam, p. 14",
+        "url": "https://www.vcaa.vic.edu.au/Documents/exams/literature/2015/2015literature-cpr-w.pdf#page=14"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1992",
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Novel",
+        "subgenre": "Border Western and coming-of-age novel",
+        "language": "English"
+      },
+      "setting": "West Texas and northern Mexico, beginning in 1949",
+      "distinctiveForm": "Scenes of riding and working with animals rely on exact verbs and careful physical observation. The boys’ dialogue makes room for banter, uncertainty and a loyalty neither of them explains at length.",
+      "readingNote": "The most inviting place to start. Read one horse-working scene slowly. John Grady can size up an animal with extraordinary care even when his reading of a social situation is incomplete.",
+      "suggestedTags": [
+        "Border Western and coming-of-age novel",
+        "Core selection"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "Esquire, March 1992 excerpt",
+          "url": "https://www.esquire.com/entertainment/books/a41711906/all-the-pretty-horses-cormac-mccarthy/"
+        },
+        {
+          "label": "Victorian Curriculum and Assessment Authority, 2015 exam, p. 14",
+          "url": "https://www.vcaa.vic.edu.au/Documents/exams/literature/2015/2015literature-cpr-w.pdf#page=14"
+        },
+        {
+          "label": "National Book Foundation, 1992 Fiction winner",
+          "url": "https://www.nationalbook.org/books/all-the-pretty-horses/"
+        }
+      ],
+      "series": {
+        "name": "The Border Trilogy",
+        "position": 1,
+        "works": [
+          "All the Pretty Horses",
+          "The Crossing",
+          "Cities of the Plain"
+        ]
+      },
+      "connections": "Book 1 of the Border Trilogy. Reading order: All the Pretty Horses → The Crossing → Cities of the Plain.",
+      "reception": "Winner of the 1992 National Book Award for Fiction and the National Book Critics Circle Award.",
+      "quotationContext": "A statement about the limits of riding comes from a book that repeatedly tests what knowledge of horses can and cannot do for its riders."
+    }
   },
   "Slaughterhouse-Five": {
     "synopsis": "Billy Pilgrim’s memories of war, family, and an alien planet arrive out of order in a novel that refuses a simple account of trauma.",
@@ -23953,6 +24089,543 @@
           "url": "https://penguinrandomhouselibrary.com/book/?isbn=9798217166725"
         }
       ]
+    }
+  },
+  "The Orchard Keeper (Cormac McCarthy)": {
+    "synopsis": "A boy named John Wesley Rattner, a bootlegger named Marion Sylder and an old orchard keeper named Arthur Ownby become connected by events they understand only in part. The hills and roads hold traces of a history none can tell on his own.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A debut with a second title in a magazine",
+        "text": "An advance selection appeared in The Sewanee Review as “Dark Waters” in 1965. McCarthy suggested the title for the magazine piece, and his editor Albert Erskine helped place excerpts ahead of publication.",
+        "source": {
+          "label": "The McCarthyist, bibliographic record of the advance excerpt",
+          "url": "https://www.themccarthyist.com/an-early-excerpt-of-the-orchard-keeper/"
+        }
+      }
+    ],
+    "quote": {
+      "text": "growed all through the tree",
+      "attribution": "A worker in the opening scene, The Orchard Keeper",
+      "note": "Opening scene, p. 3 as cited in the linked critical study.",
+      "source": {
+        "label": "Cormac McCarthy: Philosophy and the Physics of the Damned",
+        "url": "https://dokumen.pub/cormac-mccarthy-philosophy-and-the-physics-of-the-damned-9781474497282.html"
+      },
+      "status": "attributed"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1965",
+        "firstPublisher": "Random House, New York",
+        "genreForm": "Novel",
+        "subgenre": "Appalachian Gothic and rural fiction",
+        "language": "English"
+      },
+      "setting": "Rural East Tennessee, chiefly in the years between the world wars",
+      "distinctiveForm": "The narrative moves among three lives and lets the significance of early images emerge gradually. The opening tree with iron grown into it gives the book a way to talk about a landscape changed by human work.",
+      "readingNote": "Keep the three names in view and allow details to recur before deciding where they belong. The opening tree is worth a second look after meeting Ownby.",
+      "suggestedTags": [
+        "Appalachian Gothic and rural fiction",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "The McCarthyist, bibliographic record of the advance excerpt",
+          "url": "https://www.themccarthyist.com/an-early-excerpt-of-the-orchard-keeper/"
+        },
+        {
+          "label": "Cormac McCarthy: Philosophy and the Physics of the Damned",
+          "url": "https://dokumen.pub/cormac-mccarthy-philosophy-and-the-physics-of-the-damned-9781474497282.html"
+        }
+      ]
+    }
+  },
+  "Outer Dark (Cormac McCarthy)": {
+    "synopsis": "Rinthy Holme searches for the infant her brother Culla has abandoned. As they travel separately through a landscape of roads, rivers and strangers, a trio of riders crosses the edge of their story.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "Appalachia written from Ibiza",
+        "text": "McCarthy worked on the novel while living in Europe, including time on Ibiza. One of his most rural American books was finished far from the country it evokes.",
+        "source": {
+          "label": "University of Glasgow, biographical study",
+          "url": "https://theses.gla.ac.uk/3464/1/2001McKirdyPhD.pdf#page=6"
+        }
+      }
+    ],
+    "quote": {
+      "text": "They crested out on the bluff in the late afternoon",
+      "attribution": "Cormac McCarthy, Outer Dark",
+      "note": "Opening clause of the novel, quoted in the linked translation study.",
+      "source": {
+        "label": "Translation Review, English and Spanish opening",
+        "url": "https://pages.charlotte.edu/wp-content/uploads/sites/264/2012/12/Doyle-A-Whole-New-Style-Seemed-to-Be-Seeking-Expression-Here-Cormac-McCarthys-Outer-Dark-in-Spanish.pdf#page=7"
+      },
+      "status": "attributed"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1968",
+        "firstPublisher": "Random House, New York",
+        "genreForm": "Novel",
+        "subgenre": "Southern Gothic and dark fable",
+        "language": "English"
+      },
+      "setting": "An unnamed Appalachian landscape",
+      "distinctiveForm": "Alternating journeys give a spare, almost fable-like shape to a book full of highly particular speech. Rinthy and Culla meet people whose gestures of help or suspicion change what the landscape offers them.",
+      "readingNote": "Follow the two journeys separately at first. Listen for how people respond to a request for help and what they presume about the person asking.",
+      "suggestedTags": [
+        "Southern Gothic and dark fable",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "University of Glasgow, biographical study",
+          "url": "https://theses.gla.ac.uk/3464/1/2001McKirdyPhD.pdf#page=6"
+        },
+        {
+          "label": "Translation Review, English and Spanish opening",
+          "url": "https://pages.charlotte.edu/wp-content/uploads/sites/264/2012/12/Doyle-A-Whole-New-Style-Seemed-to-Be-Seeking-Expression-Here-Cormac-McCarthys-Outer-Dark-in-Spanish.pdf#page=7"
+        }
+      ]
+    }
+  },
+  "Child of God (Cormac McCarthy)": {
+    "synopsis": "Lester Ballard loses his family property and moves farther outside the community around him. McCarthy follows his isolation and violence while allowing neighbours’ stories to complicate the picture of who he was.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "The auction travelled between manuscripts",
+        "text": "Dianne C. Luce traces the opening auction to material McCarthy first considered for Outer Dark. He found a different use for it at the front of Child of God.",
+        "source": {
+          "label": "Dianne C. Luce, Embracing Vocation",
+          "url": "https://www.jstor.org/stable/j.ctv2j56z3t"
+        }
+      }
+    ],
+    "quote": {
+      "text": "They came like a caravan of carnival folk up through the swales of broomstraw",
+      "attribution": "Cormac McCarthy, Child of God",
+      "note": "Opening of the auction scene, quoted in the linked study.",
+      "source": {
+        "label": "Middle Tennessee State University, Gothic Modernism in Child of God",
+        "url": "https://libjournals.mtsu.edu/index.php/scientia/article/download/2589/1538/6471#page=6"
+      },
+      "status": "attributed"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1973",
+        "firstPublisher": "Random House, New York",
+        "genreForm": "Novel",
+        "subgenre": "Southern Gothic",
+        "language": "English"
+      },
+      "setting": "Sevier County, Tennessee, in the mid-twentieth century",
+      "distinctiveForm": "First-person county voices interrupt third-person narration. The casual sound of remembered local talk can sit uneasily beside events it explains only in fragments.",
+      "readingNote": "Short and deeply disturbing, with sexual and graphic violence. Start with the auction and notice how many people are already looking at Lester before the book gives him room to speak.",
+      "suggestedTags": [
+        "Southern Gothic",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "Dianne C. Luce, Embracing Vocation",
+          "url": "https://www.jstor.org/stable/j.ctv2j56z3t"
+        },
+        {
+          "label": "Middle Tennessee State University, Gothic Modernism in Child of God",
+          "url": "https://libjournals.mtsu.edu/index.php/scientia/article/download/2589/1538/6471#page=6"
+        }
+      ]
+    }
+  },
+  "Suttree (Cormac McCarthy)": {
+    "synopsis": "Cornelius Suttree leaves an affluent family and lives by fishing from a houseboat. His companions include drifters, labourers and the chronically unlucky Gene Harrogate, whose schemes give the book some of its wildest comedy.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "The Knoxville novel kept waiting",
+        "text": "McCarthy worked on Suttree intermittently for roughly twenty years. He told bibliographer Howard Woolmer in 1973 that the shorter Child of God had interrupted work on the much longer Knoxville book.",
+        "source": {
+          "label": "Dianne C. Luce, Embracing Vocation",
+          "url": "https://www.jstor.org/stable/j.ctv2j56z3t"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Dear friend now in the dusty clockless hours of the town",
+      "attribution": "Cormac McCarthy, Suttree",
+      "note": "Opening address, quoted in the linked study of the novel’s treatment of Knoxville.",
+      "source": {
+        "label": "University of Virginia, Andrew Dykstal on Suttree",
+        "url": "https://libra2.lib.virginia.edu/downloads/pr76f350t?filename=1_Dykstal_Andrew_2017_MA.pdf#page=22"
+      },
+      "status": "attributed"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1979",
+        "firstPublisher": "Random House, New York",
+        "genreForm": "Novel",
+        "subgenre": "Appalachian urban novel and picaresque",
+        "language": "English"
+      },
+      "setting": "Knoxville and the Tennessee River in the early 1950s",
+      "distinctiveForm": "Episodic encounters let Knoxville and its river take up as much space as any one person. Lavish description gives way to barroom jokes and unruly conversation.",
+      "readingNote": "Think of it as a novel you can enter in episodes. The slow opening establishes the city’s geography and sound before you meet much of its company.",
+      "suggestedTags": [
+        "Appalachian urban novel and picaresque",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "Dianne C. Luce, Embracing Vocation",
+          "url": "https://www.jstor.org/stable/j.ctv2j56z3t"
+        },
+        {
+          "label": "University of Virginia, Andrew Dykstal on Suttree",
+          "url": "https://libra2.lib.virginia.edu/downloads/pr76f350t?filename=1_Dykstal_Andrew_2017_MA.pdf#page=22"
+        }
+      ]
+    }
+  },
+  "The Crossing (Cormac McCarthy)": {
+    "synopsis": "Young Billy Parham traps a wolf and decides to take her back across the border. The journey begins a series of returns to Mexico that change his relationship to animals, family and home.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A wolf story inside another script",
+        "text": "An early Cities of the Plain screenplay contained material that grew into Billy’s wolf story. McCarthy considered making it a film of its own before drafting The Crossing as a novel.",
+        "source": {
+          "label": "University of North Texas, McCarthy and Performance",
+          "url": "https://texashistory.unt.edu/ark:/67531/metapth903395/m2/1/high_res_d/UNT-0014-0019.pdf#page=66"
+        }
+      }
+    ],
+    "quote": {
+      "text": "he watched his shadow and the shadow of the horse and travois cross those palings tree by tree.",
+      "attribution": "Cormac McCarthy, The Crossing",
+      "note": "Early cottonwoods scene, publisher sample, ISBN 9780679760849.",
+      "source": {
+        "label": "Penguin Random House, official excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780679760849"
+      },
+      "isbn": "9780679760849"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1994",
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Novel",
+        "subgenre": "Border Western and philosophical quest",
+        "language": "English"
+      },
+      "setting": "New Mexico and northern Mexico in the years around the Second World War",
+      "distinctiveForm": "On the road, strangers tell stories with rhythms and arguments of their own. These interruptions ask what a witness owes to an event once it has become a story told to someone else.",
+      "readingNote": "Read after All the Pretty Horses, or start here if the wolf draws you in. Mark where Billy stops travelling and starts listening.",
+      "suggestedTags": [
+        "Border Western and philosophical quest",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "University of North Texas, McCarthy and Performance",
+          "url": "https://texashistory.unt.edu/ark:/67531/metapth903395/m2/1/high_res_d/UNT-0014-0019.pdf#page=66"
+        },
+        {
+          "label": "Penguin Random House, official excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780679760849"
+        }
+      ],
+      "series": {
+        "name": "The Border Trilogy",
+        "position": 2,
+        "works": [
+          "All the Pretty Horses",
+          "The Crossing",
+          "Cities of the Plain"
+        ]
+      },
+      "connections": "Book 2 of the Border Trilogy. Reading order: All the Pretty Horses → The Crossing → Cities of the Plain."
+    }
+  },
+  "Cities of the Plain (Cormac McCarthy)": {
+    "synopsis": "John Grady Cole and Billy Parham work together on a ranch near El Paso. John Grady’s devotion to a young woman in Juárez sets his hopes against people and institutions that treat her life as someone else’s property.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "The last novel of the trilogy began first",
+        "text": "The Wittliff preserves a 1984 screenplay titled Cities of the Plain. It predates the novel by fourteen years and helped establish McCarthy’s connection with screenwriter Bill Wittliff.",
+        "source": {
+          "label": "Texas Archival Resources Online, McCarthy drafts",
+          "url": "https://txarchives.org/tsusm/finding_aids/00037.xml"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Sometimes you miss bein outside at night.",
+      "attribution": "Mr Johnson, Cities of the Plain",
+      "note": "Ranch conversation in the publisher’s ebook sample, ISBN 9780307777522.",
+      "source": {
+        "label": "Penguin Random House, official excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307777522"
+      },
+      "isbn": "9780307777522"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1998",
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Novel",
+        "subgenre": "Border Western and tragedy",
+        "language": "English"
+      },
+      "setting": "Southern New Mexico and Ciudad Juárez, principally in 1952",
+      "distinctiveForm": "The novel brings the two earlier protagonists into the same room and depends heavily on dialogue. Practical ranch talk and spare exchanges often carry what neither man volunteers about himself.",
+      "readingNote": "Read last in the Border Trilogy. Pay attention to what Billy can see coming and why foresight gives him so little power to change John Grady’s course.",
+      "suggestedTags": [
+        "Border Western and tragedy",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "Texas Archival Resources Online, McCarthy drafts",
+          "url": "https://txarchives.org/tsusm/finding_aids/00037.xml"
+        },
+        {
+          "label": "Penguin Random House, official excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307777522"
+        }
+      ],
+      "series": {
+        "name": "The Border Trilogy",
+        "position": 3,
+        "works": [
+          "All the Pretty Horses",
+          "The Crossing",
+          "Cities of the Plain"
+        ]
+      },
+      "connections": "Book 3 of the Border Trilogy. Reading order: All the Pretty Horses → The Crossing → Cities of the Plain."
+    }
+  },
+  "No Country for Old Men (Cormac McCarthy)": {
+    "synopsis": "Llewelyn Moss finds cash at the scene of a failed deal and takes it. As others come looking for it, Sheriff Ed Tom Bell tries to understand a pursuit whose violence resists the stories he tells about his profession.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "A screenplay became a novel and then a film",
+        "text": "An earlier screenplay survives in McCarthy’s papers. After the novel appeared in 2005, the Coen brothers’ adaptation won four Oscars, including Best Picture.",
+        "source": {
+          "label": "Penguin Random House, No Country for Old Men",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780375706677"
+        }
+      }
+    ],
+    "quote": {
+      "text": "What do you say to a man that by his own admission has no soul?",
+      "attribution": "Sheriff Ed Tom Bell, No Country for Old Men",
+      "note": "Opening monologue, publisher sample, ISBN 9780375706677.",
+      "source": {
+        "label": "Penguin Random House, official excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780375706677"
+      },
+      "isbn": "9780375706677"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2005",
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Novel",
+        "subgenre": "Crime novel and border noir",
+        "language": "English"
+      },
+      "setting": "West Texas and the borderlands in 1980",
+      "distinctiveForm": "A quick-moving pursuit alternates with Bell’s reflective monologues. The difference between what the reader sees and what Bell can reconstruct keeps the chase from settling into a simple detective story.",
+      "readingNote": "Read the monologues in sequence and check when Bell is describing a fact, a memory or a conviction about how the country used to be.",
+      "suggestedTags": [
+        "Crime novel and border noir",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "Penguin Random House, official excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780375706677"
+        }
+      ]
+    }
+  },
+  "The Passenger (Cormac McCarthy)": {
+    "synopsis": "Salvage diver Bobby Western investigates a sunken aircraft whose missing passenger leaves him with questions and unwanted attention. His search runs alongside grief for his sister Alicia and the legacy of their father’s work in wartime physics.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "An advance reading seven years early",
+        "text": "The Santa Fe Institute presented parts of The Passenger at the Lensic in 2015, with art by James Drake and music by McCarthy’s son John. The novel appeared in 2022.",
+        "source": {
+          "label": "Santa Fe Institute, “Cormac and SFI”",
+          "url": "https://www.santafe.edu/news-center/news/cormac-and-sfi-abiding-friendship"
+        }
+      },
+      {
+        "label": "The early drafts were sealed",
+        "text": "Texas State acquired early drafts in 2007 and opened them for researchers after the book appeared.",
+        "source": {
+          "label": "Texas State University, opening of The Passenger papers",
+          "url": "https://news.txst.edu/inside-txst/2022/cormac-mccarthy-archives-now-open-at-wittliff-collections.html"
+        }
+      }
+    ],
+    "quote": {
+      "text": "It had snowed lightly in the night",
+      "attribution": "Cormac McCarthy, The Passenger",
+      "note": "Opening words of the first edition, Alfred A. Knopf, ISBN 9780307268990.",
+      "source": {
+        "label": "Open Library, first edition record and first sentence",
+        "url": "https://openlibrary.org/books/OL37848017M/The_Passenger"
+      },
+      "isbn": "9780307268990"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2022",
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Novel",
+        "subgenre": "Literary mystery and philosophical novel",
+        "language": "English"
+      },
+      "setting": "The Gulf Coast and New Orleans around 1980, with earlier scenes from Alicia’s life",
+      "distinctiveForm": "The opening mystery gives way to long conversations, technical vocabularies and memories. Scenes from Alicia’s life complicate the idea that Bobby’s search can explain the whole book.",
+      "readingNote": "Read before Stella Maris to follow publication order. Track what people tell Bobby about their lives even when it appears to make no progress on the missing passenger.",
+      "suggestedTags": [
+        "Literary mystery and philosophical novel",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "Santa Fe Institute, “Cormac and SFI”",
+          "url": "https://www.santafe.edu/news-center/news/cormac-and-sfi-abiding-friendship"
+        },
+        {
+          "label": "Open Library, first edition record and first sentence",
+          "url": "https://openlibrary.org/books/OL37848017M/The_Passenger"
+        }
+      ],
+      "relatedWorks": [
+        {
+          "title": "Stella Maris",
+          "relation": "companion novel"
+        }
+      ],
+      "connections": "Companion to Stella Maris. Published separately in 2022."
+    }
+  },
+  "Stella Maris (Cormac McCarthy)": {
+    "synopsis": "Mathematician Alicia Western speaks with psychiatrist Dr. Cohen about her work, her brother Bobby, and the experiences that have led her to the clinic. The conversations give her a voice larger than the case history that precedes them.",
+    "cover": {
+      "hidden": true
+    },
+    "notes": [
+      {
+        "label": "Two voices, two publication dates",
+        "text": "Knopf released the companion novels separately in autumn 2022. NPR published a permissioned selection of Alicia’s sessions after The Passenger was already headed to readers and before Stella Maris arrived in December.",
+        "source": {
+          "label": "NPR First Reads, Stella Maris",
+          "url": "https://www.gpb.org/news/2022/10/22/first-reads-exclusive-excerpt-cormac-mccarthys-forthcoming-stella-maris"
+        }
+      }
+    ],
+    "quote": {
+      "text": "The literature on me.",
+      "attribution": "Alicia Western, in conversation with Dr. Cohen",
+      "note": "Opening-session dialogue in the 2022 Knopf excerpt reproduced by NPR.",
+      "source": {
+        "label": "NPR First Reads, publisher-authorized excerpt",
+        "url": "https://www.gpb.org/news/2022/10/22/first-reads-exclusive-excerpt-cormac-mccarthys-forthcoming-stella-maris"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "2022",
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Novel",
+        "subgenre": "Dialogue novel and philosophical fiction",
+        "language": "English"
+      },
+      "setting": "A Wisconsin psychiatric institution in 1972",
+      "distinctiveForm": "After a brief intake note, the novel consists of dialogue. With almost no narrative explanation, pauses and changes of subject matter as much as claims about mathematics, music or the mind.",
+      "readingNote": "Read alongside The Passenger. Listen for which questions Alicia answers directly, which she turns back on Cohen, and what changes when neither speaker can supply a final account.",
+      "suggestedTags": [
+        "Dialogue novel and philosophical fiction",
+        "New to Reader"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, career and publication history",
+          "url": "https://global.penguinrandomhouse.com/announcements/author-cormac-mccarthy-dies-at-89/"
+        },
+        {
+          "label": "NPR First Reads, publisher-authorized excerpt",
+          "url": "https://www.gpb.org/news/2022/10/22/first-reads-exclusive-excerpt-cormac-mccarthys-forthcoming-stella-maris"
+        }
+      ],
+      "relatedWorks": [
+        {
+          "title": "The Passenger",
+          "relation": "companion novel"
+        }
+      ],
+      "connections": "Companion to The Passenger. Published separately in 2022."
     }
   }
 }
