@@ -260,7 +260,7 @@
     ]
   },
   "The Great Gatsby": {
-    "synopsis": "On Long Island in the 1920s, a mysterious host fills his mansion with extravagant parties while a neighbor watches from across the bay. Beneath the glamour, the novel studies longing, reinvention, and class.",
+    "synopsis": "Nick Carraway rents a small house next to Jay Gatsby’s mansion. At first Gatsby is a voice in other people’s stories. Then Nick learns why his neighbor throws such elaborate parties, and what he hopes the distance between two houses will let him undo.",
     "titleNote": {
       "text": "The title puts Jay Gatsby’s self-made persona center stage: “Great” has the ring of a showman’s billing. Fitzgerald considered Trimalchio and Trimalchio in West Egg; Trimalchio is a fabulously wealthy party-giver in Petronius’s ancient Roman Satyricon, a revealing comparison for Gatsby’s carefully staged rise.",
       "source": {
@@ -269,31 +269,56 @@
       }
     },
     "quote": {
-      "text": "So we beat on, boats against the current",
-      "attribution": "Closing line"
+      "text": "I was within and without",
+      "attribution": "Nick Carraway, Chapter II",
+      "source": {
+        "label": "Project Gutenberg, 1925 novel",
+        "url": "https://www.gutenberg.org/files/64317/64317-h/64317-h.htm"
+      }
     },
     "notes": [
       {
-        "label": "The cover may have changed the book",
-        "text": "Francis Cugat designed the famous floating-eyes cover before Fitzgerald finished the manuscript. Fitzgerald saw it and told his editor he had “written it into the book”—a rare case of cover art feeding back into a novel.",
+        "label": "The galleys called him Trimalchio",
+        "text": "The proofs sent to Fitzgerald in Rome carried the working title Trimalchio, after the lavish host in Petronius. Fitzgerald still wanted to change the title after Scribner’s had settled on The Great Gatsby.",
         "source": {
-          "label": "Smithsonian on the cover art",
-          "url": "https://www.smithsonianmag.com/arts-culture/when-f-scott-fitzgerald-judged-gatsby-by-its-cover-61925763/"
+          "label": "Princeton, the Gatsby manuscript and galleys",
+          "url": "https://www.princeton.edu/news/2013/05/24/great-gatsby-manuscript-and-galleys-now-online-through-princeton-university-digital"
         }
       },
       {
-        "label": "It was not an instant bestseller",
-        "text": "The novel sold modestly during Fitzgerald’s lifetime. Its mass revival came during World War II, when the Council on Books in Wartime distributed free Armed Services editions to U.S. troops.",
+        "label": "A jacket Fitzgerald wanted to keep",
+        "text": "Francis Cugat’s jacket design was commissioned while the book was still unfinished. Fitzgerald asked Maxwell Perkins to save it for him, saying he had written it into the book. The letter does not identify a particular scene.",
         "source": {
-          "label": "Library of Congress: Gatsby and wartime editions",
-          "url": "https://www.loc.gov/exhibits/treasures/trm053.html"
+          "label": "Princeton Graphic Arts, Francis Cugat’s jacket",
+          "url": "https://www.princeton.edu/~graphicarts/2010/05/celestial_eyes.html"
         }
-      },
-      {
-        "label": "Why it matters",
-        "text": "The book’s fascination with reinvention is inseparable from its critique of wealth: Gatsby can remake his name and image, but money cannot erase the class boundary he is trying to cross."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1925",
+        "firstPublisher": "Charles Scribner’s Sons, New York",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Long Island and New York City, summer 1922",
+      "readingNote": "While Nick describes a room, ask what he can actually see and what he infers about its people. Compare his curiosity at the Manhattan apartment with the language he uses for Gatsby’s parties. His pleasure in looking is part of the evidence.",
+      "distinctiveForm": "Gatsby spends much of the opening novel as a rumor. Nick’s narration lets each new account alter the figure readers have been trying to picture.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, 1925 novel",
+          "url": "https://www.gutenberg.org/files/64317/64317-h/64317-h.htm"
+        },
+        {
+          "label": "Princeton, the Gatsby manuscript and galleys",
+          "url": "https://www.princeton.edu/news/2013/05/24/great-gatsby-manuscript-and-galleys-now-online-through-princeton-university-digital"
+        },
+        {
+          "label": "Princeton Graphic Arts, Francis Cugat’s jacket",
+          "url": "https://www.princeton.edu/~graphicarts/2010/05/celestial_eyes.html"
+        }
+      ]
+    }
   },
   "The Hobbit": {
     "synopsis": "Bilbo Baggins prefers a quiet life at home, until an unexpected visitor invites him on a journey with a band of dwarves. The road brings riddles, strange encounters, and a growing sense of what courage can look like.",
@@ -20241,13 +20266,58 @@
     }
   },
   "Tender Is the Night": {
-    "synopsis": "An American psychiatrist and his wife build a life among expatriates on the French Riviera, where affection and ambition shift over time.",
+    "synopsis": "Young film actress Rosemary Hoyt meets Dick and Nicole Diver on the French Riviera. She sees a couple who can make an entire beach seem like their private circle. When the story turns back to an earlier part of their lives, the ease Rosemary admired comes to look like something the Divers have had to work at.",
     "notes": [
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "Before Rosemary, there was Francis Melarky",
+        "text": "An early version centered on a young film technician named Francis Melarky. Fitzgerald worked through other versions before the young visitor became an actress and the Divers moved to the center.",
+        "source": {
+          "label": "Cambridge edition, chronology of Tender Is the Night",
+          "url": "https://assets.cambridge.org/97805214/02323/frontmatter/9780521402323_frontmatter.pdf#page=12"
+        }
+      },
+      {
+        "label": "Two ways to meet the Divers",
+        "text": "In 1951 Malcolm Cowley edited a posthumous chronological version using Fitzgerald’s plans. A reader comparing the editions can see how starting with the couple’s past changes the force of the beach sequence.",
+        "source": {
+          "label": "University of South Carolina, Fitzgerald bibliography",
+          "url": "https://oiraa.sc.edu/about/offices_and_divisions/university_libraries/browse/irvin_dept_special_collections/collections/matthew_arlyn_bruccoli_collection_of_f_scott_fitzgerald/bibliographies/index.php"
+        }
       }
-    ]
+    ],
+    "quote": {
+      "text": "The hotel and its bright tan prayer rug of a beach were one.",
+      "attribution": "Book One, Chapter I",
+      "source": {
+        "label": "Cambridge University Press, 1934 text excerpt",
+        "url": "https://assets.cambridge.org/97810092/82062/excerpt/9781009282062_excerpt.pdf#page=5"
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1934",
+        "firstPublisher": "Charles Scribner’s Sons, New York",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "The French Riviera, Paris and Switzerland in the years after the First World War",
+      "readingNote": "Start with the 1934 ordering if you want to meet the Divers through Rosemary’s eyes. When the novel moves backward in time, think of one gesture of Dick’s from the beach that you would now read differently. Follow what Nicole notices when other people cease speaking for her.",
+      "distinctiveForm": "A shift from the Riviera back to Dick’s early career changes whose experience the reader can see. Glamour works partly because Fitzgerald delays the information that would make it look like labor.",
+      "sources": [
+        {
+          "label": "Cambridge University Press, 1934 text excerpt",
+          "url": "https://assets.cambridge.org/97810092/82062/excerpt/9781009282062_excerpt.pdf#page=5"
+        },
+        {
+          "label": "Cambridge edition, chronology of Tender Is the Night",
+          "url": "https://assets.cambridge.org/97805214/02323/frontmatter/9780521402323_frontmatter.pdf#page=12"
+        },
+        {
+          "label": "University of South Carolina, Fitzgerald bibliography",
+          "url": "https://oiraa.sc.edu/about/offices_and_divisions/university_libraries/browse/irvin_dept_special_collections/collections/matthew_arlyn_bruccoli_collection_of_f_scott_fitzgerald/bibliographies/index.php"
+        }
+      ]
+    }
   },
   "The Old Man and the Sea": {
     "synopsis": "Santiago, an aging fisherman, sets out alone after weeks without a catch. Far from his Cuban village he hooks a marlin that can tow his skiff. Every decision about line, food and strength matters as the distance from shore grows.",
@@ -25933,6 +26003,144 @@
         {
           "label": "Cambridge Edition, early fiction publication history",
           "url": "https://assets.cambridge.org/97805218/97358/frontmatter/9780521897358_frontmatter.pdf#page=13"
+        }
+      ]
+    }
+  },
+  "This Side of Paradise": {
+    "synopsis": "Amory Blaine arrives at Princeton eager to learn which clothes, reading and friendships will make him interesting. Love, war and financial reversals unsettle his plans for who he expects to be.",
+    "quote": {
+      "text": "When Amory was five he was already a delightful companion for her.",
+      "attribution": "Book One, Chapter I",
+      "source": {
+        "label": "Project Gutenberg, This Side of Paradise",
+        "url": "https://www.gutenberg.org/cache/epub/805/pg805-images.html"
+      }
+    },
+    "notes": [
+      {
+        "label": "A rejected draft became the debut",
+        "text": "Scribner’s turned down an early manuscript titled The Romantic Egotist. Fitzgerald returned to it, reworked it and made the book that launched his career.",
+        "source": {
+          "label": "University of South Carolina, A Brief Life of Fitzgerald",
+          "url": "https://sc.edu/about/offices_and_divisions/university_libraries/browse/irvin_dept_special_collections/collections/matthew_arlyn_bruccoli_collection_of_f_scott_fitzgerald/life_of_fitzgerald/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1920",
+        "firstPublisher": "Charles Scribner’s Sons, New York",
+        "genreForm": "Coming-of-age novel",
+        "language": "English"
+      },
+      "setting": "The American Midwest, Princeton and New York in the years around the First World War",
+      "readingNote": "Notice what Amory thinks he has learned each time he enters a new circle. The shift to poetry, letters or dialogue can show the sort of writer or lover he wants to sound like at that moment.",
+      "distinctiveForm": "The novel borrows formats as readily as Amory borrows identities. It switches among narrative, poems and scenes written like plays.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, This Side of Paradise",
+          "url": "https://www.gutenberg.org/cache/epub/805/pg805-images.html"
+        },
+        {
+          "label": "University of South Carolina, A Brief Life of Fitzgerald",
+          "url": "https://sc.edu/about/offices_and_divisions/university_libraries/browse/irvin_dept_special_collections/collections/matthew_arlyn_bruccoli_collection_of_f_scott_fitzgerald/life_of_fitzgerald/"
+        }
+      ]
+    }
+  },
+  "Tales of the Jazz Age": {
+    "synopsis": "This collection puts glittering parties beside stories that take wealth or age to impossible extremes. In “May Day,” separate groups move through a city unsettled by the end of the war. In “The Curious Case of Benjamin Button,” a family has to make room for a child who ages in reverse.",
+    "quote": {
+      "text": "Are you my father?",
+      "attribution": "Benjamin Button, “The Curious Case of Benjamin Button,” Chapter I",
+      "source": {
+        "label": "Project Gutenberg, 1922 collection and author’s notes",
+        "url": "https://www.gutenberg.org/cache/epub/6695/pg6695-images.html"
+      }
+    },
+    "notes": [
+      {
+        "label": "Fitzgerald printed his own bad review",
+        "text": "In the collection’s note to “Benjamin Button,” Fitzgerald credits a remark by Mark Twain with inspiring the premise. He also reprints a reader’s letter insulting the story and its author.",
+        "source": {
+          "label": "Project Gutenberg, Fitzgerald’s annotated contents",
+          "url": "https://www.gutenberg.org/cache/epub/6695/pg6695.html"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1922",
+        "firstPublisher": "Charles Scribner’s Sons, New York",
+        "genreForm": "Short-fiction collection",
+        "language": "English"
+      },
+      "setting": "Settings range from nineteenth-century Baltimore to postwar New York and an imaginary Montana estate",
+      "readingNote": "Read “May Day” next to “The Diamond as Big as the Ritz.” The first asks who can walk into a party. The second imagines a family rich enough to keep the source of its wealth hidden. Each gives someone a reason to guard a door.",
+      "distinctiveForm": "Fitzgerald groups stories with very different rules and tones and supplies his own brief, often mischievous accounts of how he wrote them.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, 1922 collection and author’s notes",
+          "url": "https://www.gutenberg.org/cache/epub/6695/pg6695-images.html"
+        },
+        {
+          "label": "Project Gutenberg, Fitzgerald’s annotated contents",
+          "url": "https://www.gutenberg.org/cache/epub/6695/pg6695.html"
+        }
+      ]
+    }
+  },
+  "The Last Tycoon": {
+    "synopsis": "Cecelia Brady grew up around the movie business. From her position near its inner circle, she introduces producer Monroe Stahr, whose attention moves between studio work and a private longing that work cannot address.",
+    "quote": {
+      "text": "Though I haven't ever been on the screen I was brought up in pictures.",
+      "attribution": "Cecelia Brady, Chapter I",
+      "source": {
+        "label": "Scribner, The Last Tycoon excerpt",
+        "url": "https://parents.simonandschuster.com/9780743247405"
+      }
+    },
+    "notes": [
+      {
+        "label": "A novel left in the middle",
+        "text": "Fitzgerald died after drafting seventeen episodes of a projected thirty. Edmund Wilson prepared the unfinished work for publication in 1941. The Cambridge edition distinguishes the surviving draft from the author’s plans.",
+        "source": {
+          "label": "Cambridge edition, The Love of the Last Tycoon",
+          "url": "https://assets.cambridge.org/97811076/38372/frontmatter/9781107638372_frontmatter.pdf#page=13"
+        }
+      },
+      {
+        "label": "A producer seen at work",
+        "text": "Scribner identifies Irving Thalberg as a model for Monroe Stahr. The studio scenes let readers see a different Fitzgerald setting, a workplace where someone has to decide which images the audience will eventually see.",
+        "source": {
+          "label": "Scribner, The Last Tycoon",
+          "url": "https://parents.simonandschuster.com/9780743247405"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1941",
+        "firstPublisher": "Charles Scribner’s Sons, New York",
+        "genreForm": "Unfinished Hollywood novel",
+        "language": "English"
+      },
+      "setting": "Hollywood studio system in the 1930s",
+      "readingNote": "Read Cecelia’s opening as a claim to know how a studio runs. Then ask what even a producer’s daughter can know about Stahr when he is alone. In an edition with working notes, stop after the surviving narrative before looking at what Fitzgerald had planned.",
+      "distinctiveForm": "A studio can keep many stories moving at once. The unfinished manuscript moves between Cecelia’s account and episodes that put Stahr at the center of that machinery.",
+      "sources": [
+        {
+          "label": "Scribner, The Last Tycoon excerpt",
+          "url": "https://parents.simonandschuster.com/9780743247405"
+        },
+        {
+          "label": "Cambridge edition, The Love of the Last Tycoon",
+          "url": "https://assets.cambridge.org/97811076/38372/frontmatter/9781107638372_frontmatter.pdf#page=13"
+        },
+        {
+          "label": "Scribner, The Last Tycoon",
+          "url": "https://parents.simonandschuster.com/9780743247405"
         }
       ]
     }

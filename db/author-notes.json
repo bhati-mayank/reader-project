@@ -392,35 +392,132 @@
     "influenceNote": "Steinbeck brought working people and labor conditions to the center of American fiction. His reporting and novels helped make economic hardship a public story, not just a private misfortune."
   },
   "F. Scott Fitzgerald": {
-    "born": "Born 24 September 1896 in St. Paul, Minnesota, United States · died 21 December 1940.",
-    "lifeNote": "Fitzgerald became famous young, then spent years trying to match the success of his first novel. His own rise, money worries, and fascination with social status fed the tension between glamour and disappointment in his fiction.",
+    "born": "September 24, 1896, St. Paul, Minnesota. Died December 21, 1940, Hollywood, California.",
+    "lifeNote": "Francis Scott Key Fitzgerald grew up in St. Paul and attended Princeton before joining the U.S. Army. He married Zelda Sayre in 1920, the year his first novel appeared. Their years in New York, Europe and elsewhere gave him material for fiction. In his final years he worked in Hollywood and began a novel about the studio system.",
     "funFacts": [
       {
-        "kind": "The cover got into the story",
-        "text": "Francis Cugat’s now-iconic eyes-in-the-sky jacket was finished before Fitzgerald completed the manuscript. Fitzgerald told his editor that he had written the image into the book.",
+        "kind": "He drew James Joyce with a halo",
+        "text": "Sylvia Beach recalled taking part in a dinner arranged so Fitzgerald could meet Joyce. In her copy of Gatsby, he drew Joyce wearing a halo, himself kneeling, and the two booksellers as mermaids.",
         "source": {
-          "label": "Smithsonian on the cover art",
-          "url": "https://www.smithsonianmag.com/arts-culture/when-f-scott-fitzgerald-judged-gatsby-by-its-cover-61925763/"
+          "label": "Princeton University Library, Fitzgerald manuscripts and archives",
+          "url": "https://dpul.princeton.edu/company-of-good-books/feature/the-book-in-the-archive"
         }
       },
       {
-        "kind": "Gatsby needed a second life",
-        "text": "The novel sold poorly at first. Its major revival came during World War II, when a wartime program distributed free paperback copies to U.S. troops.",
+        "kind": "Short stories were a working income",
+        "text": "The Saturday Evening Post became Fitzgerald’s most important magazine market. His stories and novels had different publication schedules and financial stakes, even when they followed the same social world.",
         "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/exhibits/treasures/trm053.html"
+          "label": "University of South Carolina, A Brief Life of Fitzgerald",
+          "url": "https://sc.edu/about/offices_and_divisions/university_libraries/browse/irvin_dept_special_collections/collections/matthew_arlyn_bruccoli_collection_of_f_scott_fitzgerald/life_of_fitzgerald/"
         }
       },
       {
-        "kind": "He was a Hollywood screenwriter too",
-        "text": "In the 1930s Fitzgerald worked in Hollywood, including an uncredited stint on the screenplay for Gone with the Wind. The film industry brought steady work, but not the literary comeback he wanted.",
+        "kind": "A novel in pencil and then in proofs",
+        "text": "Princeton preserves the surviving pencil manuscript of Gatsby and the proofs Fitzgerald corrected in Rome. Readers can see how far a page could change after it had already been set in type.",
         "source": {
-          "label": "F. Scott Fitzgerald Society",
-          "url": "https://fscottfitzgeraldsociety.org/"
+          "label": "Princeton, the Gatsby manuscript and galleys",
+          "url": "https://www.princeton.edu/news/2013/05/24/great-gatsby-manuscript-and-galleys-now-online-through-princeton-university-digital"
         }
       }
     ],
-    "influenceNote": "Fitzgerald’s lyrical prose and restless portraits of money, class, and self-invention made the Jazz Age into a lasting literary lens."
+    "influenceNote": "Fitzgerald writes from near the people who can get into the room. Watch for the exact moment an invited guest discovers that arriving and belonging have different costs.",
+    "signatureThemes": [
+      "Class and access",
+      "Borrowed glamour",
+      "Memory and self-invention",
+      "Care and dependency",
+      "The labor behind an image"
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Francis Scott Key Fitzgerald",
+        "born": "September 24, 1896, St. Paul, Minnesota",
+        "died": "December 21, 1940, Hollywood, California",
+        "nationality": "American",
+        "education": "Princeton University, attended before joining the Army",
+        "knownFor": "Jazz Age fiction, short stories and the unfinished Hollywood novel"
+      },
+      "concepts": [
+        {
+          "term": "Glamour depends on an angle",
+          "text": "A room can look effortless to the person just entering it. When Fitzgerald moves closer to the host, the same room can turn into a schedule of favors, debts and people who need looking after."
+        },
+        {
+          "term": "Who gets to tell the story",
+          "text": "Nick is a neighbor, Rosemary a visitor and Cecelia a producer’s daughter. Each is close enough to notice things but has a reason to misread what a more powerful person is doing."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Move from a debut about learning the codes of a university to books about a neighborhood, an expatriate circle, and a business devoted to manufacturing pictures.",
+        "works": [
+          {
+            "title": "The Great Gatsby",
+            "focus": "Gatsby spends much of the opening novel as a rumor. Nick’s narration lets each new account alter the figure readers have been trying to picture."
+          },
+          {
+            "title": "Tender Is the Night",
+            "focus": "A shift from the Riviera back to Dick’s early career changes whose experience the reader can see. Glamour works partly because Fitzgerald delays the information that would make it look like labor."
+          },
+          {
+            "title": "This Side of Paradise",
+            "focus": "The novel borrows formats as readily as Amory borrows identities. It switches among narrative, poems and scenes written like plays."
+          },
+          {
+            "title": "Tales of the Jazz Age",
+            "focus": "Fitzgerald groups stories with very different rules and tones and supplies his own brief, often mischievous accounts of how he wrote them."
+          },
+          {
+            "title": "The Last Tycoon",
+            "focus": "A studio can keep many stories moving at once. The unfinished manuscript moves between Cecelia’s account and episodes that put Stahr at the center of that machinery."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "The working writer",
+          "items": [
+            {
+              "label": "Zelda’s own book",
+              "text": "Zelda Fitzgerald was also a writer. Her novel Save Me the Waltz appeared in 1932. Placing it next to Tender Is the Night gives readers another literary account of some of the same places and pressures.",
+              "source": {
+                "label": "University of South Carolina, A Brief Life of Fitzgerald",
+                "url": "https://sc.edu/about/offices_and_divisions/university_libraries/browse/irvin_dept_special_collections/collections/matthew_arlyn_bruccoli_collection_of_f_scott_fitzgerald/life_of_fitzgerald/"
+              }
+            },
+            {
+              "label": "Start with a short story",
+              "text": "Read “May Day” for Fitzgerald’s ability to cut among groups that cannot see one another’s version of the same night.",
+              "source": {
+                "label": "Project Gutenberg, 1922 collection and author’s notes",
+                "url": "https://www.gutenberg.org/cache/epub/6695/pg6695-images.html"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "University of South Carolina, A Brief Life of Fitzgerald",
+          "url": "https://sc.edu/about/offices_and_divisions/university_libraries/browse/irvin_dept_special_collections/collections/matthew_arlyn_bruccoli_collection_of_f_scott_fitzgerald/life_of_fitzgerald/"
+        },
+        {
+          "label": "Princeton University Library, Fitzgerald manuscripts and archives",
+          "url": "https://dpul.princeton.edu/company-of-good-books/feature/the-book-in-the-archive"
+        },
+        {
+          "label": "Princeton, the Gatsby manuscript and galleys",
+          "url": "https://www.princeton.edu/news/2013/05/24/great-gatsby-manuscript-and-galleys-now-online-through-princeton-university-digital"
+        },
+        {
+          "label": "Cambridge edition, chronology of Tender Is the Night",
+          "url": "https://assets.cambridge.org/97805214/02323/frontmatter/9780521402323_frontmatter.pdf#page=12"
+        },
+        {
+          "label": "Cambridge edition, The Love of the Last Tycoon",
+          "url": "https://assets.cambridge.org/97811076/38372/frontmatter/9781107638372_frontmatter.pdf#page=13"
+        }
+      ]
+    }
   },
   "J.R.R. Tolkien": {
     "born": "Born 3 January 1892 in Bloemfontein, in what is now South Africa · died 2 September 1973.",

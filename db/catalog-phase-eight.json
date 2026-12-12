@@ -476,19 +476,19 @@
         "name": "F. Scott Fitzgerald",
         "country": "United States",
         "region": "North America",
-        "biography": "F. Scott Fitzgerald is a writer represented in this canon through selected works from United States.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "A distinctive voice shaped by language, place, and history.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Memory, identity, belonging, power, and social change.",
-        "historical_context": "These works offer a route into the literary history and cultural life of United States.",
-        "why_they_matter": "These works offer a route into the literary history and cultural life of United States.",
-        "where_to_start": "Tender Is the Night"
+        "biography": "Francis Scott Key Fitzgerald grew up in St. Paul and attended Princeton before joining the U.S. Army. He married Zelda Sayre in 1920, the year his first novel appeared. Their years in New York, Europe and elsewhere gave him material for fiction. In his final years he worked in Hollywood and began a novel about the studio system.",
+        "literary_period": "Early twentieth-century American modernism",
+        "literary_style": "Lyrical prose, shifts in perspective, precise social observation and narrators drawn to the people they scrutinize.",
+        "influences": "Princeton, magazine fiction, the American expatriate community, collaboration with Maxwell Perkins and work in Hollywood.",
+        "major_themes": "Class, money, aspiration, performance, intimacy and the power of memory.",
+        "historical_context": "Fitzgerald wrote through the First World War’s aftermath, the Jazz Age, the Depression and Hollywood’s studio era.",
+        "why_they_matter": "Fitzgerald writes from near the people who can get into the room. Watch for the exact moment an invited guest discovers that arriving and belonging have different costs.",
+        "where_to_start": "Begin with The Great Gatsby. Try Tender Is the Night for a slower change of perspective or Tales of the Jazz Age for a shorter route into his range."
       },
       "books": [
         {
           "title": "Tender Is the Night",
-          "description": "An American psychiatrist and his wife build a life among expatriates on the French Riviera, where affection and ambition shift over time.",
+          "description": "Young film actress Rosemary Hoyt meets Dick and Nicole Diver on the French Riviera. She sees a couple who can make an entire beach seem like their private circle. When the story turns back to an earlier part of their lives, the ease Rosemary admired comes to look like something the Divers have had to work at.",
           "genres": [
             "Literary Fiction"
           ],
@@ -496,13 +496,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "An American psychiatrist and his wife build a life among expatriates on the French Riviera, where affection and ambition shift over time.",
-            "historical_context": "The work reflects its literary period and the social world in which F. Scott Fitzgerald wrote.",
-            "author_bio": "F. Scott Fitzgerald is a writer represented in this canon through selected works from United States.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "A shift from the Riviera back to Dick’s early career changes whose experience the reader can see. Glamour works partly because Fitzgerald delays the information that would make it look like labor.",
+            "historical_context": "The French Riviera, Paris and Switzerland in the years after the First World War",
+            "author_bio": "F. Scott Fitzgerald was an American novelist and short-story writer.",
+            "atmosphere": "Sunlit, watchful and increasingly intimate.",
+            "pacing": "The novel moves back in time after the Riviera opening, then returns to the Divers with a different perspective.",
+            "difficulty": "Moderate. Changes of perspective and chronology reward careful reading.",
+            "length": "Long novel.",
+            "story_behind": "An early version centered on a young film technician named Francis Melarky. Fitzgerald worked through other versions before the young visitor became an actress and the Divers moved to the center."
           },
           "themes": [
             {
@@ -514,6 +515,54 @@
               "description": "Private lives meet wider social expectations and historical change."
             }
           ]
+        },
+        {
+          "title": "This Side of Paradise",
+          "description": "Amory Blaine arrives at Princeton eager to learn which clothes, reading and friendships will make him interesting. Love, war and financial reversals unsettle his plans for who he expects to be.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "The novel borrows formats as readily as Amory borrows identities. It switches among narrative, poems and scenes written like plays.",
+            "story_behind": "Scribner’s turned down an early manuscript titled The Romantic Egotist. Fitzgerald returned to it, reworked it and made the book that launched his career.",
+            "historical_context": "The American Midwest, Princeton and New York in the years around the First World War",
+            "author_bio": "F. Scott Fitzgerald was an American novelist and short-story writer."
+          }
+        },
+        {
+          "title": "Tales of the Jazz Age",
+          "description": "This collection puts glittering parties beside stories that take wealth or age to impossible extremes. In “May Day,” separate groups move through a city unsettled by the end of the war. In “The Curious Case of Benjamin Button,” a family has to make room for a child who ages in reverse.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Fitzgerald groups stories with very different rules and tones and supplies his own brief, often mischievous accounts of how he wrote them.",
+            "story_behind": "In the collection’s note to “Benjamin Button,” Fitzgerald credits a remark by Mark Twain with inspiring the premise. He also reprints a reader’s letter insulting the story and its author.",
+            "historical_context": "Settings range from nineteenth-century Baltimore to postwar New York and an imaginary Montana estate",
+            "author_bio": "F. Scott Fitzgerald was an American novelist and short-story writer."
+          }
+        },
+        {
+          "title": "The Last Tycoon",
+          "description": "Cecelia Brady grew up around the movie business. From her position near its inner circle, she introduces producer Monroe Stahr, whose attention moves between studio work and a private longing that work cannot address.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "A studio can keep many stories moving at once. The unfinished manuscript moves between Cecelia’s account and episodes that put Stahr at the center of that machinery.",
+            "story_behind": "Fitzgerald died after drafting seventeen episodes of a projected thirty. Edmund Wilson prepared the unfinished work for publication in 1941. The Cambridge edition distinguishes the surviving draft from the author’s plans.",
+            "historical_context": "Hollywood studio system in the 1930s",
+            "author_bio": "F. Scott Fitzgerald was an American novelist and short-story writer."
+          }
         }
       ]
     },
