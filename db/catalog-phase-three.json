@@ -447,19 +447,19 @@
         "name": "Robertson Davies",
         "country": "Canada",
         "region": "North America",
-        "biography": "Robertson Davies was a Canadian novelist, playwright, critic, and newspaper editor whose comic fiction explored psychology, myth, and small-town life.",
+        "biography": "William Robertson Davies (1913–1995) worked at London’s Old Vic, edited the Peterborough Examiner and became the founding Master of Massey College in Toronto. In his novels, a school tribute, an evening at the theatre or an argument in a small Ontario town can look quite different once somebody else tells the story.",
         "literary_period": "20th-century Canadian literature",
         "literary_style": "Learned comedy, theatrical framing, psychological symbolism, and intricate social observation.",
         "influences": "Shakespeare, Jungian psychology, theater, journalism, and Canadian small-town life.",
         "major_themes": "Identity, guilt, fate, art, education, and the stories communities tell about themselves.",
-        "historical_context": "Davies wrote as Canadian universities, newspapers, and literary institutions were developing a larger national public culture.",
-        "why_they_matter": "His Deptford novels made intellectual and psychological questions lively, accessible, and distinctly Canadian.",
-        "where_to_start": "Fifth Business as the start of the Deptford Trilogy; The Manticore continues the story from another perspective."
+        "historical_context": "Davies grew up in a newspaper family in Ontario. His working life took him through the British theatre, Canadian journalism, the early years of the Stratford Festival and the growth of a graduate college in Toronto.",
+        "why_they_matter": "He gave the people who stand at the edges of a public event the pleasure of telling it themselves. A reader can enjoy Dunstan’s wit and still wonder what Mary Dempster would have made of his account.",
+        "where_to_start": "Start with Fifth Business for Dunstan’s letter. Follow it with The Manticore for the Staunton family’s side of Deptford, then World of Wonders for the magician’s account."
       },
       "books": [
         {
           "title": "Fifth Business",
-          "description": "A retired schoolteacher recounts a life shaped by a childhood accident, a lifelong rival, and a question about the roles people play in a story.",
+          "description": "In Deptford, Ontario, a boy ducks a snowball. It hits Mary Dempster, who gives birth prematurely that night. Decades later, schoolmaster Dunstan Ramsay writes to his headmaster about Mary, her son Paul and the boy who threw it. A slight in the school magazine has given him a reason to explain the life his colleagues missed.",
           "genres": [
             "Literary Fiction",
             "Mystery"
@@ -469,13 +469,13 @@
             "Emotional"
           ],
           "content": {
-            "about": "A novel about memory, guilt, myth, and the strange role a person can occupy in other people’s lives.",
-            "story_behind": "Davies added an explanation of the theatrical phrase “fifth business” after an editor asked what the title meant; he described a supporting role essential to the drama.",
+            "about": "A retirement tribute has made Dunstan sound thoroughly knowable. His answer takes a book. Notice how little his headmaster needs to know about Mary for professional purposes, and how urgently Dunstan needs to put her on the record.",
+            "story_behind": "A winter scene of two boys and a snowball kept recurring to Davies for a decade before he wrote the book. Later, when his publisher wanted the title explained, Davies supplied a definition in the voice of a theatre historian.",
             "historical_context": "Published in 1970, it begins the Deptford Trilogy, set around a fictional Ontario town.",
             "author_bio": "Robertson Davies was a Canadian novelist, playwright, critic, and newspaper editor.",
             "atmosphere": "Witty, reflective, and full of mythic echoes.",
-            "pacing": "A letter-like retrospective that gradually reveals how events connect.",
-            "difficulty": "Moderate; literary and psychological references enrich the story.",
+            "pacing": "Dunstan looks back across a lifetime. A chapter may cross years before stopping over one gesture he still cannot explain.",
+            "difficulty": "Moderate. The schoolmaster’s clear voice carries the story even when his references to saints or stage roles are unfamiliar.",
             "length": "Medium."
           },
           "themes": [
@@ -491,7 +491,7 @@
         },
         {
           "title": "The Manticore",
-          "description": "A man in midlife enters Jungian analysis and revisits the family history he thought he understood.",
+          "description": "After the death of his father Boy, Toronto lawyer David Staunton travels to Zurich and begins analysis with Dr. Johanna von Haller. David can argue a case with ease. Asked to describe a dream or remember a moment at home, he starts discovering how much his family history leaves out.",
           "genres": [
             "Literary Fiction"
           ],
@@ -499,13 +499,13 @@
             "Mind-Bending"
           ],
           "content": {
-            "about": "A psychological novel about self-knowledge, family inheritance, and the stories that shape identity.",
-            "story_behind": "The Manticore is the second book in the Deptford Trilogy, shifting to a new narrator and to the form of a therapeutic case history.",
+            "about": "David records the sessions from his side of the room. The reader hears the questions he remembers being asked, the answers he was ready to give and the stray images that survive his efforts to organize them.",
+            "story_behind": "A Toronto lawyer takes over from the schoolmaster who told Fifth Business. Davies built the sessions with Dr. von Haller from his reading about Jung and from the dramatic possibilities of two people questioning the same memory.",
             "historical_context": "Published in 1972, it continues Davies’s fictional exploration of Deptford and its connected families.",
             "author_bio": "Robertson Davies was a Canadian novelist whose fiction combined comedy, myth, and psychology.",
             "atmosphere": "Introspective, witty, and symbolically rich.",
-            "pacing": "Structured around sessions and recollections rather than external action.",
-            "difficulty": "Moderate; Jungian ideas appear as part of the plot.",
+            "pacing": "The rhythm comes from conversations, interruptions and returns to the same family episodes. Dreams bring unexpected changes of scene.",
+            "difficulty": "Moderate. David often needs the language of analysis explained to him, so readers can learn it through his questions.",
             "length": "Medium."
           },
           "themes": [

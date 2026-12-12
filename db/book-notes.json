@@ -3143,60 +3143,202 @@
     }
   },
   "Fifth Business": {
-    "synopsis": "Dunstan Ramsay recounts how an accident in a small Ontario town shaped his life and the lives around him.",
+    "synopsis": "In Deptford, Ontario, a boy ducks a snowball. It hits Mary Dempster, who gives birth prematurely that night. Decades later, schoolmaster Dunstan Ramsay writes to his headmaster about Mary, her son Paul and the boy who threw it. A slight in the school magazine has given him a reason to explain the life his colleagues missed.",
     "titleNote": {
-      "text": "Davies used “fifth business” for a supporting role essential to a drama but not the hero or villain; he added an explanation after an editor asked what it meant.",
+      "text": "The epigraph credits a Danish theatre historian with a definition of the indispensable supporting player. Davies later told a Norwegian publisher that he had invented the quotation. The novel starts playing tricks with authority before Dunstan has written a word.",
       "source": {
-        "label": "Canadian Literature on Fifth Business",
-        "url": "https://canlit.ca/wp-content/uploads/2015/09/CL089-Full-Issue.pdf"
+        "label": "The New Quarterly, Davies’s letter about his title",
+        "url": "https://tnq.ca/story/confessions-of-fifth-business/"
       }
     },
     "quote": {
-      "text": "My lifelong involvement with Mrs Dempster began",
-      "attribution": "Opening words",
+      "text": "My lifelong involvement with Mrs. Dempster began at 5:58 o’clock p.m. on 27 December 1908",
+      "attribution": "Dunstan Ramsay, opening sentence",
+      "note": "Opening clause as reproduced in Alberta Education’s guide. Dunstan can date the accident to the minute. The rest of the letter asks what part he played in it.",
       "source": {
-        "label": "Canadian Literature on Fifth Business",
-        "url": "https://canlit.ca/wp-content/uploads/2015/09/CL089-Full-Issue.pdf"
+        "label": "Alberta Education, Fifth Business opening passage",
+        "url": "https://files.eric.ed.gov/fulltext/ED373329.pdf#page=66"
       }
     },
     "notes": [
       {
-        "label": "A connected trilogy",
-        "text": "The Manticore and World of Wonders continue the Deptford story from different perspectives.",
+        "label": "Ten winters with one snowball",
+        "text": "Davies told The Paris Review that the picture of two boys on a village street kept returning to him for ten years before he wrote the novel. The throw came first. Discovering who else was on the street gave it a story.",
         "source": {
-          "label": "Penguin Random House",
-          "url": "https://www.penguinrandomhouse.com/authors/6514/"
+          "label": "The Paris Review, Davies on writing fiction",
+          "url": "https://www.theparisreview.org/interviews/2441/the-art-of-fiction-no-107-robertson-davies"
+        }
+      },
+      {
+        "label": "The teacher keeps two kinds of records",
+        "text": "At school Dunstan teaches history. On his travels he studies saints’ lives. Read his accounts of Mary with both occupations in mind, especially when the neighbors agree on what they saw but disagree on what it means.",
+        "source": {
+          "label": "Alberta Education, Fifth Business opening passage",
+          "url": "https://files.eric.ed.gov/fulltext/ED373329.pdf#page=66"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1970",
+        "firstPublisher": "Macmillan of Canada, Toronto",
+        "genreForm": "Comic novel in the form of a letter",
+        "language": "English"
+      },
+      "setting": "Deptford and Toronto, Ontario, with episodes on the Western Front and in Europe",
+      "distinctiveForm": "A retirement tribute has made Dunstan sound thoroughly knowable. His answer takes a book. Notice how little his headmaster needs to know about Mary for professional purposes, and how urgently Dunstan needs to put her on the record.",
+      "readingNote": "Keep three accounts of the snowball in mind. What did the boy who threw it intend? What does the boy who ducked it feel responsible for? What can Mary herself say about it? Dunstan’s precision makes the gaps between those answers easy to overlook.",
+      "reception": "The novel opened the Deptford Trilogy in 1970. The University of Toronto holds drafts, proofs and correspondence, so the book can also be traced through the stages between manuscript and print.",
+      "connections": "The Manticore gives the next account to Boy Staunton’s son. World of Wonders returns to the magician whose stagecraft fascinates Dunstan.",
+      "sections": [
+        {
+          "heading": "Two scenes to read slowly",
+          "items": [
+            {
+              "label": "The school tribute",
+              "text": "Read the staff’s public summary against the private letter it provokes. Even before the first snowball, the choice of an audience tells us something about why Dunstan is writing.",
+              "source": {
+                "label": "Penguin Random House, Deptford Trilogy",
+                "url": "https://www.penguinrandomhouse.com/series/ATU/deptford-trilogy/"
+              }
+            },
+            {
+              "label": "Mary and her witnesses",
+              "text": "Whenever someone describes Mary, look for a detail about what Mary actually did. The distance between the act and the name a witness gives it is where much of the novel’s argument about sainthood takes place.",
+              "source": {
+                "label": "Alberta Education, Fifth Business opening passage",
+                "url": "https://files.eric.ed.gov/fulltext/ED373329.pdf#page=66"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta Education, Fifth Business opening passage",
+          "url": "https://files.eric.ed.gov/fulltext/ED373329.pdf#page=66"
+        },
+        {
+          "label": "The Paris Review, Davies on writing fiction",
+          "url": "https://www.theparisreview.org/interviews/2441/the-art-of-fiction-no-107-robertson-davies"
+        },
+        {
+          "label": "The New Quarterly, Davies’s letter about his title",
+          "url": "https://tnq.ca/story/confessions-of-fifth-business/"
+        },
+        {
+          "label": "Penguin Random House, Deptford Trilogy",
+          "url": "https://www.penguinrandomhouse.com/series/ATU/deptford-trilogy/"
+        },
+        {
+          "label": "University of Toronto Libraries, Davies papers",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/davies50.pdf"
+        }
+      ]
+    }
   },
   "The Manticore": {
-    "synopsis": "David Staunton travels to Zurich for Jungian analysis, revisiting his family and the events that shaped his adult life.",
+    "synopsis": "After the death of his father Boy, Toronto lawyer David Staunton travels to Zurich and begins analysis with Dr. Johanna von Haller. David can argue a case with ease. Asked to describe a dream or remember a moment at home, he starts discovering how much his family history leaves out.",
     "titleNote": {
-      "text": "A manticore is a mythical creature; the title continues Davies’s use of mythic figures to frame psychological questions.",
+      "text": "The title names a creature David sees in a dream before he knows what to call it. Once von Haller supplies the word, David has a new puzzle. How did something unfamiliar find its way into such a personal dream?",
       "source": {
-        "label": "Goodreads quotation listing",
-        "url": "https://www.goodreads.com/work/quotes/1336039-the-manticore"
+        "label": "Penguin Random House, The Manticore reading guide",
+        "url": "https://www.penguinrandomhouse.com/books/353810/the-manticore-by-robertson-davies-foreword-by-kelly-link-introduction-by-michael-dirda/9780525505518/readers-guide/"
       }
     },
     "quote": {
-      "text": "If love is to be watched and listened to",
-      "attribution": "A line from the novel",
+      "text": "I am going to try to help you in the process of becoming yourself",
+      "attribution": "Dr. Johanna von Haller to David Staunton",
+      "note": "Quoted by Penguin in its reading guide. David has arrived with questions about his father. His analyst offers him a different subject of inquiry.",
       "source": {
-        "label": "Goodreads quotation listing",
-        "url": "https://www.goodreads.com/work/quotes/1336039-the-manticore"
+        "label": "Penguin Random House, The Manticore reading guide",
+        "url": "https://www.penguinrandomhouse.com/books/353810/the-manticore-by-robertson-davies-foreword-by-kelly-link-introduction-by-michael-dirda/9780525505518/readers-guide/"
       }
     },
     "notes": [
       {
-        "label": "A psychological follow-up",
-        "text": "The novel shifts to David Staunton and frames his story through Jungian analysis.",
+        "label": "Writing the sessions from the outside",
+        "text": "Davies had read deeply about Jung but had never undergone an analysis himself. The novelist had to invent the pace of the exchanges, including the stretches when a clever patient can talk fluently and still avoid the question.",
         "source": {
-          "label": "Penguin Random House",
-          "url": "https://www.penguinrandomhouse.com/authors/6514/"
+          "label": "Penguin edition, Michael Dirda’s introduction to World of Wonders",
+          "url": "https://www.everand.com/book/766525337/World-of-Wonders"
+        }
+      },
+      {
+        "label": "A murder question in a consulting room",
+        "text": "A disturbing encounter in a theatre helps send David to Switzerland. A lawyer who could examine witnesses at home now has to supply both the evidence and his account of what it means.",
+        "source": {
+          "label": "The New Yorker, 1972 review of The Manticore",
+          "url": "https://www.newyorker.com/magazine/1972/12/09/briefly-noted"
+        }
+      },
+      {
+        "label": "What readers encountered in 1972",
+        "text": "A contemporary Books in Canada reviewer singled out the choice of Jung over Freud. Davies’s own comments in the review show him thinking about which writer gave him the richer account of the mind.",
+        "source": {
+          "label": "Books in Canada, review at publication in 1972",
+          "url": "https://www.booksincanada.com/pdfs/72/nov-dec72.pdf#page=1"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1972",
+        "firstPublisher": "Macmillan of Canada, Toronto",
+        "genreForm": "Psychological novel told through a patient’s account of analysis",
+        "language": "English"
+      },
+      "setting": "Zurich and the Swiss countryside, with memories of Toronto and the Staunton family",
+      "distinctiveForm": "David records the sessions from his side of the room. The reader hears the questions he remembers being asked, the answers he was ready to give and the stray images that survive his efforts to organize them.",
+      "readingNote": "Read a session twice. First follow David’s argument as though you were on a jury. Then follow one detail he treats as incidental, such as a childhood name or an animal in a dream. Listen for when von Haller brings it back into the conversation.",
+      "reception": "Winner of the 1972 Governor General’s Award for English-language fiction. Its case-history form gave the second Deptford novel a voice and pace quite different from Dunstan’s long letter.",
+      "connections": "Read Fifth Business first to meet Boy through a contemporary’s eyes. After David’s account, World of Wonders turns to another kind of professional storyteller, the stage magician Magnus Eisengrim.",
+      "sections": [
+        {
+          "heading": "Inside the conversations",
+          "items": [
+            {
+              "label": "The lawyer in the patient’s chair",
+              "text": "David is accomplished at deciding which details belong in a case. Consider what that habit does to a family memory when the people in it have no opportunity to contradict him.",
+              "source": {
+                "label": "Penguin Random House, The Manticore reading guide",
+                "url": "https://www.penguinrandomhouse.com/books/353810/the-manticore-by-robertson-davies-foreword-by-kelly-link-introduction-by-michael-dirda/9780525505518/readers-guide/"
+              }
+            },
+            {
+              "label": "Recognizing the creature",
+              "text": "The dream makes David visible to himself as a creature with a human face and animal features. Try describing the image in your own words before considering what each speaker thinks it signifies.",
+              "source": {
+                "label": "Penguin Random House, The Manticore reading guide",
+                "url": "https://www.penguinrandomhouse.com/books/353810/the-manticore-by-robertson-davies-foreword-by-kelly-link-introduction-by-michael-dirda/9780525505518/readers-guide/"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, The Manticore reading guide",
+          "url": "https://www.penguinrandomhouse.com/books/353810/the-manticore-by-robertson-davies-foreword-by-kelly-link-introduction-by-michael-dirda/9780525505518/readers-guide/"
+        },
+        {
+          "label": "Penguin Random House, Deptford Trilogy",
+          "url": "https://www.penguinrandomhouse.com/series/ATU/deptford-trilogy/"
+        },
+        {
+          "label": "Books in Canada, review at publication in 1972",
+          "url": "https://www.booksincanada.com/pdfs/72/nov-dec72.pdf#page=1"
+        },
+        {
+          "label": "Penguin edition, Michael Dirda’s introduction to World of Wonders",
+          "url": "https://www.everand.com/book/766525337/World-of-Wonders"
+        },
+        {
+          "label": "The New Yorker, 1972 review of The Manticore",
+          "url": "https://www.newyorker.com/magazine/1972/12/09/briefly-noted"
+        }
+      ]
+    }
   },
   "The Apprenticeship of Duddy Kravitz": {
     "synopsis": "Duddy Kravitz grows up on Montreal’s St. Urbain Street hearing that a man needs land to count for something. When a summer job takes him to the Laurentians, he sees the property that could make his name. He starts assembling the money through favors, salesmanship and schemes whose costs often fall on other people.",

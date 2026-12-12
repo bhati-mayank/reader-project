@@ -2350,35 +2350,153 @@
     }
   },
   "Robertson Davies": {
-    "born": "Born 28 August 1913 in Thamesville, Ontario, Canada · died 2 December 1995.",
-    "lifeNote": "Davies worked as a journalist, editor, playwright, and professor before becoming widely known for his novels. His writing combined theatrical energy with wide-ranging learning.",
+    "born": "Born August 28, 1913, in Thamesville, Ontario. Died December 2, 1995, in Orangeville, Ontario.",
+    "lifeNote": "Davies worked on the London stage before returning to Canada and editing the Peterborough Examiner. In 1963 he became the founding Master of Massey College at the University of Toronto. Across those careers he wrote plays, columns, criticism, ghost stories and novels.",
+    "influenceNote": "A newspaper editor knows how quickly a town can settle on a version of events. An actor knows how differently the same scene looks from the wings. Davies gives his narrators both problems, then lets them make their case in voices as particular as a schoolmaster’s or a barrister’s.",
+    "signatureThemes": [
+      "Guilt and responsibility",
+      "Public reputation",
+      "Theatre and illusion",
+      "Saints and miracles",
+      "Dreams and self-knowledge"
+    ],
     "funFacts": [
       {
-        "kind": "A newspaper editor",
-        "text": "Davies edited and later published the Peterborough Examiner, bringing journalism and public life into his career.",
+        "kind": "A ghost at Christmas dinner",
+        "text": "As Master of Massey College, Davies told an original ghost story at the annual Christmas feast, the Gaudy. Those performances gave him an audience who could recognize their own college in the haunting.",
         "source": {
-          "label": "Canada Post biography",
-          "url": "https://www.canadapost-postescanada.ca/cpo/mc/assets/pdf/personal/collect/detailsvolxxiino3.pdf"
+          "label": "University of Toronto Libraries, Davies papers",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/davies50.pdf"
         }
       },
       {
-        "kind": "A college founder",
-        "text": "He became the founding master of Massey College at the University of Toronto in 1961.",
+        "kind": "An editor with an alter ego",
+        "text": "Davies gave his newspaper writing another voice in Samuel Marchbanks, a fictional observer with firm opinions on the inconveniences of everyday life. Marchbanks’s writings eventually filled books of their own.",
         "source": {
-          "label": "Canada Post biography",
-          "url": "https://www.canadapost-postescanada.ca/cpo/mc/assets/pdf/personal/collect/detailsvolxxiino3.pdf"
+          "label": "University of Toronto Libraries, Davies papers",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/davies50.pdf"
         }
       },
       {
-        "kind": "A trilogy set in Deptford",
-        "text": "Fifth Business, The Manticore, and World of Wonders form the Deptford Trilogy, following connected lives from different angles.",
+        "kind": "A printing press in the family",
+        "text": "The Robertson Davies Library at Massey College holds a press donated by his father. It is a physical trace of the newspaper family in which Davies grew up.",
         "source": {
-          "label": "Penguin Random House",
-          "url": "https://www.penguinrandomhouse.com/authors/6514/"
+          "label": "Canada Post, Robertson Davies commemorative issue",
+          "url": "https://www.canadapost-postescanada.ca/cpo/mc/assets/pdf/personal/collect/detailsvolxxiino3.pdf#page=14"
         }
       }
     ],
-    "influenceNote": "Davies joined psychology, myth, and comic storytelling in novels that helped define modern Canadian literary culture."
+    "factSources": [
+      {
+        "label": "University of Toronto Libraries, Davies papers",
+        "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/davies50.pdf"
+      },
+      {
+        "label": "Canada Post, Robertson Davies commemorative issue",
+        "url": "https://www.canadapost-postescanada.ca/cpo/mc/assets/pdf/personal/collect/detailsvolxxiino3.pdf#page=14"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "William Robertson Davies",
+        "born": "August 28, 1913, Thamesville, Ontario",
+        "died": "December 2, 1995, Orangeville, Ontario",
+        "nationality": "Canadian",
+        "education": "Upper Canada College, Queen’s University and Balliol College, Oxford",
+        "knownFor": "The Deptford Trilogy, the Samuel Marchbanks writings and his Christmas ghost stories"
+      },
+      "concepts": [
+        {
+          "term": "A life told in character",
+          "text": "Dunstan writes as a teacher anxious about what the staff will remember. David talks as a lawyer trained to ask questions. Each man’s profession helps him tell his story and gives him things to hide behind."
+        },
+        {
+          "term": "The marvelous in ordinary life",
+          "text": "A village can dismiss a woman as strange while one neighbor sees a saint. Davies lets readers hear the social embarrassment in the first judgment and the longing in the second."
+        },
+        {
+          "term": "Jung’s shadow",
+          "text": "In the Deptford books, a dream or an enemy can carry qualities a person would rather disown. Notice whom a narrator finds ridiculous, frightening or inexplicably attractive."
+        }
+      ],
+      "lifeDetails": [
+        {
+          "heading": "A marriage that began in the theatre",
+          "text": "At the Old Vic in London, Davies met Australian stage manager Brenda Mathews. They married in 1940. His years onstage give particular force to his interest in the work an audience never sees.",
+          "source": {
+            "label": "Canada Post, Robertson Davies commemorative issue",
+            "url": "https://www.canadapost-postescanada.ca/cpo/mc/assets/pdf/personal/collect/detailsvolxxiino3.pdf#page=14"
+          }
+        },
+        {
+          "heading": "From the newsroom to the college",
+          "text": "His years in Peterborough gave him a town and a daily readership. At Massey he lived among students and scholars. His archive places theatrical programs, journalism and novel drafts alongside one another across those careers.",
+          "source": {
+            "label": "University of Toronto Libraries, Davies papers",
+            "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/davies50.pdf"
+          }
+        }
+      ],
+      "workHighlights": "Ask who has the authority to give a life its official version. In Deptford it might be a school magazine, a town’s gossip, a family’s favorite story or the person writing up an analytic session.",
+      "crossBookView": {
+        "summary": "The same family looks different from a teacher’s desk, an analyst’s consulting room and a magician’s stage. Read the trilogy in publication order to feel those transfers of authority.",
+        "works": [
+          {
+            "title": "Fifth Business",
+            "focus": "Dunstan revisits a childhood accident and asks what he owes to the people who lived with its consequences."
+          },
+          {
+            "title": "The Manticore",
+            "focus": "David Staunton brings a son’s memories and a lawyer’s questions into his sessions in Zurich."
+          },
+          {
+            "title": "World of Wonders",
+            "focus": "The 1975 conclusion gives magician Magnus Eisengrim the floor. His account of learning his trade changes how the earlier performances look."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Beyond Deptford",
+          "items": [
+            {
+              "label": "Tempest-Tost",
+              "text": "An amateur company stages Shakespeare’s The Tempest in Salterton. Start here for Davies on actors, social rank and the distance between the part someone wants and the one they are given.",
+              "source": {
+                "label": "University of Toronto Libraries, Davies papers",
+                "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/davies50.pdf"
+              }
+            },
+            {
+              "label": "High Spirits",
+              "text": "Read the Christmas stories aloud to recover something of their original occasion. Their timing owes as much to the after-dinner speaker as to the writer of ghost fiction.",
+              "source": {
+                "label": "University of Toronto Libraries, Davies papers",
+                "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/davies50.pdf"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "University of Toronto Libraries, Davies papers",
+          "url": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/davies50.pdf"
+        },
+        {
+          "label": "The Paris Review, Davies on writing fiction",
+          "url": "https://www.theparisreview.org/interviews/2441/the-art-of-fiction-no-107-robertson-davies"
+        },
+        {
+          "label": "Penguin Random House, Deptford Trilogy",
+          "url": "https://www.penguinrandomhouse.com/series/ATU/deptford-trilogy/"
+        },
+        {
+          "label": "Canada Post, Robertson Davies commemorative issue",
+          "url": "https://www.canadapost-postescanada.ca/cpo/mc/assets/pdf/personal/collect/detailsvolxxiino3.pdf#page=14"
+        }
+      ]
+    }
   },
   "Mordecai Richler": {
     "born": "Born January 27, 1931, in Montreal, Quebec · died July 3, 2001, in Montreal.",
