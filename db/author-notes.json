@@ -1756,35 +1756,110 @@
     "influenceNote": "Bellow fused comic voice and philosophical reflection, giving postwar American fiction an energetic new model for the intellectual novel."
   },
   "Ralph Ellison": {
-    "born": "Born 1 March 1914 in Oklahoma City, Oklahoma, United States · died 16 April 1994.",
-    "lifeNote": "Ellison studied music before turning to writing. His essays, criticism, and one completed novel drew on jazz, blues, and the varied traditions of American life.",
+    "born": "March 1, 1914, Oklahoma City, Oklahoma",
+    "lifeNote": "Ellison grew up in Oklahoma City, studied music at Tuskegee and played trumpet before committing to writing. In New York he met Richard Wright and worked for the Federal Writers’ Project. He served in the Merchant Marine during World War II. The sounds of Oklahoma, Southern preaching and Harlem furnished voices for his fiction and subjects for his essays.",
     "funFacts": [
       {
-        "kind": "A novel that took seven years",
-        "text": "Ellison worked for years on Invisible Man, which appeared in 1952 and won the National Book Award the following year.",
+        "kind": "He meant to write symphonies",
+        "text": "Ellison told Studs Terkel that he went to Tuskegee expecting to learn to compose symphonies. Even after fiction became his work, he kept listening to how singers and instrumentalists used timing, tone and voice.",
         "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/item/n50010027/ralph-ellison/"
+          "label": "Studs Terkel Radio Archive, interview with Ralph Ellison",
+          "url": "https://studsterkel.wfmt.com/programs/ralph-ellison-american-novelist-and-literary-critic-discusses-his-life-and-writing"
         }
       },
       {
-        "kind": "Music came first",
-        "text": "Ellison initially went to Tuskegee Institute to study music and brought a musician’s attention to rhythm and improvisation into his prose.",
+        "kind": "He shared a panel with Philip Roth",
+        "text": "At Yeshiva University in 1962, Ellison, Philip Roth and Pietro di Donato discussed what audiences expect from writers associated with a particular ethnic community. A recording survived, letting readers compare the event with Roth’s later retellings.",
         "source": {
-          "label": "Library of Congress collection guide",
-          "url": "https://wwws.loc.gov/rr/rarebook/coll/ellison.html"
-        }
-      },
-      {
-        "kind": "A literary life beyond the novel",
-        "text": "Ellison wrote essays and criticism and served as the Library of Congress’s Honorary Consultant in American Letters from 1966 to 1972.",
-        "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/item/n50010027/ralph-ellison/"
+          "label": "The Forward, reporting on the surviving recording of the 1962 panel",
+          "url": "https://forward.com/culture/401928/philip-roths-forgotten-tape-the-beginnings-of-the-great-american-writer/"
         }
       }
     ],
-    "influenceNote": "Ellison brought jazz-like structure, social satire, and modernist experimentation into a searching account of American identity."
+    "influenceNote": "Ellison drew on the practices of jazz and the vernacular to change how a novel could represent a speaker under social pressure. His essays insist that a close account of form belongs alongside an account of an artist’s community and history.",
+    "signatureThemes": [
+      "Recognition and imposed identities",
+      "Jazz and improvisation",
+      "Folklore and public speech",
+      "Political organizations and individual choice",
+      "Regional memory"
+    ],
+    "factSources": [
+      {
+        "label": "Library of Congress, Ralph Ellison and his working library",
+        "url": "https://guides.loc.gov/ralph-ellison-collection"
+      },
+      {
+        "label": "Library of Congress, Ralph Ellison biography",
+        "url": "https://www.read.gov/fiction/ellison.html"
+      },
+      {
+        "label": "Studs Terkel Radio Archive, interview with Ralph Ellison",
+        "url": "https://studsterkel.wfmt.com/programs/ralph-ellison-american-novelist-and-literary-critic-discusses-his-life-and-writing"
+      },
+      {
+        "label": "The Forward, reporting on the surviving recording of the 1962 panel",
+        "url": "https://forward.com/culture/401928/philip-roths-forgotten-tape-the-beginnings-of-the-great-american-writer/"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Ralph Waldo Ellison",
+        "born": "March 1, 1914, Oklahoma City, Oklahoma",
+        "died": "April 16, 1994, New York City",
+        "nationality": "American",
+        "knownFor": "American modernist fiction, jazz criticism, essays and short stories"
+      },
+      "concepts": [
+        {
+          "term": "The voice changes when the audience changes",
+          "text": "Follow a speech between a college, a political meeting and a church. Each place has expectations about who can speak and what their words can do."
+        },
+        {
+          "term": "What written prose learns from music",
+          "text": "A recurring image can function like a phrase in an improvisation. Its return in a new situation gives it a different weight without making its earlier appearances disappear."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Begin with Invisible Man. Shadow and Act puts Ellison’s own criticism next to the novel’s formal choices. Flying Home offers the scale of an individual scene. Read Juneteenth as an edited, posthumous view of the project he kept revising after Invisible Man.",
+        "works": [
+          {
+            "title": "Invisible Man",
+            "focus": "Keep track of who supplied the words the narrator is using. Then listen for the places where he changes their rhythm, repeats them in a new setting or gives them an audience their original speaker never imagined."
+          },
+          {
+            "title": "Shadow and Act",
+            "focus": "Read ‘The Charlie Christian Story’ beside ‘The World and the Jug.’ Both ask how much we can hear in a work once we give up the idea that the artist stands for a single social category."
+          },
+          {
+            "title": "Flying Home and Other Stories",
+            "focus": "In the title story, compare Todd’s skill in the air with his dependence on someone who knows the ground. The crash makes two kinds of competence matter at once."
+          },
+          {
+            "title": "Juneteenth",
+            "focus": "Treat the shifts into preaching and recollection as part of the action. Hickman and the senator can use the same story to ask for very different things from each other."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Library of Congress, Ralph Ellison and his working library",
+          "url": "https://guides.loc.gov/ralph-ellison-collection"
+        },
+        {
+          "label": "Library of Congress, Ralph Ellison biography",
+          "url": "https://www.read.gov/fiction/ellison.html"
+        },
+        {
+          "label": "Studs Terkel Radio Archive, interview with Ralph Ellison",
+          "url": "https://studsterkel.wfmt.com/programs/ralph-ellison-american-novelist-and-literary-critic-discusses-his-life-and-writing"
+        },
+        {
+          "label": "The Forward, reporting on the surviving recording of the 1962 panel",
+          "url": "https://forward.com/culture/401928/philip-roths-forgotten-tape-the-beginnings-of-the-great-american-writer/"
+        }
+      ]
+    }
   },
   "James Baldwin": {
     "born": "Born 2 August 1924 in Harlem, New York, United States · died 1 December 1987 in Saint-Paul-de-Vence, France.",
@@ -2623,35 +2698,130 @@
     }
   },
   "Philip Roth": {
-    "born": "Born 19 March 1933 in Newark, New Jersey, United States · died 22 May 2018.",
-    "lifeNote": "Roth returned to Newark and its surrounding neighborhoods throughout his fiction. His narrators often blur autobiography and invention, forcing readers to question whose version of events they are hearing.",
+    "born": "March 19, 1933, Newark, New Jersey",
+    "lifeNote": "Roth grew up in Newark’s Weequahic neighborhood, studied at Bucknell and the University of Chicago, and began publishing fiction in the 1950s. Newark remained a precise location in his books even when he was writing about national events. His narrators often know how a room, a family or a trade is supposed to work just before it stops working that way.",
     "funFacts": [
       {
-        "kind": "A major award from the first book",
-        "text": "Goodbye, Columbus and Five Short Stories won the National Book Award for Fiction in 1960, early in Roth’s career.",
+        "kind": "His books went home to a public library",
+        "text": "Roth left his personal library to the Newark Public Library. Visitors can consult a collection that includes his annotated books and volumes tied to the research behind his fiction.",
         "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n79125808/philip-roth/"
+          "label": "Newark Public Library, his personal library",
+          "url": "https://www.prpl.npl.org/about2"
         }
       },
       {
-        "kind": "American Pastoral won the Pulitzer",
-        "text": "Roth received the 1998 Pulitzer Prize for Fiction for American Pastoral.",
+        "kind": "He treated retirement as a decision about sentences",
+        "text": "Roth announced in 2012 that he was done writing fiction. He had already stopped for some time and described the unexpected relief of switching off a practice that had organized most of his adult life.",
         "source": {
-          "label": "The Pulitzer Prizes",
-          "url": "https://www.pulitzer.org/winners/philip-roth"
+          "label": "The New Yorker, Roth on ending his writing career",
+          "url": "https://www.newyorker.com/books/page-turner/philip-roth-says-enough"
         }
       },
       {
-        "kind": "Newark became literary terrain",
-        "text": "Roth repeatedly returned to Newark, turning its neighborhoods and history into settings for questions of identity and American life.",
+        "kind": "A debate with Ralph Ellison survived on tape",
+        "text": "Roth appeared with Ralph Ellison and Pietro di Donato at Yeshiva University in 1962. The subject was what a writer owes to a community. Roth later described the exchange as a bruising public encounter, and a recording of the panel gives readers a way to hear the exchange for themselves.",
         "source": {
-          "label": "Library of Congress, Read.gov",
-          "url": "https://read.gov/fiction/roth.html"
+          "label": "The Forward, reporting on the surviving recording of the 1962 panel",
+          "url": "https://forward.com/culture/401928/philip-roths-forgotten-tape-the-beginnings-of-the-great-american-writer/"
         }
       }
     ],
-    "influenceNote": "Roth used comedy, unstable narrators, and Newark’s social history to examine how identity is made and remade."
+    "influenceNote": "Roth made the distance between an author, a narrator and a person remembered by that narrator into dramatic material. His later books used that distance to ask what private testimony can tell us about American political and social history.",
+    "signatureThemes": [
+      "Self-invention and reputation",
+      "Desire and shame",
+      "Jewish American family life",
+      "Newark and economic change",
+      "Memory and historical conjecture"
+    ],
+    "factSources": [
+      {
+        "label": "Library of Congress, Philip Roth",
+        "url": "https://read.gov/fiction/roth.html"
+      },
+      {
+        "label": "Newark Public Library, Philip Roth collection",
+        "url": "https://newarkpubliclibrary.libraryhost.com/repositories/5/resources/420"
+      },
+      {
+        "label": "Newark Public Library, his personal library",
+        "url": "https://www.prpl.npl.org/about2"
+      },
+      {
+        "label": "The New Yorker, Roth on ending his writing career",
+        "url": "https://www.newyorker.com/books/page-turner/philip-roth-says-enough"
+      },
+      {
+        "label": "The Forward, reporting on the surviving recording of the 1962 panel",
+        "url": "https://forward.com/culture/401928/philip-roths-forgotten-tape-the-beginnings-of-the-great-american-writer/"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Philip Milton Roth",
+        "born": "March 19, 1933, Newark, New Jersey",
+        "died": "May 22, 2018, New York City",
+        "nationality": "American",
+        "knownFor": "American fiction, satire, the Zuckerman novels and alternate history"
+      },
+      "concepts": [
+        {
+          "term": "A life seen by another person",
+          "text": "When Zuckerman tells someone else’s story, look for the difference between a remembered detail and an imagined private scene. Both matter to the book, and they carry different kinds of authority."
+        },
+        {
+          "term": "Inside the American household",
+          "text": "Roth can make a classroom remark, a vacation or a change at a factory do the work of historical exposition. Each gives public events a local cost."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Start with American Pastoral for Zuckerman’s reconstruction, or Portnoy’s Complaint for the force of a single voice. Goodbye, Columbus shows Roth’s early Newark. The Human Stain and The Plot Against America take his interest in private identity into two very different kinds of historical fiction.",
+        "works": [
+          {
+            "title": "American Pastoral",
+            "focus": "Read the glove-making passages as carefully as the arguments. Roth gives the Swede a trade whose tolerances he can control, then sends him back to a family whose decisions he cannot predict."
+          },
+          {
+            "title": "Portnoy’s Complaint",
+            "focus": "Listen for moments when Portnoy appears to answer an objection nobody has made aloud. His need to control the conversation is as revealing as the embarrassments he volunteers."
+          },
+          {
+            "title": "Goodbye, Columbus",
+            "focus": "Follow how Neil talks about libraries and swimming pools. The people who feel at home in each space can make assumptions about those who enter it for the first time."
+          },
+          {
+            "title": "The Human Stain",
+            "focus": "Track who can explain what Silk knew at any given moment. The book has competing explanations for public behavior and different costs for the people forced to accept them."
+          },
+          {
+            "title": "The Plot Against America",
+            "focus": "Notice how quickly national politics moves into ordinary decisions about a job, a holiday or where a child will spend summer. The household supplies a measure of what the alternate timeline costs."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Library of Congress, Philip Roth",
+          "url": "https://read.gov/fiction/roth.html"
+        },
+        {
+          "label": "Newark Public Library, Philip Roth collection",
+          "url": "https://newarkpubliclibrary.libraryhost.com/repositories/5/resources/420"
+        },
+        {
+          "label": "Newark Public Library, his personal library",
+          "url": "https://www.prpl.npl.org/about2"
+        },
+        {
+          "label": "The New Yorker, Roth on ending his writing career",
+          "url": "https://www.newyorker.com/books/page-turner/philip-roth-says-enough"
+        },
+        {
+          "label": "The Forward, reporting on the surviving recording of the 1962 panel",
+          "url": "https://forward.com/culture/401928/philip-roths-forgotten-tape-the-beginnings-of-the-great-american-writer/"
+        }
+      ]
+    }
   },
   "Flannery O’Connor": {
     "born": "March 25, 1925, Savannah, Georgia",

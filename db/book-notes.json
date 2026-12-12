@@ -2000,7 +2000,7 @@
     ]
   },
   "Invisible Man": {
-    "synopsis": "An unnamed Black narrator recounts his search for a place in a society that repeatedly refuses to see him as an individual.",
+    "synopsis": "An unnamed Black narrator retraces his path from a Southern college to Depression-era Harlem. A factory, an eviction and a political organization give him different opportunities to speak. Each institution comes with a picture of who he is supposed to be, and he has to learn what accepting that picture would cost him.",
     "titleNote": {
       "text": "The title refers to social invisibility: the narrator is unseen because others refuse to recognize his full humanity.",
       "source": {
@@ -2009,31 +2009,56 @@
       }
     },
     "quote": {
-      "text": "I am an invisible man",
-      "attribution": "Opening sentence",
+      "text": "I am an invisible man.",
+      "attribution": "Ralph Ellison, prologue",
       "source": {
-        "label": "Library of Congress",
-        "url": "https://blogs.loc.gov/loc/2026/05/ralph-ellisons-invisible-man/"
+        "label": "Random House excerpt held by the Library of Congress",
+        "url": "https://catdir.loc.gov/catdir/samples/random051/72010419.html"
       }
     },
     "notes": [
       {
-        "label": "A single novel became a landmark",
-        "text": "Invisible Man was the only novel Ellison published in his lifetime and won the 1953 National Book Award.",
+        "label": "Gordon Parks photographed the novel’s impossible city",
+        "text": "In 1952 Parks staged scenes from the novel in Harlem. One photograph makes a man appear to emerge from a manhole and another recreates the narrator’s underground room. Life magazine published three of the images.",
         "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/item/n50010027/ralph-ellison/"
+          "label": "National Endowment for the Humanities, Invisible Man at Seventy",
+          "url": "https://www.neh.gov/article/invisible-man-seventy"
         }
       },
       {
-        "label": "A line that grew into a novel",
-        "text": "Ellison recalled writing the sentence “I am an invisible man” years before it became the novel’s opening.",
+        "label": "A first novel with a National Book Award",
+        "text": "Invisible Man won the 1953 National Book Award for Fiction.",
         "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/loc/lcib/9606/ellison.html"
+          "label": "National Book Foundation, Invisible Man",
+          "url": "https://www.nationalbook.org/books/invisible-man/"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1952",
+        "firstPublisher": "Random House",
+        "genreForm": "Modernist novel",
+        "language": "English"
+      },
+      "setting": "The American South and Harlem, with a prologue and epilogue narrated from an underground room",
+      "distinctiveForm": "The narrator mixes retrospective confession with sermons, speeches, dream sequences and satire. Ellison’s ear for rhythm lets an interruption or change in register carry what a formal speech leaves out.",
+      "readingNote": "Keep track of who supplied the words the narrator is using. Then listen for the places where he changes their rhythm, repeats them in a new setting or gives them an audience their original speaker never imagined.",
+      "sources": [
+        {
+          "label": "Random House excerpt held by the Library of Congress",
+          "url": "https://catdir.loc.gov/catdir/samples/random051/72010419.html"
+        },
+        {
+          "label": "National Endowment for the Humanities, Invisible Man at Seventy",
+          "url": "https://www.neh.gov/article/invisible-man-seventy"
+        },
+        {
+          "label": "National Book Foundation, Invisible Man",
+          "url": "https://www.nationalbook.org/books/invisible-man/"
+        }
+      ]
+    }
   },
   "Go Tell It on the Mountain": {
     "synopsis": "On his fourteenth birthday, John Grimes confronts the religious world that shaped him and the complicated family history surrounding his place in it.",
@@ -2969,7 +2994,7 @@
     }
   },
   "American Pastoral": {
-    "synopsis": "A Newark businessman’s carefully built family life is disrupted by political violence, while a later narrator tries to reconstruct what happened.",
+    "synopsis": "Nathan Zuckerman remembers Seymour ‘Swede’ Levov as an admired Newark athlete who inherited a glove business and built an enviable family life. Years later he tries to imagine what happened when the Swede’s daughter Merry became involved in political violence and brought the conflict over Vietnam into the family’s home.",
     "titleNote": {
       "text": "The title invokes an idealized rural calm that the novel places against the upheavals of modern American life.",
       "source": {
@@ -2978,34 +3003,63 @@
       }
     },
     "quote": {
-      "text": "The Swede. The great enigma: the man",
-      "attribution": "Opening fragment",
+      "text": "I’m Zuckerman the author.",
+      "attribution": "Philip Roth, chapter 1",
       "source": {
-        "label": "Library of America",
-        "url": "https://www.loa.org/writers/260-philip-roth/"
+        "label": "American Pastoral, Random House text preview",
+        "url": "https://www.everand.com/book/623632147/American-Pastoral-A-Novel"
       }
     },
     "notes": [
       {
-        "label": "A Pulitzer Prize novel",
-        "text": "American Pastoral won the 1998 Pulitzer Prize for Fiction.",
+        "label": "Roth had to learn how a glove was made",
+        "text": "Roth interviewed a man in the glove trade while researching Newark’s leather industry. He used that practical education to give Levov a working vocabulary and to make the family business a place with its own standards and pressures.",
         "source": {
-          "label": "The Pulitzer Prizes",
-          "url": "https://www.pulitzer.org/winners/philip-roth"
+          "label": "Philip Roth, recorded interview about researching the glove trade",
+          "url": "https://webofstories.com/play/philip.roth/25"
         }
       },
       {
-        "label": "A narrator reconstructs a life",
-        "text": "Nathan Zuckerman’s narration makes memory and invention part of the novel’s design.",
+        "label": "A Pulitzer for the first American Trilogy novel",
+        "text": "American Pastoral was published in 1997 and won the 1998 Pulitzer Prize for Fiction.",
         "source": {
-          "label": "Library of America",
-          "url": "https://www.loa.org/writers/260-philip-roth/"
+          "label": "The Pulitzer Prizes, American Pastoral",
+          "url": "https://www.pulitzer.org/winners/philip-roth"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1997",
+        "firstPublisher": "Houghton Mifflin",
+        "genreForm": "Historical novel, American Trilogy, book 1",
+        "language": "English"
+      },
+      "setting": "Newark and rural New Jersey, remembered from the 1990s",
+      "distinctiveForm": "Zuckerman gives a brief account of what he knows about Levov before imagining long stretches of a life he never witnessed. An American success story becomes a test of what a writer can claim to know.",
+      "readingNote": "Read the glove-making passages as carefully as the arguments. Roth gives the Swede a trade whose tolerances he can control, then sends him back to a family whose decisions he cannot predict.",
+      "sources": [
+        {
+          "label": "American Pastoral, Random House text preview",
+          "url": "https://www.everand.com/book/623632147/American-Pastoral-A-Novel"
+        },
+        {
+          "label": "Penguin Random House, American Pastoral reading guide",
+          "url": "https://images.penguinrandomhouse.com/promo_image/9780375701429_8786.pdf"
+        },
+        {
+          "label": "Philip Roth, recorded interview about researching the glove trade",
+          "url": "https://webofstories.com/play/philip.roth/25"
+        },
+        {
+          "label": "The Pulitzer Prizes, American Pastoral",
+          "url": "https://www.pulitzer.org/winners/philip-roth"
+        }
+      ]
+    }
   },
   "Portnoy’s Complaint": {
-    "synopsis": "In a rapid-fire session with his analyst, Alexander Portnoy recounts family pressure, desire, guilt, and rebellion.",
+    "synopsis": "Alexander Portnoy tells his psychoanalyst about growing up in Newark, his parents’ rules and the desires he both indulges and condemns. Outrage, jokes and embarrassment arrive in the same breath as he tries to decide how much of his predicament he owes to his family and how much he has built for himself.",
     "titleNote": {
       "text": "The title is both the protagonist’s name and the “complaint” he brings into the therapy frame.",
       "source": {
@@ -3015,30 +3069,43 @@
     },
     "quote": {
       "text": "She was so deeply imbedded in my consciousness",
-      "attribution": "Opening fragment",
+      "attribution": "Philip Roth, ‘The Most Unforgettable Character I’ve Met’",
       "source": {
-        "label": "Literary discussion of the opening",
-        "url": "https://tamara-linse.blogspot.com/2012/02/portnoys-complaint-by-philip-roth.html"
+        "label": "Library of America, opening passage",
+        "url": "https://www.loa.org/news-and-views/1721-fifty-more-great-opening-lines-identified/"
       }
     },
     "notes": [
       {
-        "label": "A therapy session as structure",
-        "text": "The novel’s monologue is presented as Portnoy’s address to his psychoanalyst, making the reader an eavesdropper.",
+        "label": "A banned book went back into print",
+        "text": "Australia blocked imports soon after the novel appeared in America. Penguin printed a local edition and was prosecuted. The novelist Patrick White defended the book during the trial. The ban was lifted in June 1971.",
         "source": {
-          "label": "Library of America",
-          "url": "https://www.loa.org/writers/260-philip-roth/"
-        }
-      },
-      {
-        "label": "A public controversy",
-        "text": "Its frank sexual comedy sparked controversy and helped make Roth one of the most debated American novelists of his generation.",
-        "source": {
-          "label": "Tablet Magazine",
-          "url": "https://www.tabletmag.com/sections/news/articles/roth-shocked-and-pleased-rereading-portnoy"
+          "label": "State Library Victoria, Portnoy’s Complaint and Australian censorship",
+          "url": "https://www.slv.vic.gov.au/sites/default/files/SLV%20-%20WoTB%20-%20Web%20Text%202022.pdf#page=105"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1969",
+        "firstPublisher": "Random House",
+        "genreForm": "Comic novel in the form of a psychoanalytic monologue",
+        "language": "English"
+      },
+      "setting": "Postwar Newark and the adult narrator’s life in New York, recollected in analysis",
+      "distinctiveForm": "The analyst’s office gives Portnoy an audience and the novel a frame. His changes of pace and register let him replay conversations, invent motives and turn on his own explanations.",
+      "readingNote": "Listen for moments when Portnoy appears to answer an objection nobody has made aloud. His need to control the conversation is as revealing as the embarrassments he volunteers.",
+      "sources": [
+        {
+          "label": "Library of America, opening passage",
+          "url": "https://www.loa.org/news-and-views/1721-fifty-more-great-opening-lines-identified/"
+        },
+        {
+          "label": "State Library Victoria, Portnoy’s Complaint and Australian censorship",
+          "url": "https://www.slv.vic.gov.au/sites/default/files/SLV%20-%20WoTB%20-%20Web%20Text%202022.pdf#page=105"
+        }
+      ]
+    }
   },
   "Wise Blood": {
     "synopsis": "Hazel Motes comes back from military service and founds a church that rejects Christ. As rival preachers and a lonely young man named Enoch Emery pull him into their schemes, the city gives him one audience after another for the belief he insists he has left behind.",
@@ -28263,6 +28330,278 @@
         {
           "label": "University of Virginia Library, Pudd’nhead Wilson publication",
           "url": "https://twain.lib.virginia.edu/wilson/pwhompg.html"
+        }
+      ]
+    }
+  },
+  "Shadow and Act": {
+    "synopsis": "In essays on the novel, folklore, film, blues and jazz, Ellison studies the cultural experiences that made him a writer. He recalls musicians he knew in Oklahoma and argues with critics about the ways American fiction represents Black life.",
+    "quote": {
+      "text": "the devices through which literature could command my mind",
+      "attribution": "Ralph Ellison, introduction",
+      "source": {
+        "label": "Shadow and Act, Random House text preview",
+        "url": "https://www.everand.com/book/769874582/Shadow-and-Act"
+      }
+    },
+    "notes": [
+      {
+        "label": "His jazz subjects came from the neighborhood",
+        "text": "Ellison was writing about fellow Oklahomans when he wrote on guitarist Charlie Christian and singer Jimmy Rushing. A trained trumpeter himself, he later told Studs Terkel that he went to Tuskegee expecting to learn to compose symphonies.",
+        "source": {
+          "label": "Studs Terkel Radio Archive, interview with Ralph Ellison",
+          "url": "https://studsterkel.wfmt.com/programs/ralph-ellison-american-novelist-and-literary-critic-discusses-his-life-and-writing"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1964",
+        "firstPublisher": "Random House",
+        "genreForm": "Essays and criticism",
+        "language": "English"
+      },
+      "setting": "Oklahoma City, Harlem and the American literature, music and films examined in the essays",
+      "distinctiveForm": "Autobiographical recollection sits beside criticism. Ellison can move from the situation in which he first heard a musician to the judgment that an artist made inside a particular performance.",
+      "readingNote": "Read ‘The Charlie Christian Story’ beside ‘The World and the Jug.’ Both ask how much we can hear in a work once we give up the idea that the artist stands for a single social category.",
+      "sources": [
+        {
+          "label": "Shadow and Act, Random House text preview",
+          "url": "https://www.everand.com/book/769874582/Shadow-and-Act"
+        },
+        {
+          "label": "Studs Terkel Radio Archive, interview with Ralph Ellison",
+          "url": "https://studsterkel.wfmt.com/programs/ralph-ellison-american-novelist-and-literary-critic-discusses-his-life-and-writing"
+        },
+        {
+          "label": "Encyclopedia.com, Shadow and Act",
+          "url": "https://www.encyclopedia.com/arts/culture-magazines/shadow-and-act"
+        }
+      ]
+    }
+  },
+  "Flying Home and Other Stories": {
+    "synopsis": "Across these thirteen stories, a Black trainee pilot crashes in the South, a boy learns how quickly adults can change their terms and people on the move negotiate what to tell a stranger. The collection follows Ellison’s developing interest in the gap between the identities a person claims and the ones others assign.",
+    "quote": {
+      "text": "we all have to live on the same level",
+      "attribution": "Ralph Ellison, ‘Flying Home’",
+      "source": {
+        "label": "Susan L. Blake, Ritual and Rationalization in Ellison’s Fiction",
+        "url": "https://www.enotes.com/topics/ralph-ellison/criticism/ellison-ralph-vol-79/susan-l-blake-essay-date-january-1979"
+      }
+    },
+    "notes": [
+      {
+        "label": "Six stories that never appeared in his lifetime",
+        "text": "Callahan gathered thirteen stories, including six that had never been published while Ellison was alive. The collection made a much larger share of Ellison’s early experiments available alongside his novel.",
+        "source": {
+          "label": "Kirkus Reviews, the first Flying Home collection",
+          "url": "https://www.kirkusreviews.com/book-reviews/ralph-ellison/flying-home/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1996 (posthumous collection)",
+        "firstPublisher": "Random House",
+        "genreForm": "Short stories, edited by John F. Callahan",
+        "language": "English"
+      },
+      "setting": "Oklahoma, the American South and other settings from Ellison’s early fiction",
+      "distinctiveForm": "Short scenes allow acts of care or humiliations to turn on a single exchange. The title story puts a pilot’s present predicament alongside recollections and stories with their own ideas about flight.",
+      "readingNote": "In the title story, compare Todd’s skill in the air with his dependence on someone who knows the ground. The crash makes two kinds of competence matter at once.",
+      "sources": [
+        {
+          "label": "Susan L. Blake, Ritual and Rationalization in Ellison’s Fiction",
+          "url": "https://www.enotes.com/topics/ralph-ellison/criticism/ellison-ralph-vol-79/susan-l-blake-essay-date-january-1979"
+        },
+        {
+          "label": "Kirkus Reviews, the first Flying Home collection",
+          "url": "https://www.kirkusreviews.com/book-reviews/ralph-ellison/flying-home/"
+        },
+        {
+          "label": "Free Library of Philadelphia, Flying Home and Other Stories",
+          "url": "https://catalog.freelibrary.org/Record/274284/TOC"
+        }
+      ]
+    }
+  },
+  "Juneteenth": {
+    "synopsis": "After an attack on a white senator, Black preacher Alonzo Hickman goes to see him in the hospital. Their memories go back to a shared life on the revival circuit and unsettle the politician’s public account of his past. The book was assembled after Ellison’s death from one strand of an unfinished novel.",
+    "quote": {
+      "text": "Two days before the shooting a chartered planeload",
+      "attribution": "Ralph Ellison, opening chapter",
+      "source": {
+        "label": "Penguin Random House, opening chapter excerpt",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780593314616"
+      }
+    },
+    "notes": [
+      {
+        "label": "Some pages burned. Thousands survived.",
+        "text": "A 1967 fire destroyed part of the manuscript, and Ellison reconstructed some passages from memory. John F. Callahan later assembled Juneteenth from the central Hickman and Sunraider narrative. In 2010 Callahan and Adam Bradley published a more expansive selection of the surviving drafts as Three Days Before the Shooting …",
+        "source": {
+          "label": "Library of Congress, how Callahan assembled Juneteenth",
+          "url": "https://www.loc.gov/static/portals/about/documents/gazette/Gazette_24_061423_web.pdf#page=7"
+        }
+      },
+      {
+        "label": "Ellison published part of the work on the centenary",
+        "text": "The Quarterly Review of Literature ran a section titled ‘Juneteenth’ in 1965, a century after the first Juneteenth. The published extract lets readers see how Ellison presented part of the work during his lifetime.",
+        "source": {
+          "label": "Library of Congress, Juneteenth and the surviving manuscript",
+          "url": "https://blogs.loc.gov/catbird/2021/06/a-long-day-coming-happy-juneteenth/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1999 (posthumous edition)",
+        "firstPublisher": "Random House",
+        "genreForm": "Novel assembled from unfinished fiction by John F. Callahan",
+        "language": "English"
+      },
+      "setting": "Washington, D.C., and remembered Southern churches and revival meetings",
+      "distinctiveForm": "The hospital encounter opens into remembered speeches, sermons and conversations. The novel passes between public rhetoric and the language of a relationship that both characters remember differently.",
+      "readingNote": "Treat the shifts into preaching and recollection as part of the action. Hickman and the senator can use the same story to ask for very different things from each other.",
+      "sources": [
+        {
+          "label": "Penguin Random House, opening chapter excerpt",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780593314616"
+        },
+        {
+          "label": "Library of Congress, how Callahan assembled Juneteenth",
+          "url": "https://www.loc.gov/static/portals/about/documents/gazette/Gazette_24_061423_web.pdf#page=7"
+        },
+        {
+          "label": "Library of Congress, Juneteenth and the surviving manuscript",
+          "url": "https://blogs.loc.gov/catbird/2021/06/a-long-day-coming-happy-juneteenth/"
+        }
+      ]
+    }
+  },
+  "Goodbye, Columbus": {
+    "synopsis": "Neil Klugman, a young library worker in Newark, falls for Brenda Patimkin and spends a summer among her affluent family in suburban Short Hills. Their intimacy makes the differences between their households easier to see. Five shorter stories extend the volume’s interest in obligation, status and who gets to speak for a community.",
+    "quote": {
+      "text": "The first time I saw Brenda she asked me to hold her glasses.",
+      "attribution": "Philip Roth, opening of ‘Goodbye, Columbus’",
+      "source": {
+        "label": "The Paris Review, first publication of Goodbye, Columbus",
+        "url": "https://www.theparisreview.org/fiction/4783/goodbye-columbus-philip-roth"
+      }
+    },
+    "notes": [
+      {
+        "label": "The debut appeared in a magazine first",
+        "text": "The Paris Review published the title novella before it became the lead piece in Roth’s first book. The collection won the 1960 National Book Award for Fiction, when Roth was still in his twenties.",
+        "source": {
+          "label": "National Book Foundation, Goodbye, Columbus",
+          "url": "https://www.nationalbook.org/books/goodbye-columbus/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1959 (collection); title novella first appeared in 1958–59",
+        "firstPublisher": "Houghton Mifflin",
+        "genreForm": "Novella and five short stories",
+        "language": "English"
+      },
+      "setting": "Newark, suburban New Jersey and the other American settings of the shorter stories",
+      "distinctiveForm": "The title novella is told by Neil, whose sharp sense of class can shade into defensiveness. The other stories change narrators and situations, letting the volume test its concerns without relying on his judgments.",
+      "readingNote": "Follow how Neil talks about libraries and swimming pools. The people who feel at home in each space can make assumptions about those who enter it for the first time.",
+      "sources": [
+        {
+          "label": "The Paris Review, first publication of Goodbye, Columbus",
+          "url": "https://www.theparisreview.org/fiction/4783/goodbye-columbus-philip-roth"
+        },
+        {
+          "label": "National Book Foundation, Goodbye, Columbus",
+          "url": "https://www.nationalbook.org/books/goodbye-columbus/"
+        }
+      ]
+    }
+  },
+  "The Human Stain": {
+    "synopsis": "Coleman Silk, a former classics professor, loses his position after a classroom remark is taken as a racial slur. He asks Nathan Zuckerman to help tell his side. As Zuckerman learns more about Silk and the people around him, he finds that the publicly disputed remark is only one part of an unusually guarded life.",
+    "quote": {
+      "text": "It was in the summer of 1998 that my neighbor Coleman Silk",
+      "attribution": "Philip Roth, chapter 1",
+      "source": {
+        "label": "Reading Group Guides, chapter 1 excerpt",
+        "url": "https://admin.readinggroupguides.com/reviews/the-human-stain/excerpt"
+      }
+    },
+    "notes": [
+      {
+        "label": "Roth took a correction to The New Yorker",
+        "text": "In 2012 Roth published an open letter to Wikipedia after a request to correct its account of the novel’s inspiration was rejected for lacking a secondary source. In the letter he identified a classroom incident involving his friend, sociologist Melvin Tumin, as a starting point.",
+        "source": {
+          "label": "Philip Roth, An Open Letter to Wikipedia",
+          "url": "https://www.newyorker.com/books/page-turner/an-open-letter-to-wikipedia"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "2000",
+        "firstPublisher": "Houghton Mifflin",
+        "genreForm": "Historical novel, American Trilogy, book 3",
+        "language": "English"
+      },
+      "setting": "A New England college town and the United States of the late 1990s, with earlier episodes in Silk’s life",
+      "distinctiveForm": "Zuckerman enters the story as an acquaintance and reconstructs scenes as a novelist. The shifts between institutional gossip, memory and conjecture make the origins of each claim matter.",
+      "readingNote": "Track who can explain what Silk knew at any given moment. The book has competing explanations for public behavior and different costs for the people forced to accept them.",
+      "sources": [
+        {
+          "label": "Reading Group Guides, chapter 1 excerpt",
+          "url": "https://admin.readinggroupguides.com/reviews/the-human-stain/excerpt"
+        },
+        {
+          "label": "Philip Roth, An Open Letter to Wikipedia",
+          "url": "https://www.newyorker.com/books/page-turner/an-open-letter-to-wikipedia"
+        }
+      ]
+    }
+  },
+  "The Plot Against America": {
+    "synopsis": "In an alternate 1940, aviation hero Charles Lindbergh defeats Franklin Roosevelt and leads an isolationist administration. A young Philip Roth watches government policies and a permissive climate for antisemitism divide his extended family and alter familiar routines in Newark.",
+    "quote": {
+      "text": "Fear presides over these memories, a perpetual fear.",
+      "attribution": "Philip Roth, chapter 1",
+      "source": {
+        "label": "BookBrowse, excerpt from The Plot Against America",
+        "url": "https://www.bookbrowse.com/excerpts/index.cfm/book_number/1473/page_number/1/the-plot-against-america"
+      }
+    },
+    "notes": [
+      {
+        "label": "A spare historical possibility became a whole childhood",
+        "text": "Roth traced the idea to reading that some Republicans had considered Lindbergh as a possible candidate. He imagined the election going ahead and put versions of his own family inside the resulting presidency.",
+        "source": {
+          "label": "Public radio, Roth on writing The Plot Against America",
+          "url": "https://www.ideastream.org/news/2004-09-23/roth-rewrites-history-with-a-plot-against-america"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "2004",
+        "firstPublisher": "Houghton Mifflin",
+        "genreForm": "Alternate-history novel",
+        "language": "English"
+      },
+      "setting": "Newark’s Weequahic neighborhood and an imagined United States from 1940 to 1942",
+      "distinctiveForm": "A child registers the consequences of an election through neighborhood arguments, travel and school. His older narrative voice can place those changes beside the real history from which the novel departs.",
+      "readingNote": "Notice how quickly national politics moves into ordinary decisions about a job, a holiday or where a child will spend summer. The household supplies a measure of what the alternate timeline costs.",
+      "sources": [
+        {
+          "label": "BookBrowse, excerpt from The Plot Against America",
+          "url": "https://www.bookbrowse.com/excerpts/index.cfm/book_number/1473/page_number/1/the-plot-against-america"
+        },
+        {
+          "label": "Public radio, Roth on writing The Plot Against America",
+          "url": "https://www.ideastream.org/news/2004-09-23/roth-rewrites-history-with-a-plot-against-america"
         }
       ]
     }

@@ -8,9 +8,141 @@
       {"title":"The Adventures of Augie March","description":"A resourceful young Chicagoan moves through jobs, schemes, friendships, and romantic possibilities while trying to choose his own direction.","genres":["Literary Fiction"],"moods":["Fast-Paced","Cozy"],"content":{"about":"A comic picaresque novel about growing up, social ambition, freedom, and the many possible selves a person might become.","story_behind":"Bellow gave Augie a buoyant first-person voice that broke with the more formal literary styles of its moment.","historical_context":"The novel follows Depression-era and wartime Chicago through immigrant neighborhoods and a rapidly changing United States.","author_bio":"Saul Bellow was a Canadian-born American writer whose novels combine city life, humor, and philosophical questions.","atmosphere":"Lively, expansive, comic, and curious.","pacing":"Episodic, moving through a sequence of jobs and adventures.","difficulty":"Moderate; the lively voice carries a broad cast and many references.","length":"Long."},"themes":[{"theme":"Freedom and circumstance","description":"Augie keeps trying to choose his life while family, money, and opportunity shape his options."},{"theme":"The American self","description":"The novel asks what self-making means in a society full of competing models of success."}]},
       {"title":"Humboldt’s Gift","description":"A poet’s legacy and a friend’s sudden success lead a Chicago writer to reconsider art, money, and what remains after death.","genres":["Literary Fiction"],"moods":["Emotional","Mind-Bending"],"content":{"about":"A comic novel about friendship, artistic ambition, money, and the uneasy exchange between culture and commerce.","story_behind":"Bellow drew on his friendships and literary milieu while transforming them into an independent work of fiction.","historical_context":"Published in 1975, it reflects the expanding cultural marketplace and changing status of American writers.","author_bio":"Saul Bellow was a major postwar American novelist and recipient of the Nobel Prize in Literature.","atmosphere":"Wry, reflective, energetic, and elegiac.","pacing":"Digressive and idea-rich, with sudden comic turns.","difficulty":"Moderate to challenging because of its cultural and philosophical references.","length":"Long."},"themes":[{"theme":"Art and commerce","description":"The novel asks whether artistic work can survive the financial world that surrounds it."},{"theme":"Friendship and inheritance","description":"A friend’s influence continues to shape a life after absence and loss."}]}
     ]},
-    {"author":{"name":"Ralph Ellison","country":"United States","region":"North America","biography":"Ralph Ellison was an American novelist, essayist, and critic whose fiction examined identity and race in the United States.","literary_period":"20th-century American modernism","literary_style":"Symbolic realism, blues and jazz rhythms, satire, and layered first-person narration.","influences":"African American music and oral tradition, modernist literature, and the social history of the United States.","major_themes":"Visibility, identity, race, power, memory, and individual agency.","historical_context":"Ellison wrote during and after the Harlem Renaissance, amid segregation and the civil rights struggle.","why_they_matter":"Invisible Man became a landmark American novel for its formal range and account of a Black narrator’s struggle to be seen.","where_to_start":"Invisible Man, followed by the essays in Shadow and Act."},"books":[
-      {"title":"Invisible Man","description":"An unnamed Black narrator recounts his search for identity as he moves through institutions and movements that claim to define him.","genres":["Literary Fiction"],"moods":["Mind-Bending","Emotional"],"content":{"about":"A formally inventive novel about visibility, identity, race, power, and the struggle to speak on one’s own terms.","story_behind":"Ellison spent years shaping the novel, drawing on modernist technique, jazz, and the history of Black life in America.","historical_context":"Published in 1952, the novel confronts segregation and the competing political movements of the mid-20th century.","author_bio":"Ralph Ellison was an American novelist, essayist, and critic.","atmosphere":"Surreal, satirical, intense, and searching.","pacing":"Episodic, following the narrator through distinct social worlds.","difficulty":"Moderate to challenging because of symbolism and shifting tone.","length":"Long."},"themes":[{"theme":"Visibility and recognition","description":"The narrator asks what it means to be unseen by people who insist they know him."},{"theme":"Power and ideology","description":"Institutions and movements each offer explanations that can erase individual experience."}]}
-    ]},
+    {
+      "author": {
+        "name": "Ralph Ellison",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Ralph Ellison (1914–1994) was an American novelist, essayist and critic. He drew on Oklahoma music, Southern traditions and Harlem’s political and literary life to examine whose voices carry authority.",
+        "literary_period": "Mid-twentieth-century American modernism",
+        "literary_style": "Jazz-inflected prose, retrospective narration, satire, folklore and changes in register shaped by an audience.",
+        "influences": "Oklahoma jazz and blues, African American folklore, modernist fiction and Harlem’s political and literary cultures.",
+        "major_themes": "Recognition and invisibility, self-description, democratic culture, memory and improvisation.",
+        "historical_context": "Ellison came of age under segregation and wrote across the Depression, World War II and the civil rights era. His career stretched from fiction and journalism to essays and decades of novel drafts.",
+        "why_they_matter": "Ellison made it possible for the form of a novel to show how an institution hears a person, and what it misses.",
+        "where_to_start": "Invisible Man"
+      },
+      "books": [
+        {
+          "title": "Invisible Man",
+          "description": "An unnamed Black narrator retraces his path from a Southern college to Depression-era Harlem. A factory, an eviction and a political organization give him different opportunities to speak. Each institution comes with a picture of who he is supposed to be, and he has to learn what accepting that picture would cost him.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Emotional"
+          ],
+          "content": {
+            "about": "An unnamed Black narrator retraces his path from a Southern college to Depression-era Harlem. A factory, an eviction and a political organization give him different opportunities to speak. Each institution comes with a picture of who he is supposed to be, and he has to learn what accepting that picture would cost him.",
+            "story_behind": "In 1952 Parks staged scenes from the novel in Harlem. One photograph makes a man appear to emerge from a manhole and another recreates the narrator’s underground room. Life magazine published three of the images.",
+            "historical_context": "The American South and Harlem, with a prologue and epilogue narrated from an underground room",
+            "author_bio": "Ralph Ellison (1914–1994) was an American novelist, essayist and critic. He drew on Oklahoma music, Southern traditions and Harlem’s political and literary life to examine whose voices carry authority.",
+            "atmosphere": "The narrator mixes retrospective confession with sermons, speeches, dream sequences and satire. Ellison’s ear for rhythm lets an interruption or change in register carry what a formal speech leaves out.",
+            "pacing": "Keep track of who supplied the words the narrator is using. Then listen for the places where he changes their rhythm, repeats them in a new setting or gives them an audience their original speaker never imagined.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Being seen on someone else’s terms",
+              "description": "Public recognition repeatedly depends on whether the narrator fits an institution’s prior idea of him."
+            },
+            {
+              "theme": "Speech as improvisation",
+              "description": "Prepared addresses and slogans gain new meanings when the narrator hears them again or changes them in front of an audience."
+            }
+          ]
+        },
+        {
+          "title": "Shadow and Act",
+          "description": "In essays on the novel, folklore, film, blues and jazz, Ellison studies the cultural experiences that made him a writer. He recalls musicians he knew in Oklahoma and argues with critics about the ways American fiction represents Black life.",
+          "genres": [
+            "Essays"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "In essays on the novel, folklore, film, blues and jazz, Ellison studies the cultural experiences that made him a writer. He recalls musicians he knew in Oklahoma and argues with critics about the ways American fiction represents Black life.",
+            "story_behind": "Ellison was writing about fellow Oklahomans when he wrote on guitarist Charlie Christian and singer Jimmy Rushing. A trained trumpeter himself, he later told Studs Terkel that he went to Tuskegee expecting to learn to compose symphonies.",
+            "historical_context": "Oklahoma City, Harlem and the American literature, music and films examined in the essays",
+            "atmosphere": "Autobiographical recollection sits beside criticism. Ellison can move from the situation in which he first heard a musician to the judgment that an artist made inside a particular performance.",
+            "pacing": "Read ‘The Charlie Christian Story’ beside ‘The World and the Jug.’ Both ask how much we can hear in a work once we give up the idea that the artist stands for a single social category.",
+            "length": "Varies by edition.",
+            "author_bio": "Ralph Ellison (1914–1994) was an American novelist, essayist and critic. He drew on Oklahoma music, Southern traditions and Harlem’s political and literary life to examine whose voices carry authority."
+          },
+          "themes": [
+            {
+              "theme": "Art as an individual decision",
+              "description": "Even a musician working in a shared tradition makes choices that an account of social background alone will miss."
+            },
+            {
+              "theme": "Criticism and the writer’s past",
+              "description": "Ellison considers how an artist can recover the complexity of an inherited experience without treating memory as a complete record."
+            }
+          ]
+        },
+        {
+          "title": "Flying Home and Other Stories",
+          "description": "Across these thirteen stories, a Black trainee pilot crashes in the South, a boy learns how quickly adults can change their terms and people on the move negotiate what to tell a stranger. The collection follows Ellison’s developing interest in the gap between the identities a person claims and the ones others assign.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Across these thirteen stories, a Black trainee pilot crashes in the South, a boy learns how quickly adults can change their terms and people on the move negotiate what to tell a stranger. The collection follows Ellison’s developing interest in the gap between the identities a person claims and the ones others assign.",
+            "story_behind": "Callahan gathered thirteen stories, including six that had never been published while Ellison was alive. The collection made a much larger share of Ellison’s early experiments available alongside his novel.",
+            "historical_context": "Oklahoma, the American South and other settings from Ellison’s early fiction",
+            "atmosphere": "Short scenes allow acts of care or humiliations to turn on a single exchange. The title story puts a pilot’s present predicament alongside recollections and stories with their own ideas about flight.",
+            "pacing": "In the title story, compare Todd’s skill in the air with his dependence on someone who knows the ground. The crash makes two kinds of competence matter at once.",
+            "length": "Varies by edition.",
+            "author_bio": "Ralph Ellison (1914–1994) was an American novelist, essayist and critic. He drew on Oklahoma music, Southern traditions and Harlem’s political and literary life to examine whose voices carry authority."
+          },
+          "themes": [
+            {
+              "theme": "Movement and dependence",
+              "description": "The freedom to fly or travel still leaves a person dependent on the decisions of people they meet."
+            },
+            {
+              "theme": "The things children learn first",
+              "description": "Small encounters in several stories show children working out the rules adults are unwilling to state directly."
+            }
+          ]
+        },
+        {
+          "title": "Juneteenth",
+          "description": "After an attack on a white senator, Black preacher Alonzo Hickman goes to see him in the hospital. Their memories go back to a shared life on the revival circuit and unsettle the politician’s public account of his past. The book was assembled after Ellison’s death from one strand of an unfinished novel.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "After an attack on a white senator, Black preacher Alonzo Hickman goes to see him in the hospital. Their memories go back to a shared life on the revival circuit and unsettle the politician’s public account of his past. The book was assembled after Ellison’s death from one strand of an unfinished novel.",
+            "story_behind": "A 1967 fire destroyed part of the manuscript, and Ellison reconstructed some passages from memory. John F. Callahan later assembled Juneteenth from the central Hickman and Sunraider narrative. In 2010 Callahan and Adam Bradley published a more expansive selection of the surviving drafts as Three Days Before the Shooting …",
+            "historical_context": "Washington, D.C., and remembered Southern churches and revival meetings",
+            "atmosphere": "The hospital encounter opens into remembered speeches, sermons and conversations. The novel passes between public rhetoric and the language of a relationship that both characters remember differently.",
+            "pacing": "Treat the shifts into preaching and recollection as part of the action. Hickman and the senator can use the same story to ask for very different things from each other.",
+            "length": "Varies by edition.",
+            "author_bio": "Ralph Ellison (1914–1994) was an American novelist, essayist and critic. He drew on Oklahoma music, Southern traditions and Harlem’s political and literary life to examine whose voices carry authority."
+          },
+          "themes": [
+            {
+              "theme": "Public identity and remembered kinship",
+              "description": "The senator’s public persona and Hickman’s claim on a shared history require different accounts of the same life."
+            },
+            {
+              "theme": "Emancipation and its unfinished work",
+              "description": "The revival scenes give characters a way to argue over what a declaration of freedom can deliver in the world they inhabit."
+            }
+          ]
+        }
+      ]
+    },
     {"author":{"name":"James Baldwin","country":"United States","region":"North America","biography":"James Baldwin (1924–1987) was an American novelist, essayist, playwright, and public intellectual. Raised in Harlem, he drew on Black church life, family memory, music, and life abroad to write about race, sexuality, faith, love, and national responsibility.","literary_period":"Mid-20th-century American literature; civil-rights-era writing","literary_style":"Musical prose, psychological intimacy, close attention to voice, shifting perspectives, and essayistic moral argument.","influences":"Harlem and Black church traditions; the Bible and spirituals; jazz and blues; European and African American literature; painter Beauford Delaney; and the civil-rights era.","major_themes":"Race and American history; sexuality and shame; faith and doubt; family inheritance; love; exile and belonging; art, violence, and responsibility.","historical_context":"Baldwin wrote during segregation, the civil-rights movement, and its aftermath. Living in France and Turkey gave him distance from the United States, while his subjects remained rooted in American life.","why_they_matter":"Baldwin made private lives and intimate relationships central to arguments about race, freedom, sexuality, religion, and national responsibility. His fiction and essays remain essential to modern American letters.","where_to_start":"For a guided route: Giovanni’s Room for desire; Go Tell It on the Mountain for faith and family; Another Country for an ensemble portrait of intimacy; The Fire Next Time for essays."},"books":[
       {"title":"Go Tell It on the Mountain","description":"On his fourteenth birthday, John Grimes confronts the religious world that shaped him and the complicated family history surrounding his place in it.","genres":["Literary Fiction"],"moods":["Emotional","Dark"],"content":{"about":"A novel of faith, doubt, family inheritance, shame, hope, and a young person’s search for a voice.","story_behind":"Baldwin’s first novel draws on Harlem, Black Pentecostal life, and his youth without being straightforward autobiography. Its day-long present widens through memories of John’s family.","historical_context":"Baldwin’s first novel draws on Harlem, Black Pentecostal life, and his youth without being straightforward autobiography. Its day-long present widens through memories of John’s family.","author_bio":"James Baldwin (1924–1987) was an American novelist and essayist whose work connects intimate lives to questions of race, sexuality, faith, and belonging.","atmosphere":"Lyrical, biblical in cadence, intimate, spiritually charged.","pacing":"One day opens into extended memories and prayer.","difficulty":"Moderate; layered chronology and biblical language reward attention.","length":"Medium; varies by edition."},"themes":[{"theme":"Faith and doubt","description":"Belief offers community and language while carrying fear, judgment, and conflict."},{"theme":"Family inheritance","description":"Private lives are shaped by histories and obligations passed between generations."},{"theme":"Coming of age","description":"A young person tries to understand the self within forces already shaping life."},{"theme":"Race and community","description":"Individual experience unfolds within social histories and shared communities."}]},
       {"title":"Giovanni’s Room","description":"An American in Paris looks back on a relationship and choices that expose the distance between desire, shame, and the self he presents to others.","genres":["Literary Fiction"],"moods":["Emotional","Dark"],"content":{"about":"A psychological novel about desire, self-deception, masculinity, belonging, and the cost of refusing intimacy.","story_behind":"Baldwin centers a white American narrator, examining sexuality and shame from a different narrative position than his first novel.","historical_context":"Baldwin centers a white American narrator, examining sexuality and shame from a different narrative position than his first novel.","author_bio":"James Baldwin (1924–1987) was an American novelist and essayist whose work connects intimate lives to questions of race, sexuality, faith, and belonging.","atmosphere":"Intimate, reflective, lucid, increasingly claustrophobic.","pacing":"Retrospective narration moves toward a crisis already shadowing the opening.","difficulty":"Approachable prose; emotionally demanding.","length":"Medium; varies by edition."},"themes":[{"theme":"Desire and shame","description":"Intimacy is shaped by the gap between felt desire and what a person can acknowledge."},{"theme":"Exile and belonging","description":"Distance from home can clarify experience without resolving inner conflict."},{"theme":"Masculinity","description":"The work questions roles and expectations attached to manhood."},{"theme":"Self-deception","description":"Characters’ stories about themselves are tested by what they feel and do."}]},
@@ -53,10 +185,172 @@
       {"title":"Libra","description":"A fictionalized Lee Harvey Oswald moves through a series of places where he hopes to find a role. In another strand, a retired intelligence analyst tries to write a secret history of the Kennedy assassination as documents keep arriving.","genres":["Historical Fiction"],"moods":["Mind-Bending"],"content":{"about":"A fictionalized Lee Harvey Oswald moves through a series of places where he hopes to find a role. In another strand, a retired intelligence analyst tries to write a secret history of the Kennedy assassination as documents keep arriving.","story_behind":"DeLillo bought the Warren Commission material secondhand. Its abundance helped shape a novel in which the assigned historian has far more evidence than he can turn into a finished story.","historical_context":"The Bronx, New Orleans, Dallas and other stops in the years before the Kennedy assassination"}},
       {"title":"Mao II","description":"A reclusive novelist agrees to sit for a photographer. Soon his wish to stay out of sight collides with a plan to help a poet held hostage. The book asks who can command public attention once the novelist’s portrait leaves the room.","genres":["Literary Fiction"],"moods":["Mind-Bending"],"content":{"about":"A reclusive novelist agrees to sit for a photographer. Soon his wish to stay out of sight collides with a plan to help a poet held hostage. The book asks who can command public attention once the novelist’s portrait leaves the room.","story_behind":"The original jacket uses a Warhol image of Mao. Its repetition makes a visual companion to a book about portraits: a face can become more recognizable and less particular every time it is reproduced.","historical_context":"The United States and Europe, with Beirut becoming central to the story of a captive poet"}}
     ]},
-    {"author":{"name":"Philip Roth","country":"United States","region":"North America","biography":"Philip Roth was an American novelist whose comic and often provocative fiction examined Jewish American identity, sexuality, politics, and self-invention.","literary_period":"Late 20th-century American literature","literary_style":"Satire, confessional narration, shifting identity, and close attention to American social life.","influences":"Newark and Jewish American life, American politics, and the comic novel.","major_themes":"Identity, family, sexuality, politics, memory, and the stories people tell about themselves.","historical_context":"Roth’s fiction tracks postwar American life and changing debates about identity, assimilation, and public morality.","why_they_matter":"His formally inventive novels made the private self a sharp instrument for examining American culture.","where_to_start":"American Pastoral for a family caught in political upheaval; Portnoy’s Complaint for confessional satire."},"books":[
-      {"title":"American Pastoral","description":"A successful Newark businessman sees the life he built for his family shattered by political upheaval in the 1960s.","genres":["Literary Fiction"],"moods":["Emotional","Dark"],"content":{"about":"A novel about the collision between private hopes and public history, told through questions of memory and idealized identity.","story_behind":"Roth uses a fictional narrator to reconstruct the life of the Swede, making the limits of biography part of the story.","historical_context":"The novel places a family within the upheavals of the 1960s, including protest and political violence.","author_bio":"Philip Roth was an American novelist whose fiction often examined identity and public life.","atmosphere":"Reflective, tense, and elegiac.","pacing":"Layered, moving between remembered life and later interpretation.","difficulty":"Moderate; the frame narrative asks readers to question what can be known.","length":"Long."},"themes":[{"theme":"Idealism and reality","description":"The novel asks whether a seemingly perfect life was ever as stable as it appeared."},{"theme":"Family and politics","description":"Public conflict reaches into intimate relationships and inherited expectations."}]},
-      {"title":"Portnoy’s Complaint","description":"A young New Yorker tells his analyst an unfiltered account of family, desire, guilt, and rebellion.","genres":["Literary Fiction"],"moods":["Dark","Fast-Paced"],"content":{"about":"A comic monologue about sexuality, family pressure, identity, and the struggle to escape one’s own habits.","story_behind":"Roth gives the novel the shape of a therapy session, letting its single voice drive both the humor and the discomfort.","historical_context":"Published in 1969, it became a flashpoint in public debates about obscenity, censorship, and Jewish American writing.","author_bio":"Philip Roth was an American novelist known for comic and often controversial fiction.","atmosphere":"Provocative, comic, restless, and deliberately excessive.","pacing":"Rapid-fire, driven by a single speaking voice.","difficulty":"Accessible prose, though its sexual content and comic intensity may not suit every reader.","length":"Medium."},"themes":[{"theme":"Desire and guilt","description":"The narrator tries to understand the rules he has inherited and the impulses he cannot easily control."},{"theme":"Family and identity","description":"Comedy emerges from the push and pull between independence and family loyalty."}]}
-    ]},
+    {
+      "author": {
+        "name": "Philip Roth",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Philip Roth (1933–2018) was an American novelist and short-story writer. He used the speech, trades and family life of Newark to explore secrecy, assimilation, desire and political change.",
+        "literary_period": "Postwar and contemporary American fiction",
+        "literary_style": "Comic monologues, layered narrators, historical conjecture and closely observed speech and work.",
+        "influences": "Newark’s Jewish American communities, the modern comic novel and the public history of the twentieth-century United States.",
+        "major_themes": "Desire and shame, family and assimilation, public judgment and the limits of biography.",
+        "historical_context": "Roth’s career stretched from the late 1950s to the early twenty-first century. His later novels revisited the 1940s, the Vietnam era and the politics of the 1990s.",
+        "why_they_matter": "Roth gives private lives the texture of public history while letting readers examine the claims made by the person telling the story.",
+        "where_to_start": "American Pastoral"
+      },
+      "books": [
+        {
+          "title": "American Pastoral",
+          "description": "Nathan Zuckerman remembers Seymour ‘Swede’ Levov as an admired Newark athlete who inherited a glove business and built an enviable family life. Years later he tries to imagine what happened when the Swede’s daughter Merry became involved in political violence and brought the conflict over Vietnam into the family’s home.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Dark"
+          ],
+          "content": {
+            "about": "Nathan Zuckerman remembers Seymour ‘Swede’ Levov as an admired Newark athlete who inherited a glove business and built an enviable family life. Years later he tries to imagine what happened when the Swede’s daughter Merry became involved in political violence and brought the conflict over Vietnam into the family’s home.",
+            "story_behind": "Roth interviewed a man in the glove trade while researching Newark’s leather industry. He used that practical education to give Levov a working vocabulary and to make the family business a place with its own standards and pressures.",
+            "historical_context": "Newark and rural New Jersey, remembered from the 1990s",
+            "author_bio": "Philip Roth (1933–2018) was an American novelist and short-story writer. He used the speech, trades and family life of Newark to explore secrecy, assimilation, desire and political change.",
+            "atmosphere": "Zuckerman gives a brief account of what he knows about Levov before imagining long stretches of a life he never witnessed. An American success story becomes a test of what a writer can claim to know.",
+            "pacing": "Read the glove-making passages as carefully as the arguments. Roth gives the Swede a trade whose tolerances he can control, then sends him back to a family whose decisions he cannot predict.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "An inherited business",
+              "description": "The factory gives the Swede an idea of continuity that his daughter’s political commitments force him to reconsider."
+            },
+            {
+              "theme": "Biography as conjecture",
+              "description": "Zuckerman’s sympathetic reconstruction has its own blind spots. His desire to understand the Swede is part of the evidence the reader has to weigh."
+            }
+          ]
+        },
+        {
+          "title": "Portnoy’s Complaint",
+          "description": "Alexander Portnoy tells his psychoanalyst about growing up in Newark, his parents’ rules and the desires he both indulges and condemns. Outrage, jokes and embarrassment arrive in the same breath as he tries to decide how much of his predicament he owes to his family and how much he has built for himself.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Fast-Paced"
+          ],
+          "content": {
+            "about": "Alexander Portnoy tells his psychoanalyst about growing up in Newark, his parents’ rules and the desires he both indulges and condemns. Outrage, jokes and embarrassment arrive in the same breath as he tries to decide how much of his predicament he owes to his family and how much he has built for himself.",
+            "story_behind": "Australia blocked imports soon after the novel appeared in America. Penguin printed a local edition and was prosecuted. The novelist Patrick White defended the book during the trial. The ban was lifted in June 1971.",
+            "historical_context": "Postwar Newark and the adult narrator’s life in New York, recollected in analysis",
+            "author_bio": "Philip Roth (1933–2018) was an American novelist and short-story writer. He used the speech, trades and family life of Newark to explore secrecy, assimilation, desire and political change.",
+            "atmosphere": "The analyst’s office gives Portnoy an audience and the novel a frame. His changes of pace and register let him replay conversations, invent motives and turn on his own explanations.",
+            "pacing": "Listen for moments when Portnoy appears to answer an objection nobody has made aloud. His need to control the conversation is as revealing as the embarrassments he volunteers.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Desire and guilt",
+              "description": "Portnoy often understands his rebellion through the moral vocabulary he claims to have left behind."
+            },
+            {
+              "theme": "The audience for confession",
+              "description": "Having an analyst listen gives the narrator license to talk, and also gives him someone he can try to persuade."
+            }
+          ]
+        },
+        {
+          "title": "Goodbye, Columbus",
+          "description": "Neil Klugman, a young library worker in Newark, falls for Brenda Patimkin and spends a summer among her affluent family in suburban Short Hills. Their intimacy makes the differences between their households easier to see. Five shorter stories extend the volume’s interest in obligation, status and who gets to speak for a community.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Neil Klugman, a young library worker in Newark, falls for Brenda Patimkin and spends a summer among her affluent family in suburban Short Hills. Their intimacy makes the differences between their households easier to see. Five shorter stories extend the volume’s interest in obligation, status and who gets to speak for a community.",
+            "story_behind": "The Paris Review published the title novella before it became the lead piece in Roth’s first book. The collection won the 1960 National Book Award for Fiction, when Roth was still in his twenties.",
+            "historical_context": "Newark, suburban New Jersey and the other American settings of the shorter stories",
+            "atmosphere": "The title novella is told by Neil, whose sharp sense of class can shade into defensiveness. The other stories change narrators and situations, letting the volume test its concerns without relying on his judgments.",
+            "pacing": "Follow how Neil talks about libraries and swimming pools. The people who feel at home in each space can make assumptions about those who enter it for the first time.",
+            "length": "Varies by edition.",
+            "author_bio": "Philip Roth (1933–2018) was an American novelist and short-story writer. He used the speech, trades and family life of Newark to explore secrecy, assimilation, desire and political change."
+          },
+          "themes": [
+            {
+              "theme": "Intimacy and class",
+              "description": "Neil notices the Patimkins’ possessions as invitations and as reminders of the terms on which he enters their world."
+            },
+            {
+              "theme": "The right to represent a community",
+              "description": "Across the collection, private disputes become tests of who is expected to explain or defend an entire group."
+            }
+          ]
+        },
+        {
+          "title": "The Human Stain",
+          "description": "Coleman Silk, a former classics professor, loses his position after a classroom remark is taken as a racial slur. He asks Nathan Zuckerman to help tell his side. As Zuckerman learns more about Silk and the people around him, he finds that the publicly disputed remark is only one part of an unusually guarded life.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Coleman Silk, a former classics professor, loses his position after a classroom remark is taken as a racial slur. He asks Nathan Zuckerman to help tell his side. As Zuckerman learns more about Silk and the people around him, he finds that the publicly disputed remark is only one part of an unusually guarded life.",
+            "story_behind": "In 2012 Roth published an open letter to Wikipedia after a request to correct its account of the novel’s inspiration was rejected for lacking a secondary source. In the letter he identified a classroom incident involving his friend, sociologist Melvin Tumin, as a starting point.",
+            "historical_context": "A New England college town and the United States of the late 1990s, with earlier episodes in Silk’s life",
+            "atmosphere": "Zuckerman enters the story as an acquaintance and reconstructs scenes as a novelist. The shifts between institutional gossip, memory and conjecture make the origins of each claim matter.",
+            "pacing": "Track who can explain what Silk knew at any given moment. The book has competing explanations for public behavior and different costs for the people forced to accept them.",
+            "length": "Varies by edition.",
+            "author_bio": "Philip Roth (1933–2018) was an American novelist and short-story writer. He used the speech, trades and family life of Newark to explore secrecy, assimilation, desire and political change."
+          },
+          "themes": [
+            {
+              "theme": "Who gets believed?",
+              "description": "An institution’s response to a disputed word depends on what its members assume they already know about the speaker."
+            },
+            {
+              "theme": "The cost of self-invention",
+              "description": "The privacy that makes a self-fashioned life possible also limits what others can understand about it."
+            }
+          ]
+        },
+        {
+          "title": "The Plot Against America",
+          "description": "In an alternate 1940, aviation hero Charles Lindbergh defeats Franklin Roosevelt and leads an isolationist administration. A young Philip Roth watches government policies and a permissive climate for antisemitism divide his extended family and alter familiar routines in Newark.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "In an alternate 1940, aviation hero Charles Lindbergh defeats Franklin Roosevelt and leads an isolationist administration. A young Philip Roth watches government policies and a permissive climate for antisemitism divide his extended family and alter familiar routines in Newark.",
+            "story_behind": "Roth traced the idea to reading that some Republicans had considered Lindbergh as a possible candidate. He imagined the election going ahead and put versions of his own family inside the resulting presidency.",
+            "historical_context": "Newark’s Weequahic neighborhood and an imagined United States from 1940 to 1942",
+            "atmosphere": "A child registers the consequences of an election through neighborhood arguments, travel and school. His older narrative voice can place those changes beside the real history from which the novel departs.",
+            "pacing": "Notice how quickly national politics moves into ordinary decisions about a job, a holiday or where a child will spend summer. The household supplies a measure of what the alternate timeline costs.",
+            "length": "Varies by edition.",
+            "author_bio": "Philip Roth (1933–2018) was an American novelist and short-story writer. He used the speech, trades and family life of Newark to explore secrecy, assimilation, desire and political change."
+          },
+          "themes": [
+            {
+              "theme": "Local consequences of national policy",
+              "description": "An administration’s decisions reach the family through employment, travel and the safety of familiar public spaces."
+            },
+            {
+              "theme": "Memory and counterfactual history",
+              "description": "Roth gives imagined events the texture of childhood recollection, while the reader brings knowledge of the events that actually happened."
+            }
+          ]
+        }
+      ]
+    },
     {"author":{"name":"Flannery O’Connor","country":"United States","region":"North America","biography":"O’Connor drew cartoons in college, studied writing at Iowa and spent much of her working life at Andalusia, the family farm near Milledgeville. Her fiction brings the habits of a cartoonist’s eye to dialogue, social rank and the pressure of Catholic ideas about grace.","literary_period":"20th-century Southern Gothic","literary_style":"Dark comedy, grotesque characterization, sharp dialogue, and sudden moral reversals.","influences":"Catholic theology, rural Georgia, Southern speech, and the short-story tradition.","major_themes":"Grace, violence, pride, faith, hypocrisy, and moral recognition.","historical_context":"O’Connor wrote from rural Georgia while living with lupus, which sharply limited her health and mobility.","why_they_matter":"Her stories made spiritual and moral questions vivid through unsettling humor and ordinary Southern settings.","where_to_start":"Read Wise Blood for an argument about preaching and belief, or A Good Man Is Hard to Find for the range of her short fiction."},"books":[
       {"title":"Wise Blood","description":"Hazel Motes comes back from military service and founds a church that rejects Christ. As rival preachers and a lonely young man named Enoch Emery pull him into their schemes, the city gives him one audience after another for the belief he insists he has left behind.","genres":["Literary Fiction"],"moods":["Dark","Mind-Bending"],"content":{"about":"Hazel Motes comes back from military service and founds a church that rejects Christ. As rival preachers and a lonely young man named Enoch Emery pull him into their schemes, the city gives him one audience after another for the belief he insists he has left behind.","story_behind":"John Selby at Rinehart criticized the first nine chapters. O’Connor replied that she was writing an unconventional novel and that the features he objected to were part of its design.","historical_context":"A fictional Southern city in the postwar United States","author_bio":"Flannery O’Connor was an American novelist and short-story writer from Georgia.","atmosphere":"Grotesque, comic, unsettling, and spiritually charged.","pacing":"Episodic, driven by a series of escalating encounters.","difficulty":"Moderate; symbolism and theological ideas reward rereading.","length":"Short to medium."},"themes":[{"theme":"Faith and denial","description":"The protagonist’s rejection of belief remains entangled with the religious world he opposes."},{"theme":"Pride and grace","description":"The story explores the possibility of moral recognition arriving through discomfort."}]},
       {"title":"A Good Man Is Hard to Find","description":"A grandmother tries to dictate a family’s holiday route. A Bible salesman arrives at a farm. A young girl overhears a conversation she is expected to forget. The stories begin with the kinds of power a person could exercise in a kitchen, a car or a visiting room, then test how far that power will hold.","genres":["Literary Fiction","Horror"],"moods":["Dark","Mind-Bending"],"content":{"about":"A grandmother tries to dictate a family’s holiday route. A Bible salesman arrives at a farm. A young girl overhears a conversation she is expected to forget. The stories begin with the kinds of power a person could exercise in a kitchen, a car or a visiting room, then test how far that power will hold.","story_behind":"The Morgan Library owns a 1955 copy inscribed to Jim Elson. O’Connor’s exuberant thanks for “the wonderful shit” survives right there on the flyleaf.","historical_context":"Roads, small towns and farms of the American South","author_bio":"Flannery O’Connor was an American writer known for darkly comic Southern Gothic fiction.","atmosphere":"Wry, strange, tense, and often shocking.","pacing":"Short stories with abrupt turns and carefully staged encounters.","difficulty":"Approachable prose with morally challenging situations.","length":"Short-story collection."},"themes":[{"theme":"Moral blindness","description":"Characters often misread themselves and the people around them."},{"theme":"Grace and violence","description":"Violence disrupts complacency and raises difficult spiritual questions."}]}
