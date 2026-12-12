@@ -316,6 +316,7 @@
       </nav>
     </main>
 
+    <script src="/search.js"></script>
     <script>
       const browseContext = new URLSearchParams();
       for (const key of ["genres", "moods", "q"]) {
@@ -351,9 +352,9 @@
       let currentAuthorPage = 0;
 
       function renderAuthors() {
-        const query = authorSearch.value.trim().toLocaleLowerCase();
+        const query = normalizeReaderSearch(authorSearch.value);
         const matches = allAuthors.filter((author) => {
-          const searchable = [
+          const searchable = normalizeReaderSearch([
             author.name,
             author.country?.name,
             author.region?.name,
@@ -361,7 +362,7 @@
             author.profile?.literaryPeriod,
             author.profile?.literaryStyle,
             author.profile?.majorThemes,
-          ].filter(Boolean).join(" ").toLocaleLowerCase();
+          ].filter(Boolean).join(" "));
           return searchable.includes(query);
         });
         const pageCount = Math.ceil(matches.length / authorPageSize);

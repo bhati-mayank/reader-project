@@ -1,0 +1,1769 @@
+{
+  "runtimeCatalogEntries": 658,
+  "phaseCatalogEntries": 640,
+  "missingCatalogEntries": 440,
+  "uniqueTitleAuthorPairs": 440,
+  "duplicatesByCatalogEntry": 0,
+  "entries": [
+    {
+      "title": "The Lover",
+      "author": "A. B. Yehoshua"
+    },
+    {
+      "title": "The Book of Words",
+      "author": "Abai Qunanbaiuly"
+    },
+    {
+      "title": "Cities of Salt",
+      "author": "Abdul Rahman Munif"
+    },
+    {
+      "title": "Bygone Days",
+      "author": "Abdulla Qodiriy"
+    },
+    {
+      "title": "The Weary Generations",
+      "author": "Abdullah Hussain"
+    },
+    {
+      "title": "Afterlives",
+      "author": "Abdulrazak Gurnah"
+    },
+    {
+      "title": "By the Sea",
+      "author": "Abdulrazak Gurnah"
+    },
+    {
+      "title": "Paradise",
+      "author": "Abdulrazak Gurnah"
+    },
+    {
+      "title": "Pan Tadeusz",
+      "author": "Adam Mickiewicz"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Adonis"
+    },
+    {
+      "title": "País portátil",
+      "author": "Adriano González León"
+    },
+    {
+      "title": "And Then There Were None",
+      "author": "Agatha Christie"
+    },
+    {
+      "title": "Shekhar: Ek Jeevani",
+      "author": "Agyeya"
+    },
+    {
+      "title": "The Suns of Independence",
+      "author": "Ahmadou Kourouma"
+    },
+    {
+      "title": "Frankenstein in Baghdad",
+      "author": "Ahmed Saadawi"
+    },
+    {
+      "title": "A Mind at Peace",
+      "author": "Ahmet Hamdi Tanpınar"
+    },
+    {
+      "title": "The Yacoubian Building",
+      "author": "Alaa Al Aswany"
+    },
+    {
+      "title": "Cry, the Beloved Country",
+      "author": "Alan Paton"
+    },
+    {
+      "title": "The Fall",
+      "author": "Albert Camus"
+    },
+    {
+      "title": "The Stranger",
+      "author": "Albert Camus"
+    },
+    {
+      "title": "Leaves of the Banyan Tree",
+      "author": "Albert Wendt"
+    },
+    {
+      "title": "Brave New World",
+      "author": "Aldous Huxley"
+    },
+    {
+      "title": "One Day in the Life of Ivan Denisovich",
+      "author": "Aleksandr Solzhenitsyn"
+    },
+    {
+      "title": "The Gulag Archipelago",
+      "author": "Aleksandr Solzhenitsyn"
+    },
+    {
+      "title": "The Betrothed",
+      "author": "Alessandro Manzoni"
+    },
+    {
+      "title": "Carpentaria",
+      "author": "Alexis Wright"
+    },
+    {
+      "title": "Berlin Alexanderplatz",
+      "author": "Alfred Döblin"
+    },
+    {
+      "title": "The Treasury of Mysteries",
+      "author": "Alisher Navoi"
+    },
+    {
+      "title": "The Adventures and Misadventures of Maqroll",
+      "author": "Álvaro Mutis"
+    },
+    {
+      "title": "Changes",
+      "author": "Ama Ata Aidoo"
+    },
+    {
+      "title": "Leo Africanus",
+      "author": "Amin Maalouf"
+    },
+    {
+      "title": "Samarkand",
+      "author": "Amin Maalouf"
+    },
+    {
+      "title": "A Tale of Love and Darkness",
+      "author": "Amos Oz"
+    },
+    {
+      "title": "The Palm-Wine Drinkard",
+      "author": "Amos Tutuola"
+    },
+    {
+      "title": "Pinjar",
+      "author": "Amrita Pritam"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Amrita Pritam"
+    },
+    {
+      "title": "A Dry White Season",
+      "author": "André Brink"
+    },
+    {
+      "title": "The Counterfeiters",
+      "author": "André Gide"
+    },
+    {
+      "title": "The Immoralist",
+      "author": "André Gide"
+    },
+    {
+      "title": "Soul",
+      "author": "Andrei Platonov"
+    },
+    {
+      "title": "The Foundation Pit",
+      "author": "Andrei Platonov"
+    },
+    {
+      "title": "The Martian",
+      "author": "Andy Weir"
+    },
+    {
+      "title": "A Man's Place",
+      "author": "Annie Ernaux"
+    },
+    {
+      "title": "The Years",
+      "author": "Annie Ernaux"
+    },
+    {
+      "title": "Selected Stories",
+      "author": "Anton Chekhov"
+    },
+    {
+      "title": "The Land at the End of the World",
+      "author": "António Lobo Antunes"
+    },
+    {
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle"
+    },
+    {
+      "title": "Fantasia: An Algerian Cavalcade",
+      "author": "Assia Djebar"
+    },
+    {
+      "title": "Pippi Longstocking",
+      "author": "Astrid Lindgren"
+    },
+    {
+      "title": "Master Harold...and the Boys",
+      "author": "Athol Fugard"
+    },
+    {
+      "title": "Earth and Ashes",
+      "author": "Atiq Rahimi"
+    },
+    {
+      "title": "Miss Julie",
+      "author": "August Strindberg"
+    },
+    {
+      "title": "The Red Room",
+      "author": "August Strindberg"
+    },
+    {
+      "title": "I, the Supreme",
+      "author": "Augusto Roa Bastos"
+    },
+    {
+      "title": "Son of Man",
+      "author": "Augusto Roa Bastos"
+    },
+    {
+      "title": "The Beautiful Ones Are Not Yet Born",
+      "author": "Ayi Kwei Armah"
+    },
+    {
+      "title": "Family",
+      "author": "Ba Jin"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Badr Shakir al-Sayyab"
+    },
+    {
+      "title": "Anandamath",
+      "author": "Bankim Chandra Chatterjee"
+    },
+    {
+      "title": "Kapalkundala",
+      "author": "Bankim Chandra Chatterjee"
+    },
+    {
+      "title": "Raja Gidh",
+      "author": "Bano Qudsia"
+    },
+    {
+      "title": "The Sorrow of War",
+      "author": "Bảo Ninh"
+    },
+    {
+      "title": "The Famished Road",
+      "author": "Ben Okri"
+    },
+    {
+      "title": "Fortunata and Jacinta",
+      "author": "Benito Pérez Galdós"
+    },
+    {
+      "title": "When Rain Clouds Gather",
+      "author": "Bessie Head"
+    },
+    {
+      "title": "Aparajito",
+      "author": "Bibhutibhushan Bandyopadhyay"
+    },
+    {
+      "title": "Pather Panchali",
+      "author": "Bibhutibhushan Bandyopadhyay"
+    },
+    {
+      "title": "I Served the King of England",
+      "author": "Bohumil Hrabal"
+    },
+    {
+      "title": "The Street of Crocodiles",
+      "author": "Bruno Schulz"
+    },
+    {
+      "title": "The Joys of Motherhood",
+      "author": "Buchi Emecheta"
+    },
+    {
+      "title": "Collected Poems",
+      "author": "C. P. Cavafy"
+    },
+    {
+      "title": "The Family of Pascual Duarte",
+      "author": "Camilo José Cela"
+    },
+    {
+      "title": "Five Spice Street",
+      "author": "Can Xue"
+    },
+    {
+      "title": "Dream of the Red Chamber",
+      "author": "Cao Xueqin"
+    },
+    {
+      "title": "Trilce",
+      "author": "César Vallejo"
+    },
+    {
+      "title": "The Judgment",
+      "author": "Chart Korbjitti"
+    },
+    {
+      "title": "Americanah",
+      "author": "Chimamanda Ngozi Adichie"
+    },
+    {
+      "title": "Half of a Yellow Sun",
+      "author": "Chimamanda Ngozi Adichie"
+    },
+    {
+      "title": "Jamila",
+      "author": "Chingiz Aitmatov"
+    },
+    {
+      "title": "The Day Lasts More Than a Hundred Years",
+      "author": "Chingiz Aitmatov"
+    },
+    {
+      "title": "The White Ship",
+      "author": "Chingiz Aitmatov"
+    },
+    {
+      "title": "Cassandra",
+      "author": "Christa Wolf"
+    },
+    {
+      "title": "The Man Who Loved Children",
+      "author": "Christina Stead"
+    },
+    {
+      "title": "Night and Day",
+      "author": "Chulpan"
+    },
+    {
+      "title": "The Passion According to G.H.",
+      "author": "Clarice Lispector"
+    },
+    {
+      "title": "Analects",
+      "author": "Confucius"
+    },
+    {
+      "title": "Jagua Nana",
+      "author": "Cyprian Ekwensi"
+    },
+    {
+      "title": "The Captive Mind",
+      "author": "Czesław Miłosz"
+    },
+    {
+      "title": "The House of Hunger",
+      "author": "Dambudzo Marechera"
+    },
+    {
+      "title": "A Tomb for Boris Davidovich",
+      "author": "Danilo Kiš"
+    },
+    {
+      "title": "Rebecca",
+      "author": "Daphne du Maurier"
+    },
+    {
+      "title": "To the End of the Land",
+      "author": "David Grossman"
+    },
+    {
+      "title": "Gunahon Ka Devta",
+      "author": "Dharamvir Bharati"
+    },
+    {
+      "title": "Paradise of the Blind",
+      "author": "Dương Thu Hương"
+    },
+    {
+      "title": "The Maias",
+      "author": "Eça de Queirós"
+    },
+    {
+      "title": "The Country Girls",
+      "author": "Edna O'Brien"
+    },
+    {
+      "title": "Love in a Fallen City",
+      "author": "Eileen Chang"
+    },
+    {
+      "title": "Lust, Caution",
+      "author": "Eileen Chang"
+    },
+    {
+      "title": "Beauty Is a Wound",
+      "author": "Eka Kurniawan"
+    },
+    {
+      "title": "The Luminaries",
+      "author": "Eleanor Catton"
+    },
+    {
+      "title": "The Piano Teacher",
+      "author": "Elfriede Jelinek"
+    },
+    {
+      "title": "Gate of the Sun",
+      "author": "Elias Khoury"
+    },
+    {
+      "title": "History: A Novel",
+      "author": "Elsa Morante"
+    },
+    {
+      "title": "The Secret Life of Saeed",
+      "author": "Emile Habibi"
+    },
+    {
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë"
+    },
+    {
+      "title": "The Complete Poems",
+      "author": "Emily Dickinson"
+    },
+    {
+      "title": "A Farewell to Arms",
+      "author": "Ernest Hemingway"
+    },
+    {
+      "title": "For Whom the Bell Tolls",
+      "author": "Ernest Hemingway"
+    },
+    {
+      "title": "The Old Man and the Sea",
+      "author": "Ernest Hemingway"
+    },
+    {
+      "title": "On Heroes and Tombs",
+      "author": "Ernesto Sábato"
+    },
+    {
+      "title": "Rebellion in the Backlands",
+      "author": "Euclides da Cunha"
+    },
+    {
+      "title": "Rhinoceros",
+      "author": "Eugène Ionesco"
+    },
+    {
+      "title": "Medea",
+      "author": "Euripides"
+    },
+    {
+      "title": "The Bacchae",
+      "author": "Euripides"
+    },
+    {
+      "title": "Tender Is the Night",
+      "author": "F. Scott Fitzgerald"
+    },
+    {
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald"
+    },
+    {
+      "title": "The Rosales Saga",
+      "author": "F. Sionil José"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Faiz Ahmed Faiz"
+    },
+    {
+      "title": "Six Acres and a Third",
+      "author": "Fakir Mohan Senapati"
+    },
+    {
+      "title": "Blood Wedding",
+      "author": "Federico García Lorca"
+    },
+    {
+      "title": "The House of Bernarda Alba",
+      "author": "Federico García Lorca"
+    },
+    {
+      "title": "Shahnameh",
+      "author": "Ferdowsi"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Fernando Pessoa"
+    },
+    {
+      "title": "The Book of Disquiet",
+      "author": "Fernando Pessoa"
+    },
+    {
+      "title": "Our Lady of the Assassins",
+      "author": "Fernando Vallejo"
+    },
+    {
+      "title": "Efuru",
+      "author": "Flora Nwapa"
+    },
+    {
+      "title": "Dune",
+      "author": "Frank Herbert"
+    },
+    {
+      "title": "The Metamorphosis",
+      "author": "Franz Kafka"
+    },
+    {
+      "title": "The Trial",
+      "author": "Franz Kafka"
+    },
+    {
+      "title": "Desolation",
+      "author": "Gabriela Mistral"
+    },
+    {
+      "title": "Tala",
+      "author": "Gabriela Mistral"
+    },
+    {
+      "title": "Life: A User's Manual",
+      "author": "Georges Perec"
+    },
+    {
+      "title": "W or the Memory of Childhood",
+      "author": "Georges Perec"
+    },
+    {
+      "title": "Men in the Sun",
+      "author": "Ghassan Kanafani"
+    },
+    {
+      "title": "Hayavadana",
+      "author": "Girish Karnad"
+    },
+    {
+      "title": "Tughlaq",
+      "author": "Girish Karnad"
+    },
+    {
+      "title": "The Leopard",
+      "author": "Giuseppe Tomasi di Lampedusa"
+    },
+    {
+      "title": "Paraja",
+      "author": "Gopinath Mohanty"
+    },
+    {
+      "title": "The Promised Land",
+      "author": "Grace Ogot"
+    },
+    {
+      "title": "Barren Lives",
+      "author": "Graciliano Ramos"
+    },
+    {
+      "title": "Marhi Da Deeva",
+      "author": "Gurdial Singh"
+    },
+    {
+      "title": "Sentimental Education",
+      "author": "Gustave Flaubert"
+    },
+    {
+      "title": "Divan",
+      "author": "Hafez"
+    },
+    {
+      "title": "Human Acts",
+      "author": "Han Kang"
+    },
+    {
+      "title": "The Vegetarian",
+      "author": "Han Kang"
+    },
+    {
+      "title": "The White Book",
+      "author": "Han Kang"
+    },
+    {
+      "title": "The Story of Zahra",
+      "author": "Hanan al-Shaykh"
+    },
+    {
+      "title": "Fairy Tales",
+      "author": "Hans Christian Andersen"
+    },
+    {
+      "title": "Kafka on the Shore",
+      "author": "Haruki Murakami"
+    },
+    {
+      "title": "The Wind-Up Bird Chronicle",
+      "author": "Haruki Murakami"
+    },
+    {
+      "title": "The Lost Honour of Katharina Blum",
+      "author": "Heinrich Böll"
+    },
+    {
+      "title": "A Doll's House",
+      "author": "Henrik Ibsen"
+    },
+    {
+      "title": "Peer Gynt",
+      "author": "Henrik Ibsen"
+    },
+    {
+      "title": "Lucky Per",
+      "author": "Henrik Pontoppidan"
+    },
+    {
+      "title": "The Portrait of a Lady",
+      "author": "Henry James"
+    },
+    {
+      "title": "Bartleby the Scrivener",
+      "author": "Herman Melville"
+    },
+    {
+      "title": "The Glass Bead Game",
+      "author": "Hermann Hesse"
+    },
+    {
+      "title": "The Hunger Angel",
+      "author": "Herta Müller"
+    },
+    {
+      "title": "The Obscene Madame D",
+      "author": "Hilda Hilst"
+    },
+    {
+      "title": "With My Dog-Eyes",
+      "author": "Hilda Hilst"
+    },
+    {
+      "title": "The Iliad",
+      "author": "Homer"
+    },
+    {
+      "title": "At Dusk",
+      "author": "Hwang Sok-yong"
+    },
+    {
+      "title": "The Guest",
+      "author": "Hwang Sok-yong"
+    },
+    {
+      "title": "Trees on a Slope",
+      "author": "Hwang Sun-won"
+    },
+    {
+      "title": "Silappatikaram",
+      "author": "Ilango Adigal"
+    },
+    {
+      "title": "Fatelessness",
+      "author": "Imre Kertész"
+    },
+    {
+      "title": "The Moth-Eaten Howdah of the Tusker",
+      "author": "Indira Goswami"
+    },
+    {
+      "title": "Malina",
+      "author": "Ingeborg Bachmann"
+    },
+    {
+      "title": "Basti",
+      "author": "Intizar Husain"
+    },
+    {
+      "title": "Lihaaf and Other Stories",
+      "author": "Ismat Chughtai"
+    },
+    {
+      "title": "Cosmicomics",
+      "author": "Italo Calvino"
+    },
+    {
+      "title": "If on a winter's night a traveler",
+      "author": "Italo Calvino"
+    },
+    {
+      "title": "Invisible Cities",
+      "author": "Italo Calvino"
+    },
+    {
+      "title": "Zeno's Conscience",
+      "author": "Italo Svevo"
+    },
+    {
+      "title": "The Bridge on the Drina",
+      "author": "Ivo Andrić"
+    },
+    {
+      "title": "The Drowned World",
+      "author": "J. G. Ballard"
+    },
+    {
+      "title": "Disgrace",
+      "author": "J. M. Coetzee"
+    },
+    {
+      "title": "Life & Times of Michael K",
+      "author": "J. M. Coetzee"
+    },
+    {
+      "title": "Waiting for the Barbarians",
+      "author": "J. M. Coetzee"
+    },
+    {
+      "title": "The Lord of the Rings",
+      "author": "J. R. R. Tolkien"
+    },
+    {
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien"
+    },
+    {
+      "title": "Felipe Delgado",
+      "author": "Jaime Sáenz"
+    },
+    {
+      "title": "Finnegans Wake",
+      "author": "James Joyce"
+    },
+    {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen"
+    },
+    {
+      "title": "Owls Do Cry",
+      "author": "Janet Frame"
+    },
+    {
+      "title": "The Good Soldier Švejk",
+      "author": "Jaroslav Hašek"
+    },
+    {
+      "title": "A Heart So White",
+      "author": "Javier Marías"
+    },
+    {
+      "title": "Your Face Tomorrow",
+      "author": "Javier Marías"
+    },
+    {
+      "title": "Nausea",
+      "author": "Jean-Paul Sartre"
+    },
+    {
+      "title": "The Roads to Freedom",
+      "author": "Jean-Paul Sartre"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Jibanananda Das"
+    },
+    {
+      "title": "The Devil to Pay in the Backlands",
+      "author": "João Guimarães Rosa"
+    },
+    {
+      "title": "East of Eden",
+      "author": "John Steinbeck"
+    },
+    {
+      "title": "Of Mice and Men",
+      "author": "John Steinbeck"
+    },
+    {
+      "title": "The Grapes of Wrath",
+      "author": "John Steinbeck"
+    },
+    {
+      "title": "Celestial Bodies",
+      "author": "Jokha Alharthi"
+    },
+    {
+      "title": "A New Name",
+      "author": "Jon Fosse"
+    },
+    {
+      "title": "Septology",
+      "author": "Jon Fosse"
+    },
+    {
+      "title": "Dona Flor and Her Two Husbands",
+      "author": "Jorge Amado"
+    },
+    {
+      "title": "Gabriela, Clove and Cinnamon",
+      "author": "Jorge Amado"
+    },
+    {
+      "title": "The Obscene Bird of Night",
+      "author": "José Donoso"
+    },
+    {
+      "title": "The Book of Chameleons",
+      "author": "José Eduardo Agualusa"
+    },
+    {
+      "title": "Deep Rivers",
+      "author": "José María Arguedas"
+    },
+    {
+      "title": "Yawar Fiesta",
+      "author": "José María Arguedas"
+    },
+    {
+      "title": "El Filibusterismo",
+      "author": "José Rizal"
+    },
+    {
+      "title": "Noli Me Tángere",
+      "author": "José Rizal"
+    },
+    {
+      "title": "Baltasar and Blimunda",
+      "author": "José Saramago"
+    },
+    {
+      "title": "Blindness",
+      "author": "José Saramago"
+    },
+    {
+      "title": "The Gospel According to Jesus Christ",
+      "author": "José Saramago"
+    },
+    {
+      "title": "The Radetzky March",
+      "author": "Joseph Roth"
+    },
+    {
+      "title": "A Brief Life",
+      "author": "Juan Carlos Onetti"
+    },
+    {
+      "title": "The Shipyard",
+      "author": "Juan Carlos Onetti"
+    },
+    {
+      "title": "Count Julian",
+      "author": "Juan Goytisolo"
+    },
+    {
+      "title": "Blow-Up and Other Stories",
+      "author": "Julio Cortázar"
+    },
+    {
+      "title": "The Word of the Mute",
+      "author": "Julio Ramón Ribeyro"
+    },
+    {
+      "title": "In Praise of Shadows",
+      "author": "Jun'ichirō Tanizaki"
+    },
+    {
+      "title": "The Makioka Sisters",
+      "author": "Jun'ichirō Tanizaki"
+    },
+    {
+      "title": "Ponniyin Selvan",
+      "author": "Kalki Krishnamurthy"
+    },
+    {
+      "title": "War with the Newts",
+      "author": "Karel Čapek"
+    },
+    {
+      "title": "Out of Africa",
+      "author": "Karen Blixen"
+    },
+    {
+      "title": "Seven Gothic Tales",
+      "author": "Karen Blixen"
+    },
+    {
+      "title": "Nedjma",
+      "author": "Kateb Yacine"
+    },
+    {
+      "title": "Never Let Me Go",
+      "author": "Kazuo Ishiguro"
+    },
+    {
+      "title": "A Personal Matter",
+      "author": "Kenzaburō Ōe"
+    },
+    {
+      "title": "The Silent Cry",
+      "author": "Kenzaburō Ōe"
+    },
+    {
+      "title": "A Thousand Splendid Suns",
+      "author": "Khaled Hosseini"
+    },
+    {
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini"
+    },
+    {
+      "title": "The Prophet",
+      "author": "Khalil Gibran"
+    },
+    {
+      "title": "I Have the Right to Destroy Myself",
+      "author": "Kim Young-ha"
+    },
+    {
+      "title": "Growth of the Soil",
+      "author": "Knut Hamsun"
+    },
+    {
+      "title": "Hunger",
+      "author": "Knut Hamsun"
+    },
+    {
+      "title": "The Face of Another",
+      "author": "Kōbō Abe"
+    },
+    {
+      "title": "The Woman in the Dunes",
+      "author": "Kōbō Abe"
+    },
+    {
+      "title": "Zindaginama",
+      "author": "Krishna Sobti"
+    },
+    {
+      "title": "Ali and Nino",
+      "author": "Kurban Said"
+    },
+    {
+      "title": "Malegalalli Madumagalu",
+      "author": "Kuvempu"
+    },
+    {
+      "title": "Rickshaw Boy",
+      "author": "Lao She"
+    },
+    {
+      "title": "Teahouse",
+      "author": "Lao She"
+    },
+    {
+      "title": "Tao Te Ching",
+      "author": "Laozi"
+    },
+    {
+      "title": "Satantango",
+      "author": "László Krasznahorkai"
+    },
+    {
+      "title": "The Melancholy of Resistance",
+      "author": "László Krasznahorkai"
+    },
+    {
+      "title": "Delirium",
+      "author": "Laura Restrepo"
+    },
+    {
+      "title": "Anna Karenina",
+      "author": "Leo Tolstoy"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Léopold Sédar Senghor"
+    },
+    {
+      "title": "The Three-Body Problem",
+      "author": "Liu Cixin"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Louise Bennett-Coverley"
+    },
+    {
+      "title": "Diary of a Madman",
+      "author": "Lu Xun"
+    },
+    {
+      "title": "The True Story of Ah Q",
+      "author": "Lu Xun"
+    },
+    {
+      "title": "Six Characters in Search of an Author",
+      "author": "Luigi Pirandello"
+    },
+    {
+      "title": "The Lusiads",
+      "author": "Luís de Camões"
+    },
+    {
+      "title": "Romance of the Three Kingdoms",
+      "author": "Luo Guanzhong"
+    },
+    {
+      "title": "Naalukettu",
+      "author": "M. T. Vasudevan Nair"
+    },
+    {
+      "title": "The Door",
+      "author": "Magda Szabó"
+    },
+    {
+      "title": "Breast Stories",
+      "author": "Mahasweta Devi"
+    },
+    {
+      "title": "Hajar Churashir Maa",
+      "author": "Mahasweta Devi"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Mahmoud Darwish"
+    },
+    {
+      "title": "The Colonel",
+      "author": "Mahmoud Dowlatabadi"
+    },
+    {
+      "title": "The Lover",
+      "author": "Marguerite Duras"
+    },
+    {
+      "title": "The Ravishing of Lol Stein",
+      "author": "Marguerite Duras"
+    },
+    {
+      "title": "Memoirs of Hadrian",
+      "author": "Marguerite Yourcenar"
+    },
+    {
+      "title": "The Last Fog",
+      "author": "María Luisa Bombal"
+    },
+    {
+      "title": "The Truce",
+      "author": "Mario Benedetti"
+    },
+    {
+      "title": "Conversation in the Cathedral",
+      "author": "Mario Vargas Llosa"
+    },
+    {
+      "title": "The Feast of the Goat",
+      "author": "Mario Vargas Llosa"
+    },
+    {
+      "title": "The Time of the Hero",
+      "author": "Mario Vargas Llosa"
+    },
+    {
+      "title": "The Narrow Road to the Deep North",
+      "author": "Matsuo Bashō"
+    },
+    {
+      "title": "Going Down River Road",
+      "author": "Meja Mwangi"
+    },
+    {
+      "title": "Death and the Dervish",
+      "author": "Meša Selimović"
+    },
+    {
+      "title": "Men of Maize",
+      "author": "Miguel Ángel Asturias"
+    },
+    {
+      "title": "The President",
+      "author": "Miguel Ángel Asturias"
+    },
+    {
+      "title": "Don Quixote",
+      "author": "Miguel de Cervantes"
+    },
+    {
+      "title": "Abel Sánchez",
+      "author": "Miguel de Unamuno"
+    },
+    {
+      "title": "Mist",
+      "author": "Miguel de Unamuno"
+    },
+    {
+      "title": "The Master and Margarita",
+      "author": "Mikhail Bulgakov"
+    },
+    {
+      "title": "The White Guard",
+      "author": "Mikhail Bulgakov"
+    },
+    {
+      "title": "And Quiet Flows the Don",
+      "author": "Mikhail Sholokhov"
+    },
+    {
+      "title": "The Book of Laughter and Forgetting",
+      "author": "Milan Kundera"
+    },
+    {
+      "title": "The Unbearable Lightness of Being",
+      "author": "Milan Kundera"
+    },
+    {
+      "title": "My Brilliant Career",
+      "author": "Miles Franklin"
+    },
+    {
+      "title": "Selected Poetry",
+      "author": "Mir Taqi Mir"
+    },
+    {
+      "title": "The Forbidden Forest",
+      "author": "Mircea Eliade"
+    },
+    {
+      "title": "Selected Plays",
+      "author": "Mirza Fatali Akhundov"
+    },
+    {
+      "title": "Selected Ghazals",
+      "author": "Mirza Ghalib"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Mirzo Tursunzoda"
+    },
+    {
+      "title": "Life and Death Are Wearing Me Out",
+      "author": "Mo Yan"
+    },
+    {
+      "title": "Red Sorghum",
+      "author": "Mo Yan"
+    },
+    {
+      "title": "For Bread Alone",
+      "author": "Mohamed Choukri"
+    },
+    {
+      "title": "Asrar-e-Khudi",
+      "author": "Muhammad Iqbal"
+    },
+    {
+      "title": "Bang-e-Dra",
+      "author": "Muhammad Iqbal"
+    },
+    {
+      "title": "The Path of Abai",
+      "author": "Mukhtar Auezov"
+    },
+    {
+      "title": "Godaan",
+      "author": "Munshi Premchand"
+    },
+    {
+      "title": "Nirmala",
+      "author": "Munshi Premchand"
+    },
+    {
+      "title": "Sevasadan",
+      "author": "Munshi Premchand"
+    },
+    {
+      "title": "The Fifth Season",
+      "author": "N.K. Jemisin"
+    },
+    {
+      "title": "The Orchard of Lost Souls",
+      "author": "Nadifa Mohamed"
+    },
+    {
+      "title": "Burger's Daughter",
+      "author": "Nadine Gordimer"
+    },
+    {
+      "title": "July's People",
+      "author": "Nadine Gordimer"
+    },
+    {
+      "title": "Cairo Trilogy",
+      "author": "Naguib Mahfouz"
+    },
+    {
+      "title": "Children of Gebelawi",
+      "author": "Naguib Mahfouz"
+    },
+    {
+      "title": "Family Lexicon",
+      "author": "Natalia Ginzburg"
+    },
+    {
+      "title": "The House of the Seven Gables",
+      "author": "Nathaniel Hawthorne"
+    },
+    {
+      "title": "I Am a Cat",
+      "author": "Natsume Sōseki"
+    },
+    {
+      "title": "Kokoro",
+      "author": "Natsume Sōseki"
+    },
+    {
+      "title": "Sanshirō",
+      "author": "Natsume Sōseki"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Nazım Hikmet"
+    },
+    {
+      "title": "The Tale of Kiều",
+      "author": "Nguyễn Du"
+    },
+    {
+      "title": "The Woman Who Had Two Navels",
+      "author": "Nick Joaquín"
+    },
+    {
+      "title": "The Last Temptation of Christ",
+      "author": "Nikos Kazantzakis"
+    },
+    {
+      "title": "Zorba the Greek",
+      "author": "Nikos Kazantzakis"
+    },
+    {
+      "title": "The Last Wilderness",
+      "author": "Nirmal Verma"
+    },
+    {
+      "title": "Ve Din",
+      "author": "Nirmal Verma"
+    },
+    {
+      "title": "The Khamsa",
+      "author": "Nizami Ganjavi"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Nizar Qabbani"
+    },
+    {
+      "title": "From a Crooked Rib",
+      "author": "Nuruddin Farah"
+    },
+    {
+      "title": "Maps",
+      "author": "Nuruddin Farah"
+    },
+    {
+      "title": "The Legends of Khasak",
+      "author": "O. V. Vijayan"
+    },
+    {
+      "title": "Flights",
+      "author": "Olga Tokarczuk"
+    },
+    {
+      "title": "The Books of Jacob",
+      "author": "Olga Tokarczuk"
+    },
+    {
+      "title": "AZ i IA",
+      "author": "Olzhas Suleimenov"
+    },
+    {
+      "title": "Rubaiyat",
+      "author": "Omar Khayyam"
+    },
+    {
+      "title": "My Name Is Red",
+      "author": "Orhan Pamuk"
+    },
+    {
+      "title": "Snow",
+      "author": "Orhan Pamuk"
+    },
+    {
+      "title": "The Black Book",
+      "author": "Orhan Pamuk"
+    },
+    {
+      "title": "No Longer Human",
+      "author": "Osamu Dazai"
+    },
+    {
+      "title": "The Setting Sun",
+      "author": "Osamu Dazai"
+    },
+    {
+      "title": "God's Bits of Wood",
+      "author": "Ousmane Sembène"
+    },
+    {
+      "title": "Xala",
+      "author": "Ousmane Sembène"
+    },
+    {
+      "title": "The Dwarf",
+      "author": "Pär Lagerkvist"
+    },
+    {
+      "title": "Land",
+      "author": "Park Kyung-ni"
+    },
+    {
+      "title": "Potiki",
+      "author": "Patricia Grace"
+    },
+    {
+      "title": "Dora Bruder",
+      "author": "Patrick Modiano"
+    },
+    {
+      "title": "Missing Person",
+      "author": "Patrick Modiano"
+    },
+    {
+      "title": "The Tree of Man",
+      "author": "Patrick White"
+    },
+    {
+      "title": "Voss",
+      "author": "Patrick White"
+    },
+    {
+      "title": "One Part Woman",
+      "author": "Perumal Murugan"
+    },
+    {
+      "title": "Pyre",
+      "author": "Perumal Murugan"
+    },
+    {
+      "title": "Oscar and Lucinda",
+      "author": "Peter Carey"
+    },
+    {
+      "title": "True History of the Kelly Gang",
+      "author": "Peter Carey"
+    },
+    {
+      "title": "Maila Anchal",
+      "author": "Phanishwar Nath Renu"
+    },
+    {
+      "title": "Do Androids Dream of Electric Sheep?",
+      "author": "Philip K. Dick"
+    },
+    {
+      "title": "The Republic",
+      "author": "Plato"
+    },
+    {
+      "title": "Child of All Nations",
+      "author": "Pramoedya Ananta Toer"
+    },
+    {
+      "title": "This Earth of Mankind",
+      "author": "Pramoedya Ananta Toer"
+    },
+    {
+      "title": "If This Is a Man",
+      "author": "Primo Levi"
+    },
+    {
+      "title": "The Periodic Table",
+      "author": "Primo Levi"
+    },
+    {
+      "title": "Selected Short Stories",
+      "author": "Pudhumaipithan"
+    },
+    {
+      "title": "River of Fire",
+      "author": "Qurratulain Hyder"
+    },
+    {
+      "title": "Gitanjali",
+      "author": "Rabindranath Tagore"
+    },
+    {
+      "title": "The Big Sleep",
+      "author": "Raymond Chandler"
+    },
+    {
+      "title": "Money to Burn",
+      "author": "Ricardo Piglia"
+    },
+    {
+      "title": "The Narrow Road to the Deep North",
+      "author": "Richard Flanagan"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Robert Burns"
+    },
+    {
+      "title": "The Man Without Qualities",
+      "author": "Robert Musil"
+    },
+    {
+      "title": "The Seven Madmen",
+      "author": "Roberto Arlt"
+    },
+    {
+      "title": "2666",
+      "author": "Roberto Bolaño"
+    },
+    {
+      "title": "By Night in Chile",
+      "author": "Roberto Bolaño"
+    },
+    {
+      "title": "Doña Bárbara",
+      "author": "Rómulo Gallegos"
+    },
+    {
+      "title": "Masnavi",
+      "author": "Rumi"
+    },
+    {
+      "title": "Kappa",
+      "author": "Ryūnosuke Akutagawa"
+    },
+    {
+      "title": "Rashōmon and Other Stories",
+      "author": "Ryūnosuke Akutagawa"
+    },
+    {
+      "title": "Only Yesterday",
+      "author": "S. Y. Agnon"
+    },
+    {
+      "title": "Madonna in a Fur Coat",
+      "author": "Sabahattin Ali"
+    },
+    {
+      "title": "The Blind Owl",
+      "author": "Sadegh Hedayat"
+    },
+    {
+      "title": "The Death of the Usurer",
+      "author": "Sadriddin Ayni"
+    },
+    {
+      "title": "Wild Thorns",
+      "author": "Sahar Khalifeh"
+    },
+    {
+      "title": "The Unnamable",
+      "author": "Samuel Beckett"
+    },
+    {
+      "title": "Embers",
+      "author": "Sándor Márai"
+    },
+    {
+      "title": "The White Shadow",
+      "author": "Saneh Sangsuk"
+    },
+    {
+      "title": "Srikanta",
+      "author": "Sarat Chandra Chattopadhyay"
+    },
+    {
+      "title": "The Pillow Book",
+      "author": "Sei Shōnagon"
+    },
+    {
+      "title": "Gösta Berling's Saga",
+      "author": "Selma Lagerlöf"
+    },
+    {
+      "title": "Women Without Men",
+      "author": "Shahrnush Parsipur"
+    },
+    {
+      "title": "Border Town",
+      "author": "Shen Congwen"
+    },
+    {
+      "title": "Water Margin",
+      "author": "Shi Nai'an"
+    },
+    {
+      "title": "Loona",
+      "author": "Shiv Kumar Batalvi"
+    },
+    {
+      "title": "Mookajjiya Kanasugalu",
+      "author": "Shivarama Karanth"
+    },
+    {
+      "title": "Silence",
+      "author": "Shūsaku Endō"
+    },
+    {
+      "title": "The Samurai",
+      "author": "Shūsaku Endō"
+    },
+    {
+      "title": "Kristin Lavransdatter",
+      "author": "Sigrid Undset"
+    },
+    {
+      "title": "The Mandarins",
+      "author": "Simone de Beauvoir"
+    },
+    {
+      "title": "The Second Sex",
+      "author": "Simone de Beauvoir"
+    },
+    {
+      "title": "The Corpse Washer",
+      "author": "Sinan Antoon"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Sitakant Mahapatra"
+    },
+    {
+      "title": "Zaat",
+      "author": "Sonallah Ibrahim"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Sophia de Mello Breyner Andresen"
+    },
+    {
+      "title": "Antigone",
+      "author": "Sophocles"
+    },
+    {
+      "title": "Oedipus Rex",
+      "author": "Sophocles"
+    },
+    {
+      "title": "Either/Or",
+      "author": "Søren Kierkegaard"
+    },
+    {
+      "title": "Solaris",
+      "author": "Stanisław Lem"
+    },
+    {
+      "title": "Beware of Pity",
+      "author": "Stefan Zweig"
+    },
+    {
+      "title": "The Fantasy Eaters",
+      "author": "Subramani"
+    },
+    {
+      "title": "The Days",
+      "author": "Taha Hussein"
+    },
+    {
+      "title": "The Sand Child",
+      "author": "Tahar Ben Jelloun"
+    },
+    {
+      "title": "Ganadevata",
+      "author": "Tarashankar Bandyopadhyay"
+    },
+    {
+      "title": "The Return of the Spirit",
+      "author": "Tawfiq al-Hakim"
+    },
+    {
+      "title": "Chemmeen",
+      "author": "Thakazhi Sivasankara Pillai"
+    },
+    {
+      "title": "Tirukkural",
+      "author": "Thiruvalluvar"
+    },
+    {
+      "title": "Correction",
+      "author": "Thomas Bernhard"
+    },
+    {
+      "title": "Extinction",
+      "author": "Thomas Bernhard"
+    },
+    {
+      "title": "Schindler's Ark",
+      "author": "Thomas Keneally"
+    },
+    {
+      "title": "Cloudstreet",
+      "author": "Tim Winton"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "Tomas Tranströmer"
+    },
+    {
+      "title": "Nervous Conditions",
+      "author": "Tsitsi Dangarembga"
+    },
+    {
+      "title": "Samskara",
+      "author": "U. R. Ananthamurthy"
+    },
+    {
+      "title": "Foucault's Pendulum",
+      "author": "Umberto Eco"
+    },
+    {
+      "title": "The Name of the Rose",
+      "author": "Umberto Eco"
+    },
+    {
+      "title": "A Wizard of Earthsea",
+      "author": "Ursula K. Le Guin"
+    },
+    {
+      "title": "The Dispossessed",
+      "author": "Ursula K. Le Guin"
+    },
+    {
+      "title": "The Left Hand of Darkness",
+      "author": "Ursula K. Le Guin"
+    },
+    {
+      "title": "Balyakalasakhi",
+      "author": "Vaikom Muhammad Basheer"
+    },
+    {
+      "title": "Pathummayude Aadu",
+      "author": "Vaikom Muhammad Basheer"
+    },
+    {
+      "title": "Kolyma Tales",
+      "author": "Varlam Shalamov"
+    },
+    {
+      "title": "Life and Fate",
+      "author": "Vasily Grossman"
+    },
+    {
+      "title": "The Crocodile",
+      "author": "Vincent Eri"
+    },
+    {
+      "title": "Lolita",
+      "author": "Vladimir Nabokov"
+    },
+    {
+      "title": "Pale Fire",
+      "author": "Vladimir Nabokov"
+    },
+    {
+      "title": "Selected Poems",
+      "author": "W. B. Yeats"
+    },
+    {
+      "title": "Austerlitz",
+      "author": "W. G. Sebald"
+    },
+    {
+      "title": "The Rings of Saturn",
+      "author": "W. G. Sebald"
+    },
+    {
+      "title": "Absalom, Absalom!",
+      "author": "William Faulkner"
+    },
+    {
+      "title": "As I Lay Dying",
+      "author": "William Faulkner"
+    },
+    {
+      "title": "The Sound and the Fury",
+      "author": "William Faulkner"
+    },
+    {
+      "title": "Poems New and Collected",
+      "author": "Wisława Szymborska"
+    },
+    {
+      "title": "The Whale Rider",
+      "author": "Witi Ihimaera"
+    },
+    {
+      "title": "Ferdydurke",
+      "author": "Witold Gombrowicz"
+    },
+    {
+      "title": "Death and the King's Horseman",
+      "author": "Wole Soyinka"
+    },
+    {
+      "title": "The Interpreters",
+      "author": "Wole Soyinka"
+    },
+    {
+      "title": "Journey to the West",
+      "author": "Wu Cheng'en"
+    },
+    {
+      "title": "Memed, My Hawk",
+      "author": "Yaşar Kemal"
+    },
+    {
+      "title": "Snow Country",
+      "author": "Yasunari Kawabata"
+    },
+    {
+      "title": "The Old Capital",
+      "author": "Yasunari Kawabata"
+    },
+    {
+      "title": "The Sound of the Mountain",
+      "author": "Yasunari Kawabata"
+    },
+    {
+      "title": "The Heartless",
+      "author": "Yi Kwang-su"
+    },
+    {
+      "title": "The Memory Police",
+      "author": "Yōko Ogawa"
+    },
+    {
+      "title": "Brothers",
+      "author": "Yu Hua"
+    },
+    {
+      "title": "Confessions of a Mask",
+      "author": "Yukio Mishima"
+    },
+    {
+      "title": "The Sea of Fertility",
+      "author": "Yukio Mishima"
+    },
+    {
+      "title": "The Temple of the Golden Pavilion",
+      "author": "Yukio Mishima"
+    },
+    {
+      "title": "Dust",
+      "author": "Yvonne Adhiambo Owuor"
+    },
+    {
+      "title": "Tigers on the Tenth Day",
+      "author": "Zakaria Tamer"
+    }
+  ]
+}

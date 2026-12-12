@@ -1,0 +1,29 @@
+const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'..');
+const c=JSON.parse(fs.readFileSync(path.join(root,'db/catalog-phase-seven.json'),'utf8'));
+const b=JSON.parse(fs.readFileSync(path.join(root,'db/book-notes.json'),'utf8'));
+const a=JSON.parse(fs.readFileSync(path.join(root,'db/author-notes.json'),'utf8'));
+const nd={label:'New Directions Publishing, Beauty Is a Wound',url:'https://www.ndbooks.com/book/beauty-is-a-wound/'};
+const unesco={label:'UNESCO Courier, interview with Eka Kurniawan',url:'https://courier.unesco.org/en/articles/eka-kurniawan-it-would-be-great-live-around-people-who-read-literature-across-world'};
+const booker={label:'The Booker Prizes, Eka Kurniawan',url:'https://thebookerprizes.com/the-booker-library/authors/eka-kurniawan'};
+const title='Beauty Is a Wound',key=title+' (Eka Kurniawan)';
+const description='Dewi Ayu, a former sex worker, rises from her grave after twenty-one years, and the return of the dead opens a sprawling family saga that moves through Dutch colonialism, the struggle for independence, and the violence of the Suharto era. Kurniawan mixes folktale, shadow-puppet tradition, dark comedy, and magical realism to turn Indonesia’s political history into a grotesque, unruly story of four daughters and inherited wounds. The novel’s provocation and humor are part of its critique of power, not an escape from history.';
+const synopsis='Dewi Ayu’s return from the grave sets off a multigenerational story of her family across colonialism, independence, and political violence in Indonesia.';
+const context='The English translation by Annie Tucker brings over an Indonesian novel that blends local folktales and shadow-puppet storytelling with satire and magical realism. Its family saga confronts colonial exploitation, the independence struggle, the 1965 mass killings, and Suharto’s authoritarian rule.';
+const group=c.library.find(g=>g.author?.name==='Eka Kurniawan'),book=group.books.find(x=>x.title===title);
+book.description=description;book.content.about=description;book.content.historical_context=context;book.content.author_bio='Eka Kurniawan (born 1975 in Tasikmalaya, West Java) is an Indonesian novelist, short-story writer, essayist, and screenwriter. His fiction combines Indonesian folklore and popular forms with political history, satire, and magical realism.';
+book.themes=[{theme:'Colonialism and political violence',description:'How successive regimes and historical conflicts shape individual lives.'},{theme:'Women and social power',description:'The ways gender, class, and violence constrain and shape the women of Dewi Ayu’s family.'},{theme:'Memory, legend, and history',description:'How folktale and the supernatural carry histories that official narratives suppress.'}];
+const rec=b[key]||(b[key]={});rec.synopsis=synopsis;rec.notes=(rec.notes||[]).filter(n=>!['Description context and source','Quotation status','A detail behind the work'].includes(n.label));rec.notes.push({label:'Description context and source',text:context,source:nd});rec.notes.push({label:'Quotation status',text:'Quotation pending: the English translation is by Annie Tucker, but the catalog does not specify the edition. Confirm the edition before adding exact wording.'});rec.notes.push({label:'A detail behind the work',text:'Kurniawan draws on Indonesian folktales and all-night shadow-puppet plays, using their epic scale and irreverent wit alongside historical material.',source:nd});b[title]={synopsis,notes:rec.notes};
+a['Eka Kurniawan']={
+ born:'Born 1975, Tasikmalaya, West Java, Indonesia.',
+ lifeNote:'Eka Kurniawan grew up in a village in Java and studied philosophy at Gadjah Mada University in Yogyakarta. He began with criticism, including a study of Pramoedya Ananta Toer, and went on to publish novels, short stories, essays, screenplays, and graphic work. His fiction often combines oral storytelling, local myths, magical realism, and irreverent humor with Indonesia’s political and social history. *Beauty Is a Wound*, his first novel, brought him international attention; subsequent recognition included the 2016 Man Booker International longlist for *Man Tiger*. His books have been translated into many languages and have helped bring contemporary Indonesian literature to wider readers.',
+ funFacts:[
+  {kind:'philosophy before fiction',text:'Kurniawan studied philosophy at Gadjah Mada University and his first book was a critical study of Pramoedya Ananta Toer and socialist realism.',source:booker},
+  {kind:'stories from the village veranda',text:'In an interview with UNESCO, Kurniawan recalled growing up with his farmer grandparents and listening to a relative tell strange, magical stories to children.',source:unesco},
+  {kind:'an Indonesian first novel with a wide readership',text:'Kurniawan’s works have been translated into more than thirty languages, bringing his combination of local storytelling and political history to international readers.',source:{label:'Kyoto University Center for Southeast Asian Studies, Eka Kurniawan biography',url:'https://kyoto.cseas.kyoto-u.ac.jp/event/20261028/'}}
+ ],
+ factSources:[unesco,booker,nd,{label:'Kyoto University Center for Southeast Asian Studies, Eka Kurniawan biography',url:'https://kyoto.cseas.kyoto-u.ac.jp/event/20261028/'}],
+ influenceNote:'Kurniawan is a leading contemporary Indonesian writer whose fiction brings local oral traditions, popular genres, and political history into exuberant conversation. *Beauty Is a Wound* and *Man Tiger* expanded the international readership for Indonesian fiction, with translators playing a central role in their reception.',
+ signatureTerm:'folktale, satire, and magical realism'
+};
+for(const [f,x] of [['catalog-phase-seven.json',c],['book-notes.json',b],['author-notes.json',a]])fs.writeFileSync(path.join(root,'db',f),JSON.stringify(x,null,2)+'\n');
+console.log('Updated Beauty Is a Wound and Eka Kurniawan profile.');

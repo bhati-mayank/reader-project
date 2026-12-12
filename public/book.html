@@ -217,11 +217,13 @@
       const backLink = document.querySelector("#back-link");
       try {
         const referrer = new URL(document.referrer);
-        if (referrer.origin === location.origin) {
+        const browsePaths = ["/", "/books", "/authors.html", "/author.html", "/regions.html"];
+        if (referrer.origin === location.origin && browsePaths.includes(referrer.pathname)) {
+          backLink.href = `${referrer.pathname}${referrer.search}${referrer.hash}`;
           if (referrer.pathname === "/author.html") backLink.textContent = "← Back to author";
           else if (referrer.pathname === "/regions.html") backLink.textContent = "← Back to regions";
           backLink.addEventListener("click", (event) => {
-            if (history.length > 1) {
+            if (history.length > 1 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
               event.preventDefault();
               history.back();
             }

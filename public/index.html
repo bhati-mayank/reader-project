@@ -473,7 +473,9 @@
         border-color: #3b443d;
       }
 
-      .book-card:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+      .book-title-link { color: inherit; text-decoration: none; }
+      .book-title-link:hover { text-decoration: underline; }
+      .book-title-link:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
 
       .book-cover {
         position: relative;
@@ -1404,6 +1406,15 @@
       .catalog-shell #home > .reader-features,
       .catalog-shell #home > .section:not(#discover) { display: none; }
       .catalog-shell #discover { padding-top: 34px; }
+      .catalog-filters { margin: 0 0 16px; }
+      .catalog-filters summary {
+        width: fit-content;
+        min-height: 44px;
+        padding: 10px 0;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .catalog-filters .explore-grid { margin-top: 10px; }
       .catalog-shell .home { padding-bottom: 36px; }
 
       .card h2 {
@@ -1835,7 +1846,7 @@
 
       .reader-feature-grid {
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
         gap: 24px;
       }
 
@@ -1994,24 +2005,6 @@
               </button>
             </div>
 
-            <div class="reader-feature-card">
-              <div class="reader-feature-icon">🧠</div>
-
-              <h3>Ask Reader</h3>
-
-              <p>
-                Stuck on a character, chapter, theme or idea? Ask anything about
-                what you're reading.
-              </p>
-
-              <button
-                type="button"
-                class="reader-feature-link"
-                id="feature-ask"
-              >
-                Ask Reader →
-              </button>
-            </div>
 
             <div class="reader-feature-card">
               <div class="reader-feature-icon">✍️</div>
@@ -2056,6 +2049,10 @@
             <button id="surprise-book" type="button" class="surprise-button">✦ Surprise me</button>
           </div>
 
+          <details id="catalog-filters" class="catalog-filters" hidden>
+            <summary>Filters<span id="catalog-filter-count"></span></summary>
+          </details>
+
           <p class="book-status" role="status" aria-live="polite">
             <span id="book-status-text">Loading books…</span>
             <button id="retry-books" type="button" class="hidden">Try again</button>
@@ -2079,7 +2076,7 @@
             </div>
           </div>
 
-          <div class="explore-grid">
+          <div id="browse-filter-options" class="explore-grid">
             <div class="explore-card">
               <h3>Mood</h3>
 
@@ -2377,6 +2374,7 @@
       </div>
     </div>
 
+    <script src="/search.js"></script>
     <script>
       const $ = (selector) => document.querySelector(selector);
 
@@ -2487,6 +2485,7 @@
       let publicBooks = [];
       let visibleBooksLimit = 12;
       let publicBooksRequest = 0;
+      let publicBooksLoaded = false;
 
       function browseQueryString() {
         const params = new URLSearchParams();
@@ -2522,6 +2521,7 @@
           }
           if (browseSearch.trim()) target.searchParams.set("q", browseSearch.trim());
           link.href = `${target.pathname}${target.search}${target.hash}`;
+          link.referrerPolicy = "same-origin";
           link.onclick = saveBrowsePosition;
         });
       }
@@ -2553,22 +2553,28 @@
           sessionStorage.setItem("reader_browse_scroll", JSON.stringify({
             path: window.location.pathname,
             y: window.scrollY,
+            query: browseQueryString(),
+            visibleBooksLimit,
           }));
         } catch {}
       }
 
       function restoreBrowsePosition() {
         try {
-          const referrer = new URL(document.referrer);
-          const cameFromBrowseDetail =
-            /^\/book\/\d+\/?$/.test(referrer.pathname) ||
-            ["/book.html", "/author.html", "/authors.html", "/regions.html"].includes(referrer.pathname) ||
-            referrer.pathname === "/books";
-          if (referrer.origin !== window.location.origin || !cameFromBrowseDetail) return;
+          const isHistoryReturn = performance.getEntriesByType("navigation")[0]?.type === "back_forward";
+          const referrer = document.referrer ? new URL(document.referrer) : null;
+          const cameFromBrowseDetail = referrer?.origin === location.origin &&
+            (/^\/book\/\d+\/?$/.test(referrer.pathname) ||
+              ["/book.html", "/author.html", "/authors.html", "/regions.html", "/books"].includes(referrer.pathname));
+          if (!isHistoryReturn && !cameFromBrowseDetail) return;
           const saved = JSON.parse(sessionStorage.getItem("reader_browse_scroll") || "null");
           if (!saved) return;
           sessionStorage.removeItem("reader_browse_scroll");
-          if (saved.path !== window.location.pathname) return;
+          if (saved.path !== window.location.pathname || saved.query !== browseQueryString()) return;
+          if (publicBooksLoaded && Number.isInteger(saved.visibleBooksLimit) && saved.visibleBooksLimit > visibleBooksLimit) {
+            visibleBooksLimit = saved.visibleBooksLimit;
+            renderPublicBooks();
+          }
           requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo(0, Number(saved.y) || 0)));
         } catch {}
       }
@@ -2577,6 +2583,10 @@
         const requestId = ++publicBooksRequest;
         const grid = $("#book-grid");
         grid.setAttribute("aria-busy", "true");
+        grid.replaceChildren();
+        publicBooksLoaded = false;
+        $("#surprise-book").disabled = true;
+        $("#load-more-books").classList.add("hidden");
         $("#retry-books").classList.add("hidden");
         $("#book-status-text").textContent = "Loading books…";
 
@@ -2602,6 +2612,8 @@
           if (requestId !== publicBooksRequest) return;
 
           publicBooks = books;
+          publicBooksLoaded = true;
+          $("#surprise-book").disabled = false;
           visibleBooksLimit = 12;
           renderPublicBooks();
         } catch (error) {
@@ -2616,10 +2628,10 @@
       }
 
       function filteredPublicBooks() {
-        const query = browseSearch.trim().toLocaleLowerCase();
+        const query = normalizeReaderSearch(browseSearch);
         if (!query) return publicBooks;
         return publicBooks.filter((book) => {
-          const searchable = [
+          const searchable = normalizeReaderSearch([
             book.title,
             book.author?.name,
             book.description,
@@ -2627,7 +2639,7 @@
             book.author?.region?.name,
             ...(book.genres || []).map((item) => item.name),
             ...(book.moods || []).map((item) => item.name),
-          ].filter(Boolean).join(" ").toLocaleLowerCase();
+          ].filter(Boolean).join(" "));
           return searchable.includes(query);
         });
       }
@@ -2661,26 +2673,21 @@
             return `
 
         <article 
-        class="book-card"
-          data-book-id="${book.id}"
-          role="link"
-          tabindex="0"
-          aria-label="View ${escapeHtml(book.title)}">
-                          
+        class="book-card">
 
-          <div class="book-cover">
+          <div class="book-cover" aria-hidden="true">
             ${escapeHtml(book.title)}
           </div>
 
           <h3>
-            ${escapeHtml(book.title)}
+            <a class="book-title-link" referrerpolicy="same-origin" href="${escapeHtml(bookUrl(book.id))}">${escapeHtml(book.title)}</a>
           </h3>
 
           <div class="book-author">
             by
             <a
               href="${escapeHtml(authorUrl(book.author.id))}"
-              class="author-page-link"
+              class="author-page-link" referrerpolicy="same-origin"
             >
               ${escapeHtml(book.author.name)}
             </a>
@@ -2702,26 +2709,15 @@
           .join("");
 
         $$("#book-grid .book-card").forEach((card) => {
-          card.onclick = () => {
-            const bookId = Number(card.dataset.bookId);
-            saveBrowsePosition();
-            window.location.href = bookUrl(bookId);
+          const title = card.querySelector(".book-title-link");
+          card.onclick = (event) => {
+            if (!event.target.closest("a") && !window.getSelection()?.toString()) title.click();
           };
-
-          card.onkeydown = (event) => {
-            if (event.target !== card || !["Enter", " "].includes(event.key)) return;
-            event.preventDefault();
-            card.click();
-          };
-
-          const authorLink = card.querySelector(".author-page-link");
-
-          if (authorLink) {
-            authorLink.onclick = (event) => {
-              event.stopPropagation();
-              saveBrowsePosition();
+          card.querySelectorAll("a").forEach((link) => {
+            link.onclick = (event) => {
+              if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) saveBrowsePosition();
             };
-          }
+          });
         });
 
         const shown = Math.min(books.length, visibleBooksLimit);
@@ -2786,7 +2782,7 @@
 
             <a
               href="${escapeHtml(authorUrl(book.author.id))}"
-              class="author-page-link"
+              class="author-page-link" referrerpolicy="same-origin"
             >
               ${escapeHtml(book.author.name)}
             </a>
@@ -3037,7 +3033,7 @@
             <h3>
               <a
                 href="${escapeHtml(authorUrl(book.author.id))}"
-                class="author-page-link"
+                class="author-page-link" referrerpolicy="same-origin"
               >
                 ${escapeHtml(book.author.name)}
               </a>
@@ -3451,6 +3447,12 @@
     ========================= */
 
       function renderFilters() {
+        const previousQuery = browseQueryString();
+        for (const key of ["genres", "moods"]) {
+          const names = new Map(options[key].map(({ name }) => [name.toLowerCase(), name]));
+          activeFilters[key] = [...new Set(activeFilters[key].map((name) => names.get(name.toLowerCase())).filter(Boolean))];
+        }
+        if (browseQueryString() !== previousQuery) syncBrowseUrl();
         $("#mood-filters").innerHTML = options.moods
           .map(
             (mood) => `
@@ -3528,19 +3530,19 @@
 
         function updateFilterButtons() {
           $$("#mood-filters .filter-button").forEach((button) => {
-            button.classList.toggle(
-              "active",
-              activeFilters.moods.includes(button.dataset.mood),
-            );
+            const selected = activeFilters.moods.includes(button.dataset.mood);
+            button.classList.toggle("active", selected);
+            button.setAttribute("aria-pressed", String(selected));
           });
 
           $$("#genre-filters .filter-button").forEach((button) => {
-            button.classList.toggle(
-              "active",
-              activeFilters.genres.includes(button.dataset.genre),
-            );
+            const selected = activeFilters.genres.includes(button.dataset.genre);
+            button.classList.toggle("active", selected);
+            button.setAttribute("aria-pressed", String(selected));
           });
 
+          const selectedCount = activeFilters.genres.length + activeFilters.moods.length;
+          $("#catalog-filter-count").textContent = selectedCount ? ` (${selectedCount})` : "";
           const clearButton = $("#clear-filters");
 
           if (clearButton) {
@@ -3575,13 +3577,15 @@
       $("#book-search").addEventListener("input", (event) => {
         browseSearch = event.target.value;
         visibleBooksLimit = 12;
-        renderPublicBooks();
+        if (publicBooksLoaded) renderPublicBooks();
         syncBrowseUrl();
       });
 
-      $("#load-more-books").onclick = () => {
+      $("#load-more-books").onclick = (event) => {
+        const previousLimit = visibleBooksLimit;
         visibleBooksLimit += 12;
         renderPublicBooks();
+        if (event.detail === 0) $$("#book-grid .book-title-link")[previousLimit]?.focus();
       };
 
       $("#surprise-book").onclick = () => {
@@ -3592,22 +3596,22 @@
         }
         const book = books[Math.floor(Math.random() * books.length)];
         saveBrowsePosition();
-        window.location.href = bookUrl(book.id);
+        const link = document.createElement("a");
+        link.href = bookUrl(book.id);
+        link.referrerPolicy = "same-origin";
+        link.click();
       };
 
       /* =========================
        HOMEPAGE FEATURE BUTTONS
     ========================= */
 
-      $("#feature-discover").onclick = () => {
-        $("#discover").scrollIntoView({
-          behavior: "smooth",
-        });
-      };
+      function focusBookSearch() {
+        $("#book-search").focus({ preventScroll: true });
+        $("#discover").scrollIntoView({ behavior: "smooth" });
+      }
 
-      $("#feature-ask").onclick = () => {
-        toast("Ask Reader will be built next.");
-      };
+      $("#feature-discover").onclick = focusBookSearch;
 
       /* =========================
        AUTH UI
@@ -3689,6 +3693,9 @@
       function showBooksPage(isLoggedIn = false) {
         $("#site-shell").classList.remove("auth-shell");
         $("#site-shell").classList.add("catalog-shell");
+        const filters = $("#catalog-filters");
+        filters.append($("#browse-filter-options"));
+        filters.hidden = false;
         $("#home").classList.remove("hidden");
         $("#auth").classList.add("hidden");
         $("#app").classList.add("hidden");
@@ -4311,7 +4318,7 @@
         $("#nav-back").classList.add("hidden");
       }
 
-      $("#hero-start").onclick = showAuth;
+      $("#hero-start").onclick = focusBookSearch;
 
       $("#nav-login").onclick = showAuth;
 

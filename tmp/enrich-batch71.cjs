@@ -1,0 +1,28 @@
+const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'..');
+const c=JSON.parse(fs.readFileSync(path.join(root,'db/catalog-phase-seven.json'),'utf8'));
+const b=JSON.parse(fs.readFileSync(path.join(root,'db/book-notes.json'),'utf8'));
+const a=JSON.parse(fs.readFileSync(path.join(root,'db/author-notes.json'),'utf8'));
+const cup={label:'Columbia University Press / Chinese University of Hong Kong Press, Teahouse',url:'https://cup.columbia.edu/book/teahouse/9789629961251/'};
+const acs={label:'Academy of Chinese Studies, Lao She',url:'https://mainuat.chiculture.org.hk/en/china-five-thousand-years/2633'};
+const heritage={label:'English Heritage, Lao She',url:'https://www.english-heritage.org.uk/visit/blue-plaques/lao-she'};
+const key='Teahouse (Lao She)',title='Teahouse';
+const description='In the same Beijing teahouse across half a century, Lao She brings together more than sixty people whose fortunes register the collapse of the Qing, the Republican era, and the founding of the People’s Republic. The owner, Wang Lifa, tries to keep his business open as each new political order changes the rules and dangers of ordinary life. The play’s busy ensemble, colloquial Beijing speech, and sharp humor make social history visible at street level.';
+const synopsis='Across fifty years and three acts in a Beijing teahouse, owner Wang Lifa and a changing circle of customers witness political upheavals from the late Qing dynasty to the founding of the People’s Republic.';
+const context='Written in 1957, *Teahouse* spans the final years of the Qing dynasty, the Republican Revolution, and the birth of the People’s Republic. It is notable for its large ensemble and lively Beijing dialect. The John Howard-Gibbon English translation is one of multiple English versions; the catalog does not specify an edition.';
+const group=c.library.find(g=>g.author?.name==='Lao She'),book=group.books.find(x=>x.title===title);book.description=description;book.content.about=description;book.content.historical_context=context;book.content.author_bio='Lao She (1899–1966), born Shu Qingchun to a Manchu family in Beijing, was a novelist and playwright known for comic satire, urban characters, and lively Beijing speech. *Teahouse* is one of the major works of modern Chinese drama.';
+book.themes=[{theme:'Ordinary lives and political change',description:'How major historical shifts reshape livelihoods and relationships.'},{theme:'Survival under pressure',description:'The compromises people make to preserve a business, a family, or a sense of dignity.'},{theme:'Community and social observation',description:'A public space becomes a cross-section of people from many walks of life.'}];
+const rec=b[key]||(b[key]={});rec.synopsis=synopsis;rec.notes=(rec.notes||[]).filter(n=>!['Description context and source','Quotation status','A detail behind the work'].includes(n.label));rec.notes.push({label:'Description context and source',text:context,source:cup});rec.notes.push({label:'Quotation status',text:'Quotation pending: English translations differ, and the catalog does not specify its edition or translator.'});rec.notes.push({label:'A detail behind the work',text:'Columbia University Press notes that the play brings more than sixty characters from different walks of life into its single teahouse setting.',source:cup});b[title]={synopsis,notes:rec.notes};
+a['Lao She']={
+ born:'Born 1899, Beijing, China · died 1966, Beijing.',
+ lifeNote:'Lao She, born Shu Qingchun, grew up in a poor Manchu family in Beijing. After graduating from Peking Normal College, he worked as a teacher and school administrator. In 1924 he moved to London to teach Mandarin at the School of Oriental Studies; the years there helped prompt his career as a novelist. He returned to China in 1929 and later became known for fiction and drama marked by satirical humor, sympathy for ordinary people, and colloquial Beijing speech. His play *Teahouse* offers a panoramic view of political and social change through a Beijing public space. During the Cultural Revolution, Lao She was criticized and physically abused by Red Guards. His body was found in a Beijing lake in August 1966; English Heritage reports that it is widely believed he took his own life, a cause of death discussed in sources with varying levels of certainty.',
+ funFacts:[
+  {kind:'teacher in London',text:'Lao She taught Mandarin at the School of Oriental Studies in London from 1924; his experiences there informed his novel *Mr Ma and Son*.',source:heritage},
+  {kind:'a stage full of Beijing',text:'*Teahouse* uses more than sixty characters and vivid Beijing dialect to present fifty years of political change.',source:cup},
+  {kind:'a death under persecution',text:'Lao She was persecuted and physically abused during the Cultural Revolution; English Heritage says his death by suicide is widely believed, while the circumstances remain historically sensitive.',source:heritage}
+ ],
+ factSources:[heritage,acs,cup],
+ influenceNote:'Lao She is one of the major modern Chinese writers, remembered for both novels such as *Rickshaw Boy* and the stage work *Teahouse*. His satire, attention to Beijing speech, and portraits of ordinary urban life helped shape modern Chinese fiction and drama. His persecution and death during the Cultural Revolution remain part of the history through which later readers encounter his work.',
+ signatureTerm:'Beijing speech, urban satire, and modern Chinese drama'
+};
+for(const [f,x] of [['catalog-phase-seven.json',c],['book-notes.json',b],['author-notes.json',a]])fs.writeFileSync(path.join(root,'db',f),JSON.stringify(x,null,2)+'\n');
+console.log('Updated Teahouse and Lao She profile.');

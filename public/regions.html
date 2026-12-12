@@ -91,7 +91,7 @@
 
       .regions {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
 
         gap: 20px;
       }
@@ -511,7 +511,7 @@
 
         document.querySelectorAll(".region-card").forEach((card) => {
           card.onclick = () => {
-            showCountries(Number(card.dataset.regionId));
+            navigateRegion(Number(card.dataset.regionId));
           };
           card.onkeydown = (event) => {
             if (event.target !== card || !["Enter", " "].includes(event.key)) return;
@@ -520,7 +520,7 @@
           };
         });
       }
-      function showCountries(regionId) {
+      function showCountries(regionId, { scroll }) {
         const region = regions.find((item) => item.id === regionId);
 
         if (!region) {
@@ -614,27 +614,11 @@
 
         document.querySelectorAll(".country-button").forEach((button) => {
           button.onclick = () => {
-            const countryId = Number(button.dataset.countryId);
-
-            const params = new URLSearchParams(window.location.search);
-
-            params.set("region", regionId);
-
-            params.set("country", countryId);
-
-            history.replaceState(
-              null,
-              "",
-              `/regions.html?${params.toString()}`,
-            );
-
-            showAuthors(countryId);
+            navigateRegion(regionId, Number(button.dataset.countryId));
           };
         });
 
-        countriesSection.scrollIntoView({
-          behavior: "smooth",
-        });
+        if (scroll) countriesSection.scrollIntoView({ behavior: "smooth" });
       }
 
       function showAuthors(countryId) {
@@ -747,23 +731,39 @@
         });
       }
 
-      const regionParams = new URLSearchParams(window.location.search);
+      function renderRegionLocation({ isHistoryNavigation = false } = {}) {
+        const params = new URLSearchParams(location.search);
+        const regionId = Number(params.get("region"));
+        const countryId = Number(params.get("country"));
+        const region = regions.find((item) => item.id === regionId);
+        const country = countries.find((item) => item.id === countryId && item.regionId === regionId);
 
-      const requestedRegion = regionParams.get("region");
+        if (!region) {
+          document.getElementById("region-path").classList.add("hidden");
+          countriesSection.classList.add("hidden");
+          authorsSection.classList.add("hidden");
+          document.getElementById("back-to-countries").classList.add("hidden");
+          if (isHistoryNavigation) regionsContainer.scrollIntoView();
+          return;
+        }
+
+        showCountries(regionId, { scroll: !country });
+        if (country) showAuthors(countryId);
+      }
+
+      function navigateRegion(regionId, countryId) {
+        const next = new URL(location.href);
+        next.searchParams.set("region", regionId);
+        if (countryId) next.searchParams.set("country", countryId);
+        else next.searchParams.delete("country");
+        if (next.search !== location.search) history.pushState(null, "", next);
+        renderRegionLocation();
+      }
 
       loadData()
         .then(() => {
-          if (requestedRegion) {
-            const regionId = Number(requestedRegion);
-
-            showCountries(regionId);
-
-            const requestedCountry = regionParams.get("country");
-
-            if (requestedCountry) {
-              showAuthors(Number(requestedCountry));
-            }
-          }
+          renderRegionLocation();
+          window.addEventListener("popstate", () => renderRegionLocation({ isHistoryNavigation: true }));
         })
         .catch((error) => {
           console.error(error);
