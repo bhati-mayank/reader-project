@@ -292,6 +292,14 @@
           "label": "Princeton Graphic Arts, Francis Cugat’s jacket",
           "url": "https://www.princeton.edu/~graphicarts/2010/05/celestial_eyes.html"
         }
+      },
+      {
+        "label": "Seven copies and $13.13",
+        "text": "Fitzgerald’s final Scribner royalty statement during his lifetime was dated August 1, 1940. It recorded seven copies of The Great Gatsby sold over the previous twelve months. His royalties for all his novels combined came to $13.13 for that period.",
+        "source": {
+          "label": "Cambridge edition, final Scribner royalty statement",
+          "url": "https://assets.cambridge.org/97805217/66203/frontmatter/9780521766203_frontmatter.pdf#page=13"
+        }
       }
     ],
     "dossier": {
@@ -365,41 +373,59 @@
     ]
   },
   "Dune": {
-    "synopsis": "When a powerful family is sent to rule the desert planet Arrakis, its young heir is drawn into a struggle over survival, resources, and the future of the people who call the planet home.",
+    "synopsis": "Paul Atreides moves with his family to Arrakis after his father receives control of the desert planet. Its spice makes the transfer look like a prize. The people who know how to live there have reasons of their own to distrust the new rulers.",
     "quote": {
-      "text": "Fear is the mind-killer.",
-      "attribution": "The Litany Against Fear"
+      "text": "A beginning is the time for taking the most delicate care that the balances are correct.",
+      "attribution": "Princess Irulan, opening epigraph",
+      "source": {
+        "label": "Penguin Random House, Dune excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780441172719"
+      }
     },
     "notes": [
       {
-        "label": "A failed article became a whole planet",
-        "text": "Herbert went to Oregon to report on a government project aimed at stabilizing shifting coastal dunes. The article never came out, but the research pushed him toward the ecology and politics of a desert world.",
+        "label": "A car-manual publisher took the gamble",
+        "text": "After other houses passed, Sterling Lanier persuaded Chilton, better known for car repair manuals, to publish the hefty novel. The illustrations, maps and appendices would have been an unusual proposition even for many fiction publishers.",
         "source": {
-          "label": "The Guardian on Dune’s origins",
-          "url": "https://www.theguardian.com/books/2015/jul/03/dune-50-years-on-science-fiction-novel-world"
+          "label": "SFWA, how Chilton came to publish Dune",
+          "url": "https://sfwa.org/2024/02/27/how-to-fix-your-ornithopter-the-unlikely-publishing-history-of-dune/"
         }
       },
       {
-        "label": "Publishers kept saying no",
-        "text": "After appearing as a magazine serial, Dune was rejected by more than twenty book publishers before Chilton—better known for auto-repair manuals—took it on.",
+        "label": "A flight over the dunes",
+        "text": "Herbert chartered a plane to visit Oregon’s dunes after learning about a federal project to stabilize them with beach grass. An effort to keep moving sand from swallowing roads helped give him a way to imagine a planet whose ecology could drive its politics.",
         "source": {
-          "label": "The Guardian on Dune’s publishing history",
-          "url": "https://www.theguardian.com/books/2021/oct/18/dune-science-fiction-answer-to-lord-of-the-rings-frank-herbert-neil-gaiman"
+          "label": "Oregon Encyclopedia, Herbert and the Oregon dunes",
+          "url": "https://www.oregonencyclopedia.org/articles/herbert-frank-and-the-dune-series/"
         }
-      },
-      {
-        "label": "Ecology is the engine, not the backdrop",
-        "text": "Herbert designed Arrakis as a system where water, animals, religion, trade, and power all affect one another. That ecological thinking helped make the book a landmark for science fiction concerned with planetary limits.",
-        "source": {
-          "label": "The Guardian on Dune’s influence",
-          "url": "https://www.theguardian.com/books/2015/jul/03/dune-50-years-on-science-fiction-novel-world"
-        }
-      },
-      {
-        "label": "Why it matters",
-        "text": "Dune gave space opera a serious ecological and political vocabulary, shaping later science fiction and popular world-building."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1965",
+        "firstPublisher": "Chilton Book Company",
+        "genreForm": "Science-fiction novel",
+        "language": "English"
+      },
+      "setting": "Caladan and Arrakis, in a far-future empire",
+      "readingNote": "Read the first epigraph as a piece of history somebody had reason to write. Then keep track of who can spend water freely and who must account for every drop. Those observations will help more than memorizing the glossary on the first pass.",
+      "sources": [
+        {
+          "label": "Penguin Random House, Dune excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780441172719"
+        },
+        {
+          "label": "SFWA, how Chilton came to publish Dune",
+          "url": "https://sfwa.org/2024/02/27/how-to-fix-your-ornithopter-the-unlikely-publishing-history-of-dune/"
+        },
+        {
+          "label": "Oregon Encyclopedia, Herbert and the Oregon dunes",
+          "url": "https://www.oregonencyclopedia.org/articles/herbert-frank-and-the-dune-series/"
+        }
+      ],
+      "reception": "Winner of the first Nebula Award for Best Novel and joint winner of the 1966 Hugo Award for Best Novel.",
+      "connections": "Dune Messiah follows the consequences of Paul’s rise. Read it after the original novel for the change in how the empire tells his story."
+    }
   },
   "The Hound of the Baskervilles": {
     "synopsis": "A death on the Devon moors is linked to an old family legend about a monstrous hound. Holmes and Watson investigate whether the danger is supernatural—or something more human.",
@@ -2897,7 +2923,7 @@
     ]
   },
   "Wise Blood": {
-    "synopsis": "A young veteran returns to Tennessee determined to reject religion, only to find belief and doubt following him through every encounter.",
+    "synopsis": "Hazel Motes comes back from military service and founds a church that rejects Christ. As rival preachers and a lonely young man named Enoch Emery pull him into their schemes, the city gives him one audience after another for the belief he insists he has left behind.",
     "titleNote": {
       "text": "The title’s “wise blood” is an invented phrase in the novel, suggesting instinctive knowledge that the characters cannot quite explain.",
       "source": {
@@ -2907,66 +2933,114 @@
     },
     "quote": {
       "text": "Hazel Motes sat at a forward angle on the green plush train seat",
-      "attribution": "Opening sentence",
+      "attribution": "Chapter I, opening sentence",
       "source": {
-        "label": "Ordained Servant review quoting the novel",
-        "url": "https://opc.org/os.html?article_id=1215"
+        "label": "Project Gutenberg Canada, Wise Blood",
+        "url": "https://gutenberg.ca/ebooks/oconnorf-wiseblood/oconnorf-wiseblood-00-h.html"
       }
     },
     "notes": [
       {
-        "label": "A debut novel",
-        "text": "Wise Blood was O’Connor’s first novel, published in 1952.",
+        "label": "She pushed back against the editor who had her draft",
+        "text": "John Selby at Rinehart criticized the first nine chapters. O’Connor replied that she was writing an unconventional novel and that the features he objected to were part of its design.",
         "source": {
-          "label": "Andalusia, the home of Flannery O’Connor",
-          "url": "https://www.flanneryoconnorhome.org/flannery"
+          "label": "Georgia Historical Society, the Rinehart correspondence",
+          "url": "https://www.georgiahistory.com/resource/flannery-oconnor/becoming-a-writer/"
         }
       },
       {
-        "label": "A story of attempted escape",
-        "text": "Hazel’s determination to escape religious belief becomes the engine of the novel’s comic and troubling plot.",
+        "label": "The drafty room above a garage",
+        "text": "O’Connor finished chapters and revised the novel in a room above Sally and Robert Fitzgerald’s garage in Connecticut. Their household gave her a place to work through the last stages of a book that an earlier editor had wanted her to change.",
         "source": {
-          "label": "Cambridge University Press",
-          "url": "https://assets.cambridge.org/97805218/28635/excerpt/9780521828635_excerpt.pdf"
+          "label": "Library of America, O’Connor in Connecticut",
+          "url": "https://www.loa.org/news-and-views/the-happiest-time-of-her-life-flannery-oconnor-in-connecticut-with-sally-and-robert-fitzgerald/"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1952",
+        "firstPublisher": "Harcourt, Brace and Company",
+        "genreForm": "Southern Gothic novel",
+        "language": "English"
+      },
+      "setting": "A fictional Southern city in the postwar United States",
+      "readingNote": "Listen for the way Hazel uses a preacher’s cadence to reject preaching. In the opening train carriage, look at what clothes and gestures make strangers assume about him before he has told anyone his plans.",
+      "sources": [
+        {
+          "label": "Project Gutenberg Canada, Wise Blood",
+          "url": "https://gutenberg.ca/ebooks/oconnorf-wiseblood/oconnorf-wiseblood-00-h.html"
+        },
+        {
+          "label": "Georgia Historical Society, the Rinehart correspondence",
+          "url": "https://www.georgiahistory.com/resource/flannery-oconnor/becoming-a-writer/"
+        },
+        {
+          "label": "Library of America, O’Connor in Connecticut",
+          "url": "https://www.loa.org/news-and-views/the-happiest-time-of-her-life-flannery-oconnor-in-connecticut-with-sally-and-robert-fitzgerald/"
+        }
+      ]
+    }
   },
   "A Good Man Is Hard to Find": {
-    "synopsis": "A collection of Southern stories in which family plans, social manners, and confident self-images meet unexpected moral tests.",
+    "synopsis": "A grandmother tries to dictate a family’s holiday route. A Bible salesman arrives at a farm. A young girl overhears a conversation she is expected to forget. The stories begin with the kinds of power a person could exercise in a kitchen, a car or a visiting room, then test how far that power will hold.",
     "titleNote": {
-      "text": "The title is taken from the collection’s best-known story, where a family trip takes a violent and morally unsettling turn.",
+      "text": "The 1955 title is A Good Man Is Hard to Find and Other Stories. The book gathers ten stories, including the one that supplies its title.",
       "source": {
-        "label": "Andalusia, the home of Flannery O’Connor",
-        "url": "https://www.flanneryoconnorhome.org/flannery"
+        "label": "Morgan Library, O’Connor’s inscribed first edition",
+        "url": "https://www.themorgan.org/printed-books/95532"
       }
     },
     "quote": {
-      "text": "The grandmother didn’t want to go to Florida",
-      "attribution": "Opening sentence of the title story",
+      "text": "The grandmother didn’t want to go to Florida.",
+      "attribution": "“A Good Man Is Hard to Find,” opening line",
       "source": {
-        "label": "Library of America",
-        "url": "https://loa.org/books/263-collected-works-of-flannery-o-connor"
+        "label": "Pearson, anthology text of the title story",
+        "url": "https://www.pearson.com/content/dam/one-dot-com/one-dot-com/us/en/higher-ed/en/products-services/course-products/kennedy-literature-info/pdf/sample-chapter--ch10.pdf#page=14"
       }
     },
     "notes": [
       {
-        "label": "Her best-known short story collection",
-        "text": "The collection appeared in 1955 and established O’Connor’s reputation as a major short-story writer.",
+        "label": "A thank-you that would stop a bookseller mid-sentence",
+        "text": "The Morgan Library owns a 1955 copy inscribed to Jim Elson. O’Connor’s exuberant thanks for “the wonderful shit” survives right there on the flyleaf.",
         "source": {
-          "label": "Andalusia, the home of Flannery O’Connor",
-          "url": "https://www.flanneryoconnorhome.org/flannery"
+          "label": "Morgan Library, O’Connor’s inscribed first edition",
+          "url": "https://www.themorgan.org/printed-books/95532"
         }
       },
       {
-        "label": "Dark comedy with moral stakes",
-        "text": "O’Connor uses comic misjudgment and violence to force characters into moments of recognition.",
+        "label": "Hear O’Connor read it aloud",
+        "text": "Vanderbilt holds the tape of her 1959 reading of the title story. The voice and timing help explain why a family’s chatter can be funny seconds before it becomes frightening.",
         "source": {
-          "label": "National Park Service",
-          "url": "https://npgallery.nps.gov/GetAsset/4f6c6957-aefb-457f-b4a0-5d1ca3efcaed"
+          "label": "Vanderbilt Libraries, 1959 reading recording",
+          "url": "https://exhibitions.library.vanderbilt.edu/foc2025/item/audio-reel-from-literary-symposium-featuring-flannery-oconnor-reading-a-good-man-is-hard-to-find/"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1955",
+        "firstPublisher": "Harcourt, Brace and Company",
+        "genreForm": "Short-story collection",
+        "language": "English"
+      },
+      "setting": "Roads, small towns and farms of the American South",
+      "readingNote": "Read the opening as an ordinary family argument, then listen to O’Connor’s own delivery. Pay attention to how long a cliché can sound harmless, and to what the person using it wants someone else to do.",
+      "sources": [
+        {
+          "label": "Pearson, anthology text of the title story",
+          "url": "https://www.pearson.com/content/dam/one-dot-com/one-dot-com/us/en/higher-ed/en/products-services/course-products/kennedy-literature-info/pdf/sample-chapter--ch10.pdf#page=14"
+        },
+        {
+          "label": "Morgan Library, O’Connor’s inscribed first edition",
+          "url": "https://www.themorgan.org/printed-books/95532"
+        },
+        {
+          "label": "Vanderbilt Libraries, 1959 reading recording",
+          "url": "https://exhibitions.library.vanderbilt.edu/foc2025/item/audio-reel-from-literary-symposium-featuring-flannery-oconnor-reading-a-good-man-is-hard-to-find/"
+        }
+      ]
+    }
   },
   "The Handmaid’s Tale": {
     "synopsis": "Offred lives in a household that has been assigned her reproductive capacity. She watches for small opportunities to learn what has happened to people she loves and whom she might safely trust.",
@@ -26141,6 +26215,165 @@
         {
           "label": "Scribner, The Last Tycoon",
           "url": "https://parents.simonandschuster.com/9780743247405"
+        }
+      ]
+    }
+  },
+  "Dune Messiah": {
+    "synopsis": "Paul Atreides now has an empire and followers who treat him as sacred. A coalition works against him while the institutions that sustain his authority make it harder for him to escape the consequences of his own rule.",
+    "quote": {
+      "text": "We know this moment of supreme power contained failure.",
+      "attribution": "Opening historical account of Muad’Dib",
+      "source": {
+        "label": "Penguin Random House, Dune Messiah excerpt and Brian Herbert introduction",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593098233"
+      }
+    },
+    "notes": [
+      {
+        "label": "The sequel had to find a new magazine",
+        "text": "Analog had published the original Dune serials. Brian Herbert recounts that editor John W. Campbell rejected the sequel, which offers a much darker view of Paul’s triumph. Galaxy ran it before the book appeared.",
+        "source": {
+          "label": "Penguin Random House, Dune Messiah excerpt and Brian Herbert introduction",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593098233"
+        }
+      },
+      {
+        "label": "Herbert took his hero’s victory as the next problem",
+        "text": "Brian Herbert’s introduction connects the change of tone to his father’s suspicion of charismatic leadership. Readers who finish Dune and feel ready to celebrate are exactly the audience the sequel puts under pressure.",
+        "source": {
+          "label": "Penguin Random House, Dune Messiah excerpt and Brian Herbert introduction",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593098233"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1969",
+        "firstPublisher": "G. P. Putnam’s Sons",
+        "genreForm": "Science-fiction novel",
+        "language": "English"
+      },
+      "setting": "Arrakis and the court of Muad’Dib, after Dune",
+      "readingNote": "Read after Dune. Look at each promise of foresight from the point of view of the people who would have to carry it out. Consider when knowing an outcome starts to narrow Paul’s choices.",
+      "sources": [
+        {
+          "label": "Penguin Random House, Dune Messiah excerpt and Brian Herbert introduction",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593098233"
+        },
+        {
+          "label": "Penguin Random House, Dune Messiah excerpt and Brian Herbert introduction",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593098233"
+        },
+        {
+          "label": "Penguin Random House, Dune Messiah excerpt and Brian Herbert introduction",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593098233"
+        }
+      ]
+    }
+  },
+  "The Violent Bear It Away": {
+    "synopsis": "Raised by a great-uncle who expected him to become a prophet, young Francis Marion Tarwater faces another future when the old man dies. His schoolteacher uncle thinks he can reason the boy out of that inheritance. Tarwater has to decide what freedom means when both men have spent years naming his choices for him.",
+    "quote": {
+      "text": "Francis Marion Tarwater's uncle had been dead for only half a day",
+      "attribution": "Chapter I, opening sentence",
+      "source": {
+        "label": "Project Gutenberg Canada, The Violent Bear It Away",
+        "url": "https://mail.gutenberg.ca/ebooks/oconnorf-violentbearitaway/oconnorf-violentbearitaway-00-h.html"
+      }
+    },
+    "notes": [
+      {
+        "label": "Seven years on a second novel",
+        "text": "After years of rewriting, O’Connor told a friend that she wished the book were better but was glad it had become something other than another Wise Blood.",
+        "source": {
+          "label": "McGill scholarship, composition and correspondence",
+          "url": "https://escholarship.mcgill.ca/downloads/jq085m56j.pdf#page=73"
+        }
+      },
+      {
+        "label": "The title arrives as an argument",
+        "text": "The epigraph from Matthew places violence beside the kingdom of heaven before the story has begun. The family’s rival definitions of force and freedom keep that wording in play.",
+        "source": {
+          "label": "The 1960 text and its epigraph",
+          "url": "https://mail.gutenberg.ca/ebooks/oconnorf-violentbearitaway/oconnorf-violentbearitaway-00-h.html"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1960",
+        "firstPublisher": "Farrar, Straus & Cudahy",
+        "genreForm": "Southern Gothic novel",
+        "language": "English"
+      },
+      "setting": "Rural Georgia and a nearby city",
+      "readingNote": "Listen for the demands each uncle makes in the name of freeing Tarwater. Keep track of the words that pass from one voice into another. The novel makes it hard to tell where someone else’s command ends and a private thought begins.",
+      "sources": [
+        {
+          "label": "Project Gutenberg Canada, The Violent Bear It Away",
+          "url": "https://mail.gutenberg.ca/ebooks/oconnorf-violentbearitaway/oconnorf-violentbearitaway-00-h.html"
+        },
+        {
+          "label": "McGill scholarship, composition and correspondence",
+          "url": "https://escholarship.mcgill.ca/downloads/jq085m56j.pdf#page=73"
+        },
+        {
+          "label": "The 1960 text and its epigraph",
+          "url": "https://mail.gutenberg.ca/ebooks/oconnorf-violentbearitaway/oconnorf-violentbearitaway-00-h.html"
+        }
+      ]
+    }
+  },
+  "Everything That Rises Must Converge": {
+    "synopsis": "In the title story, Julian accompanies his mother on a newly integrated bus. Elsewhere a waiting-room conversation or a dispute over a tattoo gives a character occasion to judge everybody else in the room. The nine stories give those judges far less privacy than they think they have.",
+    "quote": {
+      "text": "The world is in a mess everywhere",
+      "attribution": "Julian’s mother, title story",
+      "source": {
+        "label": "University of Warwick, text of the title story",
+        "url": "https://warwick.ac.uk/fac/soc/philosophy/intranets/undergraduate/modules/ph107/2015-16/oconnor_ppl.pdf#page=20"
+      }
+    },
+    "notes": [
+      {
+        "label": "The last book’s final two stories were placed by the publisher",
+        "text": "Robert Fitzgerald told the scholar Forrest Ingram that O’Connor had chosen an order for most of the book. The publisher placed the last two stories, “Parker’s Back” and “Judgment Day,” after her death.",
+        "source": {
+          "label": "Forrest Ingram, account of the collection’s sequence",
+          "url": "https://api.pageplace.de/preview/DT0400.9783110888546_A19784963/preview-9783110888546_A19784963.pdf#page=18"
+        }
+      },
+      {
+        "label": "A review read the book through the life she had just lost",
+        "text": "In 1965 The New Yorker reviewed the posthumous book alongside Robert Fitzgerald’s account of her working life. Read that review after the stories to see what a first audience made of the collection’s difficult humor.",
+        "source": {
+          "label": "New Yorker, review of the posthumous collection",
+          "url": "https://www.newyorker.com/magazine/1965/09/11/nothing-but-the-truth"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1965",
+        "firstPublisher": "Farrar, Straus and Giroux",
+        "genreForm": "Short-story collection",
+        "language": "English"
+      },
+      "setting": "The American South amid desegregation and social change",
+      "readingNote": "Read the bus ride once for what Julian thinks he sees. Then read it again for what other riders are actually doing. Try the same exercise with Mrs. Turpin and the people around her in “Revelation.”",
+      "sources": [
+        {
+          "label": "University of Warwick, text of the title story",
+          "url": "https://warwick.ac.uk/fac/soc/philosophy/intranets/undergraduate/modules/ph107/2015-16/oconnor_ppl.pdf#page=20"
+        },
+        {
+          "label": "Forrest Ingram, account of the collection’s sequence",
+          "url": "https://api.pageplace.de/preview/DT0400.9783110888546_A19784963/preview-9783110888546_A19784963.pdf#page=18"
+        },
+        {
+          "label": "New Yorker, review of the posthumous collection",
+          "url": "https://www.newyorker.com/magazine/1965/09/11/nothing-but-the-truth"
         }
       ]
     }

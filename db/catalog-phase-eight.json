@@ -1590,6 +1590,102 @@
           ]
         }
       ]
+    },
+    {
+      "author": {
+        "name": "Frank Herbert",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Herbert worked in journalism before writing the novels that made Arrakis famous. His Oregon research taught him to look at a patch of sand as part of a living system. The Dune books apply that attention to ecosystems, political parties and institutions that may outlast their founders.",
+        "literary_period": "Twentieth-century American science fiction",
+        "literary_style": "Political intrigue, invented histories and shifting points of view",
+        "influences": "Journalism, environmental research and the politics of charismatic authority",
+        "major_themes": "Ecology, Resource monopolies, Prophecy, Charismatic power",
+        "historical_context": "The original Dune novel grew from magazine serials and research on Oregon’s coastal dunes.",
+        "why_they_matter": "Pay attention to the gap between learning how a place works and assuming you can control it. Herbert gives that gap to people who know a great deal, including the people predicting the future.",
+        "where_to_start": "Read Dune, then Dune Messiah."
+      },
+      "books": [
+        {
+          "title": "Dune",
+          "description": "Paul Atreides moves with his family to Arrakis after his father receives control of the desert planet. Its spice makes the transfer look like a prize. The people who know how to live there have reasons of their own to distrust the new rulers.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Paul Atreides moves with his family to Arrakis after his father receives control of the desert planet. Its spice makes the transfer look like a prize. The people who know how to live there have reasons of their own to distrust the new rulers.",
+            "story_behind": "After other houses passed, Sterling Lanier persuaded Chilton, better known for car repair manuals, to publish the hefty novel. The illustrations, maps and appendices would have been an unusual proposition even for many fiction publishers.",
+            "historical_context": "Caladan and Arrakis, in a far-future empire"
+          }
+        },
+        {
+          "title": "Dune Messiah",
+          "description": "Paul Atreides now has an empire and followers who treat him as sacred. A coalition works against him while the institutions that sustain his authority make it harder for him to escape the consequences of his own rule.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Paul Atreides now has an empire and followers who treat him as sacred. A coalition works against him while the institutions that sustain his authority make it harder for him to escape the consequences of his own rule.",
+            "story_behind": "Analog had published the original Dune serials. Brian Herbert recounts that editor John W. Campbell rejected the sequel, which offers a much darker view of Paul’s triumph. Galaxy ran it before the book appeared.",
+            "historical_context": "Arrakis and the court of Muad’Dib, after Dune"
+          }
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "Flannery O’Connor",
+        "country": "United States",
+        "region": "North America",
+        "biography": "O’Connor drew cartoons in college, studied writing at Iowa and spent much of her working life at Andalusia, the family farm near Milledgeville. Her fiction brings the habits of a cartoonist’s eye to dialogue, social rank and the pressure of Catholic ideas about grace.",
+        "literary_period": "20th-century Southern Gothic",
+        "literary_style": "Dark comedy, grotesque characterization, sharp dialogue, and sudden moral reversals.",
+        "influences": "Catholic theology, rural Georgia, Southern speech, and the short-story tradition.",
+        "major_themes": "Grace, violence, pride, faith, hypocrisy, and moral recognition.",
+        "historical_context": "O’Connor wrote from rural Georgia while living with lupus, which sharply limited her health and mobility.",
+        "why_they_matter": "Her stories made spiritual and moral questions vivid through unsettling humor and ordinary Southern settings.",
+        "where_to_start": "Read Wise Blood for an argument about preaching and belief, or A Good Man Is Hard to Find for the range of her short fiction."
+      },
+      "books": [
+        {
+          "title": "The Violent Bear It Away",
+          "description": "Raised by a great-uncle who expected him to become a prophet, young Francis Marion Tarwater faces another future when the old man dies. His schoolteacher uncle thinks he can reason the boy out of that inheritance. Tarwater has to decide what freedom means when both men have spent years naming his choices for him.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "Raised by a great-uncle who expected him to become a prophet, young Francis Marion Tarwater faces another future when the old man dies. His schoolteacher uncle thinks he can reason the boy out of that inheritance. Tarwater has to decide what freedom means when both men have spent years naming his choices for him.",
+            "story_behind": "After years of rewriting, O’Connor told a friend that she wished the book were better but was glad it had become something other than another Wise Blood.",
+            "historical_context": "Rural Georgia and a nearby city"
+          }
+        },
+        {
+          "title": "Everything That Rises Must Converge",
+          "description": "In the title story, Julian accompanies his mother on a newly integrated bus. Elsewhere a waiting-room conversation or a dispute over a tattoo gives a character occasion to judge everybody else in the room. The nine stories give those judges far less privacy than they think they have.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "In the title story, Julian accompanies his mother on a newly integrated bus. Elsewhere a waiting-room conversation or a dispute over a tattoo gives a character occasion to judge everybody else in the room. The nine stories give those judges far less privacy than they think they have.",
+            "story_behind": "Robert Fitzgerald told the scholar Forrest Ingram that O’Connor had chosen an order for most of the book. The publisher placed the last two stories, “Parker’s Back” and “Judgment Day,” after her death.",
+            "historical_context": "The American South amid desegregation and social change"
+          }
+        }
+      ]
     }
   ]
 }

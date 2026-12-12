@@ -551,35 +551,108 @@
     "influenceNote": "Tolkien’s philology, maps, and layered histories helped establish epic fantasy as a world-building tradition, changing what readers expect a fictional setting to contain."
   },
   "Frank Herbert": {
-    "born": "Born 8 October 1920 in Tacoma, Washington, United States · died 11 February 1986.",
-    "lifeNote": "Herbert worked as a journalist before writing Dune. A reporting trip to Oregon’s shifting dunes caught his attention; the unfinished article became a five-year fascination with ecology, desert survival, and managed environments.",
+    "born": "October 8, 1920, Tacoma, Washington",
+    "lifeNote": "Herbert worked in journalism before writing the novels that made Arrakis famous. His Oregon research taught him to look at a patch of sand as part of a living system. The Dune books apply that attention to ecosystems, political parties and institutions that may outlast their founders.",
     "funFacts": [
       {
-        "kind": "A magazine assignment became a saga",
-        "text": "Herbert went to Oregon to report on a project stabilizing coastal dunes. He never published the article, but the research planted the seed for Arrakis.",
+        "kind": "He chartered a plane for a story about sand",
+        "text": "Herbert wanted to see a federal dune-control project near Florence, Oregon. The project used beach grass to anchor moving sand. He took the research much further than the original assignment.",
         "source": {
-          "label": "The Guardian on Dune’s origins",
-          "url": "https://www.theguardian.com/books/2015/jul/03/dune-50-years-on-science-fiction-novel-world"
+          "label": "Oregon Encyclopedia, Herbert and the Oregon dunes",
+          "url": "https://www.oregonencyclopedia.org/articles/herbert-frank-and-the-dune-series/"
         }
       },
       {
-        "kind": "Twenty publishers passed",
-        "text": "Dune was rejected by more than twenty publishers before Chilton Books, known for automotive manuals, accepted it. The book’s length and complexity were considered commercial risks.",
+        "kind": "Arrakis started next to auto manuals",
+        "text": "After the magazine serials, editor Sterling Lanier found a home for the novel at Chilton. The company was better known for the books people used when their cars broke down.",
         "source": {
-          "label": "The Guardian on Dune’s publication",
-          "url": "https://www.theguardian.com/books/2021/oct/18/dune-science-fiction-answer-to-lord-of-the-rings-frank-herbert-neil-gaiman"
+          "label": "SFWA, how Chilton came to publish Dune",
+          "url": "https://sfwa.org/2024/02/27/how-to-fix-your-ornithopter-the-unlikely-publishing-history-of-dune/"
         }
       },
       {
-        "kind": "He built the ecology before the empire",
-        "text": "Herbert worked out how water, sandworms, spice, and the Fremen way of life connect. The details make the planet’s politics feel like consequences of its ecology, not just a stage for a hero.",
+        "kind": "A sequel too unlike the victory that preceded it",
+        "text": "Brian Herbert recalls that the editor of Analog passed on Dune Messiah after running the original serials. Another magazine took the manuscript that was harder on Paul Atreides.",
         "source": {
-          "label": "The Guardian on Dune’s world",
-          "url": "https://www.theguardian.com/books/2015/jul/03/dune-50-years-on-science-fiction-novel-world"
+          "label": "Penguin Random House, Dune Messiah excerpt and Brian Herbert introduction",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593098233"
         }
       }
     ],
-    "influenceNote": "Herbert made ecology and resource control central to a blockbuster-scale science-fiction epic, influencing later writers, environmental fiction, and screen world-building."
+    "influenceNote": "Pay attention to the gap between learning how a place works and assuming you can control it. Herbert gives that gap to people who know a great deal, including the people predicting the future.",
+    "signatureThemes": [
+      "Ecology",
+      "Resource monopolies",
+      "Prophecy",
+      "Charismatic power"
+    ],
+    "factSources": [
+      {
+        "label": "Oregon Encyclopedia, Herbert and the Oregon dunes",
+        "url": "https://www.oregonencyclopedia.org/articles/herbert-frank-and-the-dune-series/"
+      },
+      {
+        "label": "SFWA, how Chilton came to publish Dune",
+        "url": "https://sfwa.org/2024/02/27/how-to-fix-your-ornithopter-the-unlikely-publishing-history-of-dune/"
+      },
+      {
+        "label": "Penguin Random House, Dune excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780441172719"
+      },
+      {
+        "label": "Penguin Random House, Dune Messiah excerpt and Brian Herbert introduction",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593098233"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Frank Patrick Herbert Jr.",
+        "born": "October 8, 1920, Tacoma, Washington",
+        "died": "February 11, 1986, Madison, Wisconsin",
+        "nationality": "American"
+      },
+      "concepts": [
+        {
+          "term": "Who writes the epigraph",
+          "text": "A passage attributed to an imperial historian is a point of view inside the novel. Watch which people get to caption the events the reader has just witnessed."
+        },
+        {
+          "term": "The same substance in different hands",
+          "text": "Spice can be medicine, trade goods, the condition for travel and an instrument of rule. Notice what happens when any one group tries to define it for everybody else."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Read Dune first for Arrakis and its water economy. Read Dune Messiah for what happens when an individual’s victory becomes an institution.",
+        "works": [
+          {
+            "title": "Dune",
+            "focus": "Read the first epigraph as a piece of history somebody had reason to write. Then keep track of who can spend water freely and who must account for every drop. Those observations will help more than memorizing the glossary on the first pass."
+          },
+          {
+            "title": "Dune Messiah",
+            "focus": "Read after Dune. Look at each promise of foresight from the point of view of the people who would have to carry it out. Consider when knowing an outcome starts to narrow Paul’s choices."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Oregon Encyclopedia, Herbert and the Oregon dunes",
+          "url": "https://www.oregonencyclopedia.org/articles/herbert-frank-and-the-dune-series/"
+        },
+        {
+          "label": "SFWA, how Chilton came to publish Dune",
+          "url": "https://sfwa.org/2024/02/27/how-to-fix-your-ornithopter-the-unlikely-publishing-history-of-dune/"
+        },
+        {
+          "label": "Penguin Random House, Dune excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780441172719"
+        },
+        {
+          "label": "Penguin Random House, Dune Messiah excerpt and Brian Herbert introduction",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593098233"
+        }
+      ]
+    }
   },
   "Arthur Conan Doyle": {
     "born": "Born 22 May 1859 in Edinburgh, Scotland · died 7 July 1930.",
@@ -2182,35 +2255,117 @@
     "influenceNote": "Roth used comedy, unstable narrators, and Newark’s social history to examine how identity is made and remade."
   },
   "Flannery O’Connor": {
-    "born": "Born 25 March 1925 in Savannah, Georgia, United States · died 3 August 1964.",
-    "lifeNote": "O’Connor lived with lupus and spent much of her adult life at Andalusia, her family farm in Georgia. She wrote two novels and more than thirty short stories.",
+    "born": "March 25, 1925, Savannah, Georgia",
+    "lifeNote": "O’Connor drew cartoons in college, studied writing at Iowa and spent much of her working life at Andalusia, the family farm near Milledgeville. Her fiction brings the habits of a cartoonist’s eye to dialogue, social rank and the pressure of Catholic ideas about grace.",
     "funFacts": [
       {
-        "kind": "A peacock farm",
-        "text": "O’Connor raised peafowl at Andalusia; the birds became part of the landscape around her writing life and appear in her letters and essays.",
+        "kind": "A backward-walking chicken made the news",
+        "text": "British Pathé’s 1932 footage shows young Mary O’Connor with the bird. She later recalled how a photographer came from New York to film it. The newsreel survives, so you can watch the animal that made her a public figure before her fiction did.",
         "source": {
-          "label": "Andalusia, the home of Flannery O’Connor",
-          "url": "https://www.flanneryoconnorhome.org/flannery"
+          "label": "British Pathé, Do You Reverse?",
+          "url": "https://www.youtube.com/watch?v=dtnV-iD2QlI"
         }
       },
       {
-        "kind": "A small but influential body of fiction",
-        "text": "She published two novels and 31 short stories, many written or revised while living at Andalusia.",
+        "kind": "The peacock arrived with a travel problem",
+        "text": "In her essay, O’Connor describes wondering how a bird used to a Florida orange grove would take to Georgia. Its behavior mattered to her enough for a whole essay about what people actually see when they look at a peacock.",
         "source": {
-          "label": "Andalusia, the home of Flannery O’Connor",
-          "url": "https://www.flanneryoconnorhome.org/flannery"
+          "label": "PBS, O’Connor’s essay on her birds",
+          "url": "https://www.pbs.org/wnet/americanmasters/living-with-a-peacock-by-flannery-oconnor/17357/"
         }
       },
       {
-        "kind": "A Catholic writer of the grotesque",
-        "text": "O’Connor used startling violence and dark humor to press spiritual questions, especially the possibility of grace among people who do not expect it.",
+        "kind": "A novel finished above a garage",
+        "text": "Sally and Robert Fitzgerald gave O’Connor a room above the garage. There she revised Wise Blood and wrote its last chapters.",
         "source": {
-          "label": "National Park Service",
-          "url": "https://npgallery.nps.gov/GetAsset/4f6c6957-aefb-457f-b4a0-5d1ca3efcaed"
+          "label": "Library of America, O’Connor in Connecticut",
+          "url": "https://www.loa.org/news-and-views/the-happiest-time-of-her-life-flannery-oconnor-in-connecticut-with-sally-and-robert-fitzgerald/"
         }
       }
     ],
-    "influenceNote": "O’Connor made the Southern Gothic a vehicle for religious and moral inquiry, using comedy and shock to expose self-deception."
+    "influenceNote": "Put weight on the small physical clues: a hat, a train seat, a possession somebody expects to confer status. Her characters’ judgments often tell us more about the people doing the looking than about the people being watched.",
+    "signatureThemes": [
+      "Faith and disbelief",
+      "Pride",
+      "Grotesque comedy",
+      "Southern class and race",
+      "Judgment and grace"
+    ],
+    "factSources": [
+      {
+        "label": "New Georgia Encyclopedia, Flannery O’Connor",
+        "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/flannery-oconnor/"
+      },
+      {
+        "label": "PBS, O’Connor’s essay on her birds",
+        "url": "https://www.pbs.org/wnet/americanmasters/living-with-a-peacock-by-flannery-oconnor/17357/"
+      },
+      {
+        "label": "British Pathé, Do You Reverse?",
+        "url": "https://www.youtube.com/watch?v=dtnV-iD2QlI"
+      },
+      {
+        "label": "Library of America, O’Connor in Connecticut",
+        "url": "https://www.loa.org/news-and-views/the-happiest-time-of-her-life-flannery-oconnor-in-connecticut-with-sally-and-robert-fitzgerald/"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Mary Flannery O’Connor",
+        "born": "March 25, 1925, Savannah, Georgia",
+        "died": "August 3, 1964, Milledgeville, Georgia",
+        "nationality": "American"
+      },
+      "concepts": [
+        {
+          "term": "Grace and discomfort",
+          "text": "An encounter that brings a character into contact with another person’s suffering may look ugly from inside the scene. An abrupt ending leaves the reader to decide whether anything has opened."
+        },
+        {
+          "term": "The comedy of self-description",
+          "text": "Listen for the phrases people use to describe themselves as respectable, educated or good. Then compare those phrases with the way they behave toward the nearest person."
+        }
+      ],
+      "crossBookView": {
+        "summary": "The novels give O’Connor more time to test the uses of prophecy. The short collections put habits of judgment under pressure in a single bus ride, visit or conversation.",
+        "works": [
+          {
+            "title": "Wise Blood",
+            "focus": "Listen for the way Hazel uses a preacher’s cadence to reject preaching. In the opening train carriage, look at what clothes and gestures make strangers assume about him before he has told anyone his plans."
+          },
+          {
+            "title": "A Good Man Is Hard to Find",
+            "focus": "Read the opening as an ordinary family argument, then listen to O’Connor’s own delivery. Pay attention to how long a cliché can sound harmless, and to what the person using it wants someone else to do."
+          },
+          {
+            "title": "The Violent Bear It Away",
+            "focus": "Listen for the demands each uncle makes in the name of freeing Tarwater. Keep track of the words that pass from one voice into another. The novel makes it hard to tell where someone else’s command ends and a private thought begins."
+          },
+          {
+            "title": "Everything That Rises Must Converge",
+            "focus": "Read the bus ride once for what Julian thinks he sees. Then read it again for what other riders are actually doing. Try the same exercise with Mrs. Turpin and the people around her in “Revelation.”"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "New Georgia Encyclopedia, Flannery O’Connor",
+          "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/flannery-oconnor/"
+        },
+        {
+          "label": "PBS, O’Connor’s essay on her birds",
+          "url": "https://www.pbs.org/wnet/americanmasters/living-with-a-peacock-by-flannery-oconnor/17357/"
+        },
+        {
+          "label": "British Pathé, Do You Reverse?",
+          "url": "https://www.youtube.com/watch?v=dtnV-iD2QlI"
+        },
+        {
+          "label": "Library of America, O’Connor in Connecticut",
+          "url": "https://www.loa.org/news-and-views/the-happiest-time-of-her-life-flannery-oconnor-in-connecticut-with-sally-and-robert-fitzgerald/"
+        }
+      ]
+    }
   },
   "Margaret Atwood": {
     "born": "Born 18 November 1939 in Ottawa, Ontario, Canada.",
