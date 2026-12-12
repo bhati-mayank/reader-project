@@ -20145,21 +20145,62 @@
     }
   },
   "The Complete Poems": {
-    "synopsis": "A broad gathering of Dickinson’s concise, formally adventurous poems about death, nature, faith, and perception.",
+    "synopsis": "Nearly eighteen hundred poems survive in hand-sewn booklets, loose pages and letters. A fly can change what a deathbed scene means. A bird can make hope audible. The apparent smallness of an image often gives it room to do more than one thing.",
+    "quote": {
+      "text": "That perches in the soul,",
+      "attribution": "“Hope,” Poems: Second Series (1891)",
+      "source": {
+        "label": "1891 Second Series, page-backed transcription",
+        "url": "https://en.wikisource.org/wiki/Poems%3A_Second_Series_%28Dickinson%29/Hope"
+      },
+      "note": "The 1891 editors printed the poem under the title “Hope.” Look for it by its first line in modern editions."
+    },
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Only a small number of Dickinson’s poems appeared during her lifetime; her family found a large body of poems after her death, and early editors altered their punctuation and form.",
+        "label": "There is more than one complete edition",
+        "text": "Dickinson left no final collected volume. Thomas H. Johnson’s 1955 edition and Ralph W. Franklin’s 1998 edition take different editorial approaches. Their poem numbers can differ, so the first line is often the quickest way to find a poem.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.poetryfoundation.org/poets/emily-dickinson"
+          "label": "Emily Dickinson Museum, publication history",
+          "url": "https://www.emilydickinsonmuseum.org/emily-dickinson/poetry/tips-for-reading/major-editions-of-dickinsons-writings/"
         }
       },
       {
-        "label": "Quotation status",
-        "text": "Quotation pending: verify exact wording, source, and any translator against a named edition before adding an excerpt."
+        "label": "The first collection changed the typography",
+        "text": "Mabel Loomis Todd and Thomas Wentworth Higginson introduced a selection to the public in 1890. They regularized punctuation and other features that later readers came to recognize as important parts of her voice.",
+        "source": {
+          "label": "Poetry Foundation, Emily Dickinson 101",
+          "url": "https://www.poetryfoundation.org/articles/70260/emily-dickinson-101"
+        }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1890 first posthumous selection. Major complete editions in 1955 and 1998.",
+        "firstPublisher": "Roberts Brothers (1890 selection), Harvard University Press (Johnson and Franklin editions)",
+        "genreForm": "Collected lyric poetry",
+        "language": "English"
+      },
+      "readingNote": "Read “I heard a Fly buzz—when I died—” aloud. Stop where the dashes ask you to stop. Then try the poem without those pauses and notice what happens to the interruption at the center of the scene.",
+      "distinctiveForm": "Short stanzas make room for abrupt changes of scale. A speaker can begin with a window, a fly or a bird and end with a question about whether perception survives death.",
+      "sources": [
+        {
+          "label": "Harvard Library, Emily Dickinson Collection",
+          "url": "https://library.harvard.edu/collections/emily-dickinson-collection"
+        },
+        {
+          "label": "Poetry Foundation, Emily Dickinson 101",
+          "url": "https://www.poetryfoundation.org/articles/70260/emily-dickinson-101"
+        },
+        {
+          "label": "Emily Dickinson Museum, publication history",
+          "url": "https://www.emilydickinsonmuseum.org/emily-dickinson/poetry/tips-for-reading/major-editions-of-dickinsons-writings/"
+        },
+        {
+          "label": "Emily Dickinson Museum, correspondence with Susan",
+          "url": "https://www.emilydickinsonmuseum.org/sue-forevermore/"
+        }
+      ]
+    }
   },
   "The Portrait of a Lady": {
     "synopsis": "Isabel Archer travels from America to Europe and must reckon with the choices made in the name of independence.",
@@ -25666,6 +25707,232 @@
         {
           "label": "Audible, conversation with Andy Weir",
           "url": "https://www.audible.com/blog/andy-weir-is-on-a-mission-to-create-an-unpausable-story-project-hail-mary"
+        }
+      ]
+    }
+  },
+  "Letters of Emily Dickinson": {
+    "synopsis": "The surviving letters follow Dickinson from schooldays to her late years in Amherst. They address friends, relatives and literary correspondents in a voice that can move quickly from a practical message to a poem or a startling question.",
+    "quote": {
+      "text": "Are you too deeply occupied to say if my verse is alive?",
+      "attribution": "First letter to Thomas Wentworth Higginson, April 1862",
+      "source": {
+        "label": "Higginson’s 1891 Atlantic Monthly account",
+        "url": "https://en.wikisource.org/wiki/Emily_Dickinson%27s_Letters"
+      },
+      "note": "Higginson reproduced the question in The Atlantic Monthly in 1891."
+    },
+    "notes": [
+      {
+        "label": "The letters start with an eleven-year-old",
+        "text": "Dickinson’s surviving correspondence stretches from 1842 to a brief farewell to her cousins shortly before her death. Editors have reconstructed the relationships across those years from what survives.",
+        "source": {
+          "label": "Emily Dickinson Museum, the letters",
+          "url": "https://www.emilydickinsonmuseum.org/emily-dickinson/poetry/emily-dickinsons-letters/"
+        }
+      },
+      {
+        "label": "Two volumes appeared in 1894",
+        "text": "Mabel Loomis Todd edited the first collection of letters for Roberts Brothers. The Library of Congress’s copy lets readers see how the nineteenth-century edition presented Dickinson’s voice.",
+        "source": {
+          "label": "Library of Congress, 1894 edition",
+          "url": "https://www.loc.gov/resource/gdcmassbookdig.lettersofemilydi00dick/?st=gallery"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1894 first collected edition",
+        "firstPublisher": "Roberts Brothers, Boston",
+        "genreForm": "Selected correspondence, edited by Mabel Loomis Todd",
+        "language": "English"
+      },
+      "readingNote": "Read the Higginson letter from the recipient’s point of view. Imagine getting its question and the enclosed poems in the same envelope. Then ask how the note would sound if the poems had never been enclosed.",
+      "connections": "Use the letters alongside The Complete Poems to see that a poem can also be an individual message, with a recipient, occasion and sometimes a gift.",
+      "sources": [
+        {
+          "label": "Emily Dickinson Museum, the letters",
+          "url": "https://www.emilydickinsonmuseum.org/emily-dickinson/poetry/emily-dickinsons-letters/"
+        },
+        {
+          "label": "Higginson’s 1891 Atlantic Monthly account",
+          "url": "https://en.wikisource.org/wiki/Emily_Dickinson%27s_Letters"
+        },
+        {
+          "label": "Library of Congress, 1894 edition",
+          "url": "https://www.loc.gov/resource/gdcmassbookdig.lettersofemilydi00dick/?st=gallery"
+        },
+        {
+          "label": "Emily Dickinson Museum, poems sent with objects",
+          "url": "https://www.emilydickinsonmuseum.org/a-trinket-to-confer-dickinsons-poems-sent-with-objects/"
+        },
+        {
+          "label": "Emily Dickinson Museum, correspondence with Susan",
+          "url": "https://www.emilydickinsonmuseum.org/sue-forevermore/"
+        }
+      ]
+    }
+  },
+  "Libra": {
+    "synopsis": "A fictionalized Lee Harvey Oswald moves through a series of places where he hopes to find a role. In another strand, a retired intelligence analyst tries to write a secret history of the Kennedy assassination as documents keep arriving.",
+    "notes": [
+      {
+        "label": "A commission report from a used-book dealer",
+        "text": "DeLillo bought the Warren Commission material secondhand. Its abundance helped shape a novel in which the assigned historian has far more evidence than he can turn into a finished story.",
+        "source": {
+          "label": "The Washington Post, DeLillo on researching Libra",
+          "url": "https://www.washingtonpost.com/archive/lifestyle/1988/08/24/don-delillo-caught-in-historys-trap/48a5b0b1-8bd9-412f-8426-843a405896fe/"
+        }
+      }
+    ],
+    "quote": {
+      "text": "This was the year he rode the subway to the ends of the city, two hundred miles of track.",
+      "source": {
+        "label": "First chapter excerpt, Miami University bookstore",
+        "url": "https://campusstore.miamioh.edu/libra-delillo-don/bk/9780670823178"
+      },
+      "attribution": "Opening of “In the Bronx”"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1988",
+        "firstPublisher": "Viking",
+        "genreForm": "Historical fiction",
+        "language": "English"
+      },
+      "setting": "The Bronx, New Orleans, Dallas and other stops in the years before the Kennedy assassination",
+      "readingNote": "Follow what Nicholas Branch can verify and what he can only file away. The novel’s invented strands raise questions about causation. Read them as fiction, with an eye for what a character wants a piece of evidence to prove.",
+      "sources": [
+        {
+          "label": "First chapter excerpt, Miami University bookstore",
+          "url": "https://campusstore.miamioh.edu/libra-delillo-don/bk/9780670823178"
+        },
+        {
+          "label": "The Washington Post, DeLillo on researching Libra",
+          "url": "https://www.washingtonpost.com/archive/lifestyle/1988/08/24/don-delillo-caught-in-historys-trap/48a5b0b1-8bd9-412f-8426-843a405896fe/"
+        }
+      ]
+    }
+  },
+  "Mao II": {
+    "synopsis": "A reclusive novelist agrees to sit for a photographer. Soon his wish to stay out of sight collides with a plan to help a poet held hostage. The book asks who can command public attention once the novelist’s portrait leaves the room.",
+    "notes": [
+      {
+        "label": "A Warhol image on the jacket",
+        "text": "The original jacket uses a Warhol image of Mao. Its repetition makes a visual companion to a book about portraits: a face can become more recognizable and less particular every time it is reproduced.",
+        "source": {
+          "label": "Cambridge, Don DeLillo and the Myth of the Author-Recluse",
+          "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0021875899006301/resource/name/S002187589900630Xa.pdf#page=3"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Here they come, marching into American sunlight.",
+      "source": {
+        "label": "DeLillo bibliography, opening line",
+        "url": "https://www.perival.com/delillo/maoii.html"
+      },
+      "attribution": "Opening of the prologue"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1991",
+        "firstPublisher": "Viking",
+        "genreForm": "Literary fiction",
+        "language": "English"
+      },
+      "setting": "The United States and Europe, with Beirut becoming central to the story of a captive poet",
+      "readingNote": "Compare the mass wedding that opens the novel with the private portrait session. Count who can see the subject at each moment, then ask who gets to decide how the resulting image circulates.",
+      "sources": [
+        {
+          "label": "DeLillo bibliography, opening line",
+          "url": "https://www.perival.com/delillo/maoii.html"
+        },
+        {
+          "label": "Cambridge, Don DeLillo and the Myth of the Author-Recluse",
+          "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0021875899006301/resource/name/S002187589900630Xa.pdf#page=3"
+        }
+      ]
+    }
+  },
+  "The Sun Also Rises": {
+    "synopsis": "Jake Barnes and a circle of expatriates travel from Paris to Spain for fishing and the Pamplona fiesta. The trip gives their friendships and rivalries a public stage, while Jake’s narration often leaves his own feelings to be inferred.",
+    "notes": [
+      {
+        "label": "Six weeks in French notebooks",
+        "text": "Hemingway described the initial draft as a six-week sprint. A surviving notebook bears the working title Fiesta, which later appeared on the British edition.",
+        "source": {
+          "label": "National Archives, Hemingway’s Fiesta notebook",
+          "url": "https://www.archives.gov/press/press-releases/1999/nr99-88"
+        }
+      }
+    ],
+    "quote": {
+      "text": "Robert Cohn was once middleweight boxing champion of Princeton.",
+      "source": {
+        "label": "Project Gutenberg, 1926 text",
+        "url": "https://www.gutenberg.org/files/67138/67138-h/67138-h.htm"
+      },
+      "attribution": "Book One, Chapter I, opening sentence"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1926",
+        "firstPublisher": "Charles Scribner’s Sons",
+        "genreForm": "Modernist novel",
+        "language": "English"
+      },
+      "setting": "Paris and Spain in the 1920s",
+      "readingNote": "Take Jake’s first description of Robert Cohn as something Jake is doing. Watch which details he repeats and when his irony gets ahead of his evidence. On the trip to Spain, compare the ease of the fishing scenes with the conversations at the fiesta.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, 1926 text",
+          "url": "https://www.gutenberg.org/files/67138/67138-h/67138-h.htm"
+        },
+        {
+          "label": "National Archives, Hemingway’s Fiesta notebook",
+          "url": "https://www.archives.gov/press/press-releases/1999/nr99-88"
+        }
+      ]
+    }
+  },
+  "In Our Time": {
+    "synopsis": "Short stories of childhood, travel, work and strained relationships alternate with brief scenes of war and other public violence. Nick Adams appears at different points in his life, leaving readers to work out what the gaps between stories contain.",
+    "notes": [
+      {
+        "label": "Two books with nearly the same name",
+        "text": "The 1924 Three Mountains Press in our time was a small book of vignettes. The expanded 1925 American collection set short scenes among longer stories, including “Big Two-Hearted River.”",
+        "source": {
+          "label": "Cambridge Edition, early fiction publication history",
+          "url": "https://assets.cambridge.org/97805218/97358/frontmatter/9780521897358_frontmatter.pdf#page=13"
+        }
+      }
+    ],
+    "quote": {
+      "text": "The train went on up the track out of sight, around one of the hills of burnt timber.",
+      "source": {
+        "label": "1925 edition scan, Big Two-Hearted River",
+        "url": "https://en.wikisource.org/wiki/Page%3AErnest_Hemingway_-_In_Our_Time_%281925%29.pdf/185"
+      },
+      "attribution": "“Big Two-Hearted River,” Part I, opening sentence"
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1925",
+        "firstPublisher": "Boni & Liveright (expanded American collection)",
+        "genreForm": "Short-story collection with interchapters",
+        "language": "English"
+      },
+      "setting": "Northern Michigan, European wartime settings and other locations",
+      "readingNote": "Read one story together with the short chapter beside it. In “Big Two-Hearted River,” pay attention to the time Nick spends on a task and the places he decides to leave for another day.",
+      "sources": [
+        {
+          "label": "1925 edition scan, Big Two-Hearted River",
+          "url": "https://en.wikisource.org/wiki/Page%3AErnest_Hemingway_-_In_Our_Time_%281925%29.pdf/185"
+        },
+        {
+          "label": "Cambridge Edition, early fiction publication history",
+          "url": "https://assets.cambridge.org/97805218/97358/frontmatter/9780521897358_frontmatter.pdf#page=13"
         }
       ]
     }

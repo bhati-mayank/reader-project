@@ -337,19 +337,19 @@
         "name": "Emily Dickinson",
         "country": "United States",
         "region": "North America",
-        "biography": "American poet whose compressed lyrics explore death, nature, faith, perception, and the inner life.",
-        "literary_period": "19th- and 20th-century literature",
-        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
+        "biography": "Emily Dickinson grew up in Amherst, studied at Amherst Academy and attended Mount Holyoke Female Seminary. Her later life centered on the family Homestead and the household next door. Letters carried her poems well beyond both houses.",
+        "literary_period": "Nineteenth-century American poetry",
+        "literary_style": "Compressed lyric, hymn meters, slant rhyme and shifting syntax",
+        "influences": "Hymns, scripture, wide reading, correspondence and close observation of the natural world",
+        "major_themes": "Faith, death, friendship, privacy, nature and perception",
         "historical_context": "Her startling compression, slant rhyme, and unconventional punctuation became central to modern poetry.",
-        "why_they_matter": "Her startling compression, slant rhyme, and unconventional punctuation became central to modern poetry.",
-        "where_to_start": "The Complete Poems"
+        "why_they_matter": "Listen for a familiar hymn rhythm, then notice the word that strains it. Dickinson could use the sound of a congregational song to ask a question a congregation might find difficult to answer.",
+        "where_to_start": "Begin with The Complete Poems and follow a favorite poem into its manuscript or early edition. Read the Letters for her writing in conversation."
       },
       "books": [
         {
           "title": "The Complete Poems",
-          "description": "A broad gathering of Dickinson’s concise, formally adventurous poems about death, nature, faith, and perception.",
+          "description": "Nearly eighteen hundred poems survive in hand-sewn booklets, loose pages and letters. A fly can change what a deathbed scene means. A bird can make hope audible. The apparent smallness of an image often gives it room to do more than one thing.",
           "genres": [
             "Poetry"
           ],
@@ -357,12 +357,12 @@
             "Emotional"
           ],
           "content": {
-            "about": "A broad gathering of Dickinson’s concise, formally adventurous poems about death, nature, faith, and perception.",
+            "about": "Nearly eighteen hundred poems survive in hand-sewn booklets, loose pages and letters. A fly can change what a deathbed scene means. A bird can make hope audible. The apparent smallness of an image often gives it room to do more than one thing.",
             "story_behind": "Only a small number of Dickinson’s poems appeared during her lifetime; her family found a large body of poems after her death, and early editors altered their punctuation and form.",
-            "historical_context": "The work reflects its literary period and the social world in which Emily Dickinson wrote.",
+            "historical_context": "Written in nineteenth-century Amherst and gathered in posthumous editions.",
             "author_bio": "American poet whose compressed lyrics explore death, nature, faith, perception, and the inner life.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
+            "atmosphere": "Playful, spare and alert to sudden shifts in feeling.",
+            "pacing": "Read a few lyrics at a time, allowing a rereading for the changes in sound.",
             "difficulty": "Approachable; historical and cultural context can add depth.",
             "length": "Varies by edition."
           },
@@ -376,6 +376,21 @@
               "description": "Private lives meet wider social expectations and historical change."
             }
           ]
+        },
+        {
+          "title": "Letters of Emily Dickinson",
+          "description": "The surviving letters follow Dickinson from schooldays to her late years in Amherst. They address friends, relatives and literary correspondents in a voice that can move quickly from a practical message to a poem or a startling question.",
+          "genres": [
+            "Nonfiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "The surviving letters follow Dickinson from schooldays to her late years in Amherst. They address friends, relatives and literary correspondents in a voice that can move quickly from a practical message to a poem or a startling question.",
+            "story_behind": "Mabel Loomis Todd edited the first collection of letters for Roberts Brothers. The Library of Congress’s copy lets readers see how the nineteenth-century edition presented Dickinson’s voice.",
+            "historical_context": "Private correspondence from 1842 to 1886, first collected in 1894."
+          }
         }
       ]
     },
@@ -606,6 +621,36 @@
               "description": "Private lives meet wider social expectations and historical change."
             }
           ]
+        },
+        {
+          "title": "The Sun Also Rises",
+          "description": "Jake Barnes and a circle of expatriates travel from Paris to Spain for fishing and the Pamplona fiesta. The trip gives their friendships and rivalries a public stage, while Jake’s narration often leaves his own feelings to be inferred.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Jake Barnes and a circle of expatriates travel from Paris to Spain for fishing and the Pamplona fiesta. The trip gives their friendships and rivalries a public stage, while Jake’s narration often leaves his own feelings to be inferred.",
+            "story_behind": "Hemingway described the initial draft as a six-week sprint. A surviving notebook bears the working title Fiesta, which later appeared on the British edition.",
+            "historical_context": "Paris and Spain in the 1920s"
+          }
+        },
+        {
+          "title": "In Our Time",
+          "description": "Short stories of childhood, travel, work and strained relationships alternate with brief scenes of war and other public violence. Nick Adams appears at different points in his life, leaving readers to work out what the gaps between stories contain.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Short stories of childhood, travel, work and strained relationships alternate with brief scenes of war and other public violence. Nick Adams appears at different points in his life, leaving readers to work out what the gaps between stories contain.",
+            "story_behind": "The 1924 Three Mountains Press in our time was a small book of vignettes. The expanded 1925 American collection set short scenes among longer stories, including “Big Two-Hearted River.”",
+            "historical_context": "Northern Michigan, European wartime settings and other locations"
+          }
         }
       ]
     },

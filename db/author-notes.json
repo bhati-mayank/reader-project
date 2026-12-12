@@ -1987,6 +1987,14 @@
           {
             "title": "Underworld",
             "focus": "Follow one thing that people choose to keep and one they pay to have taken away. Both accumulate histories."
+          },
+          {
+            "title": "Libra",
+            "focus": "Follow what Nicholas Branch can verify and what he can only file away. The novel’s invented strands raise questions about causation. Read them as fiction, with an eye for what a character wants a piece of evidence to prove."
+          },
+          {
+            "title": "Mao II",
+            "focus": "Compare the mass wedding that opens the novel with the private portrait session. Count who can see the subject at each moment, then ask who gets to decide how the resulting image circulates."
           }
         ]
       },
@@ -5051,18 +5059,124 @@
     ]
   },
   "Emily Dickinson": {
-    "lifeNote": "American poet whose compressed lyrics explore death, nature, faith, perception, and the inner life. Only a small number of Dickinson’s poems appeared during her lifetime; her family found a large body of poems after her death, and early editors altered their punctuation and form.",
-    "influenceNote": "Her startling compression, slant rhyme, and unconventional punctuation became central to modern poetry.",
+    "lifeNote": "Emily Dickinson grew up in Amherst, studied at Amherst Academy and attended Mount Holyoke Female Seminary. Her later life centered on the family Homestead and the household next door. Letters carried her poems well beyond both houses.",
+    "influenceNote": "Listen for a familiar hymn rhythm, then notice the word that strains it. Dickinson could use the sound of a congregational song to ask a question a congregation might find difficult to answer.",
     "funFacts": [
       {
-        "kind": "A detail worth knowing",
-        "text": "Only a small number of Dickinson’s poems appeared during her lifetime; her family found a large body of poems after her death, and early editors altered their punctuation and form.",
+        "kind": "A herbarium before the poems",
+        "text": "As a young woman Dickinson assembled a herbarium that eventually held 424 plant specimens. The book gives readers a chance to see how carefully she arranged and labeled the things she collected.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.poetryfoundation.org/poets/emily-dickinson"
+          "label": "Poetry Foundation, Emily Dickinson 101",
+          "url": "https://www.poetryfoundation.org/articles/70260/emily-dickinson-101"
+        }
+      },
+      {
+        "kind": "She sewed her own books",
+        "text": "Dickinson copied poems into folded sheets and stitched them into forty manuscript booklets. Turn to a scan to see how the poems occupy the paper, where a line breaks and where an alternative word sits.",
+        "source": {
+          "label": "Harvard Library, Emily Dickinson Collection",
+          "url": "https://library.harvard.edu/collections/emily-dickinson-collection"
+        }
+      },
+      {
+        "kind": "A poem could arrive with a gift",
+        "text": "For a friend, a verse might accompany something from Dickinson’s garden or kitchen. The object shared the work of the poem, which could take its timing, joke or occasion from the gift.",
+        "source": {
+          "label": "Emily Dickinson Museum, poems sent with objects",
+          "url": "https://www.emilydickinsonmuseum.org/a-trinket-to-confer-dickinsons-poems-sent-with-objects/"
         }
       }
-    ]
+    ],
+    "born": "December 10, 1830, Amherst, Massachusetts. Died May 15, 1886, Amherst.",
+    "signatureThemes": [
+      "Faith and doubt",
+      "Attention to nature",
+      "Death and continuity",
+      "Friendship and distance",
+      "The right to privacy"
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Emily Elizabeth Dickinson",
+        "born": "December 10, 1830, Amherst, Massachusetts",
+        "died": "May 15, 1886, Amherst, Massachusetts",
+        "nationality": "American",
+        "education": "Amherst Academy and Mount Holyoke Female Seminary",
+        "knownFor": "Lyric poetry, manuscript booklets and correspondence"
+      },
+      "concepts": [
+        {
+          "term": "Hymn and slant rhyme",
+          "text": "A verse may set up a rhyme the ear almost recognizes. Try reading it aloud and asking what the near miss keeps open."
+        },
+        {
+          "term": "A manuscript can offer alternatives",
+          "text": "A variant written beside a line can leave two verbs or images available. Read the line each way before deciding which gives you the stronger poem."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Read a lyric for its sound, then read a letter for the intimacy or distance its recipient brings. Some poems traveled in the second form before they appeared in the first.",
+        "works": [
+          {
+            "title": "The Complete Poems",
+            "focus": "Try a poem in two editions and listen for the effect of a different pause or line ending."
+          },
+          {
+            "title": "Letters of Emily Dickinson",
+            "focus": "Look for the poems, jokes and ordinary transactions that travel inside a letter."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Readers who knew the poet",
+          "items": [
+            {
+              "label": "Susan Dickinson’s ear",
+              "text": "Susan received more than 250 poems and sometimes answered with detailed criticism. In an exchange about “Safe in their Alabaster Chambers,” she describes why one stanza’s light and motion miss the effect she hears in the opening.",
+              "source": {
+                "label": "Emily Dickinson Museum, correspondence with Susan",
+                "url": "https://www.emilydickinsonmuseum.org/sue-forevermore/"
+              }
+            },
+            {
+              "label": "A question sent to an editor",
+              "text": "After reading Thomas Wentworth Higginson’s advice to young writers in The Atlantic Monthly, Dickinson wrote directly to him and enclosed poems. The correspondence lasted long after that first request.",
+              "source": {
+                "label": "Emily Dickinson Museum, the letters",
+                "url": "https://www.emilydickinsonmuseum.org/emily-dickinson/poetry/emily-dickinsons-letters/"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Harvard Library, Emily Dickinson Collection",
+          "url": "https://library.harvard.edu/collections/emily-dickinson-collection"
+        },
+        {
+          "label": "Poetry Foundation, Emily Dickinson 101",
+          "url": "https://www.poetryfoundation.org/articles/70260/emily-dickinson-101"
+        },
+        {
+          "label": "Emily Dickinson Museum, publication history",
+          "url": "https://www.emilydickinsonmuseum.org/emily-dickinson/poetry/tips-for-reading/major-editions-of-dickinsons-writings/"
+        },
+        {
+          "label": "Emily Dickinson Museum, poems sent with objects",
+          "url": "https://www.emilydickinsonmuseum.org/a-trinket-to-confer-dickinsons-poems-sent-with-objects/"
+        },
+        {
+          "label": "Emily Dickinson Museum, correspondence with Susan",
+          "url": "https://www.emilydickinsonmuseum.org/sue-forevermore/"
+        },
+        {
+          "label": "Emily Dickinson Museum, the letters",
+          "url": "https://www.emilydickinsonmuseum.org/emily-dickinson/poetry/emily-dickinsons-letters/"
+        }
+      ]
+    }
   },
   "Henry James": {
     "lifeNote": "American-born novelist and critic who became a central figure in transatlantic fiction and psychological realism. James spent much of his adult life in Europe and became a British citizen near the end of his life; The Turn of the Screw still invites debate about what its narrator sees.",
@@ -5146,6 +5260,14 @@
           {
             "title": "For Whom the Bell Tolls",
             "focus": "A mission with a short timetable contains much longer memories. The shifts between planning and storytelling let different people reckon with the same war."
+          },
+          {
+            "title": "The Sun Also Rises",
+            "focus": "Take Jake’s first description of Robert Cohn as something Jake is doing. Watch which details he repeats and when his irony gets ahead of his evidence. On the trip to Spain, compare the ease of the fishing scenes with the conversations at the fiesta."
+          },
+          {
+            "title": "In Our Time",
+            "focus": "Read one story together with the short chapter beside it. In “Big Two-Hearted River,” pay attention to the time Nick spends on a task and the places he decides to leave for another day."
           }
         ]
       },
