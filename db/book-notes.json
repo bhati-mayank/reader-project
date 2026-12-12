@@ -48,7 +48,7 @@
     ]
   },
   "The Fifth Season": {
-    "synopsis": "On a continent battered by recurring climate catastrophe, a mother sets out to find her daughter. Her journey opens onto a world where the people most able to protect others are also the most feared.",
+    "synopsis": "In a world where earthquakes and long winters periodically bring civilization to the edge of collapse, Essun searches for her missing daughter after a continent-spanning disaster. Two other lives open onto the institutions that train people with the power to move stone and treat those same people as a threat.",
     "titleNote": {
       "text": "In the Stillness, a “fifth season” is the name for a civilization-scale disaster that disrupts the ordinary cycle of seasons. The title makes catastrophe feel like part of the world’s calendar—and its social order.",
       "source": {
@@ -57,27 +57,48 @@
       }
     },
     "quote": {
-      "text": "Let's start with the end of the world.",
-      "attribution": "Opening line"
+      "text": "This is the way the world ends.",
+      "attribution": "N. K. Jemisin, prologue",
+      "source": {
+        "label": "N. K. Jemisin, The Fifth Season",
+        "url": "https://nkjemisin.com/writing/the-fifth-season/"
+      }
     },
     "notes": [
       {
-        "label": "A trilogy with a record-breaking sweep",
-        "text": "The Fifth Season starts the Broken Earth trilogy. Each volume won the Hugo Award for Best Novel—three consecutive wins for Jemisin, a first in the award’s history.",
+        "label": "A woman walking with a mountain",
+        "text": "Jemisin dreamed about an angry woman walking straight toward her with a mountain floating behind her. After testing different voices and a preliminary story, she turned that image into the seed of a world shaped by tectonic upheaval.",
         "source": {
-          "label": "Jemisin’s official press kit",
-          "url": "https://nkjemisin.com/wp-content/uploads/2021/01/NK-Jemisin-Press-Kit-202101.pdf"
+          "label": "WIRED, interview with N. K. Jemisin",
+          "url": "https://www.wired.com/2016/06/wired-book-club-nk-jemisin/"
         }
-      },
-      {
-        "label": "The narrator breaks a convention",
-        "text": "Its shifts in point of view and person are deliberate pieces of the reading experience. The form asks readers to notice who gets to tell a story and who is treated as a threat."
-      },
-      {
-        "label": "A disaster story with a political spine",
-        "text": "Jemisin uses climate catastrophe to examine a society built around exploiting the people best equipped to survive it. That blend of speculative world-building and structural inequality helped reset expectations for contemporary epic fantasy."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "2015",
+        "firstPublisher": "Orbit Books",
+        "genreForm": "Science fantasy, Broken Earth, book 1",
+        "language": "English"
+      },
+      "setting": "The Stillness, a continent whose communities plan for years of darkness and scarcity",
+      "distinctiveForm": "Jemisin moves among three lives in different voices and uses second person for Essun. The arrangement changes which things the reader can understand from one chapter to the next.",
+      "readingNote": "Watch the practical details first. Who can enter a community, who has access to supplies and who is taught to fear their own abilities? The answers give the later revelations their force.",
+      "sources": [
+        {
+          "label": "WIRED, The Fifth Season reading group",
+          "url": "https://www.wired.com/2016/05/wired-book-club-may-2/"
+        },
+        {
+          "label": "WIRED, interview with N. K. Jemisin",
+          "url": "https://www.wired.com/2016/06/wired-book-club-nk-jemisin/"
+        },
+        {
+          "label": "N. K. Jemisin, The Fifth Season",
+          "url": "https://nkjemisin.com/writing/the-fifth-season/"
+        }
+      ]
+    }
   },
   "The Martian": {
     "synopsis": "After an evacuation leaves Mark Watney alone on Mars, he inventories the food, equipment and time his crew left behind. From Earth, the same emergency looks different. The people planning a rescue must make decisions about a man they can barely reach.",
@@ -20457,45 +20478,111 @@
     }
   },
   "Adventures of Huckleberry Finn": {
-    "synopsis": "Huck travels down the Mississippi with Jim, encountering a society whose laws and customs test his sense of right and wrong.",
+    "synopsis": "Huck Finn escapes an abusive father and travels down the Mississippi with Jim, a man escaping enslavement. On the raft they can help each other, but each landing brings them into contact with people and laws that endanger Jim’s freedom and teach Huck to distrust his own care for his friend.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "“Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
+        "label": "The missing half was in a steamer trunk",
+        "text": "The first half of Twain’s manuscript was missing for more than a century. It turned up in a steamer trunk in the attic of a granddaughter of James Fraser Gluck, the Buffalo collector who had sought the manuscript for the library.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Mark-Twain"
+          "label": "Buffalo & Erie County Public Library, the lost manuscript",
+          "url": "https://catalog.buffalolib.org/mark-twain-room/huck-finn-manuscript"
+        }
+      },
+      {
+        "label": "Someone sabotaged an illustration",
+        "text": "An unknown person altered an illustration of Silas Phelps to make it obscene. By the time a Chicago sales agent noticed, the publisher had printed about 3,000 sales prospectuses and sent at least 250 out. Rival publishers reportedly displayed copies in their offices.",
+        "source": {
+          "label": "University of Virginia Library, the defaced sales prospectus",
+          "url": "https://twain.lib.virginia.edu/huckfinn/hucprohp.html"
         }
       }
     ],
     "quote": {
-      "text": "You don’t know about me, without you have read a book by the name of The Adventures of Tom Sawyer.",
-      "attribution": "Opening line",
+      "text": "but that ain’t no matter.",
+      "attribution": "Mark Twain, chapter 1",
       "source": {
-        "label": "Public-domain text",
-        "url": "https://www.gutenberg.org/ebooks/76"
+        "label": "Project Gutenberg, Adventures of Huckleberry Finn",
+        "url": "https://www.gutenberg.org/files/76/76-h/76-h.htm"
       }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1884 (Britain and Canada); 1885 (United States)",
+        "firstPublisher": "Chatto & Windus, London; Dawson Brothers, Montreal; Charles L. Webster and Company, New York",
+        "genreForm": "Vernacular novel and river satire",
+        "language": "English"
+      },
+      "setting": "The Mississippi River and its towns in the antebellum United States",
+      "distinctiveForm": "Huck speaks in the first person. Twain gives several communities distinctive ways of speaking and lets remarks that Huck takes for common sense reveal what he has been taught.",
+      "readingNote": "Notice how often Jim has to decide whether it is safe to explain himself to Huck. The novel contests slavery while using racist language and conventions that have shaped debate over how to read it.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, Adventures of Huckleberry Finn",
+          "url": "https://www.gutenberg.org/files/76/76-h/76-h.htm"
+        },
+        {
+          "label": "Buffalo & Erie County Public Library, the lost manuscript",
+          "url": "https://catalog.buffalolib.org/mark-twain-room/huck-finn-manuscript"
+        },
+        {
+          "label": "University of Virginia Library, the defaced sales prospectus",
+          "url": "https://twain.lib.virginia.edu/huckfinn/hucprohp.html"
+        }
+      ]
     }
   },
   "The Adventures of Tom Sawyer": {
-    "synopsis": "Tom Sawyer turns boyhood in a Mississippi River town into a string of schemes, games, and unexpected danger.",
+    "synopsis": "Tom Sawyer turns chores, school and courtship into chances to impress other children. Then he and Huck witness a crime, and the rules of a made-up adventure stop being enough to decide what they owe the people around them.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "“Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
+        "label": "Three boys inside one",
+        "text": "In his preface Twain says he combined traits of three boys he had known to make Tom. He treats the result as a feat of composite architecture.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Mark-Twain"
+          "label": "Project Gutenberg, The Adventures of Tom Sawyer and Twain’s preface",
+          "url": "https://www.gutenberg.org/files/74/74-h/74-h.htm"
+        }
+      },
+      {
+        "label": "London saw Tom first",
+        "text": "Twain’s London publisher issued the novel roughly six months before its Hartford counterpart. Securing British copyright early was a precaution against unauthorized editions.",
+        "source": {
+          "label": "Museum of Modern Art archives, manuscript and publication history",
+          "url": "https://www.moma.org/momaorg/shared/pdfs/docs/press_archives/423/releases/MOMA_1938_0003_1938-01-14_38114-47c.pdf#page=1"
         }
       }
     ],
     "quote": {
-      "text": "“Tom!” No answer.",
-      "attribution": "Opening line",
+      "text": "Work consists of whatever a body is obliged to do",
+      "attribution": "Mark Twain, chapter 2",
       "source": {
-        "label": "Public-domain text",
-        "url": "https://www.gutenberg.org/ebooks/74"
+        "label": "PBS, the whitewashing scene from Tom Sawyer",
+        "url": "https://www.pbs.org/kenburns/mark-twain/tom-sawyer/"
       }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": "1876",
+        "firstPublisher": "Chatto & Windus, London; American Publishing Company, Hartford",
+        "genreForm": "Comic coming-of-age novel",
+        "language": "English"
+      },
+      "setting": "St. Petersburg, a fictional Missouri river town modeled on Hannibal",
+      "distinctiveForm": "The narrator moves between a child’s sense of high drama and an adult’s eye for what the child has misunderstood.",
+      "readingNote": "Read the whitewashing scene beside Tom’s later decisions about what he has witnessed. Both depend on his ability to control what other people know.",
+      "sources": [
+        {
+          "label": "PBS, the whitewashing scene from Tom Sawyer",
+          "url": "https://www.pbs.org/kenburns/mark-twain/tom-sawyer/"
+        },
+        {
+          "label": "Project Gutenberg, The Adventures of Tom Sawyer and Twain’s preface",
+          "url": "https://www.gutenberg.org/files/74/74-h/74-h.htm"
+        },
+        {
+          "label": "Museum of Modern Art archives, manuscript and publication history",
+          "url": "https://www.moma.org/momaorg/shared/pdfs/docs/press_archives/423/releases/MOMA_1938_0003_1938-01-14_38114-47c.pdf#page=1"
+        }
+      ]
     }
   },
   "Leaves of Grass": {
@@ -27846,6 +27933,336 @@
         {
           "label": "Library of Congress, 1852 first edition facsimile",
           "url": "https://www.loc.gov/item/07003867/"
+        }
+      ]
+    }
+  },
+  "The Obelisk Gate": {
+    "synopsis": "As the new Season deepens, Essun shelters with a community in a vast underground geode. Her daughter Nassun meets people who offer a different account of what an orogene can become. Each learns that surviving a disaster means making decisions about who gets protected and who is asked to pay for it.",
+    "quote": {
+      "text": "Hmm. No. I’m telling this wrong.",
+      "attribution": "N. K. Jemisin, prologue",
+      "source": {
+        "label": "SuperSummary, published opening of The Obelisk Gate",
+        "url": "https://www.supersummary.com/the-obelisk-gate/important-quotes/"
+      }
+    },
+    "notes": [
+      {
+        "label": "The sequel sent Jemisin back to a lost chapter",
+        "text": "When she was revising The Obelisk Gate, Jemisin posted an entire discarded Fifth Season chapter written from Alabaster’s point of view. She explained that she removed it to keep the first book centered on Essun. Reading the draft shows how much a change in narrator can give away.",
+        "source": {
+          "label": "N. K. Jemisin, revision notes and a deleted Fifth Season chapter",
+          "url": "https://nkjemisin.com/2015/11/tfs-snippet/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "2016",
+        "firstPublisher": "Orbit Books",
+        "genreForm": "Science fantasy, Broken Earth, book 2",
+        "language": "English"
+      },
+      "setting": "The underground community of Castrima and Nassun’s route through the Stillness",
+      "distinctiveForm": "Essun’s second-person narrative alternates with Nassun’s story in the third person. The novel can show their different relations to authority even when mother and daughter cannot see one another’s choices.",
+      "readingNote": "Compare who gives Essun information with who offers Nassun protection. Notice the moments when kindness, training and control come from the same person.",
+      "sources": [
+        {
+          "label": "SuperSummary, published opening of The Obelisk Gate",
+          "url": "https://www.supersummary.com/the-obelisk-gate/important-quotes/"
+        },
+        {
+          "label": "N. K. Jemisin, revision notes and a deleted Fifth Season chapter",
+          "url": "https://nkjemisin.com/2015/11/tfs-snippet/"
+        }
+      ]
+    }
+  },
+  "The Stone Sky": {
+    "synopsis": "Essun and Nassun move toward a confrontation over what to do with a damaged world. Their journeys are intercut with the account of an ancient civilization whose achievements depended on force and extraction. As the old story becomes clearer, mother and daughter have to decide what kind of future they are willing to save.",
+    "quote": {
+      "text": "When we say that the world has ended, remember—it is usually a lie.",
+      "attribution": "N. K. Jemisin, prologue",
+      "source": {
+        "label": "University of Manchester research repository, excerpt from The Stone Sky",
+        "url": "https://pure.manchester.ac.uk/ws/portalfiles/portal/328566720/FULL_TEXT.PDF#page=121"
+      }
+    },
+    "notes": [
+      {
+        "label": "A third rocket completed the trilogy",
+        "text": "When The Stone Sky won the 2018 Best Novel Hugo, Jemisin became the first author to win that award three years running. Each of the three winners belonged to the same trilogy.",
+        "source": {
+          "label": "The New Yorker, N. K. Jemisin’s Dream Worlds",
+          "url": "https://www.newyorker.com/magazine/2020/01/27/nk-jemisins-dream-worlds"
+        }
+      },
+      {
+        "label": "The obelisks were in plain sight all along",
+        "text": "A study of the trilogy’s chronology traces the obelisks from apparently unexplained background objects in book one to a means of connecting different periods of the planet’s history. The final book lets readers see how their significance was staged over three volumes.",
+        "source": {
+          "label": "University of Birmingham, time and the obelisks in Broken Earth",
+          "url": "https://etheses.bham.ac.uk/id/eprint/13395/12/Katz2023PhD.pdf#page=155"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "2017",
+        "firstPublisher": "Orbit Books",
+        "genreForm": "Science fantasy, Broken Earth, book 3",
+        "language": "English"
+      },
+      "setting": "The Stillness during the Season and the ancient empire of Syl Anagist",
+      "distinctiveForm": "A long historical strand changes the scale of the novel, placing the choices of one family beside events that altered the entire planet.",
+      "readingNote": "Pay attention to the shift in voice when the novel goes back to Syl Anagist. The history makes the inherited names for people and powers harder to take at face value.",
+      "sources": [
+        {
+          "label": "University of Manchester research repository, excerpt from The Stone Sky",
+          "url": "https://pure.manchester.ac.uk/ws/portalfiles/portal/328566720/FULL_TEXT.PDF#page=121"
+        },
+        {
+          "label": "The New Yorker, N. K. Jemisin’s Dream Worlds",
+          "url": "https://www.newyorker.com/magazine/2020/01/27/nk-jemisins-dream-worlds"
+        },
+        {
+          "label": "University of Birmingham, time and the obelisks in Broken Earth",
+          "url": "https://etheses.bham.ac.uk/id/eprint/13395/12/Katz2023PhD.pdf#page=155"
+        },
+        {
+          "label": "Orbit Books, The Stone Sky",
+          "url": "https://www.orbit-books.co.uk/titles/n-k-jemisin/the-stone-sky/9780356508689/"
+        },
+        {
+          "label": "World Science Fiction Society, 2018 Hugo Awards",
+          "url": "https://www.thehugoawards.org/hugo-history/2018-hugo-awards/"
+        }
+      ]
+    }
+  },
+  "The Hundred Thousand Kingdoms": {
+    "synopsis": "Yeine Darr is called to the floating city of Sky after her mother’s death and named a possible successor to the empire. Her new relatives expect her to play their game of inheritance, while the gods bound to serve the ruling family offer dangerous ways to find out what happened to her mother.",
+    "quote": {
+      "text": "I am not as I once was.",
+      "attribution": "N. K. Jemisin, chapter 1",
+      "source": {
+        "label": "SFRA Review, a reading of the novel’s opening",
+        "url": "https://sfrareview.org/2021/07/19/not-every-god-theosis-and-the-hundred-thousand-kingdoms/"
+      }
+    },
+    "notes": [
+      {
+        "label": "She made an outline out of an old novel",
+        "text": "Jemisin said she treated her earlier version as an unusually detailed outline and rewrote the book. She tried out voices, points of view and tones in test chapters before committing to the new version.",
+        "source": {
+          "label": "Science Fiction and Fantasy Writers Association, Jemisin on rewriting her debut",
+          "url": "https://sfwa.org/2011/06/28/nebula-awards-2010-interview-n-k-jemisin/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "2010",
+        "firstPublisher": "Orbit Books",
+        "genreForm": "Epic fantasy, Inheritance Trilogy, book 1",
+        "language": "English"
+      },
+      "setting": "Sky, the floating capital of the Arameri empire",
+      "distinctiveForm": "Yeine tells her story with interruptions, jumps and self-corrections. Her way of remembering challenges the family’s polished account of its right to rule.",
+      "readingNote": "Keep asking who can issue an order and who has to obey it. The rules that bind the gods offer a concrete way to read the court’s claim to civilization.",
+      "sources": [
+        {
+          "label": "SFRA Review, a reading of the novel’s opening",
+          "url": "https://sfrareview.org/2021/07/19/not-every-god-theosis-and-the-hundred-thousand-kingdoms/"
+        },
+        {
+          "label": "Science Fiction and Fantasy Writers Association, Jemisin on rewriting her debut",
+          "url": "https://sfwa.org/2011/06/28/nebula-awards-2010-interview-n-k-jemisin/"
+        }
+      ]
+    }
+  },
+  "The City We Became": {
+    "synopsis": "When New York comes alive, people across its five boroughs begin to embody the places where they live. A presence in white uses the city’s own prejudices and rivalries against them. To find the missing avatar of the city as a whole, the boroughs have to learn to recognize one another.",
+    "quote": {
+      "text": "I sing the city.",
+      "attribution": "N. K. Jemisin, prologue",
+      "source": {
+        "label": "Reactor, Writing the Song of a City",
+        "url": "https://reactormag.com/hugo-spotlight-the-city-we-became-by-nk-jemisin/"
+      }
+    },
+    "notes": [
+      {
+        "label": "A short story became the prologue",
+        "text": "The City Born Great appeared on Tor.com in 2016. Jemisin reworked that story of New York’s birth into the prologue of a novel that gives the rest of the city a much larger role.",
+        "source": {
+          "label": "Reactor, the original 2016 story",
+          "url": "https://reactormag.com/the-city-born-great//"
+        }
+      },
+      {
+        "label": "Who gets to face the monster?",
+        "text": "Jemisin drew on the horror associated with H. P. Lovecraft and put a different group of New Yorkers in charge of defending the city. Her interview discusses how both the strange antagonist and the people confronting it grow out of the city’s own history.",
+        "source": {
+          "label": "Milkweed Editions, Jemisin on The City We Became",
+          "url": "https://milkweed.org/between-the-covers/nk-jemisin-the-city-we-became"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "2020",
+        "firstPublisher": "Orbit Books",
+        "genreForm": "Urban fantasy, Great Cities, book 1",
+        "language": "English"
+      },
+      "setting": "Contemporary New York City and the five boroughs",
+      "distinctiveForm": "The novel hands the story between boroughs whose inhabitants hear and recognize different things. Street art, music and local landmarks become ways of reaching one another.",
+      "readingNote": "Listen for what each character notices first about their borough. The city’s competing voices make its cooperation more difficult and more interesting.",
+      "sources": [
+        {
+          "label": "Reactor, Writing the Song of a City",
+          "url": "https://reactormag.com/hugo-spotlight-the-city-we-became-by-nk-jemisin/"
+        },
+        {
+          "label": "Reactor, the original 2016 story",
+          "url": "https://reactormag.com/the-city-born-great//"
+        },
+        {
+          "label": "Milkweed Editions, Jemisin on The City We Became",
+          "url": "https://milkweed.org/between-the-covers/nk-jemisin-the-city-we-became"
+        }
+      ]
+    }
+  },
+  "Life on the Mississippi": {
+    "synopsis": "Twain recounts his apprenticeship on a Mississippi steamboat, when a slight change in the water could tell a pilot where a sandbar had moved. Years later he returns as a passenger and tries to reconcile his professional memory with a river transformed by the Civil War and by new transport and trade.",
+    "quote": {
+      "text": "The face of the water, in time, became a wonderful book",
+      "attribution": "Mark Twain, chapter 9, ‘Continued Perplexities’",
+      "source": {
+        "label": "Project Gutenberg, Life on the Mississippi",
+        "url": "https://www.gutenberg.org/files/245/245-h/245-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "He went back to see what memory had missed",
+        "text": "Seven pieces about learning to pilot ran in The Atlantic in 1875. Twain returned to the river in 1882 to collect material for the expanded book, where the aging traveler can test his earlier recollections against the altered waterway.",
+        "source": {
+          "label": "Center for Mark Twain Studies, Life on the Mississippi",
+          "url": "https://marktwainstudies.com/life-on-the-mississippi/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1883",
+        "firstPublisher": "James R. Osgood and Company, Boston; Chatto & Windus, London",
+        "genreForm": "Memoir and travel writing",
+        "language": "English"
+      },
+      "setting": "The Mississippi River before the Civil War and on Twain’s 1882 return journey",
+      "distinctiveForm": "Episodes from Twain’s pilot training sit alongside stories, observations and local histories collected on the return trip. The river he remembers and the one he revisits require different kinds of attention.",
+      "readingNote": "Read the passage about seeing danger in a beautiful sunset next to the later travel observations. Both ask what new knowledge lets a person see and what it makes harder to enjoy.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, Life on the Mississippi",
+          "url": "https://www.gutenberg.org/files/245/245-h/245-h.htm"
+        },
+        {
+          "label": "Center for Mark Twain Studies, Life on the Mississippi",
+          "url": "https://marktwainstudies.com/life-on-the-mississippi/"
+        }
+      ]
+    }
+  },
+  "A Connecticut Yankee in King Arthur’s Court": {
+    "synopsis": "A blow sends Hartford mechanic Hank Morgan to the age of King Arthur. He survives by exploiting a difference in knowledge, then sets about installing the tools and institutions he thinks will improve the kingdom. The people he hopes to modernize have their own commitments and ways of using power.",
+    "quote": {
+      "text": "I am an American. I was born and reared in Hartford, in the State of Connecticut",
+      "attribution": "Mark Twain, ‘The Stranger’s History’",
+      "source": {
+        "label": "Project Gutenberg, A Connecticut Yankee in King Arthur’s Court",
+        "url": "https://www.gutenberg.org/files/86/86-h/86-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "The practical problem of knightly armor",
+        "text": "In a notebook entry Twain imagined a knight in armor struggling to scratch an itch and dealing with the heat of a suit of metal. The ordinary discomforts supplied material for his collision between chivalry and a mechanic’s sense of how things work.",
+        "source": {
+          "label": "University of Virginia Library, Writing Connecticut Yankee",
+          "url": "https://twain.lib.virginia.edu/yankee/cycomphp.html"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1889",
+        "firstPublisher": "Charles L. Webster and Company, New York; Chatto & Windus, London",
+        "genreForm": "Time-travel satire",
+        "language": "English"
+      },
+      "setting": "Arthurian Britain seen through the eyes of a nineteenth-century American mechanic",
+      "distinctiveForm": "A visitor tells his story inside a frame narrative. The collision of Hank’s industrial vocabulary with chivalric conventions drives the comedy and gives his own claims a distinct period accent.",
+      "readingNote": "Follow Hank’s claim to speak for progress as his power grows. His ingenuity and his right to put it to use are separate questions the novel keeps raising.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, A Connecticut Yankee in King Arthur’s Court",
+          "url": "https://www.gutenberg.org/files/86/86-h/86-h.htm"
+        },
+        {
+          "label": "University of Virginia Library, Writing Connecticut Yankee",
+          "url": "https://twain.lib.virginia.edu/yankee/cycomphp.html"
+        }
+      ]
+    }
+  },
+  "Pudd’nhead Wilson": {
+    "synopsis": "In a Missouri river town, an enslaved mother named Roxy switches two infants who look alike to spare her own son from being sold. Years later a killing tests the town’s confidence in family names and reputations, and a lawyer dismissed as a fool has evidence the town has overlooked.",
+    "quote": {
+      "text": "Training is everything. The peach was once a bitter almond",
+      "attribution": "Mark Twain, chapter 5 epigraph, ‘Pudd’nhead Wilson’s Calendar’",
+      "source": {
+        "label": "Project Gutenberg, Pudd’nhead Wilson",
+        "url": "https://www.gutenberg.org/files/102/102-h/102-h.htm"
+      }
+    },
+    "notes": [
+      {
+        "label": "The farce Twain split in two",
+        "text": "Twain started with a comedy about conjoined twins. As Roxy and a lawyer named Wilson took over the story, he separated their tragedy from the comic plot. The American first edition published the two works together.",
+        "source": {
+          "label": "University of Virginia Library, Pudd’nhead Wilson sources",
+          "url": "https://twain.lib.virginia.edu/wilson/pwsrcs.html"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1894 (book edition, after magazine serialization)",
+        "firstPublisher": "Chatto & Windus, London; American Publishing Company, Hartford",
+        "genreForm": "Crime novel and social satire",
+        "language": "English"
+      },
+      "setting": "Dawson’s Landing, a fictional Missouri town before the Civil War",
+      "distinctiveForm": "An exchange of identities intersects with a courtroom plot. Epigraphs from Wilson’s calendar set terse jokes against the town’s confidence in what it thinks it knows.",
+      "readingNote": "Watch which kinds of proof the townspeople accept. The fingerprint plot exposes one set of false assumptions while leaving the laws that made the switch so consequential in plain view.",
+      "sources": [
+        {
+          "label": "Project Gutenberg, Pudd’nhead Wilson",
+          "url": "https://www.gutenberg.org/files/102/102-h/102-h.htm"
+        },
+        {
+          "label": "University of Virginia Library, Pudd’nhead Wilson sources",
+          "url": "https://twain.lib.virginia.edu/wilson/pwsrcs.html"
+        },
+        {
+          "label": "University of Virginia Library, Pudd’nhead Wilson publication",
+          "url": "https://twain.lib.virginia.edu/wilson/pwhompg.html"
         }
       ]
     }

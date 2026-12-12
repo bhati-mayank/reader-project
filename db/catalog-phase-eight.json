@@ -390,19 +390,19 @@
         "name": "Mark Twain",
         "country": "United States",
         "region": "North America",
-        "biography": "American novelist, humorist, lecturer, and travel writer whose work drew on the Mississippi River and vernacular speech.",
-        "literary_period": "19th- and 20th-century literature",
-        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
-        "historical_context": "Twain helped make regional American speech and humor central to the novel, while his best-known books confront race and freedom.",
-        "why_they_matter": "Twain helped make regional American speech and humor central to the novel, while his best-known books confront race and freedom.",
+        "biography": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction.",
+        "literary_period": "Nineteenth-century American realism and the Gilded Age",
+        "literary_style": "Vernacular narrators, elaborate deadpan, travel observation and satire built on discrepancies between how people speak and what they do.",
+        "influences": "Mississippi steamboat work, Western journalism, oral storytelling and antebellum Missouri.",
+        "major_themes": "Slavery and freedom, public conscience, technological authority and the treachery of memory.",
+        "historical_context": "Twain grew up in a slave state and published his river novels after the Civil War and Reconstruction. His later satire also took on the certainties of industrial progress and overseas empire.",
+        "why_they_matter": "Twain uses local speech and habits of storytelling to make institutions audible through the people who live inside them.",
         "where_to_start": "Adventures of Huckleberry Finn"
       },
       "books": [
         {
           "title": "Adventures of Huckleberry Finn",
-          "description": "Huck travels down the Mississippi with Jim, encountering a society whose laws and customs test his sense of right and wrong.",
+          "description": "Huck Finn escapes an abusive father and travels down the Mississippi with Jim, a man escaping enslavement. On the raft they can help each other, but each landing brings them into contact with people and laws that endanger Jim’s freedom and teach Huck to distrust his own care for his friend.",
           "genres": [
             "Literary Fiction"
           ],
@@ -410,29 +410,28 @@
             "Emotional"
           ],
           "content": {
-            "about": "Huck travels down the Mississippi with Jim, encountering a society whose laws and customs test his sense of right and wrong.",
-            "story_behind": "“Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
-            "historical_context": "The work reflects its literary period and the social world in which Mark Twain wrote.",
-            "author_bio": "American novelist, humorist, lecturer, and travel writer whose work drew on the Mississippi River and vernacular speech.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "about": "Huck Finn escapes an abusive father and travels down the Mississippi with Jim, a man escaping enslavement. On the raft they can help each other, but each landing brings them into contact with people and laws that endanger Jim’s freedom and teach Huck to distrust his own care for his friend.",
+            "story_behind": "The first half of Twain’s manuscript was missing for more than a century. It turned up in a steamer trunk in the attic of a granddaughter of James Fraser Gluck, the Buffalo collector who had sought the manuscript for the library.",
+            "historical_context": "The Mississippi River and its towns in the antebellum United States",
+            "author_bio": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction.",
+            "atmosphere": "Huck speaks in the first person. Twain gives several communities distinctive ways of speaking and lets remarks that Huck takes for common sense reveal what he has been taught.",
+            "pacing": "Notice how often Jim has to decide whether it is safe to explain himself to Huck. The novel contests slavery while using racist language and conventions that have shaped debate over how to read it.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Conscience under slavery",
+              "description": "Huck feels guilty for helping Jim because the people he trusts have taught him to confuse a law with a moral obligation."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Raft and shore",
+              "description": "Life on the water gives Huck and Jim room to talk. The institutions they meet on land repeatedly constrain what they can say and do."
             }
           ]
         },
         {
           "title": "The Adventures of Tom Sawyer",
-          "description": "Tom Sawyer turns boyhood in a Mississippi River town into a string of schemes, games, and unexpected danger.",
+          "description": "Tom Sawyer turns chores, school and courtship into chances to impress other children. Then he and Huck witness a crime, and the rules of a made-up adventure stop being enough to decide what they owe the people around them.",
           "genres": [
             "Literary Fiction"
           ],
@@ -440,23 +439,112 @@
             "Emotional"
           ],
           "content": {
-            "about": "Tom Sawyer turns boyhood in a Mississippi River town into a string of schemes, games, and unexpected danger.",
-            "story_behind": "“Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
-            "historical_context": "The work reflects its literary period and the social world in which Mark Twain wrote.",
-            "author_bio": "American novelist, humorist, lecturer, and travel writer whose work drew on the Mississippi River and vernacular speech.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
+            "about": "Tom Sawyer turns chores, school and courtship into chances to impress other children. Then he and Huck witness a crime, and the rules of a made-up adventure stop being enough to decide what they owe the people around them.",
+            "story_behind": "In his preface Twain says he combined traits of three boys he had known to make Tom. He treats the result as a feat of composite architecture.",
+            "historical_context": "St. Petersburg, a fictional Missouri river town modeled on Hannibal",
+            "author_bio": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction.",
+            "atmosphere": "The narrator moves between a child’s sense of high drama and an adult’s eye for what the child has misunderstood.",
+            "pacing": "Read the whitewashing scene beside Tom’s later decisions about what he has witnessed. Both depend on his ability to control what other people know.",
             "length": "Varies by edition."
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "The value of a chore",
+              "description": "Tom makes a job desirable by turning access to the fence into a privilege."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Play and responsibility",
+              "description": "Tom is adept at making a game out of ordinary life. The things he witnesses eventually demand that he act outside the game."
+            }
+          ]
+        },
+        {
+          "title": "Life on the Mississippi",
+          "description": "Twain recounts his apprenticeship on a Mississippi steamboat, when a slight change in the water could tell a pilot where a sandbar had moved. Years later he returns as a passenger and tries to reconcile his professional memory with a river transformed by the Civil War and by new transport and trade.",
+          "genres": [
+            "Memoir",
+            "Travel Writing"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Twain recounts his apprenticeship on a Mississippi steamboat, when a slight change in the water could tell a pilot where a sandbar had moved. Years later he returns as a passenger and tries to reconcile his professional memory with a river transformed by the Civil War and by new transport and trade.",
+            "story_behind": "Seven pieces about learning to pilot ran in The Atlantic in 1875. Twain returned to the river in 1882 to collect material for the expanded book, where the aging traveler can test his earlier recollections against the altered waterway.",
+            "historical_context": "The Mississippi River before the Civil War and on Twain’s 1882 return journey",
+            "atmosphere": "Episodes from Twain’s pilot training sit alongside stories, observations and local histories collected on the return trip. The river he remembers and the one he revisits require different kinds of attention.",
+            "pacing": "Read the passage about seeing danger in a beautiful sunset next to the later travel observations. Both ask what new knowledge lets a person see and what it makes harder to enjoy.",
+            "length": "Varies by edition.",
+            "author_bio": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction."
+          },
+          "themes": [
+            {
+              "theme": "Knowledge as a trade",
+              "description": "Learning to read water means memorizing channels, judging how marks will move and accepting responsibility for other people’s lives."
+            },
+            {
+              "theme": "Memory and change",
+              "description": "The adult writer brings his memories of the steamboat economy back to a river that has outlasted much of it."
+            }
+          ]
+        },
+        {
+          "title": "A Connecticut Yankee in King Arthur’s Court",
+          "description": "A blow sends Hartford mechanic Hank Morgan to the age of King Arthur. He survives by exploiting a difference in knowledge, then sets about installing the tools and institutions he thinks will improve the kingdom. The people he hopes to modernize have their own commitments and ways of using power.",
+          "genres": [
+            "Fantasy",
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A blow sends Hartford mechanic Hank Morgan to the age of King Arthur. He survives by exploiting a difference in knowledge, then sets about installing the tools and institutions he thinks will improve the kingdom. The people he hopes to modernize have their own commitments and ways of using power.",
+            "story_behind": "In a notebook entry Twain imagined a knight in armor struggling to scratch an itch and dealing with the heat of a suit of metal. The ordinary discomforts supplied material for his collision between chivalry and a mechanic’s sense of how things work.",
+            "historical_context": "Arthurian Britain seen through the eyes of a nineteenth-century American mechanic",
+            "atmosphere": "A visitor tells his story inside a frame narrative. The collision of Hank’s industrial vocabulary with chivalric conventions drives the comedy and gives his own claims a distinct period accent.",
+            "pacing": "Follow Hank’s claim to speak for progress as his power grows. His ingenuity and his right to put it to use are separate questions the novel keeps raising.",
+            "length": "Varies by edition.",
+            "author_bio": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction."
+          },
+          "themes": [
+            {
+              "theme": "Who decides what counts as progress?",
+              "description": "Hank sees opportunities for practical reform and assumes that expertise entitles him to implement his plans."
+            },
+            {
+              "theme": "Technology and coercion",
+              "description": "The machinery that lets Hank transform daily life also expands his capacity to impose his decisions."
+            }
+          ]
+        },
+        {
+          "title": "Pudd’nhead Wilson",
+          "description": "In a Missouri river town, an enslaved mother named Roxy switches two infants who look alike to spare her own son from being sold. Years later a killing tests the town’s confidence in family names and reputations, and a lawyer dismissed as a fool has evidence the town has overlooked.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "In a Missouri river town, an enslaved mother named Roxy switches two infants who look alike to spare her own son from being sold. Years later a killing tests the town’s confidence in family names and reputations, and a lawyer dismissed as a fool has evidence the town has overlooked.",
+            "story_behind": "Twain started with a comedy about conjoined twins. As Roxy and a lawyer named Wilson took over the story, he separated their tragedy from the comic plot. The American first edition published the two works together.",
+            "historical_context": "Dawson’s Landing, a fictional Missouri town before the Civil War",
+            "atmosphere": "An exchange of identities intersects with a courtroom plot. Epigraphs from Wilson’s calendar set terse jokes against the town’s confidence in what it thinks it knows.",
+            "pacing": "Watch which kinds of proof the townspeople accept. The fingerprint plot exposes one set of false assumptions while leaving the laws that made the switch so consequential in plain view.",
+            "length": "Varies by edition.",
+            "author_bio": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction."
+          },
+          "themes": [
+            {
+              "theme": "Race and legal status",
+              "description": "The infants’ resemblance puts pressure on a system that assigns different rights at birth."
+            },
+            {
+              "theme": "Evidence and reputation",
+              "description": "The townspeople dismiss Wilson’s collecting until it offers an answer their assumptions never could."
             }
           ]
         }
@@ -2248,6 +2336,172 @@
             {
               "theme": "Who gets to corroborate a vision?",
               "description": "The unstable relationship between investigator and narrator puts the idea of a second witness under strain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": {
+        "name": "N.K. Jemisin",
+        "country": "United States",
+        "region": "North America",
+        "biography": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility.",
+        "literary_period": "Contemporary American speculative fiction",
+        "literary_style": "Multiple narrators, shifts in person and chronology, and carefully worked-out relationships between physical environments and institutions.",
+        "influences": "Geology, mythology, American urban life, psychology and the traditions of speculative fiction she revisits in her interviews.",
+        "major_themes": "Disaster and survival, power and belonging, family, colonial extraction and the authority to tell history.",
+        "historical_context": "Jemisin’s Broken Earth trilogy appeared from 2015 to 2017. It made her the first author to win three consecutive Best Novel Hugos. She received a 2020 MacArthur Fellowship.",
+        "why_they_matter": "Her novels make a society’s rules visible through the characters who learn, enforce or challenge them.",
+        "where_to_start": "The Fifth Season"
+      },
+      "books": [
+        {
+          "title": "The Fifth Season",
+          "description": "In a world where earthquakes and long winters periodically bring civilization to the edge of collapse, Essun searches for her missing daughter after a continent-spanning disaster. Two other lives open onto the institutions that train people with the power to move stone and treat those same people as a threat.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "In a world where earthquakes and long winters periodically bring civilization to the edge of collapse, Essun searches for her missing daughter after a continent-spanning disaster. Two other lives open onto the institutions that train people with the power to move stone and treat those same people as a threat.",
+            "story_behind": "Jemisin dreamed about an angry woman walking straight toward her with a mountain floating behind her. After testing different voices and a preliminary story, she turned that image into the seed of a world shaped by tectonic upheaval.",
+            "historical_context": "The Stillness, a continent whose communities plan for years of darkness and scarcity",
+            "atmosphere": "Jemisin moves among three lives in different voices and uses second person for Essun. The arrangement changes which things the reader can understand from one chapter to the next.",
+            "pacing": "Watch the practical details first. Who can enter a community, who has access to supplies and who is taught to fear their own abilities? The answers give the later revelations their force.",
+            "length": "Varies by edition.",
+            "author_bio": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility."
+          },
+          "themes": [
+            {
+              "theme": "Knowledge under coercion",
+              "description": "The Fulcrum trains orogenes to manage forces their society depends on while restricting their lives and choices."
+            },
+            {
+              "theme": "Survival as a social institution",
+              "description": "The practices that keep settlements alive also determine whom they can afford, or are willing, to see as disposable."
+            }
+          ]
+        },
+        {
+          "title": "The Obelisk Gate",
+          "description": "As the new Season deepens, Essun shelters with a community in a vast underground geode. Her daughter Nassun meets people who offer a different account of what an orogene can become. Each learns that surviving a disaster means making decisions about who gets protected and who is asked to pay for it.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "As the new Season deepens, Essun shelters with a community in a vast underground geode. Her daughter Nassun meets people who offer a different account of what an orogene can become. Each learns that surviving a disaster means making decisions about who gets protected and who is asked to pay for it.",
+            "story_behind": "When she was revising The Obelisk Gate, Jemisin posted an entire discarded Fifth Season chapter written from Alabaster’s point of view. She explained that she removed it to keep the first book centered on Essun. Reading the draft shows how much a change in narrator can give away.",
+            "historical_context": "The underground community of Castrima and Nassun’s route through the Stillness",
+            "atmosphere": "Essun’s second-person narrative alternates with Nassun’s story in the third person. The novel can show their different relations to authority even when mother and daughter cannot see one another’s choices.",
+            "pacing": "Compare who gives Essun information with who offers Nassun protection. Notice the moments when kindness, training and control come from the same person.",
+            "length": "Varies by edition.",
+            "author_bio": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility."
+          },
+          "themes": [
+            {
+              "theme": "Shelter and belonging",
+              "description": "Castrima makes orogenes integral to the community’s survival. That dependence does not settle who has the right to decide its future."
+            },
+            {
+              "theme": "Children and the people who teach them",
+              "description": "Nassun must interpret the costs of the different forms of attention and instruction adults offer her."
+            }
+          ]
+        },
+        {
+          "title": "The Stone Sky",
+          "description": "Essun and Nassun move toward a confrontation over what to do with a damaged world. Their journeys are intercut with the account of an ancient civilization whose achievements depended on force and extraction. As the old story becomes clearer, mother and daughter have to decide what kind of future they are willing to save.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Essun and Nassun move toward a confrontation over what to do with a damaged world. Their journeys are intercut with the account of an ancient civilization whose achievements depended on force and extraction. As the old story becomes clearer, mother and daughter have to decide what kind of future they are willing to save.",
+            "story_behind": "When The Stone Sky won the 2018 Best Novel Hugo, Jemisin became the first author to win that award three years running. Each of the three winners belonged to the same trilogy.",
+            "historical_context": "The Stillness during the Season and the ancient empire of Syl Anagist",
+            "atmosphere": "A long historical strand changes the scale of the novel, placing the choices of one family beside events that altered the entire planet.",
+            "pacing": "Pay attention to the shift in voice when the novel goes back to Syl Anagist. The history makes the inherited names for people and powers harder to take at face value.",
+            "length": "Varies by edition.",
+            "author_bio": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility."
+          },
+          "themes": [
+            {
+              "theme": "Extraction and historical responsibility",
+              "description": "The older civilization’s engineering matters as much for the lives it consumed as for what it could accomplish."
+            },
+            {
+              "theme": "Care across unequal choices",
+              "description": "Essun and Nassun share losses and have different reasons to trust or distrust the possibility of repairing the world."
+            }
+          ]
+        },
+        {
+          "title": "The Hundred Thousand Kingdoms",
+          "description": "Yeine Darr is called to the floating city of Sky after her mother’s death and named a possible successor to the empire. Her new relatives expect her to play their game of inheritance, while the gods bound to serve the ruling family offer dangerous ways to find out what happened to her mother.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Yeine Darr is called to the floating city of Sky after her mother’s death and named a possible successor to the empire. Her new relatives expect her to play their game of inheritance, while the gods bound to serve the ruling family offer dangerous ways to find out what happened to her mother.",
+            "story_behind": "Jemisin said she treated her earlier version as an unusually detailed outline and rewrote the book. She tried out voices, points of view and tones in test chapters before committing to the new version.",
+            "historical_context": "Sky, the floating capital of the Arameri empire",
+            "atmosphere": "Yeine tells her story with interruptions, jumps and self-corrections. Her way of remembering challenges the family’s polished account of its right to rule.",
+            "pacing": "Keep asking who can issue an order and who has to obey it. The rules that bind the gods offer a concrete way to read the court’s claim to civilization.",
+            "length": "Varies by edition.",
+            "author_bio": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility."
+          },
+          "themes": [
+            {
+              "theme": "Divinity in captivity",
+              "description": "The ruling family’s claim to order rests on its ability to compel beings it reveres and fears."
+            },
+            {
+              "theme": "Inheritance as a political instrument",
+              "description": "Naming Yeine an heir gives her access to the court and lets the court demand she fight on its terms."
+            }
+          ]
+        },
+        {
+          "title": "The City We Became",
+          "description": "When New York comes alive, people across its five boroughs begin to embody the places where they live. A presence in white uses the city’s own prejudices and rivalries against them. To find the missing avatar of the city as a whole, the boroughs have to learn to recognize one another.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "When New York comes alive, people across its five boroughs begin to embody the places where they live. A presence in white uses the city’s own prejudices and rivalries against them. To find the missing avatar of the city as a whole, the boroughs have to learn to recognize one another.",
+            "story_behind": "The City Born Great appeared on Tor.com in 2016. Jemisin reworked that story of New York’s birth into the prologue of a novel that gives the rest of the city a much larger role.",
+            "historical_context": "Contemporary New York City and the five boroughs",
+            "atmosphere": "The novel hands the story between boroughs whose inhabitants hear and recognize different things. Street art, music and local landmarks become ways of reaching one another.",
+            "pacing": "Listen for what each character notices first about their borough. The city’s competing voices make its cooperation more difficult and more interesting.",
+            "length": "Varies by edition.",
+            "author_bio": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility."
+          },
+          "themes": [
+            {
+              "theme": "Belonging and the right to the city",
+              "description": "The boroughs find that local loyalties become a strength when each can acknowledge the others’ claims to New York."
+            },
+            {
+              "theme": "Ordinary forms of invasion",
+              "description": "The threat can exploit everyday prejudice and displacement just as readily as it can attack a bridge."
             }
           ]
         }

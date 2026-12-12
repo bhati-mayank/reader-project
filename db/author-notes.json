@@ -124,35 +124,27 @@
     }
   },
   "N.K. Jemisin": {
-    "born": "Born 19 September 1972 in Iowa City, Iowa, United States.",
-    "lifeNote": "Jemisin trained in psychology and counseling before turning to writing full time. Her professional interest in how people cope with unequal systems shows up in worlds where power is built into everyday life.",
+    "born": "September 19, 1972",
+    "lifeNote": "Nora Keita Jemisin grew up between Mobile and New York, studied psychology at Tulane and worked in counseling before writing full time. Her early fiction spans many kinds of worlds, from a floating seat of empire to a continent where society keeps records of past catastrophes. She received a MacArthur Fellowship in 2020.",
     "funFacts": [
       {
-        "kind": "A first in the Hugos",
-        "text": "She became the first author to win three consecutive Hugo Awards for Best Novel, one for each book in the Broken Earth trilogy.",
+        "kind": "A book told as ‘you’ almost sounded different",
+        "text": "Jemisin wrote test chapters in different voices for The Fifth Season. Her experiment with second person gave Essun’s account an unusual combination of closeness and distance, and she made it part of the novel’s structure.",
         "source": {
-          "label": "Jemisin’s official press kit",
-          "url": "https://nkjemisin.com/wp-content/uploads/2021/01/NK-Jemisin-Press-Kit-202101.pdf"
+          "label": "WIRED, interview with N. K. Jemisin",
+          "url": "https://www.wired.com/2016/06/wired-book-club-nk-jemisin/"
         }
       },
       {
-        "kind": "Before the awards",
-        "text": "Her first novel, The Hundred Thousand Kingdoms, appeared in 2010, when Jemisin was 37. The later Hugo streak followed years of writing and short-fiction publications.",
+        "kind": "From counseling to the novel",
+        "text": "Jemisin continued a career in higher-education counseling while she was publishing fantasy. By the time WIRED interviewed her in 2016, she was preparing to become a full-time writer.",
         "source": {
-          "label": "TIME interview",
-          "url": "https://time.com/5802555/nk-jemisin-the-city-we-became/"
-        }
-      },
-      {
-        "kind": "A distinctive craft choice",
-        "text": "Jemisin has said she often builds societies first and lets the story emerge from the systems and pressures inside them—a reason her settings feel politically alive.",
-        "source": {
-          "label": "Lightspeed interview",
-          "url": "https://www.lightspeedmagazine.com/nonfiction/interview-n-k-jemisin/"
+          "label": "WIRED, interview with N. K. Jemisin",
+          "url": "https://www.wired.com/2016/06/wired-book-club-nk-jemisin/"
         }
       }
     ],
-    "influenceNote": "Jemisin has widened the genre’s center of gravity, bringing structural power, race, and environmental collapse into ambitious fantasy and science fiction without sacrificing narrative scale.",
+    "influenceNote": "Jemisin uses fantasy to examine what communities teach people to accept as natural, and how changing a narrator can change who gets to count as an expert on a world.",
     "signatureTerm": {
       "term": "fifth season",
       "summary": "A civilization-scale catastrophe in Jemisin’s Stillness.",
@@ -161,6 +153,92 @@
         "label": "Lightspeed interview",
         "url": "https://www.lightspeedmagazine.com/nonfiction/interview-n-k-jemisin/"
       }
+    },
+    "signatureThemes": [
+      "Power and belonging",
+      "Built environments and survival",
+      "Parenthood and institutional harm",
+      "Voice, memory and history",
+      "Ecology and extraction"
+    ],
+    "factSources": [
+      {
+        "label": "Tulane Newcomb Alumnae Association, Jemisin profile",
+        "url": "https://newcombalumnae.tulane.edu/node/3159"
+      },
+      {
+        "label": "WIRED, interview with N. K. Jemisin",
+        "url": "https://www.wired.com/2016/06/wired-book-club-nk-jemisin/"
+      },
+      {
+        "label": "The New Yorker, N. K. Jemisin’s Dream Worlds",
+        "url": "https://www.newyorker.com/magazine/2020/01/27/nk-jemisins-dream-worlds"
+      },
+      {
+        "label": "N. K. Jemisin, awards and nominations",
+        "url": "https://nkjemisin.com/awards/"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Nora Keita Jemisin",
+        "born": "September 19, 1972",
+        "nationality": "American",
+        "knownFor": "Speculative fiction, the Broken Earth trilogy, and urban fantasy"
+      },
+      "concepts": [
+        {
+          "term": "Who writes the survival rules?",
+          "text": "A school, a settlement and a family all pass down knowledge that matters. The rules also tell you whose survival their authors intended to protect."
+        },
+        {
+          "term": "Why this person tells the story",
+          "text": "Read the shifts in voice alongside the shifts in setting. A change in who speaks may reveal that two people living through the same institutions have learned incompatible explanations."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Start with The Fifth Season and read the Broken Earth books in order. For a court intrigue shaped by imprisoned gods, pick up The Hundred Thousand Kingdoms. The City We Became changes scales again by making a single city the terrain and protagonist.",
+        "works": [
+          {
+            "title": "The Fifth Season",
+            "focus": "Watch the practical details first. Who can enter a community, who has access to supplies and who is taught to fear their own abilities? The answers give the later revelations their force."
+          },
+          {
+            "title": "The Obelisk Gate",
+            "focus": "Compare who gives Essun information with who offers Nassun protection. Notice the moments when kindness, training and control come from the same person."
+          },
+          {
+            "title": "The Stone Sky",
+            "focus": "Pay attention to the shift in voice when the novel goes back to Syl Anagist. The history makes the inherited names for people and powers harder to take at face value."
+          },
+          {
+            "title": "The Hundred Thousand Kingdoms",
+            "focus": "Keep asking who can issue an order and who has to obey it. The rules that bind the gods offer a concrete way to read the court’s claim to civilization."
+          },
+          {
+            "title": "The City We Became",
+            "focus": "Listen for what each character notices first about their borough. The city’s competing voices make its cooperation more difficult and more interesting."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Tulane Newcomb Alumnae Association, Jemisin profile",
+          "url": "https://newcombalumnae.tulane.edu/node/3159"
+        },
+        {
+          "label": "WIRED, interview with N. K. Jemisin",
+          "url": "https://www.wired.com/2016/06/wired-book-club-nk-jemisin/"
+        },
+        {
+          "label": "The New Yorker, N. K. Jemisin’s Dream Worlds",
+          "url": "https://www.newyorker.com/magazine/2020/01/27/nk-jemisins-dream-worlds"
+        },
+        {
+          "label": "N. K. Jemisin, awards and nominations",
+          "url": "https://nkjemisin.com/awards/"
+        }
+      ]
     }
   },
   "Andy Weir": {
@@ -5884,18 +5962,106 @@
     }
   },
   "Mark Twain": {
-    "lifeNote": "American novelist, humorist, lecturer, and travel writer whose work drew on the Mississippi River and vernacular speech. “Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
-    "influenceNote": "Twain helped make regional American speech and humor central to the novel, while his best-known books confront race and freedom.",
+    "lifeNote": "Samuel Clemens grew up in Hannibal, worked as a printer and learned to pilot Mississippi steamboats. Western newspaper work gave him the name Mark Twain and a public voice he honed on the lecture circuit. The experience of telling stories to an audience stayed with him even when writing about slavery, economic ambition and imperial power.",
+    "influenceNote": "Twain made regional American speech central to narration. His unreliable storytellers let readers hear the assumptions of a town, a profession or a country and decide what those accounts leave out.",
     "funFacts": [
       {
-        "kind": "A detail worth knowing",
-        "text": "“Mark Twain” was a riverboat sounding call for two fathoms of water, a safe depth; Samuel Clemens had worked as a Mississippi pilot.",
+        "kind": "A scrapbook without a glue pot",
+        "text": "Twain patented a scrapbook with adhesive already applied to the pages. Users could moisten the prepared spots and stick down a clipping. It reached the shops as Mark Twain’s Scrap Book.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.britannica.com/biography/Mark-Twain"
+          "label": "U.S. Patent and Trademark Office, Twain’s inventions",
+          "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/mark-twain"
+        }
+      },
+      {
+        "kind": "A hundred years on the clock",
+        "text": "Twain wanted the full publication of his autobiography deferred for a century after his death. The Mark Twain Project published the first volume of its complete scholarly edition in 2010.",
+        "source": {
+          "label": "National Endowment for the Humanities, Mark Twain Project",
+          "url": "https://www.neh.gov/explore/mark-twain-project"
         }
       }
-    ]
+    ],
+    "born": "November 30, 1835, Florida, Missouri",
+    "signatureThemes": [
+      "Vernacular and authority",
+      "Race and enslavement",
+      "Invention and its consequences",
+      "Memory of the Mississippi",
+      "Public morality and private choices"
+    ],
+    "factSources": [
+      {
+        "label": "Mark Twain Boyhood Home & Museum, biographical timeline",
+        "url": "https://marktwainmuseum.org/learn-with-us/twains-timeline/"
+      },
+      {
+        "label": "U.S. Patent and Trademark Office, Twain’s inventions",
+        "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/mark-twain"
+      },
+      {
+        "label": "National Endowment for the Humanities, Mark Twain Project",
+        "url": "https://www.neh.gov/explore/mark-twain-project"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Samuel Langhorne Clemens",
+        "born": "November 30, 1835, Florida, Missouri",
+        "died": "April 21, 1910, Redding, Connecticut",
+        "nationality": "American",
+        "knownFor": "Mississippi fiction, travel writing, satire and public lectures"
+      },
+      "concepts": [
+        {
+          "term": "A gap between the teller and the tale",
+          "text": "Twain lets a narrator speak confidently about something the reader can see differently. The joke may turn on what the audience knows about a custom that the narrator takes for granted."
+        },
+        {
+          "term": "Practical knowledge and public confidence",
+          "text": "A trained pilot, a clever boy and a self-assured mechanic each know how to get a result. Their competence tells us surprisingly little about whose interests they will serve."
+        }
+      ],
+      "crossBookView": {
+        "summary": "Start with Huck’s voice or Tom’s schemes. Life on the Mississippi supplies the knowledge of the river behind the fiction. A Connecticut Yankee and Pudd’nhead Wilson show how Twain uses an invention or a piece of evidence to test the authority of an entire community.",
+        "works": [
+          {
+            "title": "Adventures of Huckleberry Finn",
+            "focus": "Notice how often Jim has to decide whether it is safe to explain himself to Huck. The novel contests slavery while using racist language and conventions that have shaped debate over how to read it."
+          },
+          {
+            "title": "The Adventures of Tom Sawyer",
+            "focus": "Read the whitewashing scene beside Tom’s later decisions about what he has witnessed. Both depend on his ability to control what other people know."
+          },
+          {
+            "title": "Life on the Mississippi",
+            "focus": "Read the passage about seeing danger in a beautiful sunset next to the later travel observations. Both ask what new knowledge lets a person see and what it makes harder to enjoy."
+          },
+          {
+            "title": "A Connecticut Yankee in King Arthur’s Court",
+            "focus": "Follow Hank’s claim to speak for progress as his power grows. His ingenuity and his right to put it to use are separate questions the novel keeps raising."
+          },
+          {
+            "title": "Pudd’nhead Wilson",
+            "focus": "Watch which kinds of proof the townspeople accept. The fingerprint plot exposes one set of false assumptions while leaving the laws that made the switch so consequential in plain view."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Mark Twain Boyhood Home & Museum, biographical timeline",
+          "url": "https://marktwainmuseum.org/learn-with-us/twains-timeline/"
+        },
+        {
+          "label": "U.S. Patent and Trademark Office, Twain’s inventions",
+          "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/mark-twain"
+        },
+        {
+          "label": "National Endowment for the Humanities, Mark Twain Project",
+          "url": "https://www.neh.gov/explore/mark-twain-project"
+        }
+      ]
+    }
   },
   "Walt Whitman": {
     "lifeNote": "American poet, essayist, and journalist whose free verse expanded the scale and sound of English-language poetry. Whitman published the first edition of Leaves of Grass himself in 1855 and continued revising the book throughout his life.",
