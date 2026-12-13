@@ -2606,7 +2606,7 @@
         $("#book-status-text").textContent = "Loading books…";
 
         try {
-          const books = await api('/api/books?' + new URLSearchParams(browseQueryString()));
+          const books = readerCatalogPage(await api('/api/books?' + new URLSearchParams(browseQueryString())));
 
           if (requestId !== publicBooksRequest) return;
 
@@ -2619,6 +2619,9 @@
         } catch (error) {
           if (requestId !== publicBooksRequest) return;
           console.error("Could not load public books:", error);
+          publicBooks=[];publicBooksLoaded=false;catalogTotal=0;catalogPages=0;
+          document.querySelector('.catalog-pagination').classList.add('hidden');
+          $('#book-page').textContent='';$('#load-more-books').disabled=true;
           grid.innerHTML = `<div class="empty">Books could not load. Please try again.</div>`;
           $("#book-status-text").textContent = error.message || "Books could not load.";
           $("#retry-books").classList.remove("hidden");
@@ -3451,7 +3454,7 @@
         try {
           const index=Math.floor(Math.random()*catalogTotal);
           const params=new URLSearchParams(browseQueryString());params.set('page',Math.floor(index/24)+1);
-          const result=await api('/api/books?'+params);
+          const result=readerCatalogPage(await api('/api/books?'+params));
           const book=result.books[index%24] || result.books[0];
           if(!book)return;
           saveBrowsePosition();location.assign(bookUrl(book.id));

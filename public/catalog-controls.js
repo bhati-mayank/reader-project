@@ -1,3 +1,21 @@
+function readerCatalogPage(data) {
+  if (Array.isArray(data)) {
+    throw new Error('Reader’s server is running an older version. Restart the local Reader server, then choose Try again.');
+  }
+  if (!data || !Array.isArray(data.books) || data.pageSize !== 24 ||
+      !Number.isSafeInteger(data.total) || data.total < 0 ||
+      !Number.isSafeInteger(data.page) || data.page < 1 ||
+      !Number.isSafeInteger(data.pages) || data.pages !== Math.ceil(data.total / 24) ||
+      data.page > Math.max(1, data.pages) || data.books.length > 24 ||
+      data.books.some(book => !book || !Number.isSafeInteger(book.id) ||
+        typeof book.title !== 'string' || !book.author || typeof book.author.name !== 'string')) {
+    throw new Error('Reader received an invalid book response. Please try again.');
+  }
+  return data;
+}
+
+if (typeof module !== 'undefined' && module.exports) module.exports = { readerCatalogPage };
+
 function readerCatalogControls({ options, read, change }) {
   const panel = document.querySelector('#catalog-filters');
   const host = document.querySelector('#browse-filter-options');

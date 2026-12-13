@@ -8,7 +8,7 @@
     "setup:local": "node scripts/setup-local.cjs",
     "seed": "node db/seed.js",
     "test:recommend": "node db/test-recommend.js",
-    "test:catalog": "node --test test/catalog.test.js test/catalog-api.test.js",
+    "test:catalog": "node --test test/catalog.test.js test/catalog-api.test.js test/catalog-response.test.js",
     "test": "node db/check.js",
     "test:auth": "node --test test/auth.test.js",
     "test:tbr": "node --test test/tbr.test.js"
