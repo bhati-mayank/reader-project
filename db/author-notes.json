@@ -934,35 +934,239 @@
     }
   },
   "Ursula K. Le Guin": {
-    "born": "Born 21 October 1929 in Berkeley, California, United States · died 22 January 2018.",
-    "lifeNote": "Her father, anthropologist Alfred Kroeber, and her mother, writer Theodora Kroeber, made stories and cultural difference part of family life. Le Guin carried that curiosity into speculative worlds that ask how a society might be organized differently.",
+    "born": "Born 21 October 1929 in Berkeley, California · died 22 January 2018 in Portland, Oregon.",
+    "lifeNote": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
     "funFacts": [
       {
-        "kind": "Anthropology was part of the household",
-        "text": "Le Guin grew up around her father’s anthropological work and Indigenous California histories. She later said that anthropology helped her imagine cultures without treating her own as the default.",
+        "kind": "She made her abortion part of the public record",
+        "text": "In “What It Was Like,” Le Guin described the illegal abortion she had as a student in 1950 and her boyfriend’s cruel response to the pregnancy. She connected being able to continue her education with the life and books that followed. This is her own account, preserved in her reading of the essay, rather than a private-life rumor.",
         "source": {
-          "label": "National Endowment for the Arts",
-          "url": "https://www.arts.gov/initiatives/nea-big-read/wizard-earthsea"
+          "label": "Literary Hub / Arwen Curry, Le Guin reading “What It Was Like,” introduced by her daughters",
+          "url": "https://lithub.com/watch-ursula-k-le-guin-on-her-illegal-abortion-in-1950/"
         }
       },
       {
-        "kind": "Her Earthsea map came before its full history",
-        "text": "Le Guin described drawing islands and then discovering what they were like by traveling through them with her characters. The map was a creative starting point, not a finished atlas.",
+        "kind": "The improbable husband was at the next dinner sitting",
+        "text": "Ursula and Charles met on the Queen Mary while traveling to France in 1953. A later account recalls her amazement that the person she needed could exist and also happen to sit at her dinner table. Their shared domestic work and his role as first reader belonged to the conditions under which she wrote.",
         "source": {
-          "label": "PBS American Masters transcript",
-          "url": "https://www.pbs.org/wnet/americanmasters/"
+          "label": "Literary Hub / Arwen Curry, Writing and Parenting with Charles Le Guin",
+          "url": "https://lithub.com/watch-ursula-k-le-guin-on-writing-and-parenting-with-her-husband-charles/"
         }
       },
       {
-        "kind": "She pushed back on the word “genre”",
-        "text": "Le Guin used speeches and essays to challenge the idea that fantasy and science fiction were lesser forms. Her acceptance speech for the National Book Foundation Medal became a widely shared defense of imaginative literature.",
+        "kind": "She left the old argument visible when she changed her mind",
+        "text": "In “Is Gender Necessary? Redux,” Le Guin reprinted her earlier defense of The Left Hand of Darkness with later commentary disagreeing with it. Her reconsideration included the supposedly generic masculine pronoun. The record of change is unusually revealing: she did not make the original defensiveness disappear and then pretend she had always thought the same way.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/author/ursula-k-le-guin/"
+          "label": "University of North Carolina Greensboro, Patrick Nolan Belk dissertation, discussion and reproduction of the Redux commentary",
+          "url": "https://libres.uncg.edu/ir/uncg/f/Belk_uncg_0154D_11537.pdf#page=165"
+        }
+      },
+      {
+        "kind": "Selling the rights did not mean controlling the result",
+        "text": "Le Guin objected to the 2004 Earthsea miniseries and to its makers’ public claims about what she had intended. The adaptation also made Ged white. Her response describes receiving a script when production was already underway: an author could be used as the work’s authority while being excluded from its decisions.",
+        "source": {
+          "label": "Ursula K. Le Guin, reply to the Earthsea miniseries makers and later reader correspondence",
+          "url": "https://www.ursulakleguin.com/adaptation-earthsea-miniseries"
+        }
+      },
+      {
+        "kind": "The map came before the voyage",
+        "text": "Le Guin drew Earthsea’s map before writing A Wizard of Earthsea. Years later she recreated it by tracing early printed versions, in black ink and in color. The map was part of finding the world, and her own hand remained in its geography as the stories kept changing what readers knew about it.",
+        "source": {
+          "label": "Le Guin Literary Trust, Maps of Earthsea",
+          "url": "https://www.ursulakleguin.com/maps-of-earthsea"
+        }
+      },
+      {
+        "kind": "A saucepan was technology, too",
+        "text": "After a reviewer suggested that her fiction avoided technology, Le Guin responded with a lively inventory of cooking, clothing, medicine, building, and ordinary tools. She asked whether the critic knew how to make a fishhook or a pair of shoes. The joke exposes how easily “technology” gets narrowed to whatever is newest and most conspicuous.",
+        "source": {
+          "label": "Ursula K. Le Guin, A Rant About Technology (2005)",
+          "url": "https://www.ursulakleguin.com/a-rant-about-technology"
+        }
+      },
+      {
+        "kind": "The lifetime prize became an argument about the market",
+        "text": "Accepting the National Book Foundation medal in November 2014, Le Guin shared the honor with writers of fantasy and science fiction and challenged publishers’ submission to sales departments. She defended fair payment while rejecting profit as art’s measure. The public celebration became an occasion to address the industry in the room.",
+        "source": {
+          "label": "Le Guin, National Book Foundation medal acceptance transcript",
+          "url": "https://www.ursulakleguin.com/nbf-medal"
+        }
+      },
+      {
+        "kind": "The speech’s small musical tribute was easy to miss",
+        "text": "After the medal ceremony, Le Guin explained that her repeated phrase “beautiful reward” saluted Bruce Springsteen’s song “My Beautiful Reward.” Most people had not recognized it. Even in a forceful public argument, there was room for a private enthusiasm and an affectionate note to readers afterward.",
+        "source": {
+          "label": "Le Guin’s Thanksgiving 2014 note following the National Book Foundation speech",
+          "url": "https://www.ursulakleguin.com/nbf-medal"
         }
       }
     ],
-    "influenceNote": "Le Guin made anthropology, ecology, gender, and political imagination central to speculative fiction. Writers across genres cite her as proof that imagined worlds can sharpen our view of the real one."
+    "influenceNote": "Le Guin expanded the formal and intellectual possibilities of speculative literature while refusing to let genre determine a work’s value. Earthsea revisits its own distribution of power; the Ekumen books compare cultures without a required linear order; Always Coming Home makes a whole fictional archive an alternative to a conquest plot. Poetry and criticism belong at the center of this achievement.",
+    "biography": "Ursula K. Le Guin makes the ordinary arrangements of a society newly visible by imagining another one. Who raises children, repairs a tool, names a stranger, shares knowledge, or gets to call a custom natural? Her invented worlds carry those questions in the texture of daily life. The prose can be lucid and spare while the situation remains difficult. A visitor’s error, a woman’s practical choice, or an old person’s grief may change what the reader thought the adventure was about.",
+    "period": "Late twentieth- and early twenty-first-century speculative fiction, poetry, and criticism.",
+    "style": "Precise, rhythmically alert prose; invented myths and documents; travelers learning how to listen; cultures made through work, kinship, ritual, and language. Later work often shifts attention from the heroic deed to the people who keep a world alive.",
+    "influences": "Anthropology, Taoist thought, anarchist political inquiry, feminist criticism, myth, linguistic curiosity, and the landscapes of the American West.",
+    "signatureThemes": [
+      "Power and restraint",
+      "Gender and social arrangements",
+      "Ecology and interdependence",
+      "Freedom and informal conformity",
+      "The ethics of listening"
+    ],
+    "historicalContext": "Cold War politics, the Vietnam War, environmental destruction, feminism, and the contested literary status of science fiction and fantasy inform her work. Anthropology supplied questions about cultural difference, but an invented culture should not be mistaken for an authoritative portrait of a real people.",
+    "literarySignificance": "Le Guin expanded the formal and intellectual possibilities of speculative literature while refusing to let genre determine a work’s value. Earthsea revisits its own distribution of power; the Ekumen books compare cultures without a required linear order; Always Coming Home makes a whole fictional archive an alternative to a conquest plot. Poetry and criticism belong at the center of this achievement.",
+    "whereToStart": "A Wizard of Earthsea for a compact beginning, then the six Earthsea books in sequence. The Left Hand of Darkness for trust and the limits of perception; The Dispossessed for freedom tested by institutions; The Lathe of Heaven for a shorter, unsettling encounter with benevolent control. The Wind’s Twelve Quarters opens the stories, and Lavinia offers another route through myth and voice.",
+    "factSources": [
+      {
+        "label": "Ursula K. Le Guin Literary Trust, official biography",
+        "url": "https://www.ursulakleguin.com/biography"
+      },
+      {
+        "label": "Ursula K. Le Guin Literary Trust, bibliography",
+        "url": "https://www.ursulakleguin.com/bibliography"
+      },
+      {
+        "label": "National Book Foundation, Ursula K. Le Guin",
+        "url": "https://www.nationalbook.org/author/ursula-k-le-guin/"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Ursula Kroeber Le Guin",
+        "nationality": "American",
+        "language": "English",
+        "region": "North America",
+        "country": "United States",
+        "knownFor": "Power and restraint; Gender and social arrangements; Ecology and interdependence; Freedom and informal conformity; The ethics of listening"
+      },
+      "workHighlights": "The question is often what a form of power prevents its holder from seeing. A wizard learns restraint, an envoy learns the limits of his categories, a physicist finds conformity inside a society founded on freedom, and an aging woman changes the meaning of a heroic world. Later books do not merely repeat earlier lessons: they put pressure on the assumptions that made those lessons possible.",
+      "crossBookView": {
+        "summary": "Follow power from heroic acts to institutions, domestic labor, cultural memory, and repair.",
+        "works": [
+          {
+            "title": "The Left Hand of Darkness",
+            "focus": "Gendered perception; Trust across difference; Political allegiance and exile"
+          },
+          {
+            "title": "The Dispossessed",
+            "focus": "Freedom and conformity; Knowledge as property; Cooperation and unequal labor"
+          },
+          {
+            "title": "A Wizard of Earthsea",
+            "focus": "Names and responsibility; Pride and self-knowledge; Power within a living world"
+          },
+          {
+            "title": "The Lathe of Heaven",
+            "focus": "Benevolence and control; Reality and memory; The limits of intervention"
+          },
+          {
+            "title": "The Tombs of Atuan",
+            "focus": "Religious authority; Naming and identity; Freedom as a difficult choice"
+          },
+          {
+            "title": "The Farthest Shore",
+            "focus": "Mortality and meaning; Trust under strain; Craft and social life"
+          },
+          {
+            "title": "Tehanu",
+            "focus": "Care and authority; Gendered access to power; Trauma and personhood"
+          },
+          {
+            "title": "Tales from Earthsea",
+            "focus": "Institutions and excluded founders; Work outside heroic legend; Knowledge and entitlement"
+          },
+          {
+            "title": "The Other Wind",
+            "focus": "Grief and release; Repair as knowledge; The costs of an inherited order"
+          },
+          {
+            "title": "The Word for World Is Forest",
+            "focus": "Colonialism and extraction; Dreaming and knowledge; The inheritance of violence"
+          },
+          {
+            "title": "The Telling",
+            "focus": "Cultural erasure; Observation and self-censorship; Memory and plural knowledge"
+          },
+          {
+            "title": "Always Coming Home",
+            "focus": "Home and cultural practice; Ecology and ordinary life; Alternatives to conquest"
+          },
+          {
+            "title": "Lavinia",
+            "focus": "A woman’s unwritten life; Poetry and partial truth; Ritual and historical imagination"
+          },
+          {
+            "title": "The Wind's Twelve Quarters",
+            "focus": "The price of social arrangements; Selfhood and other minds; Imagination as experiment"
+          },
+          {
+            "title": "Changing Planes",
+            "focus": "Custom and supposed nature; Tourism and knowledge; Consumption and social imagination"
+          },
+          {
+            "title": "Steering the Craft",
+            "focus": "Sound and narrative movement; Precision and choice; Learning through revision"
+          },
+          {
+            "title": "Words Are My Matter",
+            "focus": "Art and the market; Reading as judgment; Language and public freedom"
+          },
+          {
+            "title": "So Far So Good",
+            "focus": "Mortality and continuing attention; Human and nonhuman life; Sound as relation"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Further paths through the work",
+          "text": "The eighteen detailed selections include all six Earthsea books, major Ekumen works, The Lathe of Heaven, Always Coming Home, Lavinia, two story collections, two nonfiction books, and late poetry. Further routes include the early Ekumen novels, Five Ways to Forgiveness, Orsinian Tales and Malafrena, the Annals of the Western Shore trilogy, The Birthday of the World, Dancing at the Edge of the World, The Language of the Night, and her Tao Te Ching version with J. P. Seaton. That version is a literary rendering made in consultation with scholarship, not a claim that she independently translated classical Chinese."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, official biography",
+          "url": "https://www.ursulakleguin.com/biography"
+        },
+        {
+          "label": "Ursula K. Le Guin Literary Trust, bibliography",
+          "url": "https://www.ursulakleguin.com/bibliography"
+        },
+        {
+          "label": "National Book Foundation, Ursula K. Le Guin",
+          "url": "https://www.nationalbook.org/author/ursula-k-le-guin/"
+        },
+        {
+          "label": "Literary Hub / Arwen Curry, Le Guin reading “What It Was Like,” introduced by her daughters",
+          "url": "https://lithub.com/watch-ursula-k-le-guin-on-her-illegal-abortion-in-1950/"
+        },
+        {
+          "label": "Literary Hub / Arwen Curry, Writing and Parenting with Charles Le Guin",
+          "url": "https://lithub.com/watch-ursula-k-le-guin-on-writing-and-parenting-with-her-husband-charles/"
+        },
+        {
+          "label": "University of North Carolina Greensboro, Patrick Nolan Belk dissertation, discussion and reproduction of the Redux commentary",
+          "url": "https://libres.uncg.edu/ir/uncg/f/Belk_uncg_0154D_11537.pdf#page=165"
+        },
+        {
+          "label": "Ursula K. Le Guin, reply to the Earthsea miniseries makers and later reader correspondence",
+          "url": "https://www.ursulakleguin.com/adaptation-earthsea-miniseries"
+        },
+        {
+          "label": "Le Guin Literary Trust, Maps of Earthsea",
+          "url": "https://www.ursulakleguin.com/maps-of-earthsea"
+        },
+        {
+          "label": "Ursula K. Le Guin, A Rant About Technology (2005)",
+          "url": "https://www.ursulakleguin.com/a-rant-about-technology"
+        },
+        {
+          "label": "Le Guin’s Thanksgiving 2014 note following the National Book Foundation speech",
+          "url": "https://www.ursulakleguin.com/nbf-medal"
+        }
+      ]
+    }
   },
   "Philip K. Dick": {
     "born": "December 16, 1928, Chicago, Illinois",
@@ -6933,34 +7137,195 @@
     }
   },
   "Walt Whitman": {
-    "lifeNote": "American poet, essayist, and journalist whose free verse expanded the scale and sound of English-language poetry. Whitman published the first edition of Leaves of Grass himself in 1855 and continued revising the book throughout his life.",
-    "influenceNote": "Leaves of Grass helped establish a distinctly expansive American poetic voice and influenced generations of poets.",
+    "lifeNote": "Printer, teacher, journalist, editor, and poet, Whitman learned how language reaches a public through practical work. He published Leaves of Grass in 1855 and kept altering it for the rest of his life. His Civil War hospital visiting changed the texture of that expanding book, while clerical work helped support him. After a disabling stroke in 1873 he settled in Camden; the later prose records illness, outdoor attention, and a life that could not fit into a continuous heroic autobiography.",
+    "influenceNote": "Whitman enlarged the sound and social ambition of poetry in English and became a resource for writers across languages. His address to a future reader makes the encounter feel personal, even when that reader must resist his confidence about who belongs to the nation and on what terms.",
     "funFacts": [
       {
-        "kind": "A detail worth knowing",
-        "text": "Whitman published the first edition of Leaves of Grass himself in 1855 and continued revising the book throughout his life.",
+        "kind": "The anonymous rave reviews had a familiar author",
+        "text": "Some of the enthusiastic unsigned reviews that introduced Leaves of Grass were written by Whitman himself. The Library of Congress preserves these exercises in literary publicity. The poet who addressed future generations also understood the immediate problem of getting a new book noticed in a newspaper.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.poetryfoundation.org/poets/walt-whitman"
+          "label": "Library of Congress, Promoting Himself",
+          "url": "https://www.loc.gov/exhibits/whitman/leavesofgrass.html#0018"
         }
       },
       {
-        "kind": "The poems cost him his government job",
-        "text": "In 1865 Secretary of the Interior James Harlan dismissed Whitman from his clerkship after judging Leaves of Grass indecent. Emerson had earlier urged Whitman to remove erotic poems from the book. Whitman kept them.",
+        "kind": "Emerson’s private letter became public advertising",
+        "text": "After Emerson praised the first Leaves of Grass, Whitman made the letter part of the book’s publicity and put its greeting on the spine of the 1856 edition without asking permission. The generous welcome and the aggressive use of it are both part of the book’s arrival.",
+        "source": {
+          "label": "Broadview Press, Whitman’s correspondence with Emerson; editorial note",
+          "url": "https://files.broadviewpress.com/sites/uploads/sites/133/2023/01/Walt-Whitman-15.2.pdf#page=1"
+        }
+      },
+      {
+        "kind": "An intimate meeting on the last streetcar run",
+        "text": "Peter Doyle remembered meeting Whitman when the poet was the only passenger on his horsecar. Their immediate familiarity developed into a long, affectionate relationship preserved in letters. Doyle was a former Confederate soldier and a working man; treating the bond as merely abstract democratic fellowship erases its personal and erotic force.",
+        "source": {
+          "label": "Martin G. Murray, Peter Doyle, Walt Whitman Archive",
+          "url": "https://whitmanarchive.org/item/encyclopedia_entry3"
+        }
+      },
+      {
+        "kind": "The butterfly had a wire",
+        "text": "In a favorite photograph, Whitman appears to hold a butterfly on his finger. He encouraged the image of a friendly encounter with nature. The Library of Congress also preserves the cardboard butterfly and points to the band and wire that held it in place. An apparently spontaneous emblem turns out to be a carefully made performance.",
+        "source": {
+          "label": "Library of Congress, Whitman and the Butterfly",
+          "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html#0048"
+        }
+      },
+      {
+        "kind": "Indecency cost him a job—and prompted a rescue",
+        "text": "Secretary of the Interior James Harlan dismissed Whitman in 1865 after finding Leaves of Grass indecent. William Douglas O’Connor helped secure another government job and wrote The Good Gray Poet in his defense. The scandal helped produce the benevolent public image that can now obscure how provocative the erotic poems were.",
         "source": {
           "label": "Library of Congress, The Good Gray Poet",
-          "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html"
+          "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html#0043"
+        }
+      },
+      {
+        "kind": "Suppression became a publicity campaign",
+        "text": "Boston authorities threatened an 1881–82 Leaves of Grass edition with obscenity prosecution, and Osgood stopped distributing it. Public controversy followed the book to Philadelphia publishers, where sales grew. Censorship interrupted a publishing relationship while also supplying the next edition with unusually effective publicity.",
+        "source": {
+          "label": "Library of Congress, Censored",
+          "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html#0047"
         }
       },
       {
         "kind": "Elderberry wine with Oscar Wilde",
-        "text": "When Oscar Wilde visited Whitman in Camden on 18 January 1882, Whitman offered him his sister-in-law’s homemade elderberry wine. They talked for two hours. The Whitman Archive records a second visit that May: the flamboyant young visitor’s admiration became an ongoing literary connection rather than a single celebrity encounter.",
+        "text": "Oscar Wilde visited Whitman in Camden on 18 January 1882. Whitman offered homemade elderberry wine, and they talked for two hours; the archive also records another visit that May. Their literary encounter does not need an invented account of what happened in private to be memorable.",
         "source": {
-          "label": "The Walt Whitman Archive, Oscar Wilde encyclopedia entry",
+          "label": "Walt Whitman Archive, Oscar Wilde encyclopedia entry",
           "url": "https://whitmanarchive.org/item/encyclopedia_entry72"
         }
+      },
+      {
+        "kind": "The inclusive voice did not erase racial prejudice",
+        "text": "Whitman’s prose and recorded conversations include racial hierarchies and expectations that Indigenous peoples would disappear. The Whitman Archive’s scholarship distinguishes his opposition to slavery’s expansion from a consistent commitment to racial equality. That distinction makes the poems’ democratic promises harder to read, and more necessary to test.",
+        "source": {
+          "label": "Walt Whitman Archive, Racial Attitudes encyclopedia entry",
+          "url": "https://whitmanarchive.org/item/encyclopedia_entry44"
+        }
       }
-    ]
+    ],
+    "born": "Born 31 May 1819 in West Hills, Long Island, New York · died 26 March 1892 in Camden, New Jersey.",
+    "biography": "Walt Whitman made the poetic line large enough for a ferry crowd, an occupation, a lover’s body, and a stranger who might be reading decades later. His “I” is intimate and spectacularly public, sometimes inviting another person close and sometimes claiming too easily to contain that person. Reading him means taking both gestures seriously. The great democratic voice is a constructed performance, full of experiments in address, erotic candor, grief, and self-promotion.",
+    "period": "Nineteenth-century American poetry; the emergence of modern free verse.",
+    "style": "Long lines, parallel syntax, catalogues, repeated phrases, sudden shifts of scale, and direct address. Songs of national belonging coexist with small observations, bodily sensation, and intensely personal attachments.",
+    "influences": "The rhythms of the King James Bible, oratory, opera, printing and newspaper culture, Emerson, urban crowds, and the bodily experience of Civil War hospital life.",
+    "signatureThemes": [
+      "The body and the soul",
+      "Democracy and its exclusions",
+      "Erotic comradeship",
+      "Witness and care",
+      "The changing self"
+    ],
+    "historicalContext": "Rapid urban growth, slavery and the struggle over its expansion, war and Reconstruction, mass print culture, and settler expansion inform the poems. His national embrace should be read beside the racial hierarchies and assumptions his journalism and conversations could repeat.",
+    "literarySignificance": "Whitman enlarged the sound and social ambition of poetry in English and became a resource for writers across languages. His address to a future reader makes the encounter feel personal, even when that reader must resist his confidence about who belongs to the nation and on what terms.",
+    "whereToStart": "Read “Song of Myself” in short stretches aloud, using a Leaves of Grass edition that identifies its text. Continue with the Calamus poems, Drum-Taps, and the Lincoln elegies. Specimen Days offers the quieter witness; Democratic Vistas offers the argumentative public thinker. Jack Engle reveals the earlier newspaper storyteller.",
+    "factSources": [
+      {
+        "label": "Ed Folsom and Kenneth M. Price, Whitman biography, Walt Whitman Archive",
+        "url": "https://whitmanarchive.org/whitmans-life/biography"
+      },
+      {
+        "label": "Library of Congress, Revising Himself: Leaves of Grass",
+        "url": "https://www.loc.gov/exhibits/whitman/leavesofgrass.html"
+      },
+      {
+        "label": "Library of Congress, The Good Gray Poet exhibition",
+        "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Walter Whitman",
+        "nationality": "American",
+        "language": "English",
+        "region": "North America",
+        "country": "United States",
+        "knownFor": "The body and the soul; Democracy and its exclusions; Erotic comradeship; Witness and care; The changing self"
+      },
+      "workHighlights": "A changing book produces a changing speaker. The early expansive self meets erotic attachment, hospital care, public mourning, democratic disappointment, and the close sensory world of later life. His prose is essential to that movement: it can challenge the easy optimism that a few famous poetic lines seem to promise.",
+      "crossBookView": {
+        "summary": "Read the evolving public voice beside the war witness, the political critic, and the earlier urban storyteller.",
+        "works": [
+          {
+            "title": "Leaves of Grass",
+            "focus": "Bodily and spiritual life; Democratic address; Erotic comradeship"
+          },
+          {
+            "title": "Drum-Taps",
+            "focus": "Patriotism and suffering; Care as work; The witness and the wounded"
+          },
+          {
+            "title": "Sequel to Drum-Taps",
+            "focus": "Public mourning; Continuance and contribution; Reconciliation after war"
+          },
+          {
+            "title": "Democratic Vistas",
+            "focus": "Democracy beyond institutions; Literature and moral authority; Material success and cultural poverty"
+          },
+          {
+            "title": "Specimen Days",
+            "focus": "The limits of witness; Illness and attention; Nature and bodily recovery"
+          },
+          {
+            "title": "Life and Adventures of Jack Engle",
+            "focus": "Urban vulnerability; Kindness and guardianship; Law and predation"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Further paths through the work",
+          "text": "The six detailed selections distinguish Leaves of Grass from the originally separate Drum-Taps and Sequel to Drum-Taps, and include Democratic Vistas, Specimen Days, and the rediscovered Jack Engle. Their later overlap in collected editions is identified rather than counted as wholly separate bodies of poetry. Further reading includes Passage to India, Memoranda During the War, November Boughs, journalism, letters, and the early temperance novel Franklin Evans. Read an individual poem’s date and textual state separately from the date of its containing edition."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ed Folsom and Kenneth M. Price, Whitman biography, Walt Whitman Archive",
+          "url": "https://whitmanarchive.org/whitmans-life/biography"
+        },
+        {
+          "label": "Library of Congress, Revising Himself: Leaves of Grass",
+          "url": "https://www.loc.gov/exhibits/whitman/leavesofgrass.html"
+        },
+        {
+          "label": "Library of Congress, The Good Gray Poet exhibition",
+          "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html"
+        },
+        {
+          "label": "Library of Congress, Promoting Himself",
+          "url": "https://www.loc.gov/exhibits/whitman/leavesofgrass.html#0018"
+        },
+        {
+          "label": "Broadview Press, Whitman’s correspondence with Emerson; editorial note",
+          "url": "https://files.broadviewpress.com/sites/uploads/sites/133/2023/01/Walt-Whitman-15.2.pdf#page=1"
+        },
+        {
+          "label": "Martin G. Murray, Peter Doyle, Walt Whitman Archive",
+          "url": "https://whitmanarchive.org/item/encyclopedia_entry3"
+        },
+        {
+          "label": "Library of Congress, Whitman and the Butterfly",
+          "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html#0048"
+        },
+        {
+          "label": "Library of Congress, The Good Gray Poet",
+          "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html#0043"
+        },
+        {
+          "label": "Library of Congress, Censored",
+          "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html#0047"
+        },
+        {
+          "label": "Walt Whitman Archive, Oscar Wilde encyclopedia entry",
+          "url": "https://whitmanarchive.org/item/encyclopedia_entry72"
+        },
+        {
+          "label": "Walt Whitman Archive, Racial Attitudes encyclopedia entry",
+          "url": "https://whitmanarchive.org/item/encyclopedia_entry44"
+        }
+      ]
+    }
   },
   "Emily Dickinson": {
     "lifeNote": "Emily Dickinson grew up in Amherst, studied at Amherst Academy and attended Mount Holyoke Female Seminary. Her later life centered on the family Homestead and the household next door. Letters carried her poems well beyond both houses.",
@@ -7327,34 +7692,215 @@
     }
   },
   "William Faulkner": {
-    "lifeNote": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South. Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
-    "influenceNote": "His shifting timelines, multiple voices, and invented county changed the possibilities of the modern novel.",
+    "lifeNote": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+    "influenceNote": "Faulkner turned the repeated telling of local lives into an international resource for the novel. His characters return across books without becoming perfectly consistent pieces of one master plan. Latin American writers could find in that practice ways of representing contested histories and places whose official explanations had failed them.",
     "funFacts": [
       {
-        "kind": "A detail worth knowing",
-        "text": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
+        "kind": "The wounded pilot was a story he helped invent",
+        "text": "Faulkner trained with the RAF in Canada in 1918, but the war ended before he completed training. He returned in uniform and encouraged stories of combat and injury that had not happened. The Library of Congress account distinguishes that performance from his actual service: his talent for making a legend included making one about himself.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.nobelprize.org/prizes/literature/1949/faulkner/biographical/"
-        }
-      },
-      {
-        "kind": "The night job and the six-week novel",
-        "text": "Faulkner drafted As I Lay Dying while working nights at a power plant. The job put the noise and machinery of an ordinary workplace beside one of his most formally adventurous books.",
-        "source": {
-          "label": "The night job and the six-week novel",
-          "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner-introduction-by-jesmyn-ward/readers-guide/"
+          "label": "Library of Congress, Faulkner at West Point recording essay",
+          "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/FaulknerAtWestPoint.pdf#page=1"
         }
       },
       {
         "kind": "The postmaster who would not put his book down",
-        "text": "In September 1924, a postal inspector sent Faulkner a catalogue of complaints about his work at the University, Mississippi, post office. It accused him of reading instead of serving customers, writing a book on duty, playing golf during office hours, and discarding mail. These are the inspector’s charges, preserved in a letter later printed by The New Yorker; the document makes his literary day job sound like a running battle with the public.",
+        "text": "In September 1924, a postal inspector accused Faulkner of reading instead of serving customers, writing a book on duty, playing golf during office hours, and discarding mail. These are the inspector’s charges, preserved in a letter later printed by The New Yorker. The letter offers a documented collision between the writer’s private attention and the public duties of his job.",
         "source": {
-          "label": "The New Yorker, “The Postmaster,” reproducing the inspector’s 1924 letter",
+          "label": "The New Yorker, “The Postmaster,” reproducing the 1924 inspector’s letter",
           "url": "https://www.newyorker.com/magazine/1970/11/21/the-postmaster"
         }
+      },
+      {
+        "kind": "A love affair also left a working correspondence",
+        "text": "Faulkner’s relationship with the younger writer Joan Williams combined a romantic affair with literary mentorship. The University of Virginia preserves correspondence from that relationship, including a January 1954 letter. The archive makes the intimacy documentable without requiring readers to turn a younger woman’s writing career into an accessory to his biography.",
+        "source": {
+          "label": "University of Virginia Magazine, Faulkner, Revisited; letter to Joan Williams",
+          "url": "https://uvamagazine.org/articles/faulkner_revisited"
+        }
+      },
+      {
+        "kind": "A printing wish took more than eighty years",
+        "text": "Faulkner wanted shifts of time in The Sound and the Fury marked with different inks. A 2012 Folio Society edition, developed with scholars, finally used color to make those transitions visible. The elaborate edition is one answer to a printing problem, rather than a claim that the novel can only be understood with expensive equipment.",
+        "source": {
+          "label": "Antiquarian Booksellers’ Association of America, Faulkner in Color",
+          "url": "https://www.abaa.org/articles/faulkner-in-color-special-edition-of-amp-039-the-sound-and-the-fury-amp-039"
+        }
+      },
+      {
+        "kind": "When loose pages would not stay up, the wall became the outline",
+        "text": "At Rowan Oak, a fan kept blowing down the paper outline for A Fable. Faulkner wrote it directly onto his study walls in graphite and red grease pencil. The museum preserves the Monday-to-Sunday structure: a working aid became part of the house visitors now read.",
+        "source": {
+          "label": "Rowan Oak museum, The House: Office",
+          "url": "https://www.rowanoak.com/about/the-house/"
+        }
+      },
+      {
+        "kind": "Baldwin refused the South’s demand for special patience",
+        "text": "James Baldwin’s 1956 “Faulkner and Desegregation” challenged the way Faulkner condemned Southern racism while asking that white Southerners’ emotional attachments receive exceptional consideration. The disagreement matters beside the novels: insight into a society’s violence did not automatically free the writer from protecting its privileges.",
+        "source": {
+          "label": "Oxford / University Press of Mississippi, James Baldwin’s “Faulkner and Desegregation”",
+          "url": "https://academic.oup.com/mississippi-scholarship-online/book/21322/chapter-abstract/181037016"
+        }
+      },
+      {
+        "kind": "A difficult book did not earn a soothing answer",
+        "text": "Asked in his Paris Review interview what readers should do if two or three readings still left them confused, Faulkner answered, “Read it four times.” The reply is funny and exasperating, but the same interview shows how seriously he regarded the impossible gap between an imagined work and the book he could actually write.",
+        "source": {
+          "label": "Jean Stein, The Art of Fiction No. 12, The Paris Review",
+          "url": "https://www.theparisreview.org/interviews/4954/the-art-of-fiction-no-12-william-faulkner"
+        }
       }
-    ]
+    ],
+    "born": "Born 25 September 1897 in New Albany, Mississippi · died 6 July 1962 in Byhalia, Mississippi.",
+    "biography": "William Faulkner makes a place impossible to understand in a single telling. The people of Yoknapatawpha County live among land deeds, family legends, racial classifications, missing testimony, and desires that do not respect the official account. A story can be brutally funny while showing how much a joke conceals. His difficulty often comes from taking the pressure of a mind seriously: a smell can undo thirty years of chronology, and an inherited grievance can become more persuasive than a witnessed event.",
+    "period": "American modernism; twentieth-century Southern fiction.",
+    "style": "Fractured chronology, interior monologue, competing witnesses, long recursive sentences, abrupt compression, tall tales, and grotesque comedy. The register changes with the speaker and with what that speaker cannot bear to know.",
+    "influences": "Southern oral storytelling, the Bible, Shakespeare, family and local history, and the narrative experiments of European and American modernism.",
+    "signatureThemes": [
+      "Inherited violence",
+      "Memory and unreliable testimony",
+      "Race, land, and kinship",
+      "Gender and social power",
+      "Commerce and communal judgment"
+    ],
+    "historicalContext": "Slavery, Indigenous dispossession, the Civil War, Reconstruction, Jim Crow, and changing forms of ownership shape the county’s social order. The old plantation world and the new commercial world are connected histories, not a simple contrast between noble tradition and corrupt modernity.",
+    "literarySignificance": "Faulkner turned the repeated telling of local lives into an international resource for the novel. His characters return across books without becoming perfectly consistent pieces of one master plan. Latin American writers could find in that practice ways of representing contested histories and places whose official explanations had failed them.",
+    "whereToStart": "The Unvanquished for a relatively direct entrance; As I Lay Dying for multiple voices and ferocious comedy; Light in August for a broader social panorama. Read The Sound and the Fury when ready to learn through disorientation, and Absalom, Absalom! for a sustained challenge to the ownership of history. Read the Snopes trilogy as The Hamlet, The Town, The Mansion.",
+    "factSources": [
+      {
+        "label": "Encyclopedia Virginia, William Faulkner (1897–1962)",
+        "url": "https://encyclopediavirginia.org/entries/faulkner-william-1897-1962/"
+      },
+      {
+        "label": "Jean Stein, The Art of Fiction No. 12, The Paris Review (1956)",
+        "url": "https://www.theparisreview.org/interviews/4954/the-art-of-fiction-no-12-william-faulkner"
+      },
+      {
+        "label": "Harry Ransom Center, William Faulkner collection finding aid",
+        "url": "https://research.hrc.utexas.edu/fasearch/findingaid.cfm?eadid=00608&showrequest=0"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "William Cuthbert Faulkner",
+        "nationality": "American",
+        "language": "English",
+        "region": "North America",
+        "country": "United States",
+        "knownFor": "Inherited violence; Memory and unreliable testimony; Race, land, and kinship; Gender and social power; Commerce and communal judgment"
+      },
+      "workHighlights": "A county becomes a field of unequal knowledge. A father’s claim of duty may be someone else’s confinement; a ledger can disclose the kinship that a family story excludes. The modernist novels fracture time, the Snopes books track acquisition through gossip and exchange, and the later fiction tests forms of responsibility that inherited honor cannot settle.",
+      "crossBookView": {
+        "summary": "Follow changes in who can tell the story and what each account leaves out.",
+        "works": [
+          {
+            "title": "The Sound and the Fury",
+            "focus": "Memory and measured time; Gender and family control; Care and racial hierarchy"
+          },
+          {
+            "title": "As I Lay Dying",
+            "focus": "Duty and private desire; Words and bodily experience; Poverty and dependence"
+          },
+          {
+            "title": "Absalom, Absalom!",
+            "focus": "Dynasty and racial exclusion; History as reconstruction; The desire to know"
+          },
+          {
+            "title": "Light in August",
+            "focus": "Racial classification; Religious punishment; Mobility and belonging"
+          },
+          {
+            "title": "Go Down, Moses",
+            "focus": "Land and slavery; Kinship and ownership; Renunciation and repair"
+          },
+          {
+            "title": "Sanctuary",
+            "focus": "Sexual violence and testimony; Respectability and law; The consumption of scandal"
+          },
+          {
+            "title": "The Hamlet",
+            "focus": "Commerce and dispossession; Desire and exchange; The limits of communal knowledge"
+          },
+          {
+            "title": "The Town",
+            "focus": "Public opinion; Sex and respectability; Institutions and ambition"
+          },
+          {
+            "title": "The Mansion",
+            "focus": "Revenge and patience; Political commitment; The debts of success"
+          },
+          {
+            "title": "Intruder in the Dust",
+            "focus": "Evidence against racial certainty; Indebtedness and pride; Listening and civic courage"
+          },
+          {
+            "title": "The Reivers",
+            "focus": "Responsibility and memory; Race and practical knowledge; A child’s education in adult life"
+          },
+          {
+            "title": "The Unvanquished",
+            "focus": "Inherited honor; Emancipation and unequal freedom; Courage beyond revenge"
+          },
+          {
+            "title": "The Wild Palms",
+            "focus": "Desire and responsibility; Work and freedom; Memory and loss"
+          },
+          {
+            "title": "Collected Stories",
+            "focus": "Family loyalty and conscience; Communal judgment; The power of narrative distance"
+          },
+          {
+            "title": "Requiem for a Nun",
+            "focus": "Confession and coercion; Racial sacrifice; Institutional memory"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Further paths through the work",
+          "text": "The fifteen detailed selections include the dossier’s eleven books plus The Unvanquished, The Wild Palms, Collected Stories, and Requiem for a Nun. Further routes include the early Soldiers’ Pay and Mosquitoes, Sartoris and the restored Flags in the Dust, the aviation novel Pylon, Knight’s Gambit, and A Fable. Sartoris (1929) is an abridgment of the manuscript later published as Flags in the Dust (1973); they should not be treated as interchangeable edition titles."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Encyclopedia Virginia, William Faulkner (1897–1962)",
+          "url": "https://encyclopediavirginia.org/entries/faulkner-william-1897-1962/"
+        },
+        {
+          "label": "Jean Stein, The Art of Fiction No. 12, The Paris Review",
+          "url": "https://www.theparisreview.org/interviews/4954/the-art-of-fiction-no-12-william-faulkner"
+        },
+        {
+          "label": "Harry Ransom Center, William Faulkner collection finding aid",
+          "url": "https://research.hrc.utexas.edu/fasearch/findingaid.cfm?eadid=00608&showrequest=0"
+        },
+        {
+          "label": "Library of Congress, Faulkner at West Point recording essay",
+          "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/FaulknerAtWestPoint.pdf#page=1"
+        },
+        {
+          "label": "The New Yorker, “The Postmaster,” reproducing the 1924 inspector’s letter",
+          "url": "https://www.newyorker.com/magazine/1970/11/21/the-postmaster"
+        },
+        {
+          "label": "University of Virginia Magazine, Faulkner, Revisited; letter to Joan Williams",
+          "url": "https://uvamagazine.org/articles/faulkner_revisited"
+        },
+        {
+          "label": "Antiquarian Booksellers’ Association of America, Faulkner in Color",
+          "url": "https://www.abaa.org/articles/faulkner-in-color-special-edition-of-amp-039-the-sound-and-the-fury-amp-039"
+        },
+        {
+          "label": "Rowan Oak museum, The House: Office",
+          "url": "https://www.rowanoak.com/about/the-house/"
+        },
+        {
+          "label": "Oxford / University Press of Mississippi, James Baldwin’s “Faulkner and Desegregation”",
+          "url": "https://academic.oup.com/mississippi-scholarship-online/book/21322/chapter-abstract/181037016"
+        }
+      ]
+    }
   },
   "Fyodor Dostoevsky": {
     "born": "Born 11 November 1821 in Moscow, Russia · died 9 February 1881 in St Petersburg.",

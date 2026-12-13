@@ -555,19 +555,85 @@
         "name": "Walt Whitman",
         "country": "United States",
         "region": "North America",
-        "biography": "American poet, essayist, and journalist whose free verse expanded the scale and sound of English-language poetry.",
-        "literary_period": "19th- and 20th-century literature",
-        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
-        "historical_context": "Leaves of Grass helped establish a distinctly expansive American poetic voice and influenced generations of poets.",
-        "why_they_matter": "Leaves of Grass helped establish a distinctly expansive American poetic voice and influenced generations of poets.",
-        "where_to_start": "Leaves of Grass"
+        "biography": "Walt Whitman made the poetic line large enough for a ferry crowd, an occupation, a lover’s body, and a stranger who might be reading decades later. His “I” is intimate and spectacularly public, sometimes inviting another person close and sometimes claiming too easily to contain that person. Reading him means taking both gestures seriously. The great democratic voice is a constructed performance, full of experiments in address, erotic candor, grief, and self-promotion.",
+        "literary_period": "Nineteenth-century American poetry; the emergence of modern free verse.",
+        "literary_style": "Long lines, parallel syntax, catalogues, repeated phrases, sudden shifts of scale, and direct address. Songs of national belonging coexist with small observations, bodily sensation, and intensely personal attachments.",
+        "influences": "The rhythms of the King James Bible, oratory, opera, printing and newspaper culture, Emerson, urban crowds, and the bodily experience of Civil War hospital life.",
+        "major_themes": "The body and the soul; Democracy and its exclusions; Erotic comradeship; Witness and care; The changing self",
+        "historical_context": "Rapid urban growth, slavery and the struggle over its expansion, war and Reconstruction, mass print culture, and settler expansion inform the poems. His national embrace should be read beside the racial hierarchies and assumptions his journalism and conversations could repeat.",
+        "why_they_matter": "Whitman enlarged the sound and social ambition of poetry in English and became a resource for writers across languages. His address to a future reader makes the encounter feel personal, even when that reader must resist his confidence about who belongs to the nation and on what terms.",
+        "where_to_start": "Read “Song of Myself” in short stretches aloud, using a Leaves of Grass edition that identifies its text. Continue with the Calamus poems, Drum-Taps, and the Lincoln elegies. Specimen Days offers the quieter witness; Democratic Vistas offers the argumentative public thinker. Jack Engle reveals the earlier newspaper storyteller."
       },
       "books": [
         {
           "title": "Leaves of Grass",
-          "description": "Whitman’s evolving collection celebrates the body, democracy, work, nature, and the many voices of a changing America.",
+          "description": "A voice steps out among bodies, occupations, ferries, grass, desire, and death, inviting strangers to recognize themselves in its restless “I.” Across successive editions, Whitman’s book expands from twelve poems into a lifetime’s changing arrangement. Its democratic embrace is both exhilarating and open to challenge: claiming to contain everyone is not the same as allowing every person to speak.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A voice steps out among bodies, occupations, ferries, grass, desire, and death, inviting strangers to recognize themselves in its restless “I.” Across successive editions, Whitman’s book expands from twelve poems into a lifetime’s changing arrangement. Its democratic embrace is both exhilarating and open to challenge: claiming to contain everyone is not the same as allowing every person to speak.",
+            "author_bio": "Printer, teacher, journalist, editor, and poet, Whitman learned how language reaches a public through practical work. He published Leaves of Grass in 1855 and kept altering it for the rest of his life. His Civil War hospital visiting changed the texture of that expanding book, while clerical work helped support him. After a disabling stroke in 1873 he settled in Camden; the later prose records illness, outdoor attention, and a life that could not fit into a continuous heroic autobiography.",
+            "atmosphere": "Exuberant, erotic, elegiac",
+            "pacing": "Accumulating long lines; pause between sections",
+            "difficulty": "Accessible aloud; edition history and references reward notes",
+            "length": "Collection expands substantially across editions"
+          },
+          "themes": [
+            {
+              "theme": "Bodily and spiritual life",
+              "description": "The poems refuse to make flesh an obstacle to spiritual life."
+            },
+            {
+              "theme": "Democratic address",
+              "description": "The poet’s claim to include everyone must be tested against actual exclusions."
+            },
+            {
+              "theme": "Erotic comradeship",
+              "description": "Affection between men is intimate as well as a public ideal."
+            }
+          ]
+        },
+        {
+          "title": "Drum-Taps",
+          "description": "Recruitment, marching, battle, waiting, and hospital care give the Civil War many different rhythms. Early public excitement sits beside exhaustion and the intimacy of tending wounded bodies. The poet who could address a nation must also remain beside one frightened person through the night.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Recruitment, marching, battle, waiting, and hospital care give the Civil War many different rhythms. Early public excitement sits beside exhaustion and the intimacy of tending wounded bodies. The poet who could address a nation must also remain beside one frightened person through the night.",
+            "author_bio": "Printer, teacher, journalist, editor, and poet, Whitman learned how language reaches a public through practical work. He published Leaves of Grass in 1855 and kept altering it for the rest of his life. His Civil War hospital visiting changed the texture of that expanding book, while clerical work helped support him. After a disabling stroke in 1873 he settled in Camden; the later prose records illness, outdoor attention, and a life that could not fit into a continuous heroic autobiography.",
+            "atmosphere": "Martial, exhausted, tender",
+            "pacing": "Changes from public movement to intimate attendance",
+            "difficulty": "Accessible; retain the historical arrangement",
+            "length": "Short poetry volume"
+          },
+          "themes": [
+            {
+              "theme": "Patriotism and suffering",
+              "description": "Recruiting excitement and hospital suffering occupy the same war."
+            },
+            {
+              "theme": "Care as work",
+              "description": "Repeated physical attendance gives care its meaning."
+            },
+            {
+              "theme": "The witness and the wounded",
+              "description": "The speaker approaches individuals rather than only a national cause."
+            }
+          ]
+        },
+        {
+          "title": "Sequel to Drum-Taps",
+          "description": "Lincoln’s death and the aftermath of war draw the public voice toward elegy, reconciliation, and questions about the use of an individual life. A bird’s song, a sprig of lilac, and a direct address to a reader make national mourning intensely local and personal. These poems ask what can continue after a collective catastrophe.",
           "genres": [
             "Poetry"
           ],
@@ -575,23 +641,122 @@
             "Emotional"
           ],
           "content": {
-            "about": "Whitman’s evolving collection celebrates the body, democracy, work, nature, and the many voices of a changing America.",
-            "story_behind": "Whitman published the first edition of Leaves of Grass himself in 1855 and continued revising the book throughout his life.",
-            "historical_context": "The work reflects its literary period and the social world in which Walt Whitman wrote.",
-            "author_bio": "American poet, essayist, and journalist whose free verse expanded the scale and sound of English-language poetry.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "Lincoln’s death and the aftermath of war draw the public voice toward elegy, reconciliation, and questions about the use of an individual life. A bird’s song, a sprig of lilac, and a direct address to a reader make national mourning intensely local and personal. These poems ask what can continue after a collective catastrophe.",
+            "author_bio": "Printer, teacher, journalist, editor, and poet, Whitman learned how language reaches a public through practical work. He published Leaves of Grass in 1855 and kept altering it for the rest of his life. His Civil War hospital visiting changed the texture of that expanding book, while clerical work helped support him. After a disabling stroke in 1873 he settled in Camden; the later prose records illness, outdoor attention, and a life that could not fit into a continuous heroic autobiography.",
+            "atmosphere": "Mournful, intimate, questioning",
+            "pacing": "Recurring elegiac images and concentrated lyrics",
+            "difficulty": "Accessible; Lincoln and war context add depth",
+            "length": "Short poetry supplement"
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Public mourning",
+              "description": "Lincoln’s death enters a changing landscape of recurring images."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Continuance and contribution",
+              "description": "“O me! O life!” answers doubt with the possibility of participation."
+            },
+            {
+              "theme": "Reconciliation after war",
+              "description": "The war’s end does not make the work of mourning disappear."
+            }
+          ]
+        },
+        {
+          "title": "Democratic Vistas",
+          "description": "Whitman surveys a republic rich in institutions and material activity but troubled by corruption and spiritual shallowness. He asks what books, readers, friendship, and education might contribute to a democracy that voting alone cannot sustain. His faith in a future culture presses against his disgust with the present, and against the exclusions of his own national vision.",
+          "genres": [
+            "Essays"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Whitman surveys a republic rich in institutions and material activity but troubled by corruption and spiritual shallowness. He asks what books, readers, friendship, and education might contribute to a democracy that voting alone cannot sustain. His faith in a future culture presses against his disgust with the present, and against the exclusions of his own national vision.",
+            "author_bio": "Printer, teacher, journalist, editor, and poet, Whitman learned how language reaches a public through practical work. He published Leaves of Grass in 1855 and kept altering it for the rest of his life. His Civil War hospital visiting changed the texture of that expanding book, while clerical work helped support him. After a disabling stroke in 1873 he settled in Camden; the later prose records illness, outdoor attention, and a life that could not fit into a continuous heroic autobiography.",
+            "atmosphere": "Disgusted, prophetic, intellectually restless",
+            "pacing": "Expansive argument with many digressions",
+            "difficulty": "Moderate; dense nineteenth-century prose",
+            "length": "Book-length prose essay"
+          },
+          "themes": [
+            {
+              "theme": "Democracy beyond institutions",
+              "description": "Voting alone cannot produce the culture Whitman desires."
+            },
+            {
+              "theme": "Literature and moral authority",
+              "description": "The writer is given a public role of extraordinary ambition."
+            },
+            {
+              "theme": "Material success and cultural poverty",
+              "description": "Commercial energy can coexist with spiritual impoverishment."
+            }
+          ]
+        },
+        {
+          "title": "Specimen Days",
+          "description": "Hospital visits, childhood memories, walks, weather, journeys, illness, and ordinary encounters make a deliberately uneven account of a life. The fragments move from the Civil War’s physical suffering to the daily sensations of recovery outdoors. The poet’s grand public self gives way to a witness who collects moments while admitting how much escapes the record.",
+          "genres": [
+            "Memoir",
+            "Essays"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Hospital visits, childhood memories, walks, weather, journeys, illness, and ordinary encounters make a deliberately uneven account of a life. The fragments move from the Civil War’s physical suffering to the daily sensations of recovery outdoors. The poet’s grand public self gives way to a witness who collects moments while admitting how much escapes the record.",
+            "author_bio": "Printer, teacher, journalist, editor, and poet, Whitman learned how language reaches a public through practical work. He published Leaves of Grass in 1855 and kept altering it for the rest of his life. His Civil War hospital visiting changed the texture of that expanding book, while clerical work helped support him. After a disabling stroke in 1873 he settled in Camden; the later prose records illness, outdoor attention, and a life that could not fit into a continuous heroic autobiography.",
+            "atmosphere": "Observant, bodily, intermittently harrowing",
+            "pacing": "Brief entries; abrupt changes of subject and period",
+            "difficulty": "Accessible in fragments",
+            "length": "Prose fragments; extent varies by edition"
+          },
+          "themes": [
+            {
+              "theme": "The limits of witness",
+              "description": "A notebook preserves glimpses while admitting what it cannot contain."
+            },
+            {
+              "theme": "Illness and attention",
+              "description": "Recovery changes the scale of attention to ordinary sensations."
+            },
+            {
+              "theme": "Nature and bodily recovery",
+              "description": "Outdoor life is recorded through a particular aging body."
+            }
+          ]
+        },
+        {
+          "title": "Life and Adventures of Jack Engle",
+          "description": "An orphan taken in by a kindly couple enters the office of a lawyer whose respectable manner conceals less generous interests. New York’s workers, boarders, performers, and legal schemers crowd the young man’s account of learning whom to trust. The melodrama offers another Whitman: alert to urban types and theatrical turns before the great public voice of Leaves of Grass.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "An orphan taken in by a kindly couple enters the office of a lawyer whose respectable manner conceals less generous interests. New York’s workers, boarders, performers, and legal schemers crowd the young man’s account of learning whom to trust. The melodrama offers another Whitman: alert to urban types and theatrical turns before the great public voice of Leaves of Grass.",
+            "author_bio": "Printer, teacher, journalist, editor, and poet, Whitman learned how language reaches a public through practical work. He published Leaves of Grass in 1855 and kept altering it for the rest of his life. His Civil War hospital visiting changed the texture of that expanding book, while clerical work helped support him. After a disabling stroke in 1873 he settled in Camden; the later prose records illness, outdoor attention, and a life that could not fit into a continuous heroic autobiography.",
+            "atmosphere": "Bustling, melodramatic, affectionate",
+            "pacing": "Quick episodes with reflective detours",
+            "difficulty": "Accessible; period stereotypes need critical attention",
+            "length": "Short serialized novel"
+          },
+          "themes": [
+            {
+              "theme": "Urban vulnerability",
+              "description": "An orphan’s prospects depend on the adults who take an interest."
+            },
+            {
+              "theme": "Kindness and guardianship",
+              "description": "Generosity can appear in socially unpolished people."
+            },
+            {
+              "theme": "Law and predation",
+              "description": "The law office’s respectable surface conceals predatory calculations."
             }
           ]
         }
@@ -1063,19 +1228,184 @@
         "name": "William Faulkner",
         "country": "United States",
         "region": "North America",
-        "biography": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South.",
-        "literary_period": "19th- and 20th-century literature",
-        "literary_style": "Character-driven fiction, poetry, and formal experimentation.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Identity, memory, social class, freedom, and the pressures of history.",
-        "historical_context": "His shifting timelines, multiple voices, and invented county changed the possibilities of the modern novel.",
-        "why_they_matter": "His shifting timelines, multiple voices, and invented county changed the possibilities of the modern novel.",
-        "where_to_start": "The Sound and the Fury"
+        "biography": "William Faulkner makes a place impossible to understand in a single telling. The people of Yoknapatawpha County live among land deeds, family legends, racial classifications, missing testimony, and desires that do not respect the official account. A story can be brutally funny while showing how much a joke conceals. His difficulty often comes from taking the pressure of a mind seriously: a smell can undo thirty years of chronology, and an inherited grievance can become more persuasive than a witnessed event.",
+        "literary_period": "American modernism; twentieth-century Southern fiction.",
+        "literary_style": "Fractured chronology, interior monologue, competing witnesses, long recursive sentences, abrupt compression, tall tales, and grotesque comedy. The register changes with the speaker and with what that speaker cannot bear to know.",
+        "influences": "Southern oral storytelling, the Bible, Shakespeare, family and local history, and the narrative experiments of European and American modernism.",
+        "major_themes": "Inherited violence; Memory and unreliable testimony; Race, land, and kinship; Gender and social power; Commerce and communal judgment",
+        "historical_context": "Slavery, Indigenous dispossession, the Civil War, Reconstruction, Jim Crow, and changing forms of ownership shape the county’s social order. The old plantation world and the new commercial world are connected histories, not a simple contrast between noble tradition and corrupt modernity.",
+        "why_they_matter": "Faulkner turned the repeated telling of local lives into an international resource for the novel. His characters return across books without becoming perfectly consistent pieces of one master plan. Latin American writers could find in that practice ways of representing contested histories and places whose official explanations had failed them.",
+        "where_to_start": "The Unvanquished for a relatively direct entrance; As I Lay Dying for multiple voices and ferocious comedy; Light in August for a broader social panorama. Read The Sound and the Fury when ready to learn through disorientation, and Absalom, Absalom! for a sustained challenge to the ownership of history. Read the Snopes trilogy as The Hamlet, The Town, The Mansion."
       },
       "books": [
         {
           "title": "The Sound and the Fury",
-          "description": "The decline of a Southern family is told through fractured memories and sharply different points of view.",
+          "description": "Four sections circle the Compson family, whose members inhabit the same house and scarcely the same reality. Benjy responds to sensations that fold decades together; Quentin carries family memory into a day at Harvard; Jason turns grievance into a system of accounts. Caddy, the sister at the center of their attention, is known through the stories others tell about her.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Four sections circle the Compson family, whose members inhabit the same house and scarcely the same reality. Benjy responds to sensations that fold decades together; Quentin carries family memory into a day at Harvard; Jason turns grievance into a system of accounts. Caddy, the sister at the center of their attention, is known through the stories others tell about her.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Claustrophobic, grieving, bitterly comic",
+            "pacing": "Associative and discontinuous; four concentrated days",
+            "difficulty": "Demanding; changes of time often arrive without warning",
+            "length": "Medium-length novel"
+          },
+          "themes": [
+            {
+              "theme": "Memory and measured time",
+              "description": "A sensation can make an old event present again."
+            },
+            {
+              "theme": "Gender and family control",
+              "description": "Caddy’s brothers keep trying to make her life their evidence."
+            },
+            {
+              "theme": "Care and racial hierarchy",
+              "description": "The household depends on people the family does not treat as equals."
+            }
+          ]
+        },
+        {
+          "title": "As I Lay Dying",
+          "description": "Addie Bundren’s family undertakes the journey to bury her in Jefferson. A coffin, a wagon, weather, animals, money, and bodily discomfort make duty very physical. The family’s many narrators describe the same journey while revealing needs they cannot readily admit to one another; grotesque comedy keeps crossing genuine suffering.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Addie Bundren’s family undertakes the journey to bury her in Jefferson. A coffin, a wagon, weather, animals, money, and bodily discomfort make duty very physical. The family’s many narrators describe the same journey while revealing needs they cannot readily admit to one another; grotesque comedy keeps crossing genuine suffering.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Earthy, grotesque, painfully intimate",
+            "pacing": "Brief sections; a journey repeatedly obstructed",
+            "difficulty": "Moderate to demanding; speakers differ sharply",
+            "length": "Short novel"
+          },
+          "themes": [
+            {
+              "theme": "Duty and private desire",
+              "description": "A shared obligation carries sharply different private needs."
+            },
+            {
+              "theme": "Words and bodily experience",
+              "description": "Addie distrusts the words that organize family life."
+            },
+            {
+              "theme": "Poverty and dependence",
+              "description": "Practical choices depend on cash, tools, and other people’s permission."
+            }
+          ]
+        },
+        {
+          "title": "Absalom, Absalom!",
+          "description": "Rosa Coldfield asks Quentin Compson to listen to the history of Thomas Sutpen, a stranger who arrived in Mississippi intent on founding a dynasty. Other voices revise the story, and Quentin and his Canadian roommate begin to imagine what the surviving witnesses could not tell. Family history becomes an inquiry into the desires and exclusions that made the plantation possible.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Rosa Coldfield asks Quentin Compson to listen to the history of Thomas Sutpen, a stranger who arrived in Mississippi intent on founding a dynasty. Other voices revise the story, and Quentin and his Canadian roommate begin to imagine what the surviving witnesses could not tell. Family history becomes an inquiry into the desires and exclusions that made the plantation possible.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Haunted, obsessive, oppressive",
+            "pacing": "Recursive; revelations repeatedly retold",
+            "difficulty": "Very demanding; nested syntax and unstable evidence",
+            "length": "Long, dense novel"
+          },
+          "themes": [
+            {
+              "theme": "Dynasty and racial exclusion",
+              "description": "The family design depends on rules about who may belong."
+            },
+            {
+              "theme": "History as reconstruction",
+              "description": "Witnesses and successors build explanations around missing knowledge."
+            },
+            {
+              "theme": "The desire to know",
+              "description": "Listening can become identification with a history that is not one’s own."
+            }
+          ]
+        },
+        {
+          "title": "Light in August",
+          "description": "Lena Grove walks into Mississippi looking for the father of her unborn child. Her journey intersects with Joe Christmas, whose life has been shaped by the racial identity others insist on assigning him, and Gail Hightower, a former minister captive to an inherited story. A town’s gossip and judgments connect these separate lives, often before the people concerned can speak for themselves.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Lena Grove walks into Mississippi looking for the father of her unborn child. Her journey intersects with Joe Christmas, whose life has been shaped by the racial identity others insist on assigning him, and Gail Hightower, a former minister captive to an inherited story. A town’s gossip and judgments connect these separate lives, often before the people concerned can speak for themselves.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Hot, watchful, uneasy",
+            "pacing": "Interwoven trajectories with long returns to childhood",
+            "difficulty": "Moderate to demanding; several timelines",
+            "length": "Long novel"
+          },
+          "themes": [
+            {
+              "theme": "Racial classification",
+              "description": "Other people’s certainty makes an uncertain identity dangerous."
+            },
+            {
+              "theme": "Religious punishment",
+              "description": "Moral judgment becomes a license to punish."
+            },
+            {
+              "theme": "Mobility and belonging",
+              "description": "Lena’s movement exposes different conditions of hospitality."
+            }
+          ]
+        },
+        {
+          "title": "Go Down, Moses",
+          "description": "Seven connected narratives follow the McCaslin family and people drawn into the history of its plantation. Hunting stories, domestic bargaining, grief, and family records expose different ways of claiming the land and its people. The book asks what it means to inherit a world founded on slavery, and whether refusing ownership can ever be enough.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Seven connected narratives follow the McCaslin family and people drawn into the history of its plantation. Hunting stories, domestic bargaining, grief, and family records expose different ways of claiming the land and its people. The book asks what it means to inherit a world founded on slavery, and whether refusing ownership can ever be enough.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Earthy, elegiac, morally unsettled",
+            "pacing": "Episodic; the family record accumulates",
+            "difficulty": "Demanding, especially the fourth section of “The Bear”",
+            "length": "Seven linked narratives"
+          },
+          "themes": [
+            {
+              "theme": "Land and slavery",
+              "description": "Land carries the history of the people forced to work it."
+            },
+            {
+              "theme": "Kinship and ownership",
+              "description": "Family relationships cross the categories in the official record."
+            },
+            {
+              "theme": "Renunciation and repair",
+              "description": "Giving up a claim does not necessarily repair another person’s loss."
+            }
+          ]
+        },
+        {
+          "title": "Sanctuary",
+          "description": "A lawyer returning to Jefferson meets a stranger at a secluded spring. Elsewhere, a young woman’s excursion draws her into a world of bootlegging, coercion, and sexual violence. The novel moves between the underworld and respectable institutions, asking how a society can know so much about reputation and so little about justice.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1083,29 +1413,160 @@
             "Dark"
           ],
           "content": {
-            "about": "The decline of a Southern family is told through fractured memories and sharply different points of view.",
-            "story_behind": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
-            "historical_context": "The work reflects its literary period and the social world in which William Faulkner wrote.",
-            "author_bio": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "A lawyer returning to Jefferson meets a stranger at a secluded spring. Elsewhere, a young woman’s excursion draws her into a world of bootlegging, coercion, and sexual violence. The novel moves between the underworld and respectable institutions, asking how a society can know so much about reputation and so little about justice.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Menacing, sordid, accusatory",
+            "pacing": "Tense encounters and obstructed testimony",
+            "difficulty": "Moderate; disturbing sexual violence and evasive viewpoints",
+            "length": "Medium-length novel"
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Sexual violence and testimony",
+              "description": "Access to the victim’s account is shaped by other people’s demands."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Respectability and law",
+              "description": "Social standing is a poor predictor of protection or justice."
+            },
+            {
+              "theme": "The consumption of scandal",
+              "description": "The story makes readers consider their own appetite for violent revelation."
             }
           ]
         },
         {
-          "title": "As I Lay Dying",
-          "description": "A rural family carries the body of its matriarch across Mississippi, each member narrating a different part of the journey.",
+          "title": "The Hamlet",
+          "description": "The Snopes family arrives in Frenchman’s Bend, where the Varners seem to control the store, the land, and the terms of every bargain. Flem Snopes begins finding advantages in those arrangements. Trading stories, desire, rivalry, and communal laughter give a country settlement room to display what it values—and what it can be persuaded to sell.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "The Snopes family arrives in Frenchman’s Bend, where the Varners seem to control the store, the land, and the terms of every bargain. Flem Snopes begins finding advantages in those arrangements. Trading stories, desire, rivalry, and communal laughter give a country settlement room to display what it values—and what it can be persuaded to sell.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Raucous, erotic, predatory",
+            "pacing": "Episodic; tall tales interrupt the rise of Flem",
+            "difficulty": "Moderate to demanding; large shifts of register",
+            "length": "Long novel"
+          },
+          "themes": [
+            {
+              "theme": "Commerce and dispossession",
+              "description": "The ruins of the plantation precede new forms of acquisition."
+            },
+            {
+              "theme": "Desire and exchange",
+              "description": "Sexual fascination and financial calculation repeatedly meet."
+            },
+            {
+              "theme": "The limits of communal knowledge",
+              "description": "Knowing a trick does not always prevent being caught by it."
+            }
+          ]
+        },
+        {
+          "title": "The Town",
+          "description": "Flem Snopes’s ambitions move into Jefferson, where a restaurant, a power plant, and a bank offer new routes to standing. Charles Mallison, Gavin Stevens, and V. K. Ratliff tell overlapping versions of his ascent. Their fascination with Flem and Eula is part of the story: the town’s observers also bring vanity, desire, and blindness to what they see.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "Flem Snopes’s ambitions move into Jefferson, where a restaurant, a power plant, and a bank offer new routes to standing. Charles Mallison, Gavin Stevens, and V. K. Ratliff tell overlapping versions of his ascent. Their fascination with Flem and Eula is part of the story: the town’s observers also bring vanity, desire, and blindness to what they see.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Gossipy, jealous, ruefully comic",
+            "pacing": "Overlapping accounts and retrospective corrections",
+            "difficulty": "Moderate; three distinct narrators",
+            "length": "Medium-length novel"
+          },
+          "themes": [
+            {
+              "theme": "Public opinion",
+              "description": "Jefferson’s “we” turns rumor into apparent common knowledge."
+            },
+            {
+              "theme": "Sex and respectability",
+              "description": "The narrators’ attention to Eula reveals their own investments."
+            },
+            {
+              "theme": "Institutions and ambition",
+              "description": "A restaurant, a power plant, and a bank offer different kinds of leverage."
+            }
+          ]
+        },
+        {
+          "title": "The Mansion",
+          "description": "The Snopes chronicle widens around Mink’s grievance, Linda’s political commitments, and Flem’s accumulated authority. Prison, war abroad, local reputation, and long memory connect lives that wealth cannot fully control. The family’s rise is reconsidered through people whose needs and injuries resist the tidy arithmetic of success.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "The Snopes chronicle widens around Mink’s grievance, Linda’s political commitments, and Flem’s accumulated authority. Prison, war abroad, local reputation, and long memory connect lives that wealth cannot fully control. The family’s rise is reconsidered through people whose needs and injuries resist the tidy arithmetic of success.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Patient, resentful, politically troubled",
+            "pacing": "Long arcs of grievance and interrupted history",
+            "difficulty": "Moderate to demanding; best after the first two Snopes books",
+            "length": "Long novel"
+          },
+          "themes": [
+            {
+              "theme": "Revenge and patience",
+              "description": "Mink’s time does not run by the calendar of business success."
+            },
+            {
+              "theme": "Political commitment",
+              "description": "Linda’s commitments connect local life with conflicts abroad."
+            },
+            {
+              "theme": "The debts of success",
+              "description": "An accumulated fortune cannot settle every human claim."
+            }
+          ]
+        },
+        {
+          "title": "Intruder in the Dust",
+          "description": "Lucas Beauchamp is arrested after a white man’s killing, and the threat of a lynching begins to gather around the jail. Lucas asks a white boy, Chick Mallison, to look beyond what the town already believes. Evidence becomes inseparable from the willingness to listen to someone whom racial custom says should not direct the inquiry.",
+          "genres": [
+            "Literary Fiction",
+            "Mystery"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "Lucas Beauchamp is arrested after a white man’s killing, and the threat of a lynching begins to gather around the jail. Lucas asks a white boy, Chick Mallison, to look beyond what the town already believes. Evidence becomes inseparable from the willingness to listen to someone whom racial custom says should not direct the inquiry.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Urgent, anxious, argumentative",
+            "pacing": "A compressed investigation interrupted by reflection",
+            "difficulty": "Moderate to demanding; long interior sentences",
+            "length": "Medium-length novel"
+          },
+          "themes": [
+            {
+              "theme": "Evidence against racial certainty",
+              "description": "An investigation must first challenge what the town takes for granted."
+            },
+            {
+              "theme": "Indebtedness and pride",
+              "description": "Chick’s gratitude is complicated by his discomfort at owing Lucas."
+            },
+            {
+              "theme": "Listening and civic courage",
+              "description": "Lucas needs people willing to follow his account rather than replace it."
+            }
+          ]
+        },
+        {
+          "title": "The Reivers",
+          "description": "An older Lucius Priest tells of a childhood expedition involving Boon Hogganbeck, Ned McCaslin, and a borrowed-without-permission automobile. Memphis offers the eleven-year-old a confusing education in sex, money, performance, and adult evasions. The comedy keeps returning to a serious question: how do you live with choices you cannot undo?",
           "genres": [
             "Literary Fiction"
           ],
@@ -1113,29 +1574,130 @@
             "Emotional"
           ],
           "content": {
-            "about": "A rural family carries the body of its matriarch across Mississippi, each member narrating a different part of the journey.",
-            "story_behind": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
-            "historical_context": "The work reflects its literary period and the social world in which William Faulkner wrote.",
-            "author_bio": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "An older Lucius Priest tells of a childhood expedition involving Boon Hogganbeck, Ned McCaslin, and a borrowed-without-permission automobile. Memphis offers the eleven-year-old a confusing education in sex, money, performance, and adult evasions. The comedy keeps returning to a serious question: how do you live with choices you cannot undo?",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Mischievous, affectionate, chastened",
+            "pacing": "A rambling reminiscence with bursts of action",
+            "difficulty": "Moderate; oral storytelling and dialect",
+            "length": "Medium-length novel"
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Responsibility and memory",
+              "description": "The adult narrator revisits choices the boy could not fully understand."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Race and practical knowledge",
+              "description": "Ned’s knowledge often exceeds the family’s estimate of him."
+            },
+            {
+              "theme": "A child’s education in adult life",
+              "description": "The trip unsettles what adults say about sex, money, and honor."
             }
           ]
         },
         {
-          "title": "Absalom, Absalom!",
-          "description": "The rise and collapse of a Southern family are reconstructed through layered, sometimes conflicting memories.",
+          "title": "The Unvanquished",
+          "description": "Bayard Sartoris recalls growing up during the Civil War beside Ringo, an enslaved boy of his own age. Their grandmother’s resourceful dealings with armies turn survival into a series of improbable ventures. As the boys grow, family legends about courage become harder to reconcile with the violence and unequal freedoms around them.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Bayard Sartoris recalls growing up during the Civil War beside Ringo, an enslaved boy of his own age. Their grandmother’s resourceful dealings with armies turn survival into a series of improbable ventures. As the boys grow, family legends about courage become harder to reconcile with the violence and unequal freedoms around them.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Adventurous, ironic, increasingly grave",
+            "pacing": "Seven episodes move from boyhood toward adulthood",
+            "difficulty": "A relatively direct Faulkner entrance",
+            "length": "Seven linked episodes"
+          },
+          "themes": [
+            {
+              "theme": "Inherited honor",
+              "description": "Family stories make courage look like a predetermined duty."
+            },
+            {
+              "theme": "Emancipation and unequal freedom",
+              "description": "Companionship does not abolish Bayard and Ringo’s unequal status."
+            },
+            {
+              "theme": "Courage beyond revenge",
+              "description": "The later episodes test whether inherited retaliation is the only response."
+            }
+          ]
+        },
+        {
+          "title": "The Wild Palms",
+          "description": "A medical intern and a married artist try to make a life together outside the arrangements they have inherited. In alternating chapters, a convict sent out during the Mississippi flood struggles to bring a pregnant woman to safety. The two narratives do not merge into one plot; they put freedom, obligation, desire, and shelter into a difficult conversation.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A medical intern and a married artist try to make a life together outside the arrangements they have inherited. In alternating chapters, a convict sent out during the Mississippi flood struggles to bring a pregnant woman to safety. The two narratives do not merge into one plot; they put freedom, obligation, desire, and shelter into a difficult conversation.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Urgent, exposed, bitterly ironic",
+            "pacing": "Alternating narratives; contrasting rhythms",
+            "difficulty": "Moderate to demanding; retain the printed alternation",
+            "length": "Medium-length novel"
+          },
+          "themes": [
+            {
+              "theme": "Desire and responsibility",
+              "description": "The lovers’ flight does not remove their obligations to other people."
+            },
+            {
+              "theme": "Work and freedom",
+              "description": "The convict’s ideas about shelter complicate easy images of escape."
+            },
+            {
+              "theme": "Memory and loss",
+              "description": "Remembering can be a burden a person still chooses to carry."
+            }
+          ]
+        },
+        {
+          "title": "Collected Stories",
+          "description": "Forty-two stories move from rural quarrels and Jefferson houses to war, travel, and encounters beyond the county. Children, servants, soldiers, traders, and socially isolated people find themselves inside codes they did not choose. The collection shows how quickly a voice or a change of perspective can overturn a community’s settled account of someone.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Forty-two stories move from rural quarrels and Jefferson houses to war, travel, and encounters beyond the county. Children, servants, soldiers, traders, and socially isolated people find themselves inside codes they did not choose. The collection shows how quickly a voice or a change of perspective can overturn a community’s settled account of someone.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Comic, frightening, tender, and estranged",
+            "pacing": "Varies by story; author-arranged thematic divisions",
+            "difficulty": "Variable; begin with one story at a time",
+            "length": "Forty-two stories"
+          },
+          "themes": [
+            {
+              "theme": "Family loyalty and conscience",
+              "description": "Sarty’s situation makes belonging a problem for conscience."
+            },
+            {
+              "theme": "Communal judgment",
+              "description": "A community’s voice can conceal individual responsibility."
+            },
+            {
+              "theme": "The power of narrative distance",
+              "description": "The telling creates sympathy, suspicion, or distance before a verdict arrives."
+            }
+          ]
+        },
+        {
+          "title": "Requiem for a Nun",
+          "description": "Temple Drake, now married to Gowan Stevens, is drawn into the case of Nancy, a Black woman sentenced to death. Conversations about guilt and responsibility unfold between long prose histories of the town’s institutions. Private confession is repeatedly placed beside a much older public record of violence, confinement, and supposed order.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1143,23 +1705,25 @@
             "Dark"
           ],
           "content": {
-            "about": "The rise and collapse of a Southern family are reconstructed through layered, sometimes conflicting memories.",
-            "story_behind": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
-            "historical_context": "The work reflects its literary period and the social world in which William Faulkner wrote.",
-            "author_bio": "American novelist and short-story writer whose formally inventive fiction is rooted in the history of the American South.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "Temple Drake, now married to Gowan Stevens, is drawn into the case of Nancy, a Black woman sentenced to death. Conversations about guilt and responsibility unfold between long prose histories of the town’s institutions. Private confession is repeatedly placed beside a much older public record of violence, confinement, and supposed order.",
+            "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
+            "atmosphere": "Accusatory, ritualized, historically burdened",
+            "pacing": "Long prose histories alternate with stage dialogue",
+            "difficulty": "Demanding; read Sanctuary first",
+            "length": "Hybrid novel in three acts"
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Confession and coercion",
+              "description": "A demand for truth can also be a means of directing another person."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Racial sacrifice",
+              "description": "Nancy’s position exposes the unequal distribution of moral burdens."
+            },
+            {
+              "theme": "Institutional memory",
+              "description": "Histories of public buildings interrupt the private drama."
             }
           ]
         }
@@ -1247,71 +1811,606 @@
         "name": "Ursula K. Le Guin",
         "country": "United States",
         "region": "North America",
-        "biography": "Ursula K. Le Guin is a writer represented in this canon through selected works from United States.",
-        "literary_period": "Literary tradition represented in the global canon",
-        "literary_style": "A distinctive voice shaped by language, place, and history.",
-        "influences": "The languages, histories, and social worlds of United States.",
-        "major_themes": "Memory, identity, belonging, power, and social change.",
-        "historical_context": "These works offer a route into the literary history and cultural life of United States.",
-        "why_they_matter": "These works offer a route into the literary history and cultural life of United States.",
-        "where_to_start": "The Left Hand of Darkness"
+        "biography": "Ursula K. Le Guin makes the ordinary arrangements of a society newly visible by imagining another one. Who raises children, repairs a tool, names a stranger, shares knowledge, or gets to call a custom natural? Her invented worlds carry those questions in the texture of daily life. The prose can be lucid and spare while the situation remains difficult. A visitor’s error, a woman’s practical choice, or an old person’s grief may change what the reader thought the adventure was about.",
+        "literary_period": "Late twentieth- and early twenty-first-century speculative fiction, poetry, and criticism.",
+        "literary_style": "Precise, rhythmically alert prose; invented myths and documents; travelers learning how to listen; cultures made through work, kinship, ritual, and language. Later work often shifts attention from the heroic deed to the people who keep a world alive.",
+        "influences": "Anthropology, Taoist thought, anarchist political inquiry, feminist criticism, myth, linguistic curiosity, and the landscapes of the American West.",
+        "major_themes": "Power and restraint; Gender and social arrangements; Ecology and interdependence; Freedom and informal conformity; The ethics of listening",
+        "historical_context": "Cold War politics, the Vietnam War, environmental destruction, feminism, and the contested literary status of science fiction and fantasy inform her work. Anthropology supplied questions about cultural difference, but an invented culture should not be mistaken for an authoritative portrait of a real people.",
+        "why_they_matter": "Le Guin expanded the formal and intellectual possibilities of speculative literature while refusing to let genre determine a work’s value. Earthsea revisits its own distribution of power; the Ekumen books compare cultures without a required linear order; Always Coming Home makes a whole fictional archive an alternative to a conquest plot. Poetry and criticism belong at the center of this achievement.",
+        "where_to_start": "A Wizard of Earthsea for a compact beginning, then the six Earthsea books in sequence. The Left Hand of Darkness for trust and the limits of perception; The Dispossessed for freedom tested by institutions; The Lathe of Heaven for a shorter, unsettling encounter with benevolent control. The Wind’s Twelve Quarters opens the stories, and Lavinia offers another route through myth and voice."
       },
       "books": [
         {
           "title": "The Left Hand of Darkness",
-          "description": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
+          "description": "Genly Ai arrives on the cold world of Gethen as an envoy seeking its participation in an interstellar association. The people he meets are human, but their cyclical sexuality unsettles categories he has scarcely thought to question. Diplomacy, suspicion, and a difficult friendship teach him that accurate observation depends on recognizing the observer’s own habits.",
           "genres": [
+            "Science Fiction",
             "Literary Fiction"
           ],
           "moods": [
+            "Mind-Bending",
             "Emotional"
           ],
           "content": {
-            "about": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
-            "historical_context": "The work reflects its literary period and the social world in which Ursula K. Le Guin wrote.",
-            "author_bio": "Ursula K. Le Guin is a writer represented in this canon through selected works from United States.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "Genly Ai arrives on the cold world of Gethen as an envoy seeking its participation in an interstellar association. The people he meets are human, but their cyclical sexuality unsettles categories he has scarcely thought to question. Diplomacy, suspicion, and a difficult friendship teach him that accurate observation depends on recognizing the observer’s own habits.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Cold, reserved, quietly intimate",
+            "pacing": "Diplomatic uncertainty gives way to sustained travel",
+            "difficulty": "Moderate; unfamiliar terms and multiple document types",
+            "length": "Medium-length novel"
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Gendered perception",
+              "description": "Genly’s expectations shape what he notices and misreads."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Trust across difference",
+              "description": "Intimacy requires changing an interpretation of another person."
+            },
+            {
+              "theme": "Political allegiance and exile",
+              "description": "Service to a world can conflict with the demands of a state."
             }
           ]
         },
         {
           "title": "The Dispossessed",
-          "description": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
+          "description": "Shevek, a physicist from the anarchist moon Anarres, travels to the wealthy world his society left behind. He hopes to pursue work that has become entangled with conformity at home, but the hospitality he receives has its own conditions. Two worlds expose different ways to turn cooperation, freedom, knowledge, and scarcity into instruments of control.",
           "genres": [
+            "Science Fiction",
             "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Shevek, a physicist from the anarchist moon Anarres, travels to the wealthy world his society left behind. He hopes to pursue work that has become entangled with conformity at home, but the hospitality he receives has its own conditions. Two worlds expose different ways to turn cooperation, freedom, knowledge, and scarcity into instruments of control.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Austere, searching, politically tense",
+            "pacing": "Two interleaved timelines with different pressures",
+            "difficulty": "Moderate; social and scientific ideas embedded in daily life",
+            "length": "Medium-length novel"
+          },
+          "themes": [
+            {
+              "theme": "Freedom and conformity",
+              "description": "Informal approval can constrain people without a formal ruler."
+            },
+            {
+              "theme": "Knowledge as property",
+              "description": "Access to research creates political and personal leverage."
+            },
+            {
+              "theme": "Cooperation and unequal labor",
+              "description": "Daily care complicates the image of the wholly independent thinker."
+            }
+          ]
+        },
+        {
+          "title": "A Wizard of Earthsea",
+          "description": "A boy with unusual gifts leaves his island village to learn the art of magic. Pride and impatience make the lessons harder than acquiring spells, and Ged’s journey becomes an education in the consequences of using power. Names, weather, dragons, and the sea belong to a world whose balance no one person can command.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Emotional"
+          ],
+          "content": {
+            "about": "A boy with unusual gifts leaves his island village to learn the art of magic. Pride and impatience make the lessons harder than acquiring spells, and Ged’s journey becomes an education in the consequences of using power. Names, weather, dragons, and the sea belong to a world whose balance no one person can command.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Wind-swept, spare, mythic",
+            "pacing": "A compact apprenticeship followed by voyages",
+            "difficulty": "Accessible; precise names and images reward attention",
+            "length": "Short novel"
+          },
+          "themes": [
+            {
+              "theme": "Names and responsibility",
+              "description": "Knowing a name makes careless action more consequential."
+            },
+            {
+              "theme": "Pride and self-knowledge",
+              "description": "Talent does not protect Ged from the harm of his own ambition."
+            },
+            {
+              "theme": "Power within a living world",
+              "description": "A spell changes relationships rather than bypassing them."
+            }
+          ]
+        },
+        {
+          "title": "The Lathe of Heaven",
+          "description": "George Orr is afraid to dream because some dreams alter the world everyone remembers. His psychiatrist, William Haber, sees a chance to improve that world and begins directing the process. Their sessions turn benevolent intentions into a struggle over who may decide what counts as improvement, while Portland changes around them.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "George Orr is afraid to dream because some dreams alter the world everyone remembers. His psychiatrist, William Haber, sees a chance to improve that world and begins directing the process. Their sessions turn benevolent intentions into a struggle over who may decide what counts as improvement, while Portland changes around them.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Dreamlike, claustrophobic, disquieting",
+            "pacing": "Compact; reality changes rapidly between sessions",
+            "difficulty": "Moderate; track changes rather than seeking one stable world",
+            "length": "Short novel"
+          },
+          "themes": [
+            {
+              "theme": "Benevolence and control",
+              "description": "A wish to improve lives can become a claim to govern them."
+            },
+            {
+              "theme": "Reality and memory",
+              "description": "A changed world brings changed records of what happened."
+            },
+            {
+              "theme": "The limits of intervention",
+              "description": "Compassion requires more than imagining an ideal result."
+            }
+          ]
+        },
+        {
+          "title": "The Tombs of Atuan",
+          "description": "Taken from her family to serve as the reincarnated priestess of the Nameless Ones, Tenar becomes Arha, the Eaten One. Her authority extends across a dark underground world whose rules have shaped every part of her life. The arrival of an intruder makes obedience, knowledge, and the possibility of another name newly dangerous questions.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Taken from her family to serve as the reincarnated priestess of the Nameless Ones, Tenar becomes Arha, the Eaten One. Her authority extends across a dark underground world whose rules have shaped every part of her life. The arrival of an intruder makes obedience, knowledge, and the possibility of another name newly dangerous questions.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Dark, confined, watchful",
+            "pacing": "Slow ritual and exploration sharpen into difficult decisions",
+            "difficulty": "Accessible; close attention to Tenar’s changing perceptions",
+            "length": "Short novel"
+          },
+          "themes": [
+            {
+              "theme": "Religious authority",
+              "description": "A sacred role can combine local authority with profound confinement."
+            },
+            {
+              "theme": "Naming and identity",
+              "description": "Tenar’s given identity is not exhausted by the institution’s title for her."
+            },
+            {
+              "theme": "Freedom as a difficult choice",
+              "description": "A choice can be liberating and still painful to bear."
+            }
+          ]
+        },
+        {
+          "title": "The Farthest Shore",
+          "description": "A young prince arrives at Roke with news that magic is failing and familiar arts are losing their meaning. Ged takes him on a voyage through islands where despair and a hunger for certainty have begun to hollow out ordinary life. The quest asks what a world would lose if its people could escape every limit.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A young prince arrives at Roke with news that magic is failing and familiar arts are losing their meaning. Ged takes him on a voyage through islands where despair and a hunger for certainty have begun to hollow out ordinary life. The quest asks what a world would lose if its people could escape every limit.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Desolate, questioning, sea-bound",
+            "pacing": "A voyage through increasingly troubled islands",
+            "difficulty": "Moderate; philosophical dialogue and symbolic landscapes",
+            "length": "Short novel"
+          },
+          "themes": [
+            {
+              "theme": "Mortality and meaning",
+              "description": "The desire to avoid loss threatens the practices that give life meaning."
+            },
+            {
+              "theme": "Trust under strain",
+              "description": "Arren’s loyalty is tested when admiration cannot supply certainty."
+            },
+            {
+              "theme": "Craft and social life",
+              "description": "Failing skills reveal a social crisis beyond the school of magic."
+            }
+          ]
+        },
+        {
+          "title": "Tehanu",
+          "description": "Tenar is now a farmer’s widow, occupied with work and the care of a child who has survived terrible abuse. Familiar heroic powers seem a poor measure of what these lives require. Earthsea returns to the kitchen, the road, the aging body, and the vulnerable child, asking who is served by its old definitions of strength.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Dark",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Tenar is now a farmer’s widow, occupied with work and the care of a child who has survived terrible abuse. Familiar heroic powers seem a poor measure of what these lives require. Earthsea returns to the kitchen, the road, the aging body, and the vulnerable child, asking who is served by its old definitions of strength.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Domestic, wounded, quietly defiant",
+            "pacing": "Deliberate; care and conversation carry the action",
+            "difficulty": "Moderate; requires the first trilogy’s context",
+            "length": "Short novel"
+          },
+          "themes": [
+            {
+              "theme": "Care and authority",
+              "description": "Feeding, sheltering, and protecting are consequential forms of action."
+            },
+            {
+              "theme": "Gendered access to power",
+              "description": "Earthsea’s established institutions give knowledge unevenly."
+            },
+            {
+              "theme": "Trauma and personhood",
+              "description": "The child remains more than the violence she survived."
+            }
+          ]
+        },
+        {
+          "title": "Tales from Earthsea",
+          "description": "Stories from different periods of Earthsea bring miners, musicians, village witches, healers, and aspiring students into the archipelago’s history. The school on Roke becomes an institution with an origin, exclusions, and changes of its own. A final descriptive account gathers languages, customs, and magic without pretending that any one account has finished the world.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Stories from different periods of Earthsea bring miners, musicians, village witches, healers, and aspiring students into the archipelago’s history. The school on Roke becomes an institution with an origin, exclusions, and changes of its own. A final descriptive account gathers languages, customs, and magic without pretending that any one account has finished the world.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Varied, earthy, revisionary",
+            "pacing": "Five different narrative scales plus a cultural account",
+            "difficulty": "Moderate; best after Tehanu",
+            "length": "Five tales and a descriptive account"
+          },
+          "themes": [
+            {
+              "theme": "Institutions and excluded founders",
+              "description": "The past of Roke complicates its official distribution of authority."
+            },
+            {
+              "theme": "Work outside heroic legend",
+              "description": "Craft and village relationships widen the archipelago’s history."
+            },
+            {
+              "theme": "Knowledge and entitlement",
+              "description": "Prestige can be obtained without the wisdom it appears to certify."
+            }
+          ]
+        },
+        {
+          "title": "The Other Wind",
+          "description": "Alder, a sorcerer whose gift is mending, is troubled by dreams in which the dead call to him across a wall. His search for help brings different peoples, traditions, and kinds of knowledge into conversation. Earthsea’s deepest boundaries become questions again, and an ordinary worker’s grief matters on the scale usually reserved for kings.",
+          "genres": [
+            "Fantasy"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Alder, a sorcerer whose gift is mending, is troubled by dreams in which the dead call to him across a wall. His search for help brings different peoples, traditions, and kinds of knowledge into conversation. Earthsea’s deepest boundaries become questions again, and an ordinary worker’s grief matters on the scale usually reserved for kings.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Grieving, patient, increasingly expansive",
+            "pacing": "Conversations gather into a shared inquiry",
+            "difficulty": "Moderate; read the preceding Earthsea books",
+            "length": "Short novel"
+          },
+          "themes": [
+            {
+              "theme": "Grief and release",
+              "description": "Alder’s loss opens a question larger than his private sorrow."
+            },
+            {
+              "theme": "Repair as knowledge",
+              "description": "Making something whole supplies a different model of power."
+            },
+            {
+              "theme": "The costs of an inherited order",
+              "description": "Competing accounts expose the consequences of an apparently settled boundary."
+            }
+          ]
+        },
+        {
+          "title": "The Word for World Is Forest",
+          "description": "Terran colonists turn a forest planet into a logging operation and force its inhabitants into servitude. For the Athsheans, the forest is the world, and dreaming belongs to everyday knowledge. As violence crosses between the two societies, resistance becomes a question about what can be learned—and whether some lessons can ever be unlearned.",
+          "genres": [
+            "Science Fiction"
+          ],
+          "moods": [
+            "Dark"
+          ],
+          "content": {
+            "about": "Terran colonists turn a forest planet into a logging operation and force its inhabitants into servitude. For the Athsheans, the forest is the world, and dreaming belongs to everyday knowledge. As violence crosses between the two societies, resistance becomes a question about what can be learned—and whether some lessons can ever be unlearned.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Angry, lush, brutal",
+            "pacing": "Short, concentrated shifts of perspective",
+            "difficulty": "Accessible prose; severe violence and colonial abuse",
+            "length": "Novella"
+          },
+          "themes": [
+            {
+              "theme": "Colonialism and extraction",
+              "description": "Logging and forced labor turn a living world into inventory."
+            },
+            {
+              "theme": "Dreaming and knowledge",
+              "description": "Athshean dreaming challenges the occupier’s narrow account of knowledge."
+            },
+            {
+              "theme": "The inheritance of violence",
+              "description": "Resistance changes the people who learn to use the invader’s methods."
+            }
+          ]
+        },
+        {
+          "title": "The Telling",
+          "description": "Sutty, an observer from Earth, arrives on Aka after a state campaign has outlawed the old culture in the name of progress. Away from official broadcasts, she encounters people who preserve knowledge through stories, practices, and ordinary relationships. Her work requires listening without turning what she hears into another doctrine that claims to explain everything.",
+          "genres": [
+            "Science Fiction",
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Sutty, an observer from Earth, arrives on Aka after a state campaign has outlawed the old culture in the name of progress. Away from official broadcasts, she encounters people who preserve knowledge through stories, practices, and ordinary relationships. Her work requires listening without turning what she hears into another doctrine that claims to explain everything.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Restrained, attentive, haunted",
+            "pacing": "A gradual journey from public language into hidden practice",
+            "difficulty": "Moderate; cultural terms accumulate through use",
+            "length": "Short novel"
+          },
+          "themes": [
+            {
+              "theme": "Cultural erasure",
+              "description": "Official progress requires destroying records and practices."
+            },
+            {
+              "theme": "Observation and self-censorship",
+              "description": "Sutty’s plausible explanations can overwrite her perceptions."
+            },
+            {
+              "theme": "Memory and plural knowledge",
+              "description": "A living culture contains more than one voice or authoritative text."
+            }
+          ]
+        },
+        {
+          "title": "Always Coming Home",
+          "description": "The Kesh live in a far-future Northern California whose daily arts are presented through stories, poems, plays, maps, customs, and songs. Stone Telling’s life supplies one path through this imagined culture, while other forms of knowledge keep opening side doors. Home becomes something practiced among people and landscapes, rather than a destination one hero can secure.",
+          "genres": [
+            "Science Fiction",
+            "Poetry"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "The Kesh live in a far-future Northern California whose daily arts are presented through stories, poems, plays, maps, customs, and songs. Stone Telling’s life supplies one path through this imagined culture, while other forms of knowledge keep opening side doors. Home becomes something practiced among people and landscapes, rather than a destination one hero can secure.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Local, communal, exploratory",
+            "pacing": "Nonlinear; stories alternate with cultural records",
+            "difficulty": "Demanding as a conventional novel; open to browsing",
+            "length": "Large mixed-form book; expanded edition available"
+          },
+          "themes": [
+            {
+              "theme": "Home and cultural practice",
+              "description": "Stories and practices make belonging an ongoing activity."
+            },
+            {
+              "theme": "Ecology and ordinary life",
+              "description": "Attention to food, work, and landscape replaces a conquest-centered scale."
+            },
+            {
+              "theme": "Alternatives to conquest",
+              "description": "The cultural archive offers many paths through the imagined world."
+            }
+          ]
+        },
+        {
+          "title": "Lavinia",
+          "description": "Lavinia, the Latin princess whose marriage matters so much to the Aeneid, speaks from the life the epic barely lets her describe. Household ritual, friendship, a changing landscape, and encounters with her poet become parts of a story that knows it has been written. The ancient future of Rome sits beside a woman’s claim to the particularity of her own days.",
+          "genres": [
+            "Literary Fiction",
+            "Fantasy"
           ],
           "moods": [
             "Emotional"
           ],
           "content": {
-            "about": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
-            "historical_context": "The work reflects its literary period and the social world in which Ursula K. Le Guin wrote.",
-            "author_bio": "Ursula K. Le Guin is a writer represented in this canon through selected works from United States.",
-            "atmosphere": "Vivid, character-led, and attentive to its setting.",
-            "pacing": "Led by voice and the choices facing its characters.",
-            "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "about": "Lavinia, the Latin princess whose marriage matters so much to the Aeneid, speaks from the life the epic barely lets her describe. Household ritual, friendship, a changing landscape, and encounters with her poet become parts of a story that knows it has been written. The ancient future of Rome sits beside a woman’s claim to the particularity of her own days.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Earthy, ritual-rich, reflective",
+            "pacing": "Patient domestic observation within an epic’s larger events",
+            "difficulty": "Moderate; an Aeneid outline is helpful",
+            "length": "Medium-length novel"
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "A woman’s unwritten life",
+              "description": "A character central to the epic gains a particular speaking life."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Poetry and partial truth",
+              "description": "The poet’s vision is powerful without being complete."
+            },
+            {
+              "theme": "Ritual and historical imagination",
+              "description": "Daily observances place grand events within a lived world."
+            }
+          ]
+        },
+        {
+          "title": "The Wind's Twelve Quarters",
+          "description": "Seventeen stories trace different possibilities of the imagined world: a necklace’s cost across time, a dragon’s name, the experience of clones, a city’s happiness, and an aging revolutionary’s day. Le Guin’s introductions make the collection a conversation with her own developing practice. Worlds that later became novels sit beside experiments that find their complete scale in a few pages.",
+          "genres": [
+            "Science Fiction",
+            "Fantasy"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Emotional"
+          ],
+          "content": {
+            "about": "Seventeen stories trace different possibilities of the imagined world: a necklace’s cost across time, a dragon’s name, the experience of clones, a city’s happiness, and an aging revolutionary’s day. Le Guin’s introductions make the collection a conversation with her own developing practice. Worlds that later became novels sit beside experiments that find their complete scale in a few pages.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Varied, searching, sometimes unsettling",
+            "pacing": "Self-contained stories with brief introductions",
+            "difficulty": "Accessible in small groups; conceptual difficulty varies",
+            "length": "Seventeen stories"
+          },
+          "themes": [
+            {
+              "theme": "The price of social arrangements",
+              "description": "A seemingly desirable arrangement may carry an unacknowledged cost."
+            },
+            {
+              "theme": "Selfhood and other minds",
+              "description": "Clones, strangers, and invented peoples unsettle the solitary self."
+            },
+            {
+              "theme": "Imagination as experiment",
+              "description": "Different story forms test different questions about being human."
+            }
+          ]
+        },
+        {
+          "title": "Changing Planes",
+          "description": "An airport delay turns out to be a route into other planes of existence. The narrator reports on societies with astonishing arrangements for speech, dreams, consumption, migration, and identity. Their customs can seem comic or alarming, but each visit also makes the supposedly obvious practices of the visitor’s own world less secure.",
+          "genres": [
+            "Science Fiction",
+            "Fantasy"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "An airport delay turns out to be a route into other planes of existence. The narrator reports on societies with astonishing arrangements for speech, dreams, consumption, migration, and identity. Their customs can seem comic or alarming, but each visit also makes the supposedly obvious practices of the visitor’s own world less secure.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Dryly comic, curious, occasionally chilling",
+            "pacing": "Brief visits rather than a continuous plot",
+            "difficulty": "Accessible; satirical assumptions invite reconsideration",
+            "length": "Sixteen linked stories"
+          },
+          "themes": [
+            {
+              "theme": "Custom and supposed nature",
+              "description": "A visitor must ask how old an “eternal” custom really is."
+            },
+            {
+              "theme": "Tourism and knowledge",
+              "description": "Brief access does not guarantee understanding of a society."
+            },
+            {
+              "theme": "Consumption and social imagination",
+              "description": "Strange markets and habits return the reader to familiar practices."
+            }
+          ]
+        },
+        {
+          "title": "Steering the Craft",
+          "description": "Le Guin guides writers through sound, punctuation, syntax, repetition, tense, point of view, and the movement of narrative. Examples and exercises make abstract advice something to try on the page and hear aloud. The emphasis falls on gaining control of language, with room for individual choice and for the useful attention of other readers.",
+          "genres": [
+            "Essays"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Le Guin guides writers through sound, punctuation, syntax, repetition, tense, point of view, and the movement of narrative. Examples and exercises make abstract advice something to try on the page and hear aloud. The emphasis falls on gaining control of language, with room for individual choice and for the useful attention of other readers.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Direct, encouraging, exacting",
+            "pacing": "Ten practical stages; pause to write and revise",
+            "difficulty": "Accessible; most useful with active exercises",
+            "length": "Short writing handbook"
+          },
+          "themes": [
+            {
+              "theme": "Sound and narrative movement",
+              "description": "A sentence’s rhythm changes what the reader can experience."
+            },
+            {
+              "theme": "Precision and choice",
+              "description": "Naming a tool makes deliberate decisions possible."
+            },
+            {
+              "theme": "Learning through revision",
+              "description": "Exercises isolate effects that can later be recombined."
+            }
+          ]
+        },
+        {
+          "title": "Words Are My Matter",
+          "description": "A working writer reads other writers, challenges the market’s claim to define literary value, and considers the public consequences of words. Speeches, introductions, reviews, and personal reflections move between close judgment and open argument. The collection offers a sharp, often funny mind continuing to reconsider what reading and writing are for.",
+          "genres": [
+            "Essays"
+          ],
+          "moods": [
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A working writer reads other writers, challenges the market’s claim to define literary value, and considers the public consequences of words. Speeches, introductions, reviews, and personal reflections move between close judgment and open argument. The collection offers a sharp, often funny mind continuing to reconsider what reading and writing are for.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Candid, witty, combative",
+            "pacing": "Independent pieces suited to intermittent reading",
+            "difficulty": "Accessible; literary references vary by essay",
+            "length": "Essays, speeches, and reviews"
+          },
+          "themes": [
+            {
+              "theme": "Art and the market",
+              "description": "A book’s value cannot be reduced to its saleability."
+            },
+            {
+              "theme": "Reading as judgment",
+              "description": "Reviews show a writer attending to another writer’s decisions."
+            },
+            {
+              "theme": "Language and public freedom",
+              "description": "Public speech asks what words enable people to resist or imagine."
+            }
+          ]
+        },
+        {
+          "title": "So Far So Good",
+          "description": "Late poems attend to age, mortality, animals, weather, and the everyday world that remains available to the senses. Wit and fear share space with patterned sound and a willingness to keep looking. The small scale of a poem becomes a way to register what a long life can still find surprising.",
+          "genres": [
+            "Poetry"
+          ],
+          "moods": [
+            "Emotional"
+          ],
+          "content": {
+            "about": "Late poems attend to age, mortality, animals, weather, and the everyday world that remains available to the senses. Wit and fear share space with patterned sound and a willingness to keep looking. The small scale of a poem becomes a way to register what a long life can still find surprising.",
+            "author_bio": "The daughter of anthropologist Alfred Kroeber and writer Theodora Kroeber, Le Guin grew up in Berkeley, studied at Radcliffe and Columbia, and married historian Charles Le Guin in Paris in 1953. Their life in Portland combined raising three children with a writing practice that crossed fiction, poetry, essays, translation, and books for younger readers. She made changing her mind part of that practice, returning publicly to the assumptions about gender and power that her earlier work had not fully questioned.",
+            "atmosphere": "Wry, intimate, alert to endings",
+            "pacing": "Short poems; linger over changes of sound and tone",
+            "difficulty": "Accessible surfaces with intricate patterns",
+            "length": "Short poetry collection"
+          },
+          "themes": [
+            {
+              "theme": "Mortality and continuing attention",
+              "description": "Age brings limits without ending curiosity."
+            },
+            {
+              "theme": "Human and nonhuman life",
+              "description": "Rain and animals remain subjects with their own presence."
+            },
+            {
+              "theme": "Sound as relation",
+              "description": "Repeated sounds make connections that an argument cannot substitute for."
             }
           ]
         }

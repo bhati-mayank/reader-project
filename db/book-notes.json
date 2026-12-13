@@ -539,7 +539,7 @@
     ]
   },
   "A Wizard of Earthsea": {
-    "synopsis": "A gifted boy from a remote island enters the world of wizardry, where names carry power and every choice has consequences. His education becomes a journey toward understanding the limits of his own strength.",
+    "synopsis": "A boy with unusual gifts leaves his island village to learn the art of magic. Pride and impatience make the lessons harder than acquiring spells, and Ged’s journey becomes an education in the consequences of using power. Names, weather, dragons, and the sea belong to a world whose balance no one person can command.",
     "titleNote": {
       "text": "Earthsea is exactly what the name promises: a world made mostly of ocean and islands. The setting’s scattered geography shapes the journey, the cultures, and even the way magic and language work.",
       "source": {
@@ -549,40 +549,63 @@
     },
     "quote": {
       "text": "Only in silence the word,\nonly in dark the light,",
-      "attribution": "Ursula K. Le Guin, opening epigraph, “The Creation of Éa” (first two lines)",
+      "attribution": "Ursula K. Le Guin, Opening epigraph, “The Creation of Éa,” first two lines",
       "source": {
-        "label": "National Endowment for the Arts, Teacher’s Guide, Handout One",
+        "label": "National Endowment for the Arts, A Wizard of Earthsea teacher’s guide, Handout One",
         "url": "https://www.arts.gov/sites/default/files/Teachers-Guide-LeGuin.pdf#page=11"
       },
       "status": "verified",
-      "context": "The invented creation song announces the book’s concern with interdependent opposites before Ged’s story begins."
+      "context": "The invented creation song makes each term depend on its apparent opposite. These are the poem’s first two lines, not its full text.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
     },
     "notes": [
       {
-        "label": "A wizard school before wizard schools were everywhere",
-        "text": "Le Guin’s Roke school helped establish a now-familiar fantasy setting. But its lessons are less about collecting spells than learning restraint, attention, and the cost of power.",
+        "label": "Behind the work",
+        "text": "The opening song, “The Creation of Éa,” is an invented Earthsea text, not a translated ancient poem. Its paired opposites prepare the book’s interest in relation and restraint before Ged appears.",
         "source": {
-          "label": "National Endowment for the Arts guide",
-          "url": "https://www.arts.gov/initiatives/nea-big-read/wizard-earthsea"
+          "label": "Ursula K. Le Guin Literary Trust, A Wizard of Earthsea",
+          "url": "https://www.ursulakleguin.com/a-wizard-of-earthsea"
         }
-      },
-      {
-        "label": "The map grew with the story",
-        "text": "Le Guin began by imagining islands and drawing a map, then discovered parts of the world alongside her characters. The charted geography is not just decoration; sailing distances and cultural difference shape the narrative.",
-        "source": {
-          "label": "PBS American Masters transcript",
-          "url": "https://www.pbs.org/wnet/americanmasters/"
-        }
-      },
-      {
-        "label": "A different kind of fantasy hero",
-        "text": "Ged’s central struggle is with the harm caused by his own pride and fear. That inward journey helped open fantasy to stories about self-knowledge and balance, not only conquest."
-      },
-      {
-        "label": "Why it matters",
-        "text": "Le Guin combined mythic scope with anthropological curiosity and a spare, poetic style. Earthsea remains a foundational alternative to the more militarized fantasy tradition."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1968,
+        "genreForm": "Fantasy novel",
+        "language": "English"
+      },
+      "setting": "The Earthsea archipelago, from Gont to Roke and the outer islands",
+      "distinctiveForm": "A spare coming-of-age tale told at the distance of legend; voyages turn inward as the hero learns what pursuit and escape can mean.",
+      "themes": [
+        "Names and responsibility",
+        "Pride and self-knowledge",
+        "Power within a living world"
+      ],
+      "readingNote": "Watch what teachers refuse to do as closely as what they demonstrate. The true-name language makes knowledge a responsibility. Continue through the later books to see Le Guin question who was permitted that education in the first place.",
+      "quotationKind": "passage",
+      "quotationContext": "The invented creation song makes each term depend on its apparent opposite. These are the poem’s first two lines, not its full text.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Fantasy novel",
+        "Names and responsibility",
+        "Pride and self-knowledge",
+        "Power within a living world"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, A Wizard of Earthsea",
+          "url": "https://www.ursulakleguin.com/a-wizard-of-earthsea"
+        },
+        {
+          "label": "National Endowment for the Arts, A Wizard of Earthsea teacher’s guide, Handout One",
+          "url": "https://www.arts.gov/sites/default/files/Teachers-Guide-LeGuin.pdf#page=11"
+        }
+      ]
+    }
   },
   "Do Androids Dream of Electric Sheep?": {
     "synopsis": "In a San Francisco thinned by radioactive fallout, bounty hunter Rick Deckard takes on a hunt for fugitive androids. The money could buy a live animal to replace his electric sheep, but the assignment forces him to decide whether empathy can be measured and who gets to judge it.",
@@ -20970,32 +20993,65 @@
     }
   },
   "Leaves of Grass": {
-    "synopsis": "Whitman’s evolving collection celebrates the body, democracy, work, nature, and the many voices of a changing America.",
+    "synopsis": "A voice steps out among bodies, occupations, ferries, grass, desire, and death, inviting strangers to recognize themselves in its restless “I.” Across successive editions, Whitman’s book expands from twelve poems into a lifetime’s changing arrangement. Its democratic embrace is both exhilarating and open to challenge: claiming to contain everyone is not the same as allowing every person to speak.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Whitman published the first edition of Leaves of Grass himself in 1855 and continued revising the book throughout his life.",
+        "label": "Behind the work",
+        "text": "The 1855 book did not name its author on the title page: a portrait in working clothes helped announce the new poetic presence. Later revisions altered wording, titles, punctuation, and arrangement. This entry represents the evolving collection, not thirty-seven years of identical text.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.poetryfoundation.org/poets/walt-whitman"
-        }
-      },
-      {
-        "label": "The erotic poems stayed in",
-        "text": "Emerson urged Whitman to leave the sexually explicit Children of Adam poems out of the 1860 edition. Whitman retained them. Five years later the book’s reputation for indecency helped cost him his federal clerkship.",
-        "source": {
-          "label": "The erotic poems stayed in",
-          "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html"
+          "label": "Library of Congress, Revising Himself: Leaves of Grass",
+          "url": "https://www.loc.gov/exhibits/whitman/leavesofgrass.html"
         }
       }
     ],
     "quote": {
-      "text": "I celebrate myself, and sing myself,",
-      "attribution": "“Song of Myself”",
+      "text": "Do I contradict myself?\nVery well, then, I contradict myself;\nI am large—I contain multitudes.",
+      "attribution": "Walt Whitman, Poem later titled “Song of Myself,” section 51; 1867 Leaves of Grass text",
       "source": {
-        "label": "Public-domain text",
-        "url": "https://www.gutenberg.org/ebooks/1322"
+        "label": "Walt Whitman Archive, 1867 text, section 51",
+        "url": "https://whitmanarchive.org/about/archive/wwa-2000-to-2007/published/LG/1867/poems/3.html"
+      },
+      "status": "verified",
+      "context": "The speaker answers his own inconsistency by enlarging the self rather than making it perfectly coherent. Punctuation follows the consulted 1867 transcription, not the differently punctuated deathbed text.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
       }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": 1855,
+        "genreForm": "Poetry collection; repeatedly revised",
+        "language": "English"
+      },
+      "setting": "Nineteenth-century America, with the city, the body, and the imagined reader as recurring places of encounter",
+      "distinctiveForm": "Long free-verse lines, catalogues, direct address, and clusters whose membership and order change across editions.",
+      "themes": [
+        "Bodily and spiritual life",
+        "Democratic address",
+        "Erotic comradeship"
+      ],
+      "readingNote": "Choose an edition that identifies its textual basis. Read “Song of Myself” aloud in sections, then compare its early voice with the Calamus poems and war elegies. Ask when the speaker listens to others and when his embrace absorbs them.",
+      "quotationKind": "passage",
+      "quotationContext": "The speaker answers his own inconsistency by enlarging the self rather than making it perfectly coherent. Punctuation follows the consulted 1867 transcription, not the differently punctuated deathbed text.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Poetry collection; repeatedly revised",
+        "Bodily and spiritual life",
+        "Democratic address",
+        "Erotic comradeship"
+      ],
+      "sources": [
+        {
+          "label": "Library of Congress, Revising Himself: Leaves of Grass",
+          "url": "https://www.loc.gov/exhibits/whitman/leavesofgrass.html"
+        },
+        {
+          "label": "Walt Whitman Archive, 1867 text, section 51",
+          "url": "https://whitmanarchive.org/about/archive/wwa-2000-to-2007/published/LG/1867/poems/3.html"
+        }
+      ]
     }
   },
   "The Complete Poems": {
@@ -21399,82 +21455,189 @@
     }
   },
   "The Sound and the Fury": {
-    "synopsis": "The decline of a Southern family is told through fractured memories and sharply different points of view.",
+    "synopsis": "Four sections circle the Compson family, whose members inhabit the same house and scarcely the same reality. Benjy responds to sensations that fold decades together; Quentin carries family memory into a day at Harvard; Jason turns grievance into a system of accounts. Caddy, the sister at the center of their attention, is known through the stories others tell about her.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
+        "label": "Behind the work",
+        "text": "The title echoes Macbeth’s speech about a tale told by an idiot. The echo is uncomfortable: Benjy’s section asks readers to attend closely to a consciousness that other characters dismiss. Its difficulty is a demand for attention, rather than an absence of meaning.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.nobelprize.org/prizes/literature/1949/faulkner/biographical/"
-        }
-      },
-      {
-        "label": "The time shifts eventually came in different colors",
-        "text": "Faulkner wanted changes in narrative time marked with colored ink. In 2012 the Folio Society worked with two scholars to produce an edition that carried the idea into print. An expensive printing problem became part of the book’s long history of being read and decoded.",
-        "source": {
-          "label": "The time shifts eventually came in different colors",
-          "url": "https://www.abaa.org/articles/faulkner-in-color-special-edition-of-amp-039-the-sound-and-the-fury-amp-039"
+          "label": "University of Virginia, Digital Yoknapatawpha: The Sound and the Fury",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/sound-and-fury"
         }
       }
     ],
     "quote": {
-      "text": "Through the fence, between the curling flower spaces, I could see them hitting.",
-      "attribution": "William Faulkner, ‘April Seventh, 1928’",
+      "text": "Father said clocks slay time.",
+      "attribution": "William Faulkner, Quentin’s section, “June Second, 1910”; recalling his father in the watchmaker scene",
       "source": {
-        "label": "Library of Congress, publisher-authorized excerpt",
-        "url": "https://catdir.loc.gov/catdir/samples/random051/90050274.html"
+        "label": "Wikisource, proofread transcription beside the 1929 edition scan, printed page 105",
+        "url": "https://en.wikisource.org/wiki/Page:The_Sound_and_the_Fury_(1929).pdf/115"
+      },
+      "status": "verified",
+      "context": "Quentin repeats his father’s claim while surrounded by watches. Mechanical measurement and the time of grief pull against each other.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
       }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": 1929,
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Jefferson, Mississippi, and Cambridge, Massachusetts; remembered childhood and April 1928 / June 1910",
+      "distinctiveForm": "Three sharply different first-person accounts followed by a third-person section. Associative transitions make remembered events arrive with the force of present sensations.",
+      "themes": [
+        "Memory and measured time",
+        "Gender and family control",
+        "Care and racial hierarchy"
+      ],
+      "readingNote": "In Benjy’s section, follow smells, names, changes of light, and who is caring for him. Let repeated scenes become recognizable before trying to fix every date. Ask what Caddy might say that her brothers cannot imagine.",
+      "quotationKind": "passage",
+      "quotationContext": "Quentin repeats his father’s claim while surrounded by watches. Mechanical measurement and the time of grief pull against each other.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Memory and measured time",
+        "Gender and family control",
+        "Care and racial hierarchy"
+      ],
+      "sources": [
+        {
+          "label": "University of Virginia, Digital Yoknapatawpha: The Sound and the Fury",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/sound-and-fury"
+        },
+        {
+          "label": "Wikisource, proofread transcription beside the 1929 edition scan, printed page 105",
+          "url": "https://en.wikisource.org/wiki/Page:The_Sound_and_the_Fury_(1929).pdf/115"
+        }
+      ]
     }
   },
   "As I Lay Dying": {
-    "synopsis": "A rural family carries the body of its matriarch across Mississippi, each member narrating a different part of the journey.",
+    "synopsis": "Addie Bundren’s family undertakes the journey to bury her in Jefferson. A coffin, a wagon, weather, animals, money, and bodily discomfort make duty very physical. The family’s many narrators describe the same journey while revealing needs they cannot readily admit to one another; grotesque comedy keeps crossing genuine suffering.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
+        "label": "Behind the work",
+        "text": "The title comes from Agamemnon’s account of his death in the Odyssey. Faulkner later described drafting the novel during night work at a power plant; his claim of an almost untouched draft should be read as his account of composition, not as proof that revision never occurred.",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.nobelprize.org/prizes/literature/1949/faulkner/biographical/"
-        }
-      },
-      {
-        "label": "A novel between shifts at the power plant",
-        "text": "Faulkner drafted the book in about six weeks while working nights at a power plant. His later claim to have changed nothing belongs to his own telling of the feat. The surviving drafts give readers a way to examine the work behind that story.",
-        "source": {
-          "label": "A novel between shifts at the power plant",
+          "label": "Penguin Random House, As I Lay Dying reader’s guide",
           "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner-introduction-by-jesmyn-ward/readers-guide/"
         }
       }
     ],
     "quote": {
-      "text": "Jewel and I come up from the field, following the path in single file.",
-      "attribution": "William Faulkner, first Darl section",
+      "text": "words don’t ever fit even what they are trying to say at",
+      "attribution": "William Faulkner, Addie’s section; her reflection on the inadequacy of words",
       "source": {
-        "label": "University of Virginia, manuscript facsimile and transcription",
-        "url": "https://faulkner.iath.virginia.edu/media/resources/MANUSCRIPTS/AILDMS1.html"
+        "label": "Williams College course essay, “Voice” in As I Lay Dying, reproducing Addie’s passage",
+        "url": "https://sites.williams.edu/engl-209-fall16/author/jft3/"
+      },
+      "status": "verified",
+      "context": "Addie distrusts labels such as love and motherhood when they stand in for lived experience. The excerpt is a clause from her longer sentence.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
       }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": 1930,
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Rural Mississippi and the road to Jefferson",
+      "distinctiveForm": "Fifty-nine short sections distributed among fifteen narrators; styles range from practical inventory to broken syntax and visionary association.",
+      "themes": [
+        "Duty and private desire",
+        "Words and bodily experience",
+        "Poverty and dependence"
+      ],
+      "readingNote": "Notice what each speaker needs from the trip and what each refuses to name. Cash’s numbered explanations and Addie’s argument about language offer radically different accounts of what an action means.",
+      "quotationKind": "passage",
+      "quotationContext": "Addie distrusts labels such as love and motherhood when they stand in for lived experience. The excerpt is a clause from her longer sentence.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Duty and private desire",
+        "Words and bodily experience",
+        "Poverty and dependence"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, As I Lay Dying reader’s guide",
+          "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner-introduction-by-jesmyn-ward/readers-guide/"
+        },
+        {
+          "label": "Williams College course essay, “Voice” in As I Lay Dying, reproducing Addie’s passage",
+          "url": "https://sites.williams.edu/engl-209-fall16/author/jft3/"
+        }
+      ]
     }
   },
   "Absalom, Absalom!": {
-    "synopsis": "The rise and collapse of a Southern family are reconstructed through layered, sometimes conflicting memories.",
+    "synopsis": "Rosa Coldfield asks Quentin Compson to listen to the history of Thomas Sutpen, a stranger who arrived in Mississippi intent on founding a dynasty. Other voices revise the story, and Quentin and his Canadian roommate begin to imagine what the surviving witnesses could not tell. Family history becomes an inquiry into the desires and exclusions that made the plantation possible.",
     "notes": [
       {
-        "label": "A detail behind the work",
-        "text": "Faulkner created the fictional Yoknapatawpha County as the recurring setting for many works; he won the Nobel Prize in Literature in 1949.",
+        "label": "Behind the work",
+        "text": "The biblical title invokes David’s mourning for Absalom. Faulkner’s family story also turns paternal ambition into a problem of recognition: who can be acknowledged as a child within a supposedly coherent inheritance?",
         "source": {
-          "label": "Biographical reference",
-          "url": "https://www.nobelprize.org/prizes/literature/1949/faulkner/biographical/"
+          "label": "University of Virginia, Digital Yoknapatawpha: Absalom, Absalom!",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/absalom-absalom"
         }
       }
     ],
     "quote": {
-      "text": "From a little after two oclock until almost sundown of the long still hot weary dead September afternoon",
-      "attribution": "William Faulkner, chapter 1",
+      "text": "Maybe nothing ever happens once and is finished.",
+      "attribution": "William Faulkner, Chapter VII; Quentin’s meditation on the past spreading like ripples",
       "source": {
-        "label": "Open Library, edition and opening passage",
-        "url": "https://openlibrary.org/books/OL17309595M/Absalom_Absalom%21"
+        "label": "University of Chicago dissertation, Peter Lido, Queer Honor; reproducing Quentin’s passage",
+        "url": "https://knowledge.uchicago.edu/nanna/record/1861/files/Lido_uchicago_0330D_14804.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=113"
+      },
+      "status": "verified",
+      "context": "The tentative “Maybe” matters: the line belongs to Quentin’s effort to understand how another generation’s history enters his own life.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
       }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": 1936,
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Yoknapatawpha County from the antebellum era onward; Quentin’s Harvard room in 1910",
+      "distinctiveForm": "Testimony, speculation, and retelling accumulate around missing evidence. Long sentences hold competing times and explanations together.",
+      "themes": [
+        "Dynasty and racial exclusion",
+        "History as reconstruction",
+        "The desire to know"
+      ],
+      "readingNote": "Keep track of who heard a fact, who inferred it, and who invents a scene to bridge a gap. A confident account is still an account. Read the genealogies as claims about belonging, rather than neutral family diagrams.",
+      "quotationKind": "passage",
+      "quotationContext": "The tentative “Maybe” matters: the line belongs to Quentin’s effort to understand how another generation’s history enters his own life.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Dynasty and racial exclusion",
+        "History as reconstruction",
+        "The desire to know"
+      ],
+      "sources": [
+        {
+          "label": "University of Virginia, Digital Yoknapatawpha: Absalom, Absalom!",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/absalom-absalom"
+        },
+        {
+          "label": "University of Chicago dissertation, Peter Lido, Queer Honor; reproducing Quentin’s passage",
+          "url": "https://knowledge.uchicago.edu/nanna/record/1861/files/Lido_uchicago_0330D_14804.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=113"
+        }
+      ]
     }
   },
   "East of Eden": {
@@ -21580,36 +21743,123 @@
     }
   },
   "The Left Hand of Darkness": {
-    "synopsis": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
-    "notes": [],
-    "quote": {
-      "text": "I’ll make my report as if I told a story",
-      "attribution": "Ursula K. Le Guin, chapter 1",
-      "source": {
-        "label": "LitCharts, quotation with chapter locator",
-        "url": "https://www.litcharts.com/lit/the-left-hand-of-darkness/quotes"
+    "synopsis": "Genly Ai arrives on the cold world of Gethen as an envoy seeking its participation in an interstellar association. The people he meets are human, but their cyclical sexuality unsettles categories he has scarcely thought to question. Diplomacy, suspicion, and a difficult friendship teach him that accurate observation depends on recognizing the observer’s own habits.",
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "First published by Ace in 1969, the novel belongs to the loosely connected Ekumen works, which Le Guin did not prescribe as a linear series. Its invented documents make the familiar outsider narrative answer to more than one kind of knowledge.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, The Left Hand of Darkness",
+          "url": "https://www.ursulakleguin.com/left-hand-darkness"
+        }
       }
+    ],
+    "quote": {
+      "text": "Truth is a matter of the imagination.",
+      "attribution": "Ursula K. Le Guin, Chapter 1, “A Parade in Erhenrang”; Genly Ai’s opening report",
+      "source": {
+        "label": "Ursula K. Le Guin Literary Trust, The Left Hand of Darkness",
+        "url": "https://www.ursulakleguin.com/left-hand-darkness"
+      },
+      "status": "verified",
+      "context": "Genly presents factual reporting through storytelling. The sentence does not license invention of facts; it exposes how the form of an account shapes what another person can understand.",
+      "verification": {
+        "basis": "estate-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": 1969,
+        "genreForm": "Science-fiction novel",
+        "language": "English"
+      },
+      "setting": "Gethen, particularly Karhide and Orgoreyn",
+      "distinctiveForm": "An envoy’s report interleaved with myths, field notes, and other voices; political misunderstanding becomes an intimate problem of trust.",
+      "themes": [
+        "Gendered perception",
+        "Trust across difference",
+        "Political allegiance and exile"
+      ],
+      "readingNote": "Treat Genly’s judgments as evidence about him as well as Gethen. Let the myths interrupt the main narrative: they teach ways of knowing that his report cannot supply. The use of masculine pronouns is an artistic choice Le Guin later reconsidered.",
+      "quotationKind": "passage",
+      "quotationContext": "Genly presents factual reporting through storytelling. The sentence does not license invention of facts; it exposes how the form of an account shapes what another person can understand.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Science-fiction novel",
+        "Gendered perception",
+        "Trust across difference",
+        "Political allegiance and exile"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, The Left Hand of Darkness",
+          "url": "https://www.ursulakleguin.com/left-hand-darkness"
+        }
+      ]
     }
   },
   "The Dispossessed": {
-    "synopsis": "A reader-friendly entry into Ursula K. Le Guin’s writing, set among the people, places, and questions that shaped United States.",
+    "synopsis": "Shevek, a physicist from the anarchist moon Anarres, travels to the wealthy world his society left behind. He hopes to pursue work that has become entangled with conformity at home, but the hospitality he receives has its own conditions. Two worlds expose different ways to turn cooperation, freedom, knowledge, and scarcity into instruments of control.",
     "notes": [
       {
-        "label": "The revolutionary has her own story",
-        "text": "Le Guin also wrote The Day Before the Revolution about Odo, the woman whose ideas later shape the society on Anarres. The companion story moves the reader from an inherited doctrine back to a person’s life before a revolution.",
+        "label": "Behind the work",
+        "text": "The companion story “The Day Before the Revolution” turns from the society founded on Odo’s ideas to the aging woman herself. It is collected in The Wind’s Twelve Quarters and can productively complicate the novel’s inherited revolutionary language.",
         "source": {
-          "label": "Ursula K. Le Guin estate, companion reading",
+          "label": "Ursula K. Le Guin Literary Trust, The Dispossessed",
           "url": "https://www.ursulakleguin.com/dispossessed"
         }
       }
     ],
     "quote": {
-      "text": "There was a wall. It did not look important",
-      "attribution": "Ursula K. Le Guin, chapter 1",
+      "text": "What was inside it and what was outside it depended upon which side of it you were on",
+      "attribution": "Ursula K. Le Guin, Chapter 1, opening description of the spaceport wall",
       "source": {
-        "label": "Gollancz, publisher quotation",
+        "label": "Gollancz / Hachette, publisher reproduction of the opening",
         "url": "https://www.hachette.co.uk/titles/ursula-k-le-guin/the-dispossessed/9781473229495/"
+      },
+      "status": "verified",
+      "context": "The wall’s meaning depends on the observer’s position. The excerpt is a clause of the opening description, as reproduced by the publisher.",
+      "verification": {
+        "basis": "publisher-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
       }
+    },
+    "dossier": {
+      "publication": {
+        "firstPublication": 1974,
+        "genreForm": "Science-fiction novel; an ambiguous utopia",
+        "language": "English"
+      },
+      "setting": "Anarres and Urras, two linked worlds with unequal resources and competing institutions",
+      "distinctiveForm": "Alternating chapters place Shevek’s life at home beside his visit abroad; political comparison emerges through work, friendship, parenting, and time.",
+      "themes": [
+        "Freedom and conformity",
+        "Knowledge as property",
+        "Cooperation and unequal labor"
+      ],
+      "readingNote": "Compare who can interrupt Shevek’s work on each world and who performs the care that makes it possible. Keep the subtitle An Ambiguous Utopia in view: neither deprivation nor prosperity automatically produces freedom.",
+      "quotationKind": "passage",
+      "quotationContext": "The wall’s meaning depends on the observer’s position. The excerpt is a clause of the opening description, as reproduced by the publisher.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Science-fiction novel; an ambiguous utopia",
+        "Freedom and conformity",
+        "Knowledge as property",
+        "Cooperation and unequal labor"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, The Dispossessed",
+          "url": "https://www.ursulakleguin.com/dispossessed"
+        },
+        {
+          "label": "Gollancz / Hachette, publisher reproduction of the opening",
+          "url": "https://www.hachette.co.uk/titles/ursula-k-le-guin/the-dispossessed/9781473229495/"
+        }
+      ]
     }
   },
   "The Recognitions": {
@@ -32263,6 +32513,1938 @@
         {
           "label": "Penguin Random House, Slow Learner",
           "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780141182580"
+        }
+      ]
+    }
+  },
+  "Light in August (William Faulkner)": {
+    "synopsis": "Lena Grove walks into Mississippi looking for the father of her unborn child. Her journey intersects with Joe Christmas, whose life has been shaped by the racial identity others insist on assigning him, and Gail Hightower, a former minister captive to an inherited story. A town’s gossip and judgments connect these separate lives, often before the people concerned can speak for themselves.",
+    "quote": {
+      "text": "Memory believes before knowing remembers.",
+      "attribution": "William Faulkner, Chapter 6, opening; the narrative turns toward Joe Christmas’s childhood",
+      "source": {
+        "label": "Faded Page, transcription of Light in August; edition identified in the text",
+        "url": "https://www.fadedpage.com/books/20190624/html.php"
+      },
+      "status": "verified",
+      "context": "Belief can precede—and outlast—recollection. The sentence introduces a history whose emotional force is not the same thing as reliable knowledge.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The manuscript began under the title Dark House. Its replacement with Light in August shifts attention from enclosure toward atmosphere and perception; the University of Virginia preserves the crossed-out title and Faulkner’s revision.",
+        "source": {
+          "label": "University of Virginia, Light in August manuscripts",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/augustmanuscripts"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1932,
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Jefferson and its surroundings; earlier episodes in Joe Christmas’s life",
+      "distinctiveForm": "Interwoven journeys and long returns to the past; Lena’s forward movement counters stories of confinement and obsession.",
+      "themes": [
+        "Racial classification",
+        "Religious punishment",
+        "Mobility and belonging"
+      ],
+      "readingNote": "Compare the welcome or suspicion each traveler encounters. Notice when a statement about Joe’s identity becomes “knowledge” simply because enough people repeat it.",
+      "quotationKind": "passage",
+      "quotationContext": "Belief can precede—and outlast—recollection. The sentence introduces a history whose emotional force is not the same thing as reliable knowledge.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Racial classification",
+        "Religious punishment",
+        "Mobility and belonging"
+      ],
+      "sources": [
+        {
+          "label": "University of Virginia, Light in August manuscripts",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/augustmanuscripts"
+        },
+        {
+          "label": "Faded Page, transcription of Light in August; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20190624/html.php"
+        }
+      ]
+    }
+  },
+  "Go Down, Moses (William Faulkner)": {
+    "synopsis": "Seven connected narratives follow the McCaslin family and people drawn into the history of its plantation. Hunting stories, domestic bargaining, grief, and family records expose different ways of claiming the land and its people. The book asks what it means to inherit a world founded on slavery, and whether refusing ownership can ever be enough.",
+    "quote": {
+      "text": "since the earth was no man's but all men's, as light and air and weather were",
+      "attribution": "William Faulkner, “Was,” opening account of Isaac McCaslin’s refusal of property",
+      "source": {
+        "label": "Penguin Random House Library Marketing, Go Down, Moses excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307792143"
+      },
+      "status": "verified",
+      "context": "This is the narrator’s presentation of Ike’s conviction, not a guarantee that the conviction repairs his family’s history. A clause is excerpted without an invented sentence ending.",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The 1942 book appeared as Go Down, Moses and Other Stories. Faulkner later sought the shorter title and called it a novel, though his descriptions of its form were not wholly consistent. The recurring family history matters more than settling the label.",
+        "source": {
+          "label": "University of Virginia, Digital Yoknapatawpha: Go Down, Moses, book history",
+          "url": "https://faulkner.drupal.shanti.virginia.edu/node/226"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1942,
+        "genreForm": "Linked stories / novel",
+        "language": "English"
+      },
+      "setting": "Yoknapatawpha plantations, Jefferson, and the diminishing hunting wilderness",
+      "distinctiveForm": "A story cycle whose recurring names and changing perspectives make each part alter the others; “The Bear” has a crucial fourth section often omitted from standalone versions.",
+      "themes": [
+        "Land and slavery",
+        "Kinship and ownership",
+        "Renunciation and repair"
+      ],
+      "readingNote": "Read “The Bear” in this book’s full version, including its difficult ledger section. Compare the solemn hunting language with the human arrangements recorded in the family accounts, and test Ike’s moral claims against other people’s needs.",
+      "quotationKind": "passage",
+      "quotationContext": "This is the narrator’s presentation of Ike’s conviction, not a guarantee that the conviction repairs his family’s history. A clause is excerpted without an invented sentence ending.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Linked stories / novel",
+        "Land and slavery",
+        "Kinship and ownership",
+        "Renunciation and repair"
+      ],
+      "sources": [
+        {
+          "label": "University of Virginia, Digital Yoknapatawpha: Go Down, Moses, book history",
+          "url": "https://faulkner.drupal.shanti.virginia.edu/node/226"
+        },
+        {
+          "label": "Penguin Random House Library Marketing, Go Down, Moses excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307792143"
+        }
+      ]
+    }
+  },
+  "Sanctuary (William Faulkner)": {
+    "synopsis": "A lawyer returning to Jefferson meets a stranger at a secluded spring. Elsewhere, a young woman’s excursion draws her into a world of bootlegging, coercion, and sexual violence. The novel moves between the underworld and respectable institutions, asking how a society can know so much about reputation and so little about justice.",
+    "quote": {
+      "text": "Just a book. The kind that people read. Some people do.",
+      "attribution": "William Faulkner, Chapter i; Horace Benbow answers Popeye at the spring",
+      "source": {
+        "label": "Faded Page, transcription of Sanctuary; edition identified in the text",
+        "url": "https://www.fadedpage.com/books/20141103/html.php"
+      },
+      "status": "verified",
+      "context": "Benbow’s dry little defense of reading is also a dangerous provocation. Polite culture supplies no protection in their encounter.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Faulkner promoted the story that he wrote a deliberately shocking book for money. The surviving history is more involved: the 1929 manuscript was rejected and extensively rewritten before publication in February 1931. Commercial calculation does not explain away that work.",
+        "source": {
+          "label": "University of Virginia, Digital Yoknapatawpha: Sanctuary publication history",
+          "url": "https://faulkner.iath.virginia.edu/shanti/node/220"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1931,
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Prohibition-era Mississippi and Memphis",
+      "distinctiveForm": "A crime narrative whose apparent clarity repeatedly gives way to obstructed testimony and misleading appearances.",
+      "themes": [
+        "Sexual violence and testimony",
+        "Respectability and law",
+        "The consumption of scandal"
+      ],
+      "readingNote": "Watch who is allowed to define Temple’s experience and how the courtroom changes what can be said. The book contains rape and exploitation; its treatment of them deserves scrutiny alongside its attack on public hypocrisy.",
+      "quotationKind": "passage",
+      "quotationContext": "Benbow’s dry little defense of reading is also a dangerous provocation. Polite culture supplies no protection in their encounter.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Sexual violence and testimony",
+        "Respectability and law",
+        "The consumption of scandal"
+      ],
+      "sources": [
+        {
+          "label": "University of Virginia, Digital Yoknapatawpha: Sanctuary publication history",
+          "url": "https://faulkner.iath.virginia.edu/shanti/node/220"
+        },
+        {
+          "label": "Faded Page, transcription of Sanctuary; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20141103/html.php"
+        }
+      ]
+    }
+  },
+  "The Hamlet (William Faulkner)": {
+    "synopsis": "The Snopes family arrives in Frenchman’s Bend, where the Varners seem to control the store, the land, and the terms of every bargain. Flem Snopes begins finding advantages in those arrangements. Trading stories, desire, rivalry, and communal laughter give a country settlement room to display what it values—and what it can be persuaded to sell.",
+    "quote": {
+      "text": "Because he was gone now, the foreigner, the Frenchman, with his family and his slaves and his magnificence.",
+      "attribution": "William Faulkner, Book One, “Flem,” chapter 1, section 1; the vanished plantation owner",
+      "source": {
+        "label": "Faded Page, transcription of The Hamlet; edition identified in the text",
+        "url": "https://www.fadedpage.com/books/20190651/html.php"
+      },
+      "status": "verified",
+      "context": "The sentence places the old regime’s human property beside its grandeur. The ruins precede the Snopes family’s rise.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The opening locates the settlement amid the remains of an old plantation. Flem enters a landscape already shaped by slavery, lost grandeur, and mortgaged farms; the new acquisitiveness does not arrive in an innocent pastoral world.",
+        "source": {
+          "label": "Faded Page, transcription of The Hamlet; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20190651/html.php"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1940,
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Frenchman’s Bend, southeast of Jefferson",
+      "distinctiveForm": "First Snopes novel; four large books combine village chronicle, tall tale, erotic fantasy, and hard commercial calculation.",
+      "themes": [
+        "Commerce and dispossession",
+        "Desire and exchange",
+        "The limits of communal knowledge"
+      ],
+      "readingNote": "Notice the difference between Ratliff’s skill at telling a story and Flem’s skill at closing a deal. The village’s laughter can recognize predation without preventing it.",
+      "quotationKind": "passage",
+      "quotationContext": "The sentence places the old regime’s human property beside its grandeur. The ruins precede the Snopes family’s rise.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Commerce and dispossession",
+        "Desire and exchange",
+        "The limits of communal knowledge"
+      ],
+      "sources": [
+        {
+          "label": "Faded Page, transcription of The Hamlet; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20190651/html.php"
+        }
+      ]
+    }
+  },
+  "The Town (William Faulkner)": {
+    "synopsis": "Flem Snopes’s ambitions move into Jefferson, where a restaurant, a power plant, and a bank offer new routes to standing. Charles Mallison, Gavin Stevens, and V. K. Ratliff tell overlapping versions of his ascent. Their fascination with Flem and Eula is part of the story: the town’s observers also bring vanity, desire, and blindness to what they see.",
+    "quote": {
+      "text": "So when I say “we” and “we thought” what I mean is Jefferson and what Jefferson thought.",
+      "attribution": "William Faulkner, Chapter One, Charles Mallison’s opening account",
+      "source": {
+        "label": "Faded Page, transcription of The Town; edition identified in the text",
+        "url": "https://www.fadedpage.com/books/20220301/html.php"
+      },
+      "status": "verified",
+      "context": "A speaker turns the community into a narrator. That collective voice is powerful precisely because it can conceal individual sources and doubts.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Seventeen years separate this book from The Hamlet. Faulkner resumes the family chronicle through narrators who explain, revise, and sometimes expose one another, rather than simply supplying the next installment of Flem’s biography.",
+        "source": {
+          "label": "Faded Page, transcription of The Town; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20220301/html.php"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1957,
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Jefferson, as the Snopes family moves from rural trading into civic institutions",
+      "distinctiveForm": "Second Snopes novel; three narrating voices distribute gossip and hindsight across a shared public history.",
+      "themes": [
+        "Public opinion",
+        "Sex and respectability",
+        "Institutions and ambition"
+      ],
+      "readingNote": "Treat “we” as a claim that needs testing. Compare what Charles has actually witnessed with what he has inherited from older men, especially where their ideas about Eula become an explanation of her life.",
+      "quotationKind": "passage",
+      "quotationContext": "A speaker turns the community into a narrator. That collective voice is powerful precisely because it can conceal individual sources and doubts.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Public opinion",
+        "Sex and respectability",
+        "Institutions and ambition"
+      ],
+      "sources": [
+        {
+          "label": "Faded Page, transcription of The Town; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20220301/html.php"
+        }
+      ]
+    }
+  },
+  "The Mansion (William Faulkner)": {
+    "synopsis": "The Snopes chronicle widens around Mink’s grievance, Linda’s political commitments, and Flem’s accumulated authority. Prison, war abroad, local reputation, and long memory connect lives that wealth cannot fully control. The family’s rise is reconsidered through people whose needs and injuries resist the tidy arithmetic of success.",
+    "quote": {
+      "text": "the author has learned, he believes, more about the human heart and its dilemma than he knew thirty-four years ago",
+      "attribution": "William Faulkner, Author’s prefatory note, before “Mink”",
+      "source": {
+        "label": "Faded Page, transcription of The Mansion; edition identified in the text",
+        "url": "https://www.fadedpage.com/books/20191005/html.php"
+      },
+      "status": "verified",
+      "context": "Faulkner explains why a decades-long fictional history may change. This is his nonfiction preface, excerpted as a clause, rather than dialogue from the novel.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Faulkner’s prefatory note explicitly acknowledges contradictions in the long Snopes project. He presents his changing understanding of the characters as part of a living work, giving readers a useful alternative to treating the county as a perfectly consistent archive.",
+        "source": {
+          "label": "Faded Page, transcription of The Mansion; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20191005/html.php"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1959,
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Yoknapatawpha County across the early and middle twentieth century",
+      "distinctiveForm": "Third Snopes novel; the three major divisions, Mink, Linda, and Flem, rebalance a history previously dominated by acquisition.",
+      "themes": [
+        "Revenge and patience",
+        "Political commitment",
+        "The debts of success"
+      ],
+      "readingNote": "Read after The Hamlet and The Town. Notice what an older version of an event omitted, and allow discrepancies to reveal a changing imaginative project rather than forcing every detail into one seamless family chart.",
+      "quotationKind": "passage",
+      "quotationContext": "Faulkner explains why a decades-long fictional history may change. This is his nonfiction preface, excerpted as a clause, rather than dialogue from the novel.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Revenge and patience",
+        "Political commitment",
+        "The debts of success"
+      ],
+      "sources": [
+        {
+          "label": "Faded Page, transcription of The Mansion; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20191005/html.php"
+        }
+      ]
+    }
+  },
+  "Intruder in the Dust (William Faulkner)": {
+    "synopsis": "Lucas Beauchamp is arrested after a white man’s killing, and the threat of a lynching begins to gather around the jail. Lucas asks a white boy, Chick Mallison, to look beyond what the town already believes. Evidence becomes inseparable from the willingness to listen to someone whom racial custom says should not direct the inquiry.",
+    "quote": {
+      "text": "Some things you must always be unable to bear.",
+      "attribution": "William Faulkner, Chapter Nine; Gavin Stevens speaking to Chick",
+      "source": {
+        "label": "Faded Page, transcription of Intruder in the Dust; edition identified in the text",
+        "url": "https://www.fadedpage.com/books/20190423/html.php"
+      },
+      "status": "verified",
+      "context": "Gavin names a refusal of injustice as an obligation at any age. His statement should be tested against the limits of his own politics.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Published in 1948, the novel returns to Lucas from the McCaslin world of Go Down, Moses. The detective form changes the question from what a community believes about a family to what it will accept as evidence about a man standing before it.",
+        "source": {
+          "label": "University of Virginia, Digital Yoknapatawpha: Intruder in the Dust",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/intruder-dust"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1948,
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Jefferson and rural Yoknapatawpha over several tense days",
+      "distinctiveForm": "A murder investigation filtered through Chick’s anxious, defensive consciousness and interrupted by Gavin Stevens’s arguments.",
+      "themes": [
+        "Evidence against racial certainty",
+        "Indebtedness and pride",
+        "Listening and civic courage"
+      ],
+      "readingNote": "Separate Lucas’s instructions from the lessons the white characters want his situation to teach them. Ask when the investigation tests prejudice, and when Gavin’s eloquence threatens to take over another man’s story.",
+      "quotationKind": "passage",
+      "quotationContext": "Gavin names a refusal of injustice as an obligation at any age. His statement should be tested against the limits of his own politics.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Evidence against racial certainty",
+        "Indebtedness and pride",
+        "Listening and civic courage"
+      ],
+      "sources": [
+        {
+          "label": "University of Virginia, Digital Yoknapatawpha: Intruder in the Dust",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/intruder-dust"
+        },
+        {
+          "label": "Faded Page, transcription of Intruder in the Dust; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20190423/html.php"
+        }
+      ]
+    }
+  },
+  "The Reivers (William Faulkner)": {
+    "synopsis": "An older Lucius Priest tells of a childhood expedition involving Boon Hogganbeck, Ned McCaslin, and a borrowed-without-permission automobile. Memphis offers the eleven-year-old a confusing education in sex, money, performance, and adult evasions. The comedy keeps returning to a serious question: how do you live with choices you cannot undo?",
+    "quote": {
+      "text": "A gentleman can live through anything. He faces anything.",
+      "attribution": "William Faulkner, Chapter xiii; Grandfather’s conversation with Lucius",
+      "source": {
+        "label": "Faded Page, transcription of The Reivers; edition identified in the text",
+        "url": "https://www.fadedpage.com/books/20181052/html.php"
+      },
+      "status": "verified",
+      "context": "The instruction concerns bearing responsibility rather than pretending that the past can be erased. The claim is the grandfather’s moral language, not a neutral description of the society.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The subtitle is A Reminiscence, and “reivers” means raiders or thieves. Faulkner’s final novel uses a comic trip to revisit the county’s codes of honor; its brothel setting and sexual commerce are part of the boy’s unsettling education.",
+        "source": {
+          "label": "Faded Page, transcription of The Reivers; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20181052/html.php"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1962,
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Mississippi and Memphis in 1905, recalled by Lucius for a younger generation",
+      "distinctiveForm": "A retrospective adventure with the rhythms of a story told aloud; the older narrator’s explanations sit beside the boy’s incomplete understanding.",
+      "themes": [
+        "Responsibility and memory",
+        "Race and practical knowledge",
+        "A child’s education in adult life"
+      ],
+      "readingNote": "Notice when Ned understands a negotiation that Lucius cannot even identify. Compare family definitions of being a gentleman with the labor and ingenuity that actually keep the travelers moving.",
+      "quotationKind": "passage",
+      "quotationContext": "The instruction concerns bearing responsibility rather than pretending that the past can be erased. The claim is the grandfather’s moral language, not a neutral description of the society.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Responsibility and memory",
+        "Race and practical knowledge",
+        "A child’s education in adult life"
+      ],
+      "sources": [
+        {
+          "label": "Faded Page, transcription of The Reivers; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20181052/html.php"
+        }
+      ]
+    }
+  },
+  "The Unvanquished (William Faulkner)": {
+    "synopsis": "Bayard Sartoris recalls growing up during the Civil War beside Ringo, an enslaved boy of his own age. Their grandmother’s resourceful dealings with armies turn survival into a series of improbable ventures. As the boys grow, family legends about courage become harder to reconcile with the violence and unequal freedoms around them.",
+    "quote": {
+      "text": "it went further than just having been learned",
+      "attribution": "William Faulkner, “An Odor of Verbena”; Bayard reflecting on moral knowledge",
+      "source": {
+        "label": "Ineke Bockting, “Hope as a Textual Strategy in William Faulkner’s The Unvanquished” (2008), quoting the 1966 Vintage text",
+        "url": "https://www.persee.fr/doc/pubp_1242-7888_2008_act_68_1_4931"
+      },
+      "status": "verified",
+      "context": "Bayard distinguishes an inward obligation from a lesson a teacher could claim to have supplied. This is a clause from his longer meditation, reproduced in scholarship.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Six chapters were revised from magazine stories; “An Odor of Verbena” completed the book. Faulkner recommended The Unvanquished as a possible starting point in a recorded 1957 discussion, making it a useful entrance before the denser family reconstructions.",
+        "source": {
+          "label": "University of Virginia, The Unvanquished: history and revised chapters",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/unvanquished?page=2"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1938,
+        "genreForm": "Linked stories / novel",
+        "language": "English"
+      },
+      "setting": "Mississippi during the Civil War and Reconstruction",
+      "distinctiveForm": "Seven linked episodes narrated retrospectively by Bayard; comic adventure gradually becomes an examination of inherited honor.",
+      "themes": [
+        "Inherited honor",
+        "Emancipation and unequal freedom",
+        "Courage beyond revenge"
+      ],
+      "readingNote": "Follow the gap between Bayard and Ringo’s apparent companionship and their unequal legal positions. Notice whose intelligence drives the adventures and whose development becomes the official story of growing up.",
+      "quotationKind": "passage",
+      "quotationContext": "Bayard distinguishes an inward obligation from a lesson a teacher could claim to have supplied. This is a clause from his longer meditation, reproduced in scholarship.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Linked stories / novel",
+        "Inherited honor",
+        "Emancipation and unequal freedom",
+        "Courage beyond revenge"
+      ],
+      "sources": [
+        {
+          "label": "University of Virginia, The Unvanquished: history and revised chapters",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/unvanquished?page=2"
+        },
+        {
+          "label": "Ineke Bockting, “Hope as a Textual Strategy in William Faulkner’s The Unvanquished” (2008), quoting the 1966 Vintage text",
+          "url": "https://www.persee.fr/doc/pubp_1242-7888_2008_act_68_1_4931"
+        }
+      ]
+    }
+  },
+  "The Wild Palms (William Faulkner)": {
+    "synopsis": "A medical intern and a married artist try to make a life together outside the arrangements they have inherited. In alternating chapters, a convict sent out during the Mississippi flood struggles to bring a pregnant woman to safety. The two narratives do not merge into one plot; they put freedom, obligation, desire, and shelter into a difficult conversation.",
+    "quote": {
+      "text": "between grief and nothing I will take grief.",
+      "attribution": "William Faulkner, Final “Wild Palms” installment; Harry Wilbourne’s concluding thought",
+      "source": {
+        "label": "Faded Page, transcription of The Wild Palms; edition identified in the text",
+        "url": "https://www.fadedpage.com/books/20191061/html.php"
+      },
+      "status": "verified",
+      "context": "A clause of Wilbourne’s thought chooses the pain of remembrance over an empty escape. It is not a free-standing authorial maxim.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Faulkner’s preferred title was If I Forget Thee, Jerusalem; The Wild Palms became the first published title and remains common. The book deals with an affair and abortion as well as rescue: the second narrative is more than an interruption of the first.",
+        "source": {
+          "label": "Faded Page, transcription of The Wild Palms; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20191061/html.php"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1939,
+        "genreForm": "Novel in two alternating narratives",
+        "language": "English"
+      },
+      "setting": "The United States in 1937 and the Mississippi flood of 1927",
+      "distinctiveForm": "Five installments each of “Wild Palms” and “Old Man,” alternating as a deliberate counterpoint.",
+      "themes": [
+        "Desire and responsibility",
+        "Work and freedom",
+        "Memory and loss"
+      ],
+      "readingNote": "Keep the alternation: do not read each narrative separately on a first visit. Compare the lovers’ wish to escape society with the convict’s ideas about safety, work, and return. Their different senses of freedom create the book’s pressure.",
+      "quotationKind": "passage",
+      "quotationContext": "A clause of Wilbourne’s thought chooses the pain of remembrance over an empty escape. It is not a free-standing authorial maxim.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel in two alternating narratives",
+        "Desire and responsibility",
+        "Work and freedom",
+        "Memory and loss"
+      ],
+      "sources": [
+        {
+          "label": "Faded Page, transcription of The Wild Palms; edition identified in the text",
+          "url": "https://www.fadedpage.com/books/20191061/html.php"
+        }
+      ]
+    }
+  },
+  "Collected Stories (William Faulkner)": {
+    "synopsis": "Forty-two stories move from rural quarrels and Jefferson houses to war, travel, and encounters beyond the county. Children, servants, soldiers, traders, and socially isolated people find themselves inside codes they did not choose. The collection shows how quickly a voice or a change of perspective can overturn a community’s settled account of someone.",
+    "quote": {
+      "text": "You got to learn to stick to your own blood",
+      "attribution": "William Faulkner, “Barn Burning”; Abner Snopes instructing Sarty",
+      "source": {
+        "label": "Penguin Random House, Collected Stories teacher’s guide",
+        "url": "https://www.penguinrandomhouse.com/books/48380/collected-stories-by-william-faulkner/teachers-guide/"
+      },
+      "status": "verified",
+      "context": "A father makes kinship into a demand for complicity. The excerpt is a clause: the story asks what happens when conscience refuses that demand.",
+      "verification": {
+        "basis": "publisher-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The collection won the 1951 National Book Award for fiction. Its arrangement offers routes through Faulkner’s range rather than a chronological scrapbook; stories set outside Mississippi are part of that range, not exceptions to be skipped.",
+        "source": {
+          "label": "Penguin Random House, Collected Stories teacher’s guide",
+          "url": "https://www.penguinrandomhouse.com/books/48380/collected-stories-by-william-faulkner/teachers-guide/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1950,
+        "genreForm": "Short-story collection",
+        "language": "English"
+      },
+      "setting": "Yoknapatawpha County and settings beyond it",
+      "distinctiveForm": "Six author-arranged divisions: “The Country,” “The Village,” “The Wilderness,” “The Wasteland,” “The Middle Ground,” and “Beyond.”",
+      "themes": [
+        "Family loyalty and conscience",
+        "Communal judgment",
+        "The power of narrative distance"
+      ],
+      "readingNote": "Start with “Barn Burning,” then compare the communal “we” of “A Rose for Emily” with the frightened child’s perspective in “That Evening Sun.” Notice how each story controls the distance between what a community knows and what a reader begins to suspect.",
+      "quotationKind": "passage",
+      "quotationContext": "A father makes kinship into a demand for complicity. The excerpt is a clause: the story asks what happens when conscience refuses that demand.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Short-story collection",
+        "Family loyalty and conscience",
+        "Communal judgment",
+        "The power of narrative distance"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, Collected Stories teacher’s guide",
+          "url": "https://www.penguinrandomhouse.com/books/48380/collected-stories-by-william-faulkner/teachers-guide/"
+        }
+      ]
+    }
+  },
+  "Requiem for a Nun (William Faulkner)": {
+    "synopsis": "Temple Drake, now married to Gowan Stevens, is drawn into the case of Nancy, a Black woman sentenced to death. Conversations about guilt and responsibility unfold between long prose histories of the town’s institutions. Private confession is repeatedly placed beside a much older public record of violence, confinement, and supposed order.",
+    "quote": {
+      "text": "The past is never dead. It's not even past.",
+      "attribution": "William Faulkner, Act I, Scene III; Gavin Stevens speaking to Temple",
+      "source": {
+        "label": "University of Virginia, Digital Yoknapatawpha: Requiem for a Nun",
+        "url": "https://faulkner.iath.virginia.edu/shanti/content/requiem-nun?page=24"
+      },
+      "status": "verified",
+      "context": "A lawyer’s insistence that an earlier self cannot simply be discarded has become Faulkner’s most portable line. Here it remains part of a contested conversation about responsibility.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The title began as an abandoned project in 1933. The finished work returns to Temple and Gowan from Sanctuary and to Nancy from “That Evening Sun,” joining old figures through a new mixture of historical prose and theater.",
+        "source": {
+          "label": "University of Virginia, Digital Yoknapatawpha: Requiem for a Nun",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/requiem-nun?page=24"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1951,
+        "genreForm": "Novel combining prose and drama",
+        "language": "English"
+      },
+      "setting": "Jefferson and Jackson, Mississippi; institutional histories reaching into the county’s past",
+      "distinctiveForm": "Three dramatic acts, each preceded by an extended prose history; the hybrid form keeps public architecture beside intimate moral argument.",
+      "themes": [
+        "Confession and coercion",
+        "Racial sacrifice",
+        "Institutional memory"
+      ],
+      "readingNote": "Read Sanctuary first. Ask what Gavin’s demand for confession makes visible and what it takes away from Temple and Nancy. The book’s sacrificial treatment of a Black woman calls for criticism, even when its language of moral responsibility is compelling.",
+      "quotationKind": "passage",
+      "quotationContext": "A lawyer’s insistence that an earlier self cannot simply be discarded has become Faulkner’s most portable line. Here it remains part of a contested conversation about responsibility.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Novel combining prose and drama",
+        "Confession and coercion",
+        "Racial sacrifice",
+        "Institutional memory"
+      ],
+      "sources": [
+        {
+          "label": "University of Virginia, Digital Yoknapatawpha: Requiem for a Nun",
+          "url": "https://faulkner.iath.virginia.edu/shanti/content/requiem-nun?page=24"
+        }
+      ]
+    }
+  },
+  "Drum-Taps (Walt Whitman)": {
+    "synopsis": "Recruitment, marching, battle, waiting, and hospital care give the Civil War many different rhythms. Early public excitement sits beside exhaustion and the intimacy of tending wounded bodies. The poet who could address a nation must also remain beside one frightened person through the night.",
+    "quote": {
+      "text": "I am faithful, I do not give out;",
+      "attribution": "Walt Whitman, “The Dresser,” 1865 text (later “The Wound-Dresser”); hospital-care passage",
+      "source": {
+        "label": "Walt Whitman Archive, Drum-Taps and Sequel to Drum-Taps (1865–66), page images and transcription",
+        "url": "https://whitmanarchive.org/item/ppp.01865"
+      },
+      "status": "verified",
+      "context": "An assertion of persistence comes in the middle of difficult bodily labor. The semicolon is retained from this printing.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The separate 1865 volume preserves an arrangement that later Leaves editions changed. Reading that printing makes the movement from recruiting spectacle to hospital attendance visible without treating every poem as retrospective national celebration.",
+        "source": {
+          "label": "Walt Whitman Archive, Drum-Taps and Sequel to Drum-Taps (1865–66), page images and transcription",
+          "url": "https://whitmanarchive.org/item/ppp.01865"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1865,
+        "genreForm": "Poetry collection",
+        "language": "English"
+      },
+      "setting": "Civil War camps, roads, battlefields, and Washington hospitals",
+      "distinctiveForm": "An initially separate war collection, later revised and incorporated into Leaves of Grass; martial music gives way to quieter forms of attention.",
+      "themes": [
+        "Patriotism and suffering",
+        "Care as work",
+        "The witness and the wounded"
+      ],
+      "readingNote": "Compare the public energy of “Beat! Beat! Drums!” with the hands-on labor of “The Dresser,” later titled “The Wound-Dresser.” Do not assume that every poem speaks from the same emotional moment in the war.",
+      "quotationKind": "passage",
+      "quotationContext": "An assertion of persistence comes in the middle of difficult bodily labor. The semicolon is retained from this printing.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Poetry collection",
+        "Patriotism and suffering",
+        "Care as work",
+        "The witness and the wounded"
+      ],
+      "sources": [
+        {
+          "label": "Walt Whitman Archive, Drum-Taps and Sequel to Drum-Taps (1865–66), page images and transcription",
+          "url": "https://whitmanarchive.org/item/ppp.01865"
+        }
+      ]
+    }
+  },
+  "Sequel to Drum-Taps (Walt Whitman)": {
+    "synopsis": "Lincoln’s death and the aftermath of war draw the public voice toward elegy, reconciliation, and questions about the use of an individual life. A bird’s song, a sprig of lilac, and a direct address to a reader make national mourning intensely local and personal. These poems ask what can continue after a collective catastrophe.",
+    "quote": {
+      "text": "That the powerful play goes on, and you will contribute a verse.",
+      "attribution": "Walt Whitman, “O me! O life!”, “Answer,” second line; Sequel to Drum-Taps printing",
+      "source": {
+        "label": "Walt Whitman Archive, Drum-Taps and Sequel to Drum-Taps (1865–66), page images and transcription",
+        "url": "https://whitmanarchive.org/item/ppp.01865"
+      },
+      "status": "verified",
+      "context": "The answer to a catalogue of doubt is participation, not a promise that the world will become worthy of us first.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The supplement’s title page dates it 1865–6 and identifies it as material arriving after Drum-Taps had gone to press. It is presented here as a historically separate publication, while the notes acknowledge its later place inside Leaves of Grass.",
+        "source": {
+          "label": "Walt Whitman Archive, Drum-Taps and Sequel to Drum-Taps (1865–66), page images and transcription",
+          "url": "https://whitmanarchive.org/item/ppp.01865"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1865–1866",
+        "genreForm": "Poetry collection",
+        "language": "English"
+      },
+      "setting": "The United States at the end of the Civil War and after Lincoln’s assassination",
+      "distinctiveForm": "A separately titled supplement, later absorbed into Leaves; includes the Lincoln elegies and “O me! O life!”",
+      "themes": [
+        "Public mourning",
+        "Continuance and contribution",
+        "Reconciliation after war"
+      ],
+      "readingNote": "Read “When Lilacs Last in the Door-Yard Bloom’d” for its recurring images before decoding every symbol. Then compare the formal, public lament of “O Captain! my Captain!” with the tentative self-questioning of “O me! O life!”",
+      "quotationKind": "passage",
+      "quotationContext": "The answer to a catalogue of doubt is participation, not a promise that the world will become worthy of us first.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Poetry collection",
+        "Public mourning",
+        "Continuance and contribution",
+        "Reconciliation after war"
+      ],
+      "sources": [
+        {
+          "label": "Walt Whitman Archive, Drum-Taps and Sequel to Drum-Taps (1865–66), page images and transcription",
+          "url": "https://whitmanarchive.org/item/ppp.01865"
+        }
+      ]
+    }
+  },
+  "Democratic Vistas (Walt Whitman)": {
+    "synopsis": "Whitman surveys a republic rich in institutions and material activity but troubled by corruption and spiritual shallowness. He asks what books, readers, friendship, and education might contribute to a democracy that voting alone cannot sustain. His faith in a future culture presses against his disgust with the present, and against the exclusions of his own national vision.",
+    "quote": {
+      "text": "The priest departs, the divine literatus comes.",
+      "attribution": "Walt Whitman, Democratic Vistas; paragraph beginning “View’d, to-day, from a point of view sufficiently over-arching”; 1892 collected text",
+      "source": {
+        "label": "Project Gutenberg, Complete Prose Works (1892 text)",
+        "url": "https://www.gutenberg.org/cache/epub/8813/pg8813-images.html"
+      },
+      "status": "verified",
+      "context": "Whitman gives the imaginative writer a startlingly ambitious public role. It is a proposition about moral authority, not simply praise of books.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "A separate 1871 publication later entered his collected prose. The consulted 1892 text includes later framing, so its wording is not silently described as a facsimile of the first pamphlet.",
+        "source": {
+          "label": "Project Gutenberg, Complete Prose Works (1892 text)",
+          "url": "https://www.gutenberg.org/cache/epub/8813/pg8813-images.html"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1871,
+        "genreForm": "Political and literary essays",
+        "language": "English"
+      },
+      "setting": "The United States after the Civil War",
+      "distinctiveForm": "An expansive prose argument assembled from earlier essays and new material; diagnosis and prophecy repeatedly interrupt one another.",
+      "themes": [
+        "Democracy beyond institutions",
+        "Literature and moral authority",
+        "Material success and cultural poverty"
+      ],
+      "readingNote": "Distinguish democracy as an existing political arrangement from democracy as an unfinished culture. Notice whom Whitman includes in his imagined readership, and where his language about national destiny needs resistance.",
+      "quotationKind": "passage",
+      "quotationContext": "Whitman gives the imaginative writer a startlingly ambitious public role. It is a proposition about moral authority, not simply praise of books.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Political and literary essays",
+        "Democracy beyond institutions",
+        "Literature and moral authority",
+        "Material success and cultural poverty"
+      ],
+      "sources": [
+        {
+          "label": "Project Gutenberg, Complete Prose Works (1892 text)",
+          "url": "https://www.gutenberg.org/cache/epub/8813/pg8813-images.html"
+        }
+      ]
+    }
+  },
+  "Specimen Days (Walt Whitman)": {
+    "synopsis": "Hospital visits, childhood memories, walks, weather, journeys, illness, and ordinary encounters make a deliberately uneven account of a life. The fragments move from the Civil War’s physical suffering to the daily sensations of recovery outdoors. The poet’s grand public self gives way to a witness who collects moments while admitting how much escapes the record.",
+    "quote": {
+      "text": "the real war will never get in the books.",
+      "attribution": "Walt Whitman, “The Real War Will Never Get in the Books”; concluding clause of the paragraph beginning “Future years will never know”; 1892 collected text",
+      "source": {
+        "label": "Project Gutenberg, Complete Prose Works (1892 text)",
+        "url": "https://www.gutenberg.org/cache/epub/8813/pg8813-images.html"
+      },
+      "status": "verified",
+      "context": "A writer recording the war recognizes the distance between a written record and innumerable experiences that cannot be fully conveyed.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Specimen Days appeared with Collect in 1882, with publication history extending into 1883. It expands earlier war memoranda into a mixed life record; the separate title here does not imply that all material in Complete Prose Works belongs to it.",
+        "source": {
+          "label": "Walt Whitman Archive, Whitman Making Books / Books Making Whitman: Specimen Days & Collect",
+          "url": "https://whitmanarchive.org/item/anc.00150"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1882,
+        "genreForm": "Autobiographical fragments and nature writing",
+        "language": "English"
+      },
+      "setting": "Long Island, Brooklyn, wartime Washington, Camden, Timber Creek, and later travels",
+      "distinctiveForm": "Brief titled entries drawn from notes and memories; the movement between war and nature makes juxtaposition do the work of a continuous autobiography.",
+      "themes": [
+        "The limits of witness",
+        "Illness and attention",
+        "Nature and bodily recovery"
+      ],
+      "readingNote": "Read several hospital entries beside “The Real War Will Never Get in the Books,” then move to the Timber Creek notes. Ask how small acts and sensations test the scale of his public claims.",
+      "quotationKind": "passage",
+      "quotationContext": "A writer recording the war recognizes the distance between a written record and innumerable experiences that cannot be fully conveyed.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Autobiographical fragments and nature writing",
+        "The limits of witness",
+        "Illness and attention",
+        "Nature and bodily recovery"
+      ],
+      "sources": [
+        {
+          "label": "Walt Whitman Archive, Whitman Making Books / Books Making Whitman: Specimen Days & Collect",
+          "url": "https://whitmanarchive.org/item/anc.00150"
+        },
+        {
+          "label": "Project Gutenberg, Complete Prose Works (1892 text)",
+          "url": "https://www.gutenberg.org/cache/epub/8813/pg8813-images.html"
+        }
+      ]
+    }
+  },
+  "Life and Adventures of Jack Engle (Walt Whitman)": {
+    "synopsis": "An orphan taken in by a kindly couple enters the office of a lawyer whose respectable manner conceals less generous interests. New York’s workers, boarders, performers, and legal schemers crowd the young man’s account of learning whom to trust. The melodrama offers another Whitman: alert to urban types and theatrical turns before the great public voice of Leaves of Grass.",
+    "quote": {
+      "text": "for the Lord gave you a good soul, ridiculous old codger that you were.",
+      "attribution": "Walt Whitman, Chapter I; Jack’s affectionate aside about Wigglesworth",
+      "source": {
+        "label": "Walt Whitman Quarterly Review (2017), scholarly transcription of the 1852 serial, chapter I, printed page 263",
+        "url": "https://whitmanarchive.org/media/data/whitman-other_books/source/pdf/anc.02130.pdf#page=3"
+      },
+      "status": "verified",
+      "context": "The narrator can recognize generosity inside an unpromising appearance. The excerpt begins within the sentence, retaining its lower-case opening.",
+      "verification": {
+        "basis": "edition-transcription",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Published anonymously in the Sunday Dispatch in 1852, the novel was identified by Zachary Turpin through manuscript clues and republished in 2017. The rediscovery is an attribution based on documentary research, not the discovery of an entirely unwritten final novel.",
+        "source": {
+          "label": "University of Iowa, announcement of Zachary Turpin’s Jack Engle discovery",
+          "url": "https://blog.lib.uiowa.edu/studio/2017/02/20/announcing-a-rich-revelation-zachary-turpin-discovers-lost-novella-by-walt-whitman/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1852,
+        "genreForm": "Serialized novel",
+        "language": "English"
+      },
+      "setting": "Antebellum New York City",
+      "distinctiveForm": "Twenty-two short chapters, originally newspaper installments; abrupt shifts and direct addresses retain the energy of serial fiction.",
+      "themes": [
+        "Urban vulnerability",
+        "Kindness and guardianship",
+        "Law and predation"
+      ],
+      "readingNote": "Enjoy the crowded city and the narrator’s quick judgments, then notice how the graveyard meditation changes the pace. Treat the subtitle “An Auto-Biography” as a fictional convention, rather than taking Jack for Whitman.",
+      "quotationKind": "passage",
+      "quotationContext": "The narrator can recognize generosity inside an unpromising appearance. The excerpt begins within the sentence, retaining its lower-case opening.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Serialized novel",
+        "Urban vulnerability",
+        "Kindness and guardianship",
+        "Law and predation"
+      ],
+      "sources": [
+        {
+          "label": "University of Iowa, announcement of Zachary Turpin’s Jack Engle discovery",
+          "url": "https://blog.lib.uiowa.edu/studio/2017/02/20/announcing-a-rich-revelation-zachary-turpin-discovers-lost-novella-by-walt-whitman/"
+        },
+        {
+          "label": "Walt Whitman Quarterly Review (2017), scholarly transcription of the 1852 serial, chapter I, printed page 263",
+          "url": "https://whitmanarchive.org/media/data/whitman-other_books/source/pdf/anc.02130.pdf#page=3"
+        }
+      ]
+    }
+  },
+  "The Lathe of Heaven (Ursula K. Le Guin)": {
+    "synopsis": "George Orr is afraid to dream because some dreams alter the world everyone remembers. His psychiatrist, William Haber, sees a chance to improve that world and begins directing the process. Their sessions turn benevolent intentions into a struggle over who may decide what counts as improvement, while Portland changes around them.",
+    "quote": {
+      "text": "What comes is acceptable",
+      "attribution": "Ursula K. Le Guin, Chapter 10; the alien proprietor answering Orr in the secondhand shop",
+      "source": {
+        "label": "Ursula K. Le Guin Literary Trust, authorized chapter 10 excerpt",
+        "url": "https://www.ursulakleguin.com/the-lathe-of-heaven-excerpt"
+      },
+      "status": "verified",
+      "context": "A brief answer offers an attitude toward what arrives, in a novel dominated by attempts to dictate outcomes. The estate excerpt supplies no terminal punctuation after the quoted words.",
+      "verification": {
+        "basis": "estate-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Serialized in Amazing Stories and published as a book by Scribner in 1971, the novel uses Le Guin’s own city as a shifting moral landscape. The two television adaptations, in 1980 and 2002, belong to its later reception.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, The Lathe of Heaven",
+          "url": "https://www.ursulakleguin.com/the-lathe-of-heaven"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1971,
+        "genreForm": "Science-fiction novel",
+        "language": "English"
+      },
+      "setting": "A changing near-future Portland, Oregon",
+      "distinctiveForm": "A compact speculative novel in which alterations of reality also alter the apparent evidence of what came before.",
+      "themes": [
+        "Benevolence and control",
+        "Reality and memory",
+        "The limits of intervention"
+      ],
+      "readingNote": "Ask what remains constant about Orr and Haber when the world changes. Pay attention to the wishes’ wording, but also to the assumption that a person or a city can be treated as material for an expert’s plan.",
+      "quotationKind": "passage",
+      "quotationContext": "A brief answer offers an attitude toward what arrives, in a novel dominated by attempts to dictate outcomes. The estate excerpt supplies no terminal punctuation after the quoted words.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Science-fiction novel",
+        "Benevolence and control",
+        "Reality and memory",
+        "The limits of intervention"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, The Lathe of Heaven",
+          "url": "https://www.ursulakleguin.com/the-lathe-of-heaven"
+        },
+        {
+          "label": "Ursula K. Le Guin Literary Trust, authorized chapter 10 excerpt",
+          "url": "https://www.ursulakleguin.com/the-lathe-of-heaven-excerpt"
+        }
+      ]
+    }
+  },
+  "The Tombs of Atuan (Ursula K. Le Guin)": {
+    "synopsis": "Taken from her family to serve as the reincarnated priestess of the Nameless Ones, Tenar becomes Arha, the Eaten One. Her authority extends across a dark underground world whose rules have shaped every part of her life. The arrival of an intruder makes obedience, knowledge, and the possibility of another name newly dangerous questions.",
+    "quote": {
+      "text": "Freedom is a heavy load, a great and strange burden for the spirit to undertake.",
+      "attribution": "Ursula K. Le Guin, Chapter 12, “Voyage”; narrator on Tenar’s experience of freedom",
+      "source": {
+        "label": "Penguin, The Testaments sample: epigraph reproducing The Tombs of Atuan",
+        "url": "https://cdn.penguin.co.uk/dam-assets/books/9781784708214/9781784708214-sample.pdf#page=10"
+      },
+      "status": "verified",
+      "context": "Freedom arrives with responsibility rather than effortless happiness. The wording is checked in a published reproduction used as an epigraph, rather than a newly collated primary copy of the novel.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The 1971 Atheneum book received a 1972 Newbery Honor, not the Newbery Medal. It changes Earthsea’s center of attention to a girl whose apparent power rests on an institution’s control of her life.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, The Tombs of Atuan",
+          "url": "https://www.ursulakleguin.com/the-tombs-of-atuan"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1971,
+        "genreForm": "Fantasy novel",
+        "language": "English"
+      },
+      "setting": "The Place of the Tombs on Atuan, in the Kargish lands",
+      "distinctiveForm": "Second Earthsea book; a confined, closely focalized narrative replaces the first book’s wide-ranging apprenticeship.",
+      "themes": [
+        "Religious authority",
+        "Naming and identity",
+        "Freedom as a difficult choice"
+      ],
+      "readingNote": "Notice how a sacred title can grant authority while taking away choice. Read the descriptions of darkness as physical experience before treating them as symbols. Tenar’s decisions matter as much as the intruder’s magic.",
+      "quotationKind": "passage",
+      "quotationContext": "Freedom arrives with responsibility rather than effortless happiness. The wording is checked in a published reproduction used as an epigraph, rather than a newly collated primary copy of the novel.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Fantasy novel",
+        "Religious authority",
+        "Naming and identity",
+        "Freedom as a difficult choice"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, The Tombs of Atuan",
+          "url": "https://www.ursulakleguin.com/the-tombs-of-atuan"
+        },
+        {
+          "label": "Penguin, The Testaments sample: epigraph reproducing The Tombs of Atuan",
+          "url": "https://cdn.penguin.co.uk/dam-assets/books/9781784708214/9781784708214-sample.pdf#page=10"
+        }
+      ]
+    }
+  },
+  "The Farthest Shore (Ursula K. Le Guin)": {
+    "synopsis": "A young prince arrives at Roke with news that magic is failing and familiar arts are losing their meaning. Ged takes him on a voyage through islands where despair and a hunger for certainty have begun to hollow out ordinary life. The quest asks what a world would lose if its people could escape every limit.",
+    "quote": {
+      "text": "The Balance is not a stillness. It is a movement—an eternal becoming",
+      "attribution": "Ursula K. Le Guin, Ged to Arren, dialogue on mortality and immortality; passage reproduced by C. N. Manlove",
+      "source": {
+        "label": "C. N. Manlove, Extrapolation (1980), study reproducing Ged’s dialogue on balance",
+        "url": "https://s3.us-west-1.wasabisys.com/luminist/FZ/EXT_1980_3.pdf#page=97"
+      },
+      "status": "verified",
+      "context": "Balance means continuing change rather than permanent security. The scholarly reproduction identifies page 145 of its cited edition; no page equivalence is claimed for other editions.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Published by Atheneum in 1972, it won the 1973 National Book Award for children’s literature. It completes the first Earthsea sequence, but later books return to the world and question the settlement that this quest appears to offer.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, The Farthest Shore",
+          "url": "https://www.ursulakleguin.com/the-farthest-shore"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1972,
+        "genreForm": "Fantasy novel",
+        "language": "English"
+      },
+      "setting": "Earthsea, from Roke through the outer reaches",
+      "distinctiveForm": "Third Earthsea book; a sea quest seen largely through Arren’s education in the limits of mastery.",
+      "themes": [
+        "Mortality and meaning",
+        "Trust under strain",
+        "Craft and social life"
+      ],
+      "readingNote": "Notice the failing crafts and trades alongside failing spells. Arren’s admiration for Ged is tested by fatigue, fear, and incomplete knowledge. The book’s concern with death is also a concern with what makes everyday work worth doing.",
+      "quotationKind": "passage",
+      "quotationContext": "Balance means continuing change rather than permanent security. The scholarly reproduction identifies page 145 of its cited edition; no page equivalence is claimed for other editions.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Fantasy novel",
+        "Mortality and meaning",
+        "Trust under strain",
+        "Craft and social life"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, The Farthest Shore",
+          "url": "https://www.ursulakleguin.com/the-farthest-shore"
+        },
+        {
+          "label": "C. N. Manlove, Extrapolation (1980), study reproducing Ged’s dialogue on balance",
+          "url": "https://s3.us-west-1.wasabisys.com/luminist/FZ/EXT_1980_3.pdf#page=97"
+        }
+      ]
+    }
+  },
+  "Tehanu (Ursula K. Le Guin)": {
+    "synopsis": "Tenar is now a farmer’s widow, occupied with work and the care of a child who has survived terrible abuse. Familiar heroic powers seem a poor measure of what these lives require. Earthsea returns to the kitchen, the road, the aging body, and the vulnerable child, asking who is served by its old definitions of strength.",
+    "quote": {
+      "text": "If your strength is only the other’s weakness, you live in fear",
+      "attribution": "Ursula K. Le Guin, Chapter 12, “Winter”; Ged speaking with Tenar about men’s fear of women",
+      "source": {
+        "label": "The Search for Identity and Individuation Process: The Female Hero’s Quest in The Tombs of Atuan and Tehanu, scholarly reproduction",
+        "url": "https://www.academia.edu/167156120/The_Search_for_Identity_and_Individuation_Process_The_Female_Hero_s_Questin_Ursula_K_Le_Guin_s_The_Tombs_of_Atuanand_Tehanu"
+      },
+      "status": "verified",
+      "context": "Strength that depends on keeping someone else powerless remains insecure. The clause is checked in a scholarly reproduction, with the dialogue’s speaker identified.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Published eighteen years after The Farthest Shore, Tehanu reopens questions the earlier books had left outside their center. Its original subtitle, The Last Book of Earthsea, did not remain true: Le Guin returned with two more books in 2001.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, Tehanu",
+          "url": "https://www.ursulakleguin.com/tehanu"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1990,
+        "genreForm": "Fantasy novel",
+        "language": "English"
+      },
+      "setting": "Gont, especially Oak Farm and Ogion’s house",
+      "distinctiveForm": "Fourth Earthsea book; domestic labor and conversation change the scale and meaning of the earlier heroic narrative.",
+      "themes": [
+        "Care and authority",
+        "Gendered access to power",
+        "Trauma and personhood"
+      ],
+      "readingNote": "Read after the original trilogy. Notice who cooks, cleans, protects, and waits while other people are free to act. The sexual abuse of a child is part of the book’s subject; the child’s identity is never exhausted by what was done to her.",
+      "quotationKind": "passage",
+      "quotationContext": "Strength that depends on keeping someone else powerless remains insecure. The clause is checked in a scholarly reproduction, with the dialogue’s speaker identified.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Fantasy novel",
+        "Care and authority",
+        "Gendered access to power",
+        "Trauma and personhood"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, Tehanu",
+          "url": "https://www.ursulakleguin.com/tehanu"
+        },
+        {
+          "label": "The Search for Identity and Individuation Process: The Female Hero’s Quest in The Tombs of Atuan and Tehanu, scholarly reproduction",
+          "url": "https://www.academia.edu/167156120/The_Search_for_Identity_and_Individuation_Process_The_Female_Hero_s_Questin_Ursula_K_Le_Guin_s_The_Tombs_of_Atuanand_Tehanu"
+        }
+      ]
+    }
+  },
+  "Tales from Earthsea (Ursula K. Le Guin)": {
+    "synopsis": "Stories from different periods of Earthsea bring miners, musicians, village witches, healers, and aspiring students into the archipelago’s history. The school on Roke becomes an institution with an origin, exclusions, and changes of its own. A final descriptive account gathers languages, customs, and magic without pretending that any one account has finished the world.",
+    "quote": {
+      "text": "He was surprised how easy it was to get one, if you paid the price.",
+      "attribution": "Ursula K. Le Guin, “Dragonfly,” chapter 2; a lord acquires a Roke-trained wizard",
+      "source": {
+        "label": "Ursula K. Le Guin Literary Trust, authorized “Dragonfly” excerpt",
+        "url": "https://www.ursulakleguin.com/dragonfly"
+      },
+      "status": "verified",
+      "context": "Magical prestige enters the marketplace. The dry sentence punctures the idea that a wizard’s status guarantees wisdom or integrity.",
+      "verification": {
+        "basis": "estate-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The book contains “The Finder,” “Darkrose and Diamond,” “The Bones of the Earth,” “On the High Marsh,” and “Dragonfly.” It is the fifth Earthsea title in the estate’s reading sequence, despite different UK publication timing.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, Tales from Earthsea",
+          "url": "https://www.ursulakleguin.com/tales-from-earthsea"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2001,
+        "genreForm": "Fantasy stories and fictional history",
+        "language": "English"
+      },
+      "setting": "Earthsea across periods before and alongside the novels",
+      "distinctiveForm": "Five tales, including the novella “The Finder,” followed by “A Description of Earthsea”; “Dragonfly” bridges Tehanu and The Other Wind.",
+      "themes": [
+        "Institutions and excluded founders",
+        "Work outside heroic legend",
+        "Knowledge and entitlement"
+      ],
+      "readingNote": "Read after Tehanu and before The Other Wind. Compare what the school’s accepted history leaves out with the people whose work made it possible. In “Dragonfly,” watch how prestige and access are bought and guarded.",
+      "quotationKind": "passage",
+      "quotationContext": "Magical prestige enters the marketplace. The dry sentence punctures the idea that a wizard’s status guarantees wisdom or integrity.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Fantasy stories and fictional history",
+        "Institutions and excluded founders",
+        "Work outside heroic legend",
+        "Knowledge and entitlement"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, Tales from Earthsea",
+          "url": "https://www.ursulakleguin.com/tales-from-earthsea"
+        },
+        {
+          "label": "Ursula K. Le Guin Literary Trust, authorized “Dragonfly” excerpt",
+          "url": "https://www.ursulakleguin.com/dragonfly"
+        }
+      ]
+    }
+  },
+  "The Other Wind (Ursula K. Le Guin)": {
+    "synopsis": "Alder, a sorcerer whose gift is mending, is troubled by dreams in which the dead call to him across a wall. His search for help brings different peoples, traditions, and kinds of knowledge into conversation. Earthsea’s deepest boundaries become questions again, and an ordinary worker’s grief matters on the scale usually reserved for kings.",
+    "quote": {
+      "text": "Alder was a mender. He could rejoin. He could make whole.",
+      "attribution": "Ursula K. Le Guin, Chapter 1; account of Alder’s training and gift",
+      "source": {
+        "label": "Ursula K. Le Guin Literary Trust, authorized chapter 1 excerpt",
+        "url": "https://www.ursulakleguin.com/the-other-wind-excerpt-1"
+      },
+      "status": "verified",
+      "context": "The final Earthsea novel introduces a power of repair. Its modest practical language changes the measure of what magic might be for.",
+      "verification": {
+        "basis": "estate-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Published in September 2001, the last of the six Earthsea books revisits assumptions about death and dragons that the early trilogy had made authoritative. It won the 2002 World Fantasy Award for best novel.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, The Other Wind",
+          "url": "https://www.ursulakleguin.com/the-other-wind"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2001,
+        "genreForm": "Fantasy novel",
+        "language": "English"
+      },
+      "setting": "Gont, Havnor, and Roke; the boundary between living and dead",
+      "distinctiveForm": "Sixth Earthsea book; an ensemble of different authorities replaces the solitary hero as the world’s inherited order comes under scrutiny.",
+      "themes": [
+        "Grief and release",
+        "Repair as knowledge",
+        "The costs of an inherited order"
+      ],
+      "readingNote": "Read Tales from Earthsea first. Listen to what Alder knows through repair and to what the Kargish visitors know that Roke’s learning cannot explain. The book’s answers grow from bringing partial accounts together.",
+      "quotationKind": "passage",
+      "quotationContext": "The final Earthsea novel introduces a power of repair. Its modest practical language changes the measure of what magic might be for.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Fantasy novel",
+        "Grief and release",
+        "Repair as knowledge",
+        "The costs of an inherited order"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, The Other Wind",
+          "url": "https://www.ursulakleguin.com/the-other-wind"
+        },
+        {
+          "label": "Ursula K. Le Guin Literary Trust, authorized chapter 1 excerpt",
+          "url": "https://www.ursulakleguin.com/the-other-wind-excerpt-1"
+        }
+      ]
+    }
+  },
+  "The Word for World Is Forest (Ursula K. Le Guin)": {
+    "synopsis": "Terran colonists turn a forest planet into a logging operation and force its inhabitants into servitude. For the Athsheans, the forest is the world, and dreaming belongs to everyday knowledge. As violence crosses between the two societies, resistance becomes a question about what can be learned—and whether some lessons can ever be unlearned.",
+    "quote": {
+      "text": "There was no seeing everything at once: no certainty.",
+      "attribution": "Ursula K. Le Guin, Chapter Two; narrative description of the forest near the beginning of Selver’s story",
+      "source": {
+        "label": "LitCharts, The Word for World Is Forest: chapter Two passage and locator",
+        "url": "https://www.litcharts.com/lit/the-word-for-world-is-forest/quotes"
+      },
+      "status": "verified",
+      "context": "The forest offers interdependence and obstructed views rather than the colonizer’s fantasy of total legibility. This is narrative description, not a direct speech by Selver.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The novella appeared in Again, Dangerous Visions in 1972 and as a standalone book in 1976. Those are distinct publication events; 1976 alone would conceal the work’s earlier appearance and its 1973 Hugo for best novella.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, The Word for World Is Forest",
+          "url": "https://www.ursulakleguin.com/the-word-for-world-is-forest"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1972,
+        "genreForm": "Science-fiction novella",
+        "language": "English"
+      },
+      "setting": "Athshe, renamed New Tahiti by the occupying Terrans",
+      "distinctiveForm": "A short, severe narrative shifts among colonizer, anthropologist, and Athshean perspectives, exposing incompatible accounts of the same place.",
+      "themes": [
+        "Colonialism and extraction",
+        "Dreaming and knowledge",
+        "The inheritance of violence"
+      ],
+      "readingNote": "Notice how Davidson’s language makes domination seem natural before he acts. Compare his desire for a clear view with the forest’s layered perceptions. Rape, forced labor, ecological destruction, and retaliatory violence belong to the book’s critique of conquest.",
+      "quotationKind": "passage",
+      "quotationContext": "The forest offers interdependence and obstructed views rather than the colonizer’s fantasy of total legibility. This is narrative description, not a direct speech by Selver.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Science-fiction novella",
+        "Colonialism and extraction",
+        "Dreaming and knowledge",
+        "The inheritance of violence"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, The Word for World Is Forest",
+          "url": "https://www.ursulakleguin.com/the-word-for-world-is-forest"
+        },
+        {
+          "label": "LitCharts, The Word for World Is Forest: chapter Two passage and locator",
+          "url": "https://www.litcharts.com/lit/the-word-for-world-is-forest/quotes"
+        }
+      ]
+    }
+  },
+  "The Telling (Ursula K. Le Guin)": {
+    "synopsis": "Sutty, an observer from Earth, arrives on Aka after a state campaign has outlawed the old culture in the name of progress. Away from official broadcasts, she encounters people who preserve knowledge through stories, practices, and ordinary relationships. Her work requires listening without turning what she hears into another doctrine that claims to explain everything.",
+    "quote": {
+      "text": "She could see the block or box, now. But she had not seen it.",
+      "attribution": "Ursula K. Le Guin, Chapter Five; Sutty composing an account of an unsettling exercise-class experience",
+      "source": {
+        "label": "Ursula K. Le Guin Literary Trust, authorized chapter Five excerpt",
+        "url": "https://www.ursulakleguin.com/the-telling-excerpt"
+      },
+      "status": "verified",
+      "context": "A plausible explanation becomes so persuasive that it starts replacing the witness’s perception. The paired sentences make self-censorship visible.",
+      "verification": {
+        "basis": "estate-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "An Ekumen novel, first published by Harcourt in 2000. Its critique moves between religious coercion and coercive secular modernization; it does not offer a simple division between enlightened technology and backward belief.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, The Telling",
+          "url": "https://www.ursulakleguin.com/the-telling"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2000,
+        "genreForm": "Science-fiction novel",
+        "language": "English"
+      },
+      "setting": "Aka, from the state’s cities to rural communities and mountains",
+      "distinctiveForm": "An observer’s journey combines cultural investigation with the pressure of memories from Earth; the act of recording is itself questioned.",
+      "themes": [
+        "Cultural erasure",
+        "Observation and self-censorship",
+        "Memory and plural knowledge"
+      ],
+      "readingNote": "Notice what Sutty decides is worth writing down and what she edits to make it credible. Compare a living practice with both official propaganda and the temptation to preserve a culture as a fixed museum object.",
+      "quotationKind": "passage",
+      "quotationContext": "A plausible explanation becomes so persuasive that it starts replacing the witness’s perception. The paired sentences make self-censorship visible.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Science-fiction novel",
+        "Cultural erasure",
+        "Observation and self-censorship",
+        "Memory and plural knowledge"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, The Telling",
+          "url": "https://www.ursulakleguin.com/the-telling"
+        },
+        {
+          "label": "Ursula K. Le Guin Literary Trust, authorized chapter Five excerpt",
+          "url": "https://www.ursulakleguin.com/the-telling-excerpt"
+        }
+      ]
+    }
+  },
+  "Always Coming Home (Ursula K. Le Guin)": {
+    "synopsis": "The Kesh live in a far-future Northern California whose daily arts are presented through stories, poems, plays, maps, customs, and songs. Stone Telling’s life supplies one path through this imagined culture, while other forms of knowledge keep opening side doors. Home becomes something practiced among people and landscapes, rather than a destination one hero can secure.",
+    "quote": {
+      "text": "The people in this book might be going to have lived a long, long time from now in Northern California",
+      "attribution": "Ursula K. Le Guin, “A First Note,” opening sentence",
+      "source": {
+        "label": "Image & Text, “The interrogation begins: Always coming home,” reproducing “A First Note”",
+        "url": "https://upjournals.up.ac.za/index.php/imageandtext/article/download/5601/4369/22929#page=3"
+      },
+      "status": "verified",
+      "context": "The unusual sequence of tenses asks readers to imagine a future as someone else’s remembered past. The sentence is reproduced in scholarship; no final punctuation is supplied here.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The original project included Music and Poetry of the Kesh, created with composer Todd Barton. The 2019 Library of America edition expanded the text, including Dangerous People; that edition should not be mistaken for an unchanged reproduction of the 1985 book.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, Always Coming Home",
+          "url": "https://www.ursulakleguin.com/always-coming-home-book"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1985,
+        "genreForm": "Fictional ethnography; stories, poetry, and song",
+        "language": "English"
+      },
+      "setting": "The Valley, a far-future Napa Valley in Northern California",
+      "distinctiveForm": "A fictional cultural archive with multiple voices and forms; the reader can follow Stone Telling’s narrative or explore the surrounding materials.",
+      "themes": [
+        "Home and cultural practice",
+        "Ecology and ordinary life",
+        "Alternatives to conquest"
+      ],
+      "readingNote": "Read Stone Telling’s story in its three parts, but pause among the songs, recipes, and other records. Ask what a culture looks like when ordinary continuance receives the attention usually reserved for conquest. The Kesh are an invented people, not a documentary account of a living Indigenous nation.",
+      "quotationKind": "passage",
+      "quotationContext": "The unusual sequence of tenses asks readers to imagine a future as someone else’s remembered past. The sentence is reproduced in scholarship; no final punctuation is supplied here.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Fictional ethnography; stories, poetry, and song",
+        "Home and cultural practice",
+        "Ecology and ordinary life",
+        "Alternatives to conquest"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, Always Coming Home",
+          "url": "https://www.ursulakleguin.com/always-coming-home-book"
+        },
+        {
+          "label": "Image & Text, “The interrogation begins: Always coming home,” reproducing “A First Note”",
+          "url": "https://upjournals.up.ac.za/index.php/imageandtext/article/download/5601/4369/22929#page=3"
+        }
+      ]
+    }
+  },
+  "Lavinia (Ursula K. Le Guin)": {
+    "synopsis": "Lavinia, the Latin princess whose marriage matters so much to the Aeneid, speaks from the life the epic barely lets her describe. Household ritual, friendship, a changing landscape, and encounters with her poet become parts of a story that knows it has been written. The ancient future of Rome sits beside a woman’s claim to the particularity of her own days.",
+    "quote": {
+      "text": "Not even a poet can speak the whole truth.",
+      "attribution": "Ursula K. Le Guin, Lavinia’s account of her poet and the future city on the Seven Hills; estate excerpt",
+      "source": {
+        "label": "Ursula K. Le Guin Literary Trust, authorized Lavinia excerpt",
+        "url": "https://www.ursulakleguin.com/lavinia-excerpt"
+      },
+      "status": "verified",
+      "context": "Lavinia respects the poet while recognizing what his authority leaves out. The line makes her new narrative a companion and a challenge to the epic.",
+      "verification": {
+        "basis": "estate-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Le Guin does not translate the Aeneid here. She writes a new English novel around a character who has no direct speech in Virgil’s poem, making the difference between giving someone words and claiming to speak for them part of the fiction.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, Lavinia",
+          "url": "https://www.ursulakleguin.com/lavinia"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2008,
+        "genreForm": "Historical and mythic novel",
+        "language": "English"
+      },
+      "setting": "Latium before Rome’s imperial future",
+      "distinctiveForm": "A first-person response to Virgil’s epic, mixing intimate historical reconstruction with conversations across the boundary between character and author.",
+      "themes": [
+        "A woman’s unwritten life",
+        "Poetry and partial truth",
+        "Ritual and historical imagination"
+      ],
+      "readingNote": "You can begin without knowing Latin, but an outline of the Aeneid helps. Attend to the salt, meal, fire, and household observances: they are a way of living, not merely decorative research around the famous men.",
+      "quotationKind": "passage",
+      "quotationContext": "Lavinia respects the poet while recognizing what his authority leaves out. The line makes her new narrative a companion and a challenge to the epic.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Historical and mythic novel",
+        "A woman’s unwritten life",
+        "Poetry and partial truth",
+        "Ritual and historical imagination"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, Lavinia",
+          "url": "https://www.ursulakleguin.com/lavinia"
+        },
+        {
+          "label": "Ursula K. Le Guin Literary Trust, authorized Lavinia excerpt",
+          "url": "https://www.ursulakleguin.com/lavinia-excerpt"
+        }
+      ]
+    }
+  },
+  "The Wind's Twelve Quarters (Ursula K. Le Guin)": {
+    "synopsis": "Seventeen stories trace different possibilities of the imagined world: a necklace’s cost across time, a dragon’s name, the experience of clones, a city’s happiness, and an aging revolutionary’s day. Le Guin’s introductions make the collection a conversation with her own developing practice. Worlds that later became novels sit beside experiments that find their complete scale in a few pages.",
+    "quote": {
+      "text": "They were not happy children—though their children were, in fact, happy",
+      "attribution": "Ursula K. Le Guin, “The Ones Who Walk Away from Omelas”; narrator considering how to describe the citizens",
+      "source": {
+        "label": "Tampere University, Noe Nepponen study reproducing the Omelas passage, introduction",
+        "url": "https://trepo.tuni.fi/bitstream/handle/10024/228846/NepponenNoe.pdf?isAllowed=y&sequence=2#page=6"
+      },
+      "status": "verified",
+      "context": "The distinction between adults and children unsettles an easy image of happiness without disclosing the story’s central revelation. The excerpt is a clause of the narrator’s longer sentence.",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "First published by Harper & Row in 1975, it includes “The Ones Who Walk Away from Omelas” and “The Day Before the Revolution.” The collection date should not be substituted for the individual stories’ earlier magazine or anthology publication dates.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, The Wind’s Twelve Quarters",
+          "url": "https://www.ursulakleguin.com/the-winds-twelve-quarters"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1975,
+        "genreForm": "Short-story collection",
+        "language": "English"
+      },
+      "setting": "Multiple speculative worlds, including early Earthsea and Ekumen settings",
+      "distinctiveForm": "Seventeen stories with authorial introductions; myths, psychological experiments, and social thought take different narrative forms.",
+      "themes": [
+        "The price of social arrangements",
+        "Selfhood and other minds",
+        "Imagination as experiment"
+      ],
+      "readingNote": "Read an introduction with its story rather than treating it as disposable apparatus. Pair “Winter’s King” with The Left Hand of Darkness and “The Day Before the Revolution” with The Dispossessed; let “Omelas” pose its question before seeking a tidy answer.",
+      "quotationKind": "passage",
+      "quotationContext": "The distinction between adults and children unsettles an easy image of happiness without disclosing the story’s central revelation. The excerpt is a clause of the narrator’s longer sentence.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Short-story collection",
+        "The price of social arrangements",
+        "Selfhood and other minds",
+        "Imagination as experiment"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, The Wind’s Twelve Quarters",
+          "url": "https://www.ursulakleguin.com/the-winds-twelve-quarters"
+        },
+        {
+          "label": "Tampere University, Noe Nepponen study reproducing the Omelas passage, introduction",
+          "url": "https://trepo.tuni.fi/bitstream/handle/10024/228846/NepponenNoe.pdf?isAllowed=y&sequence=2#page=6"
+        }
+      ]
+    }
+  },
+  "Changing Planes (Ursula K. Le Guin)": {
+    "synopsis": "An airport delay turns out to be a route into other planes of existence. The narrator reports on societies with astonishing arrangements for speech, dreams, consumption, migration, and identity. Their customs can seem comic or alarming, but each visit also makes the supposedly obvious practices of the visitor’s own world less secure.",
+    "quote": {
+      "text": "Cultural ways and habits are blips, compared to the ways and habits of the body, of the race.",
+      "attribution": "Ursula K. Le Guin, “Seasons of the Ansarac”; narrator reflecting on what a people calls “always”",
+      "source": {
+        "label": "Infinite Matrix, authorized “The Seasons of the Ansarac,” linked by the Le Guin estate",
+        "url": "https://www.infinitematrix.net/stories/shorts/seasons_of_ansarac.html"
+      },
+      "status": "verified",
+      "context": "The narrator distinguishes short-lived customs from a species’ embodied patterns. “Race” here concerns the imagined people as a kind of being, not a modern hierarchy of human racial groups.",
+      "verification": {
+        "basis": "authorized-publication",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Eric Beddows’s illustrations accompany the collection. The premise’s pun is deliberate: changing planes means leaving an entire plane of reality, not merely finding a more convenient connecting flight.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, Changing Planes",
+          "url": "https://www.ursulakleguin.com/changing-planes"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2003,
+        "genreForm": "Linked speculative stories",
+        "language": "English"
+      },
+      "setting": "Airports and a succession of alternative planes",
+      "distinctiveForm": "Sixteen short travel accounts linked by Sita Dulip’s method; ethnographic curiosity and satire matter more than one continuous adventure.",
+      "themes": [
+        "Custom and supposed nature",
+        "Tourism and knowledge",
+        "Consumption and social imagination"
+      ],
+      "readingNote": "Read a few visits at a time. Ask what the narrator can actually know after a short stay, and compare the apparent strangeness of each society with the habits of tourism itself.",
+      "quotationKind": "passage",
+      "quotationContext": "The narrator distinguishes short-lived customs from a species’ embodied patterns. “Race” here concerns the imagined people as a kind of being, not a modern hierarchy of human racial groups.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Linked speculative stories",
+        "Custom and supposed nature",
+        "Tourism and knowledge",
+        "Consumption and social imagination"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, Changing Planes",
+          "url": "https://www.ursulakleguin.com/changing-planes"
+        },
+        {
+          "label": "Infinite Matrix, authorized “The Seasons of the Ansarac,” linked by the Le Guin estate",
+          "url": "https://www.infinitematrix.net/stories/shorts/seasons_of_ansarac.html"
+        }
+      ]
+    }
+  },
+  "Steering the Craft (Ursula K. Le Guin)": {
+    "synopsis": "Le Guin guides writers through sound, punctuation, syntax, repetition, tense, point of view, and the movement of narrative. Examples and exercises make abstract advice something to try on the page and hear aloud. The emphasis falls on gaining control of language, with room for individual choice and for the useful attention of other readers.",
+    "quote": {
+      "text": "You can’t say what’s wrong or right in a sentence without the words to describe it.",
+      "attribution": "Ursula K. Le Guin, Introduction to the revised 2015 edition",
+      "source": {
+        "label": "Ursula K. Le Guin Literary Trust, Steering the Craft",
+        "url": "https://www.ursulakleguin.com/steering-the-craft"
+      },
+      "status": "verified",
+      "context": "Technical vocabulary becomes a means of artistic freedom: a writer needs to name the tools in order to choose how to use them.",
+      "verification": {
+        "basis": "estate-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "First published by Eighth Mountain in 1998, the book was substantially rewritten in 2015. The quoted introduction belongs to that revision, whose updates include changing grammar instruction and the conditions of electronic communication.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, Steering the Craft",
+          "url": "https://www.ursulakleguin.com/steering-the-craft"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1998,
+        "genreForm": "Writing handbook",
+        "language": "English"
+      },
+      "setting": "The writer’s sentence, manuscript, and workshop",
+      "distinctiveForm": "Ten practical chapters pairing close examples with exercises; revised substantially for the 2015 edition.",
+      "themes": [
+        "Sound and narrative movement",
+        "Precision and choice",
+        "Learning through revision"
+      ],
+      "readingNote": "Do the exercises, especially reading work aloud. Compare the effects of changing one feature at a time. This is most useful as a working book to revisit, rather than a set of rules to memorize before beginning.",
+      "quotationKind": "passage",
+      "quotationContext": "Technical vocabulary becomes a means of artistic freedom: a writer needs to name the tools in order to choose how to use them.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Writing handbook",
+        "Sound and narrative movement",
+        "Precision and choice",
+        "Learning through revision"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, Steering the Craft",
+          "url": "https://www.ursulakleguin.com/steering-the-craft"
+        }
+      ]
+    }
+  },
+  "Words Are My Matter (Ursula K. Le Guin)": {
+    "synopsis": "A working writer reads other writers, challenges the market’s claim to define literary value, and considers the public consequences of words. Speeches, introductions, reviews, and personal reflections move between close judgment and open argument. The collection offers a sharp, often funny mind continuing to reconsider what reading and writing are for.",
+    "quote": {
+      "text": "We need writers who know the difference between production of a market commodity and the practice of an art.",
+      "attribution": "Ursula K. Le Guin, “Freedom,” National Book Foundation medal acceptance speech (2014), collected in Words Are My Matter",
+      "source": {
+        "label": "Ursula K. Le Guin Literary Trust, Words Are My Matter",
+        "url": "https://www.ursulakleguin.com/words-are-my-matter"
+      },
+      "status": "verified",
+      "context": "The distinction concerns the purpose and conditions of literary work. The estate book page reproduces this wording with an initial capital; the speech transcript begins “Right now, we need…”.",
+      "verification": {
+        "basis": "estate-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Published by Small Beer Press in 2016, the collection won the 2017 Hugo for best related work. The speech “Freedom” came from her 2014 National Book Foundation medal acceptance; the date of the collection is not the date of that address.",
+        "source": {
+          "label": "Ursula K. Le Guin Literary Trust, Words Are My Matter",
+          "url": "https://www.ursulakleguin.com/words-are-my-matter"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2016,
+        "genreForm": "Essays, speeches, and reviews",
+        "language": "English"
+      },
+      "setting": "Literary and public life, especially the early twenty-first century",
+      "distinctiveForm": "A collection of distinct occasions and forms, not a single continuous manifesto; reviews and speeches address different audiences.",
+      "themes": [
+        "Art and the market",
+        "Reading as judgment",
+        "Language and public freedom"
+      ],
+      "readingNote": "Compare the patient judgments in the reviews with the urgency of “Freedom.” Keep each piece’s occasion in view: a public speech compresses an argument differently from an essay or an account of private experience.",
+      "quotationKind": "passage",
+      "quotationContext": "The distinction concerns the purpose and conditions of literary work. The estate book page reproduces this wording with an initial capital; the speech transcript begins “Right now, we need…”.",
+      "quotationStatus": "Wording and identified location checked in the linked published reproduction. This is not a fresh collation of a primary edition; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Essays, speeches, and reviews",
+        "Art and the market",
+        "Reading as judgment",
+        "Language and public freedom"
+      ],
+      "sources": [
+        {
+          "label": "Ursula K. Le Guin Literary Trust, Words Are My Matter",
+          "url": "https://www.ursulakleguin.com/words-are-my-matter"
+        }
+      ]
+    }
+  },
+  "So Far So Good (Ursula K. Le Guin)": {
+    "synopsis": "Late poems attend to age, mortality, animals, weather, and the everyday world that remains available to the senses. Wit and fear share space with patterned sound and a willingness to keep looking. The small scale of a poem becomes a way to register what a long life can still find surprising.",
+    "quote": {
+      "text": "to fall, to be fellow, to feel the root,\nto sink in, to heal, to sweeten the sea.",
+      "attribution": "Ursula K. Le Guin, “To the Rain,” final two lines",
+      "source": {
+        "label": "Copper Canyon Press, 2018 catalog, So Far So Good publication and “To the Rain”",
+        "url": "https://www.coppercanyonpress.org/wp-content/uploads/2019/10/CCP_catalogue-2018.pdf#page=3"
+      },
+      "status": "verified",
+      "context": "The repeated sounds turn falling rain into an image of fellowship, healing, and return. These are two lines of the poem, reproduced in the publisher’s catalog.",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Completed near the end of Le Guin’s life and published posthumously by Copper Canyon Press in October 2018. The final collection returns to the form in which she began writing: poetry remains a practice in its own right alongside the long career of imagined worlds.",
+        "source": {
+          "label": "Copper Canyon Press, 2018 catalog, So Far So Good publication and “To the Rain”",
+          "url": "https://www.coppercanyonpress.org/wp-content/uploads/2019/10/CCP_catalogue-2018.pdf#page=3"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2018,
+        "genreForm": "Poetry collection",
+        "language": "English"
+      },
+      "setting": "The natural and domestic world in the poet’s final years",
+      "distinctiveForm": "Final Poems 2014–2018; compact lyrics with strong attention to echo, recurrence, and changing tone.",
+      "themes": [
+        "Mortality and continuing attention",
+        "Human and nonhuman life",
+        "Sound as relation"
+      ],
+      "readingNote": "Read aloud for the movement of consonants and vowels. Let a joke or an animal observation sit beside an acknowledgment of death, without forcing the poems into one final message of either consolation or despair.",
+      "quotationKind": "passage",
+      "quotationContext": "The repeated sounds turn falling rain into an image of fellowship, healing, and return. These are two lines of the poem, reproduced in the publisher’s catalog.",
+      "quotationStatus": "Checked the passage in the linked edition transcription or authorized excerpt. The attribution identifies the consulted textual state where versions differ; pagination is not inferred across editions.",
+      "suggestedTags": [
+        "Poetry collection",
+        "Mortality and continuing attention",
+        "Human and nonhuman life",
+        "Sound as relation"
+      ],
+      "sources": [
+        {
+          "label": "Copper Canyon Press, 2018 catalog, So Far So Good publication and “To the Rain”",
+          "url": "https://www.coppercanyonpress.org/wp-content/uploads/2019/10/CCP_catalogue-2018.pdf#page=3"
         }
       ]
     }
