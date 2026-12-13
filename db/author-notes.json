@@ -1083,39 +1083,203 @@
     }
   },
   "Raymond Chandler": {
-    "born": "Born 23 July 1888 in Chicago, Illinois, United States · died 26 March 1959.",
-    "lifeNote": "Chandler worked in California’s oil business until the Depression cost him his job. He turned to fiction in middle age, drawing on the city, the people he had met, and a sharp ear for how polished talk can disguise ugly motives.",
+    "born": "Born 23 July 1888 in Chicago, Illinois · died 26 March 1959 in La Jolla, California.",
+    "biography": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
+    "lifeNote": "An American-born boy educated in England, Chandler carried a classical schooling into an unlikely second career in pulp magazines. Before Marlowe there were poems, journalism, wartime service, and a well-paid position in California’s oil business. Losing that position in 1932 left him trying to make a living from crime stories. The Big Sleep appeared in February 1939, when he was fifty. Hollywood then bought his talent without making him comfortable with studio collaboration. At home, his long marriage to Cissy and his attachment to their cat sit beside a record of alcoholism, infidelity, professional quarrels, and devastating grief. His books do not resolve those contradictions: they turn the distance between a personal code and an ugly situation into a way of seeing.",
+    "period": "American hard-boiled fiction of the 1930s–1950s; the literary world of film noir",
+    "style": "First-person detective narration, combative dialogue, extravagant similes, and descriptions that make a room’s taste and cost part of the evidence.",
+    "influences": "Dashiell Hammett and the pulp detective story; English literary education; Los Angeles business and street life; Hollywood screenwriting.",
+    "signatureThemes": [
+      "Money and immunity",
+      "Professional duty",
+      "Desire and exploitation",
+      "Loyalty and betrayal",
+      "The city as a moral landscape"
+    ],
+    "historicalContext": "His California is a fast-growing landscape of cars, oil wealth, real estate, entertainment, and unequal protection. The books expose corruption while also carrying racial slurs, contempt for queer people, and recurrent suspicion of women. Marlowe’s independence does not make his judgments neutral.",
+    "literarySignificance": "Chandler gives a detective’s perceptions enough force to hold a novel together even when its explanation of a crime is rough. His influence runs through crime fiction, cinema, and the modern first-person city novel.",
+    "readingStart": "Begin with The Big Sleep, then Farewell, My Lovely. Read The Long Goodbye when you want friendship and disappointment to put Marlowe’s code under greater strain.",
+    "influenceNote": "His most enduring invention is a way of sounding alert: a voice that reads class, danger, and self-deception in an apparently ordinary exchange.",
+    "signatureTerm": {
+      "term": "Chandleresque",
+      "summary": "A joke that turns description into a judgment.",
+      "text": "The celebrated similes matter because Marlowe is always assessing a situation. A description can admire glamour and puncture it in the same breath. This is a critical label for his style, rather than a manifesto he named."
+    },
     "funFacts": [
       {
-        "kind": "A late-starting novelist",
-        "text": "Chandler published his first novel, The Big Sleep, at 51. Before that he had spent years writing short stories for pulp magazines such as Black Mask.",
+        "kind": "The oil executive was fired, not simply laid off",
+        "text": "Chicago Public Library’s biography describes a highly paid executive whose drinking, absences, and womanizing undermined his work at Dabney Oil. He was fired in 1932. The Depression was the setting of the collapse, but attributing it solely to the economy removes his own conduct from the story.",
         "source": {
-          "label": "The Raymond Chandler Estate",
-          "url": "https://www.raymondchandler.com/biography"
+          "label": "Chicago Public Library, Raymond Chandler biography",
+          "url": "https://www.chipublib.org/raymond-chandler-biography/"
         }
       },
       {
-        "kind": "A noir legend got attached to the novel",
-        "text": "The famous “I don’t know” answer about chauffeur Owen Taylor belongs to the 1946 film adaptation’s production story: Howard Hawks and William Faulkner were puzzling over the movie’s plot. Retellings often slide the anecdote onto Chandler’s novel, where it becomes a story about an author who never planned his mysteries. The real tale is messier—and a great example of film lore reshaping a book’s reputation.",
+        "kind": "Fifty, despite the familiar fifty-one",
+        "text": "The Morgan Library’s first-edition record gives 6 February 1939 as The Big Sleep’s publication date. Chandler’s fifty-first birthday fell that July. He was fifty at publication, though even some publisher and estate biographies say fifty-one.",
         "source": {
-          "label": "Los Angeles Times on the film’s mystery",
-          "url": "https://www.latimes.com/archives/la-xpm-1997-dec-04-ca-60391-story.html"
+          "label": "Morgan Library & Museum, first-edition publication record",
+          "url": "https://www.themorgan.org/printed-books/85955"
         }
       },
       {
-        "kind": "Hollywood needed his voice",
-        "text": "Chandler co-wrote the screenplay for Double Indemnity and received an Academy Award nomination. The sharpness of his prose carried into film noir’s clipped dialogue and cynical mood.",
+        "kind": "Cissy was older, already married, and central to his life",
+        "text": "Chandler and Pearl Eugenie “Cissy” Pascal began their relationship while she was married. They married in 1924, after her divorce and his mother’s death. She was nearly eighteen years older. Reports that he never knew the true age difference are biographical speculation; the relationship itself needs no such embellishment.",
         "source": {
-          "label": "Academy Awards database",
-          "url": "https://www.oscars.org/oscars/ceremonies/1945"
+          "label": "Chicago Public Library, Raymond Chandler biography",
+          "url": "https://www.chipublib.org/raymond-chandler-biography/"
+        }
+      },
+      {
+        "kind": "His secretary was a cat with editorial reservations",
+        "text": "In a 1945 letter to Charles Morton, Chandler called his black Persian Taki his secretary. She occupied the papers he wanted, argued with him, and seemed capable of publishing a damaging diary about her employer. The letter ends by imagining she may actually be the one writing it.",
+        "source": {
+          "label": "Letters of Note, Chandler to Charles Morton, 19 March 1945",
+          "url": "https://news.lettersofnote.com/p/am-i-really-writing-it-at-all"
+        }
+      },
+      {
+        "kind": "The Navy wanted a different murderer",
+        "text": "The American Film Institute records Chandler’s complaint that Navy intervention forced a change of murderer in The Blue Dahlia. He also objected to the director inventing dialogue and altering violence. The finished film’s crime was shaped by military and studio authority as well as by the writer.",
+        "source": {
+          "label": "American Film Institute, The Blue Dahlia production history",
+          "url": "https://catalog.afi.com/Film/24704-THE-BLUE-DAHLIA?cxt=topsearches"
+        }
+      },
+      {
+        "kind": "A noir master imagined a very peculiar prison",
+        "text": "The sketch “Nightmare,” reported by AP when it appeared in The Strand, imagines Chandler imprisoned for a murder he cannot remember. Its absurd details include a piano and a pregnancy. Scholar Tom Williams places it among his eccentric private notes rather than treating it as a newly discovered Marlowe story.",
+        "source": {
+          "label": "Associated Press, Chandler’s newly published “Nightmare” sketch",
+          "url": "https://apnews.com/article/eb747462a246863c055c6743e7d4408a"
+        }
+      },
+      {
+        "kind": "Grief did not become a romantic cure",
+        "text": "Cissy’s death in 1954 was followed by worsening isolation and drinking; Chandler survived a suicide attempt the following year. His last years contain continuing work and correspondence as well as serious distress. The estate’s biography documents that decline, which should not be repackaged as proof that alcohol created his talent.",
+        "source": {
+          "label": "Raymond Chandler Literary Estate, biography",
+          "url": "https://raymondchandler.co.uk/biography/"
         }
       }
     ],
-    "influenceNote": "Chandler helped define the hard-boiled detective and made Los Angeles feel like a character: sunlit, rich, corrupt, and full of people who know how to lie.",
-    "signatureTerm": {
-      "term": "Chandleresque",
-      "summary": "Hard-boiled, witty, and sharpened by vivid similes.",
-      "text": "A Chandleresque voice mixes streetwise dialogue with lyrical comparisons and a detective who keeps his moral bearings in a compromised city."
+    "factSources": [
+      {
+        "label": "Chicago Public Library, Raymond Chandler biography",
+        "url": "https://www.chipublib.org/raymond-chandler-biography/"
+      },
+      {
+        "label": "Raymond Chandler Literary Estate, biography",
+        "url": "https://raymondchandler.co.uk/biography/"
+      },
+      {
+        "label": "Morgan Library & Museum, first-edition publication record",
+        "url": "https://www.themorgan.org/printed-books/85955"
+      },
+      {
+        "label": "Letters of Note, Chandler to Charles Morton, 19 March 1945",
+        "url": "https://news.lettersofnote.com/p/am-i-really-writing-it-at-all"
+      },
+      {
+        "label": "American Film Institute, The Blue Dahlia production history",
+        "url": "https://catalog.afi.com/Film/24704-THE-BLUE-DAHLIA?cxt=topsearches"
+      },
+      {
+        "label": "Associated Press, Chandler’s newly published “Nightmare” sketch",
+        "url": "https://apnews.com/article/eb747462a246863c055c6743e7d4408a"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Raymond Thornton Chandler",
+        "nationalIdentity": "American-born writer shaped by English education and a California career",
+        "language": "English",
+        "region": "North America",
+        "country": "United States",
+        "nationality": "American-born writer shaped by English education and a California career",
+        "education": "Dulwich College, London; later language study in Europe",
+        "knownFor": "The Philip Marlowe novels; screenwriting; criticism of detective fiction"
+      },
+      "workHighlights": "Watch who can refuse to answer a question. The millionaire, the police officer, the film executive, and the detective all possess different kinds of leverage. Marlowe’s moral freedom is never the same thing as freedom from needing a fee.",
+      "crossBookView": {
+        "summary": "The early novels assemble several lines of inquiry into a crowded city. The Long Goodbye gives a friendship time to become the case itself.",
+        "works": [
+          {
+            "title": "The Big Sleep",
+            "focus": "A family buys privacy; the detective is hired to look into it."
+          },
+          {
+            "title": "Farewell, My Lovely",
+            "focus": "A man’s remembered lover and the present city refuse to fit together."
+          },
+          {
+            "title": "The Lady in the Lake",
+            "focus": "Leaving Los Angeles does not leave institutional protection behind."
+          },
+          {
+            "title": "The Long Goodbye",
+            "focus": "Loyalty becomes something more troubling than professional reliability."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Stories, essays, and unfinished work",
+          "text": "The seven finished Marlowe novels are only one route. The stories show his developing voices; the essays argue about the genre itself.",
+          "items": [
+            {
+              "label": "The Simple Art of Murder",
+              "text": "The essay first appeared in The Atlantic in 1944; the title also names a later collection. Match the contents of a collection to its edition before calling it the complete short fiction.",
+              "source": {
+                "label": "Library of America, Raymond Chandler",
+                "url": "https://www.loa.org/writers/265-raymond-chandler/"
+              }
+            },
+            {
+              "label": "Poodle Springs",
+              "text": "Chandler left an unfinished manuscript. Robert B. Parker completed it for the 1989 publication; credit both writers when discussing that book.",
+              "source": {
+                "label": "Raymond Chandler Literary Estate, bibliography",
+                "url": "https://raymondchandler.co.uk/books/"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Chicago Public Library, Raymond Chandler biography",
+          "url": "https://www.chipublib.org/raymond-chandler-biography/"
+        },
+        {
+          "label": "Raymond Chandler Literary Estate, biography",
+          "url": "https://raymondchandler.co.uk/biography/"
+        },
+        {
+          "label": "Raymond Chandler Literary Estate, bibliography",
+          "url": "https://raymondchandler.co.uk/books/"
+        },
+        {
+          "label": "Morgan Library & Museum, first-edition publication record",
+          "url": "https://www.themorgan.org/printed-books/85955"
+        },
+        {
+          "label": "Library of America, Raymond Chandler",
+          "url": "https://www.loa.org/writers/265-raymond-chandler/"
+        },
+        {
+          "label": "Letters of Note, Chandler to Charles Morton, 19 March 1945",
+          "url": "https://news.lettersofnote.com/p/am-i-really-writing-it-at-all"
+        },
+        {
+          "label": "American Film Institute, The Blue Dahlia production history",
+          "url": "https://catalog.afi.com/Film/24704-THE-BLUE-DAHLIA?cxt=topsearches"
+        },
+        {
+          "label": "Associated Press, Chandler’s newly published “Nightmare” sketch",
+          "url": "https://apnews.com/article/eb747462a246863c055c6743e7d4408a"
+        }
+      ]
     }
   },
   "Emily Brontë": {
@@ -1725,35 +1889,236 @@
     "influenceNote": "Hulme brought Māori and Pākehā experience into a formally unconventional novel that challenged expectations of the literary mainstream."
   },
   "Saul Bellow": {
-    "born": "Born 10 June 1915 in Lachine, Quebec, Canada · died 5 April 2005.",
-    "lifeNote": "Bellow was raised in Chicago after his family moved from Montreal when he was a child. His fiction made the city’s immigrant neighborhoods and intellectual life central to the postwar American novel.",
+    "born": "Born 10 June 1915 in Lachine, Quebec, Canada · died 5 April 2005 in Brookline, Massachusetts.",
+    "biography": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+    "lifeNote": "Born into a Russian Jewish immigrant family in Quebec, Bellow moved to Chicago as a child. Hebrew, Yiddish, English, and the city’s public libraries were part of his formation. He studied sociology and anthropology, worked on the WPA Writers’ Project, taught, and served in the Merchant Marine. The early novels put troubled men into tight psychological spaces; The Adventures of Augie March opened the windows to an expansive, unruly speaking voice. Fame, teaching at the University of Chicago, five marriages, literary friendships, and quarrels all fed a career in which other people could become unnervingly recognizable fiction. The comic generosity of that fiction coexists with blind spots and judgments about race and women that deserve argument. Reading him well means hearing both the brilliance of the voice and what it cannot bear to hear back.",
+    "period": "Postwar American fiction; Jewish American writing; the comic and philosophical novel",
+    "style": "Vernacular narration moves into learned allusion and back into the street. Digressions let a mind expose its enthusiasms, injuries, evasions, and comic vanity.",
+    "influences": "Chicago immigrant life and Yiddish speech; biblical writing; European fiction, especially the Russian novel; anthropology; philosophical debate and the picaresque.",
+    "signatureThemes": [
+      "Freedom and obligation",
+      "The comic intellectual",
+      "Marriage and jealousy",
+      "Art and money",
+      "Jewish memory",
+      "Mortality and friendship"
+    ],
+    "historicalContext": "His career crosses immigrant Chicago, the Depression, the Holocaust’s aftermath, the expanding postwar university, and the cultural conflicts of the 1960s and after. His characters’ claims to defend civilization are part of those conflicts, and remain open to criticism.",
+    "literarySignificance": "Bellow made a thinking, fallible, noisy consciousness a source of narrative action. He showed how a novel could carry a serious argument without granting its speaker the last word.",
+    "readingStart": "Herzog for a mind talking through humiliation; The Adventures of Augie March for breadth and momentum; Humboldt’s Gift for artistic friendship and money. For a shorter beginning, try Seize the Day.",
+    "influenceNote": "The mental digression becomes dramatic: a person can lose an argument with himself while still dazzling everyone in earshot.",
     "funFacts": [
       {
-        "kind": "Born in Canada, made by Chicago",
-        "text": "Bellow was born to Russian Jewish parents in Lachine, Quebec, and grew up in Chicago, the city that became a recurring setting in his fiction.",
+        "kind": "He went to meet Trotsky and saw a corpse",
+        "text": "In 1940 Bellow travelled to Mexico and arranged, with Herbert Passin, to meet Leon Trotsky. The assassination intervened. As James Atlas recounts, they were directed to the hospital and saw Trotsky’s body instead. The encounter belongs to the record of his youthful politics, not to an invented scene from a novel.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/saul-bellow/"
+          "label": "The New Yorker, “The Shadow in the Garden”",
+          "url": "https://www.newyorker.com/magazine/1995/06/26/the-shadow-in-the-garden"
         }
       },
       {
-        "kind": "A Nobel and a Pulitzer",
-        "text": "Bellow won the 1976 Nobel Prize in Literature and the 1976 Pulitzer Prize for Humboldt’s Gift.",
+        "kind": "The roommate correspondence includes the gutters",
+        "text": "Bellow and Ralph Ellison shared a house in upstate New York. An Ellison letter from May 1959 mixes gutter repairs, flowers, and a newly purchased rake with delighted news that Henderson the Rain King was unsettling literary gatherings. Two monumental reputations still had to keep a house standing.",
         "source": {
-          "label": "Nobel Prize biography",
-          "url": "https://www.nobelprize.org/prizes/literature/1976/bellow/biographical/"
+          "label": "University of Chicago Library, Behind the life and work of Saul Bellow",
+          "url": "https://www.lib.uchicago.edu/about/news/behind-the-life-and-work-of-saul-bellow/"
         }
       },
       {
-        "kind": "A Merchant Marine novelist",
-        "text": "During the Second World War Bellow served in the Merchant Marine; he had already published his first novel, Dangling Man, in 1944.",
+        "kind": "The sentences were less spontaneous than they sound",
+        "text": "The Chicago archivists found drafts scattered across an enormous collection, often without dates. Reassembling them revealed Bellow repeatedly trying alternative sentences. That rush of talk on the finished page was also the product of patient, almost musical revision.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/saul-bellow/"
+          "label": "University of Chicago Library, Behind the life and work of Saul Bellow",
+          "url": "https://www.lib.uchicago.edu/about/news/behind-the-life-and-work-of-saul-bellow/"
+        }
+      },
+      {
+        "kind": "Five marriages do not make a decoding key",
+        "text": "Bellow married five times. Marital betrayal and the use of recognizable friends in fiction are documented parts of his career, including the background to Herzog. They help explain the stakes of a portrait; they do not turn a fictional wife into a transcript of the woman who helped inspire her.",
+        "source": {
+          "label": "PBS American Masters, Saul Bellow biography and timeline",
+          "url": "https://www.pbs.org/wnet/americanmasters/saul-bellow-biography-and-life-timeline/24349/"
+        }
+      },
+      {
+        "kind": "A famous defense of literature exposed its own limits",
+        "text": "His comparison of African and Papuan cultures with European novelists provoked charges of racism and cultural condescension. Louis Menand notes that Bellow’s reply escalated the dispute by attacking the critics. His claims about universal human value did not protect his own judgments from scrutiny.",
+        "source": {
+          "label": "Louis Menand, “Young Saul,” The New Yorker",
+          "url": "https://www.newyorker.com/magazine/2015/05/11/young-saul"
+        }
+      },
+      {
+        "kind": "Ravelstein made friendship a public controversy",
+        "text": "Bellow’s portrait of a philosopher based on Allan Bloom included homosexuality and AIDS. Maureen Corrigan’s contemporary review describes the argument over whether he had betrayed a friend’s privacy. The fictional character’s illness should not be treated as an independently established medical record of Bloom.",
+        "source": {
+          "label": "Maureen Corrigan, Fresh Air review of Ravelstein, 18 April 2000",
+          "url": "https://freshairarchive.org/segments/saul-bellows-newest-novel-ravelstein"
+        }
+      },
+      {
+        "kind": "Another Nobel laureate’s famous English voice passed through his hands",
+        "text": "Bellow’s 1953 English version of Isaac Bashevis Singer’s “Gimpel the Fool” became a landmark in Singer’s reception. A later bilingual edition places it alongside the Yiddish and Singer’s own partially completed English version, making translation’s choices visible rather than treating one famous rendering as the story’s only possible voice.",
+        "source": {
+          "label": "Yiddish Book Center, Simple Gimpl bilingual edition",
+          "url": "https://shop.yiddishbookcenter.org/products/simple-gimpl-the-definitive-bilingual-edition-by-isaac-bashevis-singer"
+        }
+      },
+      {
+        "kind": "The child nearly died before the literary career began",
+        "text": "The Chicago archival biography records a long hospitalization with peritonitis and pneumonia in 1923. It is a striking early event in a life that later produced so much writing about embodied vulnerability. Calling it the single explanation for his novels’ fascination with mortality would go beyond the evidence.",
+        "source": {
+          "label": "University of Chicago Library, Saul Bellow Papers",
+          "url": "https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=icu.spcl.bellows"
         }
       }
     ],
-    "influenceNote": "Bellow fused comic voice and philosophical reflection, giving postwar American fiction an energetic new model for the intellectual novel."
+    "factSources": [
+      {
+        "label": "University of Chicago Library, Saul Bellow Papers",
+        "url": "https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=icu.spcl.bellows"
+      },
+      {
+        "label": "University of Chicago Library, Behind the life and work of Saul Bellow",
+        "url": "https://www.lib.uchicago.edu/about/news/behind-the-life-and-work-of-saul-bellow/"
+      },
+      {
+        "label": "The New Yorker, “The Shadow in the Garden”",
+        "url": "https://www.newyorker.com/magazine/1995/06/26/the-shadow-in-the-garden"
+      },
+      {
+        "label": "PBS American Masters, Saul Bellow biography and timeline",
+        "url": "https://www.pbs.org/wnet/americanmasters/saul-bellow-biography-and-life-timeline/24349/"
+      },
+      {
+        "label": "Louis Menand, “Young Saul,” The New Yorker",
+        "url": "https://www.newyorker.com/magazine/2015/05/11/young-saul"
+      },
+      {
+        "label": "Maureen Corrigan, Fresh Air review of Ravelstein, 18 April 2000",
+        "url": "https://freshairarchive.org/segments/saul-bellows-newest-novel-ravelstein"
+      },
+      {
+        "label": "Yiddish Book Center, Simple Gimpl bilingual edition",
+        "url": "https://shop.yiddishbookcenter.org/products/simple-gimpl-the-definitive-bilingual-edition-by-isaac-bashevis-singer"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Saul Bellow, born Solomon Bellows",
+        "nationalIdentity": "Canadian-born American writer of Russian Jewish immigrant parentage",
+        "language": "English; childhood Hebrew and Yiddish",
+        "region": "North America",
+        "country": "United States",
+        "nationality": "Canadian-born American writer of Russian Jewish immigrant parentage",
+        "education": "University of Chicago; Northwestern University, BA 1937; graduate study at Wisconsin",
+        "knownFor": "Comic and philosophical fiction; Nobel Prize in Literature, 1976"
+      },
+      "workHighlights": "The intellectual is repeatedly interrupted by a body, a bill, a child, or somebody who will not accept his account. Listen for the moment eloquence becomes a means of avoiding responsibility.",
+      "crossBookView": {
+        "summary": "The journal of Dangling Man and the crowded journeys of Augie offer sharply different experiments in freedom. Later books ask what memory and success owe to other people.",
+        "works": [
+          {
+            "title": "Dangling Man",
+            "focus": "Time without a task becomes difficult to inhabit."
+          },
+          {
+            "title": "The Adventures of Augie March",
+            "focus": "An abundant voice tries out lives without settling permanently into one."
+          },
+          {
+            "title": "Herzog",
+            "focus": "Letters proliferate where conversation has broken down."
+          },
+          {
+            "title": "Humboldt’s Gift",
+            "focus": "A friend’s literary genius and a successful survivor’s guilt cannot be balanced like accounts."
+          },
+          {
+            "title": "Ravelstein",
+            "focus": "A portrait of another person turns into an examination of the person writing it."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Continue beyond the selected novels",
+          "text": "The rest of the career changes scale and form. These are reading-map entries rather than substitute full book profiles.",
+          "items": [
+            {
+              "label": "The Dean’s December (1982)",
+              "text": "A university dean’s divided attention crosses Chicago and communist Romania.",
+              "source": {
+                "label": "University of Chicago Library, Saul Bellow Papers",
+                "url": "https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=icu.spcl.bellows"
+              }
+            },
+            {
+              "label": "More Die of Heartbreak (1987)",
+              "text": "An uncle and nephew bring intimate relationships into contact with their habits of intellectual explanation.",
+              "source": {
+                "label": "University of Chicago Library, Saul Bellow Papers",
+                "url": "https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=icu.spcl.bellows"
+              }
+            },
+            {
+              "label": "The shorter fiction",
+              "text": "Mosby’s Memoirs and Other Stories (1968), Him with His Foot in His Mouth and Other Stories (1984), and Collected Stories (2001) offer another route through his changing voices.",
+              "source": {
+                "label": "University of Chicago Library, Saul Bellow Papers",
+                "url": "https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=icu.spcl.bellows"
+              }
+            },
+            {
+              "label": "Nonfiction",
+              "text": "To Jerusalem and Back (1976) and It All Adds Up (1994) make his public arguments and observations available for comparison with the novels.",
+              "source": {
+                "label": "University of Chicago Library, Saul Bellow Papers",
+                "url": "https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=icu.spcl.bellows"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "University of Chicago Library, Saul Bellow Papers",
+          "url": "https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=icu.spcl.bellows"
+        },
+        {
+          "label": "University of Chicago Library, Behind the life and work of Saul Bellow",
+          "url": "https://www.lib.uchicago.edu/about/news/behind-the-life-and-work-of-saul-bellow/"
+        },
+        {
+          "label": "National Book Foundation, Saul Bellow",
+          "url": "https://www.nationalbook.org/people/saul-bellow/"
+        },
+        {
+          "label": "Nobel Prize, Saul Bellow facts",
+          "url": "https://www.nobelprize.org/prizes/literature/1976/bellow/facts/"
+        },
+        {
+          "label": "PBS American Masters, Saul Bellow biography and timeline",
+          "url": "https://www.pbs.org/wnet/americanmasters/saul-bellow-biography-and-life-timeline/24349/"
+        },
+        {
+          "label": "The New Yorker, “The Shadow in the Garden”",
+          "url": "https://www.newyorker.com/magazine/1995/06/26/the-shadow-in-the-garden"
+        },
+        {
+          "label": "Louis Menand, “Young Saul,” The New Yorker",
+          "url": "https://www.newyorker.com/magazine/2015/05/11/young-saul"
+        },
+        {
+          "label": "Maureen Corrigan, Fresh Air review of Ravelstein, 18 April 2000",
+          "url": "https://freshairarchive.org/segments/saul-bellows-newest-novel-ravelstein"
+        },
+        {
+          "label": "Yiddish Book Center, Simple Gimpl bilingual edition",
+          "url": "https://shop.yiddishbookcenter.org/products/simple-gimpl-the-definitive-bilingual-edition-by-isaac-bashevis-singer"
+        }
+      ]
+    }
   },
   "Ralph Ellison": {
     "born": "March 1, 1914, Oklahoma City, Oklahoma",

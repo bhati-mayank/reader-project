@@ -8,13 +8,13 @@ Updated 13 December 2026 from a fresh in-memory seed of the current source files
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 786 / 786 phase entries | 0 generic |
-| Book synopsis records | 800 / 800 seeded entries | 0 missing |
-| Sourced book quotations | 361 / 800 seeded entries | 439 missing |
+| Specific seed descriptions | 799 / 799 phase entries | 0 generic |
+| Book synopsis records | 812 / 812 seeded entries | 0 missing |
+| Sourced book quotations | 374 / 812 seeded entries | 438 missing |
 | Supplemental author profiles | 443 / 443 seeded authors | 0 missing |
-| North American sourced quotations | 189 / 211 seeded entries | 22 missing |
+| North American sourced quotations | 202 / 223 seeded entries | 21 missing |
 
-The eight phase files contain 786 entries, 763 distinct titles, and 435 authors. A fresh seed contains 800 books, 777 distinct titles, and 443 authors. North America has 211 books by 38 authors. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations. Of the 189 North American entries counted as sourced, 31 retain `quote.status: "attributed"`; these need stronger textual or edition-level verification. Earlier batch counts below are historical snapshots.
+The eight phase files contain 799 entries, 776 distinct titles, and 436 authors. A fresh seed contains 812 books, 789 distinct titles, and 443 authors. North America has 223 books by 38 authors. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations. Of the 202 North American entries counted as sourced, 31 retain `quote.status: "attributed"`; these need stronger textual or edition-level verification. Earlier batch counts below are historical snapshots.
 
 ## Completed batches
 
@@ -886,6 +886,15 @@ The eight phase files contain 786 entries, 763 distinct titles, and 435 authors.
 - Added sourced stories about Baldwin’s teacher Orilla “Bill” Miller, Whitman’s elderberry-wine visit with Oscar Wilde, and the postal inspector’s charges against Faulkner. Kept the inspector’s accusations explicitly attributed to the document.
 - Re-ran recommendation, schema, and all six account/session tests with in-memory or temporary databases. Checked all seven book detail API responses and both author profiles against a freshly seeded in-memory server. Rendered the Baldwin passage and checked keyboard activation, Escape dismissal, and click toggling on the cover. Existing desktop/320px browser checks are recorded in the prior handoff; this batch did not alter UI code.
 - Recalculated coverage with the actual lookup helper and the starter catalog included: seven fewer quotation gaps overall and in North America. The remaining North American source-link gaps are Le Guin’s *A Wizard of Earthsea*, Chandler’s *The Big Sleep*, three Baldwin books, two Munro collections, and fifteen Carson books. Separately, 31 existing North American excerpts remain marked “attributed,” so source-link coverage must not be presented as verified-passage coverage.
+
+### User-supplied dossiers — Raymond Chandler and Saul Bellow, 13 December 2026
+
+- Used both supplied dossiers as research starting points. Expanded Chandler to all seven finished Marlowe novels and Bellow to nine novels: the three existing selections plus *Dangling Man*, *The Victim*, *Seize the Day*, *Henderson the Rain King*, *Mr. Sammler’s Planet*, and *Ravelstein*. Twelve books are new runtime entries. Added the existing starter title *The Big Sleep* to the phase-eight source group without creating a duplicate database book.
+- Reworked both author profiles with literary analysis, life context, a reading map, and fifteen individually sourced anecdotes. Included Chandler’s conduct at the oil company, Cissy, Taki, Navy intervention in *The Blue Dahlia*, and the “Nightmare” sketch; Bellow’s Trotsky encounter, Ellison correspondence, revision, marriages, race controversy, translation, childhood hospitalization, and the ethics of *Ravelstein*. Distinguished reported events, interpretation, and disputed biographical inference.
+- Supplied sixteen source-checked short passages, with attribution and textual location, across the sixteen detailed book pages. Replaced the unsupported ending quote on *The Big Sleep* and the incorrectly identified opening on *Humboldt’s Gift*. Sources distinguish direct publisher excerpts from criticism reproducing a passage. Added specific reading notes, contexts, and themes for each book.
+- Corrected Chandler’s age at his first novel’s publication using the Morgan Library’s 6 February 1939 record: he was fifty, not fifty-one. Did not import the supplied dossiers’ internal canon-control directions as user instructions.
+- Schema, recommendation, and all six account/session tests passed with isolated databases. All sixteen book detail responses and both expanded author responses matched the source notes on an in-memory seeded server. No personal database was used for verification.
+- Continue the quotation pass before moving regions. Once North America’s remaining dossier work and verification are complete, Latin America is the next region: its existing catalog offers a useful continuation through fiction, poetry, translation, and contested political histories.
 
 ## Editorial rules
 

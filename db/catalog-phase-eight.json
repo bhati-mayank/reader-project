@@ -2506,6 +2506,261 @@
           ]
         }
       ]
+    },
+    {
+      "author": {
+        "name": "Raymond Chandler",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
+        "literary_period": "American hard-boiled fiction of the 1930s–1950s; the literary world of film noir",
+        "literary_style": "First-person detective narration, combative dialogue, extravagant similes, and descriptions that make a room’s taste and cost part of the evidence.",
+        "influences": "Dashiell Hammett and the pulp detective story; English literary education; Los Angeles business and street life; Hollywood screenwriting.",
+        "major_themes": "Money and immunity; Professional duty; Desire and exploitation; Loyalty and betrayal; The city as a moral landscape",
+        "historical_context": "His California is a fast-growing landscape of cars, oil wealth, real estate, entertainment, and unequal protection. The books expose corruption while also carrying racial slurs, contempt for queer people, and recurrent suspicion of women. Marlowe’s independence does not make his judgments neutral.",
+        "why_they_matter": "Chandler gives a detective’s perceptions enough force to hold a novel together even when its explanation of a crime is rough. His influence runs through crime fiction, cinema, and the modern first-person city novel.",
+        "where_to_start": "Begin with The Big Sleep, then Farewell, My Lovely. Read The Long Goodbye when you want friendship and disappointment to put Marlowe’s code under greater strain."
+      },
+      "books": [
+        {
+          "title": "The Big Sleep",
+          "description": "General Sternwood hires Philip Marlowe to stop a blackmailer from exploiting his younger daughter. A bookseller’s business, a missing man, and the family’s other confidences keep widening the assignment. Marlowe has to decide which questions his fee entitles him to ask—and which he cannot leave alone.",
+          "genres": [
+            "Mystery"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "The detective’s steady voice holds together overlapping lines of blackmail and disappearance. Describing a room is often his first act of interrogation.",
+            "story_behind": "Two earlier pulp stories, “Killer in the Rain” and “The Curtain,” supplied material that Chandler recomposed into his first novel. The seams are part of its compositional history, not proof that every ambiguity was deliberately planned.",
+            "historical_context": "Los Angeles and its wealthy hillside enclaves",
+            "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
+            "atmosphere": "Marlowe announces his carefully prepared appearance before visiting a rich client. His joking emphasis on sobriety makes professional respectability something he is deliberately performing.",
+            "pacing": "Begin with the stained-glass knight in the entrance hall and the General’s overheated greenhouse. Both offer images of privilege that Marlowe finds difficult to take at face value. Track how often a new room changes the terms of an interview.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Wealth and concealment",
+              "description": "The Sternwoods’ money shapes which parts of family life can become public."
+            },
+            {
+              "theme": "Professional obligation",
+              "description": "The detective’s obligations grow beyond the blackmail problem named by his client."
+            },
+            {
+              "theme": "Sexual exploitation",
+              "description": "Sexual material circulates through forms of commerce and coercion."
+            }
+          ]
+        },
+        {
+          "title": "Farewell, My Lovely",
+          "description": "Marlowe watches the enormous Moose Malloy walk into a club looking for Velma, the woman he loved before prison. The search draws the detective into another job involving stolen jewels, then into a city where wealth and reinvention can make an old identity hard to find.",
+          "genres": [
+            "Mystery"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "An episodic search carries Marlowe between social worlds. His descriptive certainty can hold the narrative together while exposing the prejudices built into his way of seeing.",
+            "story_behind": "The opening moves from a minor domestic commission to Malloy’s violent interruption. The dramatic change of scale is visible in the published excerpt: Marlowe’s curiosity draws him into a matter he says is not his business.",
+            "historical_context": "Los Angeles, its nightclubs, wealthy homes, and coastal criminal networks",
+            "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
+            "atmosphere": "Marlowe has just seen a man violently ejected from Florian’s. His observation about professional boundaries lasts exactly as long as it takes him to open the door.",
+            "pacing": "Watch Malloy’s entrance and the reactions around him. The opening makes racial domination visible while also reproducing it through Marlowe’s dehumanizing language about Black people. Keep the gap between the detective’s sympathy and his exclusions in view as he follows a remembered love.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Memory and reinvention",
+              "description": "Malloy follows an image of Velma that the present cannot simply confirm."
+            },
+            {
+              "theme": "Unequal protection",
+              "description": "The protection available to a person varies sharply across the city’s racial and class divisions."
+            },
+            {
+              "theme": "Desire and power",
+              "description": "A search for intimacy creates opportunities for violence and manipulation."
+            }
+          ]
+        },
+        {
+          "title": "The High Window",
+          "description": "A wealthy widow hires Marlowe to recover a rare gold coin and directs his suspicion toward a missing daughter-in-law. As other people pursue the same object, the detective encounters a household whose version of events depends on keeping some of its members frightened and silent.",
+          "genres": [
+            "Mystery"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "The stolen-object commission becomes an inquiry into domestic power. Marlowe’s interviews gradually bring the household’s relationships into focus.",
+            "story_behind": "The opening estate advertises inherited respectability through architecture, landscaping, and a commemorated patriarch. Marlowe’s description is already testing that public image before he meets his client.",
+            "historical_context": "Pasadena and Los Angeles",
+            "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
+            "atmosphere": "Asked which Mrs. Murdock he wants to see, Marlowe discovers that even naming the client requires more knowledge of this household than he has brought to its door.",
+            "pacing": "Read Mrs. Murdock’s instructions alongside the way her household treats dependent people. The coin offers a clear financial value; the conversations make it harder to decide what a person is allowed to be worth.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Possession and dependence",
+              "description": "A missing coin exposes the household’s treatment of people it considers its possessions."
+            },
+            {
+              "theme": "Domestic coercion",
+              "description": "Power in a respectable home can depend on keeping another person intimidated."
+            },
+            {
+              "theme": "The price of silence",
+              "description": "The worth of information changes with who can afford to suppress it."
+            }
+          ]
+        },
+        {
+          "title": "The Lady in the Lake",
+          "description": "A businessman asks Marlowe to find his wife, who has apparently left him. The search takes the detective from a polished city office to mountain cabins and a lake, where another disappearance raises new doubts about the accounts people have given of their marriages.",
+          "genres": [
+            "Mystery"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Changing geography forces the detective to negotiate new local authorities. Reports, bodies, and names do not necessarily identify the same person with equal reliability.",
+            "story_behind": "Before the missing-wife inquiry begins, the opening shows the building’s rubber pavement being removed for the government. Wartime material demands intrude into the commercial city even as the client’s private crisis takes over the narrative.",
+            "historical_context": "Los Angeles and a mountain-lake community in Southern California",
+            "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
+            "atmosphere": "Marlowe anchors the account in a recognizable city street before the investigation moves into less familiar territory. The retrospective “was, and is” briefly joins the narrator’s time to the reader’s.",
+            "pacing": "Compare the elaborate perfume display in the opening office with the apparently simpler mountain setting. Follow how people use a position, an address, or a relationship to support an account that Marlowe still has to check.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Disappearance and identity",
+              "description": "A disappearance creates competing accounts of the absent person."
+            },
+            {
+              "theme": "Local authority",
+              "description": "The mountain setting has its own relationships between private power and policing."
+            },
+            {
+              "theme": "The stories spouses tell",
+              "description": "Marriage supplies witnesses who may also have reasons to direct an inquiry."
+            }
+          ]
+        },
+        {
+          "title": "The Little Sister",
+          "description": "Orfamay Quest comes from Kansas looking for her brother and wants a detective whose fees and habits she can approve. Her commission leads Marlowe into rooming houses, threats, and the management of a film star’s reputation. Family concern and Hollywood publicity prove difficult to keep separate.",
+          "genres": [
+            "Mystery"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Hollywood sharpens the difference between a convincing performance and a reliable account. The detective’s sarcasm becomes both method and defensive reflex.",
+            "story_behind": "The opening puts a busy sex trade beside bright weather and jacaranda blossom. Marlowe’s tourist-like panorama abruptly reveals the exploitation beneath the city’s attractive surface; the joke does not make that commerce harmless.",
+            "historical_context": "Los Angeles and Hollywood",
+            "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
+            "atmosphere": "Marlowe invites the reader into his office before a caller interrupts the fly hunt. The direct address makes the shabby workplace a little stage.",
+            "pacing": "The fly hunt and the first telephone call establish two contests over Marlowe’s attention. Notice who is trying to direct the encounter before discussing the case. Later, compare the language of family duty with the language used to manage a star’s image.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Family and performance",
+              "description": "An appeal to family concern has to be read as carefully as a professional performance."
+            },
+            {
+              "theme": "Hollywood publicity",
+              "description": "Hollywood reputation depends on managing what strangers can see and repeat."
+            },
+            {
+              "theme": "Control of an image",
+              "description": "A profitable image can make other people’s knowledge dangerous."
+            }
+          ]
+        },
+        {
+          "title": "The Long Goodbye",
+          "description": "Marlowe helps Terry Lennox, a charming man whose money and composure are less secure than they appear. Their acquaintance becomes a friendship, and then a problem that police and powerful families want contained. A second involvement with a troubled novelist makes loyalty harder to separate from being used.",
+          "genres": [
+            "Mystery"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "An extended relationship, rather than a single paid assignment, supplies the emotional pressure. Detective plotting shares space with authorship, alcoholism, and the management of scandal.",
+            "story_behind": "The opening luxury car does not mean its passenger has money for food. Marlowe’s first act of assistance takes place inside that discrepancy between a prestigious object and a vulnerable person.",
+            "historical_context": "Los Angeles, its wealthy households, bars, and literary circle",
+            "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
+            "atmosphere": "Marlowe notices Lennox’s prematurely white hair during their first encounter. His effort to read a damaged stranger begins before any assignment or friendship has been agreed.",
+            "pacing": "Keep track of favors that are given without a fee, and of the drinks through which people become close. Compare the men’s courtesy with what they ask Marlowe not to investigate. The pace gives friendship time to acquire obligations a contract could never describe.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Friendship and obligation",
+              "description": "A favor freely given can become an obligation whose terms were never discussed."
+            },
+            {
+              "theme": "Alcohol and dependency",
+              "description": "Drinking offers companionship while making care and dependence difficult to separate."
+            },
+            {
+              "theme": "Money and reputation",
+              "description": "A prestigious life can conceal a person’s lack of control over it."
+            }
+          ]
+        },
+        {
+          "title": "Playback",
+          "description": "An influential lawyer hires Marlowe to follow a woman arriving by train, supplying money and a photograph but little explanation. Watching her encounters makes the detective question the purpose of his assignment. In a coastal resort, he has to choose how much obedience a retainer buys.",
+          "genres": [
+            "Mystery"
+          ],
+          "moods": [
+            "Dark",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Surveillance puts professional obedience under scrutiny. The compact late novel moves from an anonymous commission toward Marlowe’s own decisions about whom to protect.",
+            "story_behind": "The initial commission advances $250 in fees and $200 in expenses while withholding the woman’s name. Those precise sums make the asymmetry visible: Marlowe is being paid to act before he is allowed to understand.",
+            "historical_context": "Los Angeles and the Southern California resort town of Esmeralda",
+            "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
+            "atmosphere": "Miss Vermilyea has asked Marlowe to guess what she dislikes about him. He answers with defensive exaggeration while negotiating a job whose purpose remains obscure.",
+            "pacing": "The opening lawyer insists on efficiency while refusing useful information. Compare that demand with what Marlowe learns by watching the woman wait at the station. His client’s instructions and the apparent needs of the person followed pull in different directions.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Surveillance and consent",
+              "description": "Watching a stranger raises questions about the interests surveillance serves."
+            },
+            {
+              "theme": "The limits of a fee",
+              "description": "Payment does not tell Marlowe whether his instructions deserve obedience."
+            },
+            {
+              "theme": "Reputation and a usable past",
+              "description": "The ability to start again depends on who can make a former life public."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -3,11 +3,329 @@
     {"name":"North America","description":"A broad literary region shaped by diverse cultures, histories, identities, and modern literary movements.","countries":[{"name":"Canada","description":"A multilingual literary tradition shaped by Indigenous nations, French and English histories, migration, and regional cultures."}]}
   ],
   "library": [
-    {"author":{"name":"Saul Bellow","country":"United States","region":"North America","biography":"Saul Bellow was a Canadian-born American novelist whose comic, searching fiction follows restless minds through modern city life.","literary_period":"20th-century American literature","literary_style":"Energetic first-person narration, philosophical comedy, urban observation, and intellectual digression.","influences":"Chicago life, immigrant experience, European philosophy, and the comic picaresque novel.","major_themes":"Identity, ambition, intellectual life, love, mortality, and the demands of modernity.","historical_context":"Bellow wrote amid postwar American prosperity, urban change, and debates about the responsibilities of intellectuals.","why_they_matter":"His novels brought philosophical depth and comic vitality to postwar American fiction.","where_to_start":"The Adventures of Augie March for a freewheeling coming-of-age; Herzog for a comic portrait of a mind in crisis."},"books":[
-      {"title":"Herzog","description":"A brilliant but unsettled academic tries to make sense of a life turned upside down, often by writing letters he may never send.","genres":["Literary Fiction"],"moods":["Emotional","Mind-Bending"],"content":{"about":"A comic and searching novel about heartbreak, intellectual pride, and the effort to rebuild a self.","story_behind":"Bellow builds the novel from Moses Herzog’s inner monologue and unsent letters, giving private thought the energy of public argument.","historical_context":"Published in 1964, the novel reflects postwar debates about intellectual life, marriage, and changing American culture.","author_bio":"Saul Bellow was a Canadian-born American novelist known for comic, philosophical portraits of modern life.","atmosphere":"Restless, witty, wounded, and intellectually playful.","pacing":"Meandering by design, following thought as much as external action.","difficulty":"Moderate; its cultural references and digressions reward patient reading.","length":"Medium to long; varies by edition."},"themes":[{"theme":"Mind and feeling","description":"The novel tests how far analysis can help someone live through emotional pain."},{"theme":"Self-invention","description":"Herzog tries to tell a new story about himself while confronting his own contradictions."}]},
-      {"title":"The Adventures of Augie March","description":"A resourceful young Chicagoan moves through jobs, schemes, friendships, and romantic possibilities while trying to choose his own direction.","genres":["Literary Fiction"],"moods":["Fast-Paced","Cozy"],"content":{"about":"A comic picaresque novel about growing up, social ambition, freedom, and the many possible selves a person might become.","story_behind":"Bellow gave Augie a buoyant first-person voice that broke with the more formal literary styles of its moment.","historical_context":"The novel follows Depression-era and wartime Chicago through immigrant neighborhoods and a rapidly changing United States.","author_bio":"Saul Bellow was a Canadian-born American writer whose novels combine city life, humor, and philosophical questions.","atmosphere":"Lively, expansive, comic, and curious.","pacing":"Episodic, moving through a sequence of jobs and adventures.","difficulty":"Moderate; the lively voice carries a broad cast and many references.","length":"Long."},"themes":[{"theme":"Freedom and circumstance","description":"Augie keeps trying to choose his life while family, money, and opportunity shape his options."},{"theme":"The American self","description":"The novel asks what self-making means in a society full of competing models of success."}]},
-      {"title":"Humboldt’s Gift","description":"A poet’s legacy and a friend’s sudden success lead a Chicago writer to reconsider art, money, and what remains after death.","genres":["Literary Fiction"],"moods":["Emotional","Mind-Bending"],"content":{"about":"A comic novel about friendship, artistic ambition, money, and the uneasy exchange between culture and commerce.","story_behind":"Bellow drew on his friendships and literary milieu while transforming them into an independent work of fiction.","historical_context":"Published in 1975, it reflects the expanding cultural marketplace and changing status of American writers.","author_bio":"Saul Bellow was a major postwar American novelist and recipient of the Nobel Prize in Literature.","atmosphere":"Wry, reflective, energetic, and elegiac.","pacing":"Digressive and idea-rich, with sudden comic turns.","difficulty":"Moderate to challenging because of its cultural and philosophical references.","length":"Long."},"themes":[{"theme":"Art and commerce","description":"The novel asks whether artistic work can survive the financial world that surrounds it."},{"theme":"Friendship and inheritance","description":"A friend’s influence continues to shape a life after absence and loss."}]}
-    ]},
+    {
+      "author": {
+        "name": "Saul Bellow",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+        "literary_period": "Postwar American fiction; Jewish American writing; the comic and philosophical novel",
+        "literary_style": "Vernacular narration moves into learned allusion and back into the street. Digressions let a mind expose its enthusiasms, injuries, evasions, and comic vanity.",
+        "influences": "Chicago immigrant life and Yiddish speech; biblical writing; European fiction, especially the Russian novel; anthropology; philosophical debate and the picaresque.",
+        "major_themes": "Freedom and obligation; The comic intellectual; Marriage and jealousy; Art and money; Jewish memory; Mortality and friendship",
+        "historical_context": "His career crosses immigrant Chicago, the Depression, the Holocaust’s aftermath, the expanding postwar university, and the cultural conflicts of the 1960s and after. His characters’ claims to defend civilization are part of those conflicts, and remain open to criticism.",
+        "why_they_matter": "Bellow made a thinking, fallible, noisy consciousness a source of narrative action. He showed how a novel could carry a serious argument without granting its speaker the last word.",
+        "where_to_start": "Herzog for a mind talking through humiliation; The Adventures of Augie March for breadth and momentum; Humboldt’s Gift for artistic friendship and money. For a shorter beginning, try Seize the Day."
+      },
+      "books": [
+        {
+          "title": "Herzog",
+          "description": "After a marriage collapses, Moses Herzog writes to relatives, former friends, public figures, philosophers, and the dead. He rarely sends the letters. Moving among cities and memories, he tries to decide whether his restless explanations can help him answer the people who still need him.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Unsent letters cross third-person narration, memory, and free indirect discourse. The changing register lets a learned explanation become a confession or a joke before it is finished.",
+            "story_behind": "Bellow’s use of his former friend Jack Ludwig as one source for Valentine Gersbach connects the book to a documented marital betrayal. That origin makes the ethical question of fictional portraiture sharper without making Herzog or Madeleine a complete biographical key.",
+            "historical_context": "New York, Chicago, Massachusetts, and remembered family settings",
+            "author_bio": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+            "atmosphere": "The narrator begins inside Moses Herzog’s response to the possibility that he is losing control. The unfinished quotation is explicitly limited to the opening words.",
+            "pacing": "Distinguish an insight from a successful encounter. Herzog can compose a brilliant letter without speaking usefully to the person in front of him. Notice when a child, a practical task, or his own body interrupts the argument.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Explanation and evasion",
+              "description": "An account of suffering can illuminate experience or postpone an encounter with it."
+            },
+            {
+              "theme": "Marriage and humiliation",
+              "description": "Sexual jealousy and wounded pride keep changing the terms of Herzog’s arguments."
+            },
+            {
+              "theme": "Parenthood and responsibility",
+              "description": "Children and family claims interrupt a crisis he often describes as his alone."
+            }
+          ]
+        },
+        {
+          "title": "The Adventures of Augie March",
+          "description": "Growing up in a Chicago household short of money and full of competing expectations, Augie passes through jobs, schemes, friendships, and lovers. People keep offering him a plan for his life. His openness to possibility is exhilarating, but it also makes choosing what to answer for difficult.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "The narrative accumulates encounters rather than solving a single problem. Street talk and elaborate syntax give a materially constrained life an unusually spacious voice.",
+            "story_behind": "The novel won the 1954 National Book Award. Its publication year was 1953: keeping those dates separate matters, since several summaries slide the award back into the year the novel appeared.",
+            "historical_context": "Chicago during the Depression, with journeys beyond the city",
+            "author_bio": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+            "atmosphere": "Augie begins by claiming a national and local identity in his own voice. The energetic declaration precedes a narrative crowded with other people’s proposed identities for him.",
+            "pacing": "Listen to the opening claim of identity, then keep a list of the people who try to supply Augie with a future. When he escapes one person’s plan, ask what commitment he makes in its place.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Freedom and direction",
+              "description": "Augie resists other people’s plans without finding a simple alternative vocation."
+            },
+            {
+              "theme": "Mentors and employers",
+              "description": "Employers and guides offer opportunity together with a desired shape for his life."
+            },
+            {
+              "theme": "Family obligation",
+              "description": "The freedom to leave remains connected to the people who cannot leave with him."
+            }
+          ]
+        },
+        {
+          "title": "Humboldt’s Gift",
+          "description": "Successful writer Charlie Citrine recalls the brilliant poet Von Humboldt Fleisher, whose hopes for art outgrew the career available to him. Meanwhile, Citrine faces money trouble, legal demands, and an intrusive Chicago operator. Remembering his friend offers no easy exemption from the life he is living.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A remembered artistic friendship interrupts a present full of transactions. Citrine’s digressions make grief, rivalry, self-defense, and metaphysical speculation difficult to disentangle.",
+            "story_behind": "Humboldt draws on the poet Delmore Schwartz, but the novel examines the surviving friend as closely as the lost genius. Literary scholarship treats that relation as a problem of friendship and representation, not simply a set of names to decode.",
+            "historical_context": "Chicago, New York, and remembered literary circles",
+            "author_bio": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+            "atmosphere": "Citrine begins with Humboldt’s early literary success, before measuring the distance between a celebrated debut and the career that followed.",
+            "pacing": "Compare what Citrine says about literary value with the things that absorb his attention and money. Watch the shifts between elegy for Humboldt and comedy about Citrine’s present: admiration can be sincere while still serving the admirer’s account of himself.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Art and commerce",
+              "description": "Literary prestige circulates beside contracts, debts, and schemes."
+            },
+            {
+              "theme": "Friendship and rivalry",
+              "description": "Citrine’s account of Humboldt mixes love with competition and retrospective explanation."
+            },
+            {
+              "theme": "Inheritance and self-justification",
+              "description": "Remembering a dead friend can also become a way of defending the survivor."
+            }
+          ]
+        },
+        {
+          "title": "Dangling Man",
+          "description": "Joseph has left his job because he expects to enter the army. Administrative delays leave him waiting in a rented room while his wife supports them. His journal records a freedom he thought he wanted, and the irritation, estrangement, and self-examination that fill the unoccupied days.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "Dated entries make waiting the structure of the novel. Private reflection has to carry the drama that employment and a public task no longer provide.",
+            "story_behind": "The first entry argues against an era that treats inner life as bad taste. The later explanation of Joseph’s Canadian citizenship and repeated classification changes makes the suspension administrative as well as philosophical.",
+            "historical_context": "Chicago, December 1942–April 1943",
+            "author_bio": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+            "atmosphere": "Joseph refuses a masculine ideal that makes inward feeling unspeakable. The journal is his practical answer to that restriction.",
+            "pacing": "Begin with Joseph’s attack on the ideal of silent masculine toughness. Then compare his declared commitment to candor with the way he describes Iva and his friends. Having permission to think does not ensure he can use the time well.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Freedom without a task",
+              "description": "Joseph discovers that unoccupied time does not automatically become a meaningful life."
+            },
+            {
+              "theme": "Introspection and isolation",
+              "description": "The journal gives him an audience while making his withdrawal more complete."
+            },
+            {
+              "theme": "War and administrative power",
+              "description": "His future depends on classifications and decisions made elsewhere."
+            }
+          ]
+        },
+        {
+          "title": "The Victim",
+          "description": "With his wife away and a family illness demanding attention, Asa Leventhal is approached by Kirby Allbee, who blames him for the collapse of his career. Allbee’s accusations mix need, resentment, and antisemitism. Leventhal cannot simply establish where his responsibility begins or ends.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A constrained relationship turns guilt and persecution into repeated encounters. The oppressive city gives the argument a physical pressure that an abstract moral puzzle would lack.",
+            "story_behind": "The book’s summer heat is established in its first sentence. It makes New York feel physically displaced and intensifies Leventhal’s insecurity before Allbee’s claims become the center of the story.",
+            "historical_context": "New York City during an oppressive summer",
+            "author_bio": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+            "atmosphere": "The opening heat makes the familiar city feel displaced. The physical discomfort precedes Leventhal’s confrontation with an accusation he cannot simply dismiss.",
+            "pacing": "Follow the changing meaning of the title: whose account makes someone a victim, and what demand does that account authorize? Set Allbee’s grievance beside Leventhal’s existing fear that his own security might disappear.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Guilt and responsibility",
+              "description": "Leventhal has to distinguish responsibility from the guilt somebody demands he assume."
+            },
+            {
+              "theme": "Antisemitism and resentment",
+              "description": "Allbee’s resentment turns a personal grievance into antisemitic accusation."
+            },
+            {
+              "theme": "Precarious belonging",
+              "description": "A secure job and home do not free Leventhal from the fear of becoming an outsider."
+            }
+          ]
+        },
+        {
+          "title": "Seize the Day",
+          "description": "Tommy Wilhelm is separated from his wife, short of money, and living in the same hotel as his successful father. He wants reassurance as urgently as he needs cash. A day of conversations and a speculative investment promise relief while exposing how much he has staked on being approved of.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A single day compresses memory, financial speculation, and family conflict. The close narration lets an attempted self-defense turn into a disclosure of vulnerability.",
+            "story_behind": "Wilhelm’s hoped-for new identity began with a stage name and a Hollywood career. The publisher’s reading guide connects his naming of himself with his wish to escape his father’s judgments: self-invention has emotional stakes before it becomes a question of financial success.",
+            "historical_context": "New York City over a single day",
+            "author_bio": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+            "atmosphere": "Wilhelm’s reflection makes money feel like a social requirement. The sentence fragment is quoted in the publisher’s guide with an edition-specific page reference.",
+            "pacing": "Notice when Tommy asks for money and when he is really asking to be recognized as a son. Compare his father’s practical judgments with Dr. Tamkin’s fluent explanations: neither voice should settle the question of what Tommy needs.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Money and worth",
+              "description": "Wilhelm confuses financial approval with acknowledgment of his value."
+            },
+            {
+              "theme": "Fathers and sons",
+              "description": "A request for help also becomes a demand for paternal care."
+            },
+            {
+              "theme": "Performance and dependence",
+              "description": "The former actor tries to control appearances as his need becomes harder to conceal."
+            }
+          ]
+        },
+        {
+          "title": "Henderson the Rain King",
+          "description": "Rich, physically powerful, and unable to quiet his dissatisfaction, Eugene Henderson leaves his American household for Africa. His wish to help the people he meets repeatedly exceeds his understanding of them. Encounters with a king and a very different account of being alive make his search stranger than he expected.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "An extravagant first-person quest brings bodily comedy into a search for spiritual change. The invented geography belongs to that imaginative construction, not to an ethnographic account of Africa.",
+            "story_behind": "Joni Mitchell recalled reading the novel on an airplane while its narrator was also looking at clouds from a plane. That collision of reading and immediate experience helped prompt “Both Sides, Now.” In an early interview she also admitted she had not finished the book.",
+            "historical_context": "An American estate and an imagined African interior",
+            "author_bio": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+            "atmosphere": "Henderson opens by asking a question about his own departure. The account that follows has to find a language for desires he cannot initially explain.",
+            "pacing": "Treat Henderson’s certainty that he can fix things as a recurring question. His imaginary Africa serves an American seeker’s needs; ask what the novel lets its African characters know and what it makes them represent for him.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Wanting and dissatisfaction",
+              "description": "Wealth leaves Henderson unable to name the thing he still lacks."
+            },
+            {
+              "theme": "Intervention and damage",
+              "description": "His wish to improve other people’s lives can exceed his ability to understand them."
+            },
+            {
+              "theme": "Spiritual hunger",
+              "description": "An appetite for transformation keeps finding expression through the body."
+            }
+          ]
+        },
+        {
+          "title": "Mr. Sammler’s Planet",
+          "description": "Artur Sammler, a Polish Jewish survivor of the Holocaust, observes a New York he finds difficult to comprehend. Relatives, a doctor’s illness, a theft, and arguments about humanity’s future intrude on his attempts to keep an intellectual distance. His historical experience gives his judgments weight without making them infallible.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "The narrative carries philosophical reflection through a highly exposed observing consciousness. Its close relation to Sammler’s perspective makes that perspective powerful and contestable.",
+            "story_behind": "Stanley Crouch’s introduction to the linked Penguin edition reads the novel as moving toward compassion and rejects a simple dismissal of it as reactionary. The book’s racial depictions remain disputed; the introduction is an argument to test, not a verdict the reader must adopt.",
+            "historical_context": "New York City in the 1960s",
+            "author_bio": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+            "atmosphere": "Before the day’s encounters begin, Sammler considers the modern habit of explanation and its limits. The reflection opens the distance between knowledge and an ability to live.",
+            "pacing": "Distinguish Sammler’s observations from the judgments he attaches to them, especially when race and sexuality enter his descriptions. Read the passages of revulsion beside his encounters with other people’s vulnerability; the tension is part of the book’s ethical difficulty.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Survival and moral authority",
+              "description": "Surviving historical catastrophe gives Sammler a perspective that still needs examination."
+            },
+            {
+              "theme": "Explanation and responsibility",
+              "description": "The capacity to explain suffering differs from an obligation to respond to it."
+            },
+            {
+              "theme": "Racialized fear",
+              "description": "The narrative’s racialized descriptions put its claims to human understanding under strain."
+            }
+          ]
+        },
+        {
+          "title": "Ravelstein",
+          "description": "Abe Ravelstein, an extravagant professor newly rich from a bestselling book, asks his novelist friend Chick to write about him. Chick must decide how to render the habits, desires, teaching, and vulnerability of someone he loves. The work of remembering gradually exposes the portraitist’s own precarious life.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Emotional",
+            "Mind-Bending"
+          ],
+          "content": {
+            "about": "A novel adopts the intimacy of a memoir while making the portraitist part of the subject. Affection does not remove the problems of selection and exposure.",
+            "story_behind": "The publication provoked an argument about Allan Bloom, the philosopher behind the central figure. Contemporary reviewers debated the inclusion of gay sexuality and AIDS. The controversy concerns the responsibilities of fictional portraiture as well as the reliability of biographical inferences.",
+            "historical_context": "Chicago, Paris, and the narrator’s travels",
+            "author_bio": "Saul Bellow gives thinking a body: his characters sweat, fall in love, need money, get jealous, and then try to explain themselves with all of Western philosophy. Their intelligence can be dazzling and their self-knowledge surprisingly poor. Chicago supplies the voices, faces, hustles, and interruptions that keep an argument from floating clear of life.",
+            "atmosphere": "Chick starts his portrait by considering the relationship between public importance and humor. That question frames the extravagant, vulnerable friend he wants to remember.",
+            "pacing": "Start with Chick’s remarks about humor and public importance. As the portrait accumulates, distinguish what he has witnessed from what he confidently explains. Ask how a promise to remember another person becomes a claim on that person’s privacy.",
+            "length": "Varies by edition."
+          },
+          "themes": [
+            {
+              "theme": "Friendship and representation",
+              "description": "A promise to preserve a friend creates difficult powers of selection."
+            },
+            {
+              "theme": "Desire and privacy",
+              "description": "Intimacy does not automatically settle what may be revealed to strangers."
+            },
+            {
+              "theme": "Mortality and memory",
+              "description": "The person remembering is also exposed to illness, disappearance, and dependence."
+            }
+          ]
+        }
+      ]
+    },
     {
       "author": {
         "name": "Ralph Ellison",

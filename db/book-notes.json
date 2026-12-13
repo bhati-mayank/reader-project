@@ -633,7 +633,7 @@
     }
   },
   "The Big Sleep": {
-    "synopsis": "Private detective Philip Marlowe takes a case for a wealthy Los Angeles family and finds himself navigating blackmail, secrets, and shifting loyalties in a city that hides its trouble behind polished surfaces.",
+    "synopsis": "General Sternwood hires Philip Marlowe to stop a blackmailer from exploiting his younger daughter. A bookseller’s business, a missing man, and the family’s other confidences keep widening the assignment. Marlowe has to decide which questions his fee entitles him to ask—and which he cannot leave alone.",
     "titleNote": {
       "text": "“The big sleep” is a gangster’s euphemism for death. Chandler uses the phrase at the novel’s close, so the title points both to the crime world’s slang and to the story’s darker meditation on mortality.",
       "source": {
@@ -642,13 +642,22 @@
       }
     },
     "quote": {
-      "text": "You were dead, you were sleeping the big sleep.",
-      "attribution": "Closing passage"
+      "text": "I was neat, clean, shaved and sober, and I didn't care who knew it.",
+      "attribution": "Raymond Chandler, chapter 1, opening paragraph",
+      "source": {
+        "label": "Penguin Random House, Vintage published excerpt",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780394758282"
+      },
+      "status": "verified"
     },
     "notes": [
       {
-        "label": "Chandler stitched two earlier stories together",
-        "text": "The Big Sleep reuses material and characters from two Chandler stories, “Killer in the Rain” and “The Curtain.” The detective novel’s tangled feeling partly comes from how those storylines were joined."
+        "label": "Behind the work",
+        "text": "Two earlier pulp stories, “Killer in the Rain” and “The Curtain,” supplied material that Chandler recomposed into his first novel. The seams are part of its compositional history, not proof that every ambiguity was deliberately planned.",
+        "source": {
+          "label": "North American Review, “Crime and Sensibility”",
+          "url": "https://northamericanreview.org/open-space/crime-and-sensibility"
+        }
       },
       {
         "label": "The famous ‘I don’t know’ is a film story",
@@ -658,12 +667,43 @@
           "label": "Los Angeles Times on the film’s mystery",
           "url": "https://www.latimes.com/archives/la-xpm-1997-dec-04-ca-60391-story.html"
         }
-      },
-      {
-        "label": "Why it matters",
-        "text": "Chandler’s sharp metaphors and morally complicated Los Angeles helped define hard-boiled fiction. “Chandleresque” now describes that mix of tough talk, lyrical similes, and city-noir mood."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1939,
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Detective novel",
+        "language": "English"
+      },
+      "setting": "Los Angeles and its wealthy hillside enclaves",
+      "distinctiveForm": "The detective’s steady voice holds together overlapping lines of blackmail and disappearance. Describing a room is often his first act of interrogation.",
+      "themes": [
+        "Wealth and concealment",
+        "Professional obligation",
+        "Sexual exploitation"
+      ],
+      "readingNote": "Begin with the stained-glass knight in the entrance hall and the General’s overheated greenhouse. Both offer images of privilege that Marlowe finds difficult to take at face value. Track how often a new room changes the terms of an interview.",
+      "quotationKind": "passage",
+      "quotationContext": "Marlowe announces his carefully prepared appearance before visiting a rich client. His joking emphasis on sobriety makes professional respectability something he is deliberately performing.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Detective novel",
+        "Wealth and concealment",
+        "Professional obligation",
+        "Sexual exploitation"
+      ],
+      "sources": [
+        {
+          "label": "North American Review, “Crime and Sensibility”",
+          "url": "https://northamericanreview.org/open-space/crime-and-sensibility"
+        },
+        {
+          "label": "Penguin Random House, Vintage published excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780394758282"
+        }
+      ]
+    }
   },
   "Wuthering Heights": {
     "synopsis": "A visitor to a remote Yorkshire house hears the history of two families whose lives have been shaped by an intense bond and long-held grievances. Brontë’s Gothic novel unfolds through layered narrators and generations.",
@@ -1892,7 +1932,7 @@
     }
   },
   "Herzog": {
-    "synopsis": "After his marriage collapses, Moses Herzog writes unsent letters to friends, philosophers, public figures, and the dead while trying to regain his balance.",
+    "synopsis": "After a marriage collapses, Moses Herzog writes to relatives, former friends, public figures, philosophers, and the dead. He rarely sends the letters. Moving among cities and memories, he tries to decide whether his restless explanations can help him answer the people who still need him.",
     "titleNote": {
       "text": "Herzog is the surname of Bellow’s central character; the title makes this one man’s private crisis the book’s organizing center.",
       "source": {
@@ -1902,33 +1942,61 @@
     },
     "quote": {
       "text": "If I am out of my mind",
-      "attribution": "Opening words",
+      "attribution": "Saul Bellow, opening words",
       "source": {
-        "label": "The New Yorker",
+        "label": "The New Yorker, “Re-reading Saul Bellow”",
         "url": "https://www.newyorker.com/magazine/2000/10/09/re-reading-saul-bellow"
-      }
+      },
+      "status": "verified"
     },
     "notes": [
       {
-        "label": "Letters to everyone",
-        "text": "Herzog’s letters are mostly never sent; they turn his private thoughts into a comic debate with the world.",
+        "label": "Behind the work",
+        "text": "Bellow’s use of his former friend Jack Ludwig as one source for Valentine Gersbach connects the book to a documented marital betrayal. That origin makes the ethical question of fictional portraiture sharper without making Herzog or Madeleine a complete biographical key.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/saul-bellow/"
-        }
-      },
-      {
-        "label": "A Nobel Prize novel",
-        "text": "Bellow received the Nobel Prize in Literature in 1976, several years after Herzog appeared.",
-        "source": {
-          "label": "Nobel Prize",
-          "url": "https://www.nobelprize.org/prizes/literature/1976/bellow/biographical/"
+          "label": "The Review of English Studies, “Opposing Friendship: Saul Bellow’s Humboldt’s Gift”",
+          "url": "https://academic.oup.com/res/article/75/321/488/7762076"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1964,
+        "firstPublisher": "Viking Press, New York",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "New York, Chicago, Massachusetts, and remembered family settings",
+      "distinctiveForm": "Unsent letters cross third-person narration, memory, and free indirect discourse. The changing register lets a learned explanation become a confession or a joke before it is finished.",
+      "themes": [
+        "Explanation and evasion",
+        "Marriage and humiliation",
+        "Parenthood and responsibility"
+      ],
+      "readingNote": "Distinguish an insight from a successful encounter. Herzog can compose a brilliant letter without speaking usefully to the person in front of him. Notice when a child, a practical task, or his own body interrupts the argument.",
+      "quotationKind": "passage",
+      "quotationContext": "The narrator begins inside Moses Herzog’s response to the possibility that he is losing control. The unfinished quotation is explicitly limited to the opening words.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Explanation and evasion",
+        "Marriage and humiliation",
+        "Parenthood and responsibility"
+      ],
+      "sources": [
+        {
+          "label": "The Review of English Studies, “Opposing Friendship: Saul Bellow’s Humboldt’s Gift”",
+          "url": "https://academic.oup.com/res/article/75/321/488/7762076"
+        },
+        {
+          "label": "The New Yorker, “Re-reading Saul Bellow”",
+          "url": "https://www.newyorker.com/magazine/2000/10/09/re-reading-saul-bellow"
+        }
+      ]
+    }
   },
   "The Adventures of Augie March": {
-    "synopsis": "A restless young Chicagoan moves through work, family obligations, love, and schemes while trying to become the author of his own life.",
+    "synopsis": "Growing up in a Chicago household short of money and full of competing expectations, Augie passes through jobs, schemes, friendships, and lovers. People keep offering him a plan for his life. His openness to possibility is exhilarating, but it also makes choosing what to answer for difficult.",
     "titleNote": {
       "text": "The title presents Augie as a picaresque adventurer: his life unfolds through episodes rather than one straight path.",
       "source": {
@@ -1938,33 +2006,61 @@
     },
     "quote": {
       "text": "I am an American, Chicago born",
-      "attribution": "Opening words",
+      "attribution": "Saul Bellow, chapter 1, opening words",
       "source": {
-        "label": "The New Yorker",
-        "url": "https://www.newyorker.com/magazine/2000/10/09/re-reading-saul-bellow"
-      }
+        "label": "University of Chicago Library, quoted opening",
+        "url": "https://www.lib.uchicago.edu/about/news/behind-the-life-and-work-of-saul-bellow/"
+      },
+      "status": "verified"
     },
     "notes": [
       {
-        "label": "A National Book Award",
-        "text": "The novel won the National Book Award for Fiction in 1954.",
+        "label": "Behind the work",
+        "text": "The novel won the 1954 National Book Award. Its publication year was 1953: keeping those dates separate matters, since several summaries slide the award back into the year the novel appeared.",
         "source": {
-          "label": "National Book Foundation",
+          "label": "National Book Foundation, Saul Bellow",
           "url": "https://www.nationalbook.org/people/saul-bellow/"
         }
-      },
-      {
-        "label": "A new kind of American voice",
-        "text": "Its free, colloquial first-person narration announced a new direction in Bellow’s fiction.",
-        "source": {
-          "label": "The New Yorker",
-          "url": "https://www.newyorker.com/magazine/2000/10/09/re-reading-saul-bellow"
-        }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1953,
+        "firstPublisher": "Viking Press, New York",
+        "genreForm": "Picaresque novel",
+        "language": "English"
+      },
+      "setting": "Chicago during the Depression, with journeys beyond the city",
+      "distinctiveForm": "The narrative accumulates encounters rather than solving a single problem. Street talk and elaborate syntax give a materially constrained life an unusually spacious voice.",
+      "themes": [
+        "Freedom and direction",
+        "Mentors and employers",
+        "Family obligation"
+      ],
+      "readingNote": "Listen to the opening claim of identity, then keep a list of the people who try to supply Augie with a future. When he escapes one person’s plan, ask what commitment he makes in its place.",
+      "quotationKind": "passage",
+      "quotationContext": "Augie begins by claiming a national and local identity in his own voice. The energetic declaration precedes a narrative crowded with other people’s proposed identities for him.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Picaresque novel",
+        "Freedom and direction",
+        "Mentors and employers",
+        "Family obligation"
+      ],
+      "sources": [
+        {
+          "label": "National Book Foundation, Saul Bellow",
+          "url": "https://www.nationalbook.org/people/saul-bellow/"
+        },
+        {
+          "label": "University of Chicago Library, quoted opening",
+          "url": "https://www.lib.uchicago.edu/about/news/behind-the-life-and-work-of-saul-bellow/"
+        }
+      ]
+    }
   },
   "Humboldt’s Gift": {
-    "synopsis": "A writer reflects on his gifted friend, the poet Humboldt, and on the entanglement of art, money, ambition, and loss.",
+    "synopsis": "Successful writer Charlie Citrine recalls the brilliant poet Von Humboldt Fleisher, whose hopes for art outgrew the career available to him. Meanwhile, Citrine faces money trouble, legal demands, and an intrusive Chicago operator. Remembering his friend offers no easy exemption from the life he is living.",
     "titleNote": {
       "text": "Humboldt is the poet whose legacy shapes the novel; “gift” points toward the influence and inheritance he leaves behind.",
       "source": {
@@ -1973,31 +2069,59 @@
       }
     },
     "quote": {
-      "text": "At the age of twelve, I was in the throes",
-      "attribution": "Opening fragment",
+      "text": "The book of ballads published by Von Humboldt Fleisher in the Thirties was an immediate hit.",
+      "attribution": "Saul Bellow, opening sentence",
       "source": {
-        "label": "National Book Foundation",
-        "url": "https://www.nationalbook.org/people/saul-bellow/"
-      }
+        "label": "Los Angeles Times, quotation from the opening",
+        "url": "https://www.latimes.com/entertainment/la-caw-paperback-writers4-2009jan04-story.html"
+      },
+      "status": "verified"
     },
     "notes": [
       {
-        "label": "A Pulitzer-winning novel",
-        "text": "Humboldt’s Gift won the 1976 Pulitzer Prize for Fiction.",
+        "label": "Behind the work",
+        "text": "Humboldt draws on the poet Delmore Schwartz, but the novel examines the surviving friend as closely as the lost genius. Literary scholarship treats that relation as a problem of friendship and representation, not simply a set of names to decode.",
         "source": {
-          "label": "The Pulitzer Prizes",
-          "url": "https://www.pulitzer.org/winners/saul-bellow"
-        }
-      },
-      {
-        "label": "A poet behind the title",
-        "text": "The fictional poet Humboldt gives the book its emotional center and lets Bellow explore what an artist leaves to others.",
-        "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/saul-bellow/"
+          "label": "The Review of English Studies, “Opposing Friendship: Saul Bellow’s Humboldt’s Gift”",
+          "url": "https://academic.oup.com/res/article/75/321/488/7762076"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1975,
+        "firstPublisher": "Viking Press, New York",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Chicago, New York, and remembered literary circles",
+      "distinctiveForm": "A remembered artistic friendship interrupts a present full of transactions. Citrine’s digressions make grief, rivalry, self-defense, and metaphysical speculation difficult to disentangle.",
+      "themes": [
+        "Art and commerce",
+        "Friendship and rivalry",
+        "Inheritance and self-justification"
+      ],
+      "readingNote": "Compare what Citrine says about literary value with the things that absorb his attention and money. Watch the shifts between elegy for Humboldt and comedy about Citrine’s present: admiration can be sincere while still serving the admirer’s account of himself.",
+      "quotationKind": "passage",
+      "quotationContext": "Citrine begins with Humboldt’s early literary success, before measuring the distance between a celebrated debut and the career that followed.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Art and commerce",
+        "Friendship and rivalry",
+        "Inheritance and self-justification"
+      ],
+      "sources": [
+        {
+          "label": "The Review of English Studies, “Opposing Friendship: Saul Bellow’s Humboldt’s Gift”",
+          "url": "https://academic.oup.com/res/article/75/321/488/7762076"
+        },
+        {
+          "label": "Los Angeles Times, quotation from the opening",
+          "url": "https://www.latimes.com/entertainment/la-caw-paperback-writers4-2009jan04-story.html"
+        }
+      ]
+    }
   },
   "Invisible Man": {
     "synopsis": "An unnamed Black narrator retraces his path from a Southern college to Depression-era Harlem. A factory, an eviction and a political organization give him different opportunities to speak. Each institution comes with a picture of who he is supposed to be, and he has to learn what accepting that picture would cost him.",
@@ -28997,6 +29121,690 @@
         {
           "label": "Public radio, Roth on writing The Plot Against America",
           "url": "https://www.ideastream.org/news/2004-09-23/roth-rewrites-history-with-a-plot-against-america"
+        }
+      ]
+    }
+  },
+  "Farewell, My Lovely": {
+    "synopsis": "Marlowe watches the enormous Moose Malloy walk into a club looking for Velma, the woman he loved before prison. The search draws the detective into another job involving stolen jewels, then into a city where wealth and reinvention can make an old identity hard to find.",
+    "quote": {
+      "text": "It wasn't any of my business. So I pushed them open and looked in.",
+      "attribution": "Raymond Chandler, chapter 1, outside Florian’s",
+      "source": {
+        "label": "Penguin Random House Canada, opening chapters",
+        "url": "https://www.penguinrandomhouse.ca/books/26021/farewell-my-lovely-by-raymond-chandler/9780394758275/excerpt"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The opening moves from a minor domestic commission to Malloy’s violent interruption. The dramatic change of scale is visible in the published excerpt: Marlowe’s curiosity draws him into a matter he says is not his business.",
+        "source": {
+          "label": "Penguin Random House Canada, opening chapters",
+          "url": "https://www.penguinrandomhouse.ca/books/26021/farewell-my-lovely-by-raymond-chandler/9780394758275/excerpt"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1940,
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Detective novel",
+        "language": "English"
+      },
+      "setting": "Los Angeles, its nightclubs, wealthy homes, and coastal criminal networks",
+      "distinctiveForm": "An episodic search carries Marlowe between social worlds. His descriptive certainty can hold the narrative together while exposing the prejudices built into his way of seeing.",
+      "themes": [
+        "Memory and reinvention",
+        "Unequal protection",
+        "Desire and power"
+      ],
+      "readingNote": "Watch Malloy’s entrance and the reactions around him. The opening makes racial domination visible while also reproducing it through Marlowe’s dehumanizing language about Black people. Keep the gap between the detective’s sympathy and his exclusions in view as he follows a remembered love.",
+      "quotationKind": "passage",
+      "quotationContext": "Marlowe has just seen a man violently ejected from Florian’s. His observation about professional boundaries lasts exactly as long as it takes him to open the door.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Detective novel",
+        "Memory and reinvention",
+        "Unequal protection",
+        "Desire and power"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House Canada, opening chapters",
+          "url": "https://www.penguinrandomhouse.ca/books/26021/farewell-my-lovely-by-raymond-chandler/9780394758275/excerpt"
+        },
+        {
+          "label": "Penguin Random House Canada, opening chapters",
+          "url": "https://www.penguinrandomhouse.ca/books/26021/farewell-my-lovely-by-raymond-chandler/9780394758275/excerpt"
+        }
+      ]
+    }
+  },
+  "The High Window": {
+    "synopsis": "A wealthy widow hires Marlowe to recover a rare gold coin and directs his suspicion toward a missing daughter-in-law. As other people pursue the same object, the detective encounters a household whose version of events depends on keeping some of its members frightened and silent.",
+    "quote": {
+      "text": "I didn't know there was more than one.",
+      "attribution": "Raymond Chandler, chapter 1, Marlowe at the Murdock house",
+      "source": {
+        "label": "Penguin Random House Higher Education, published excerpt",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781400030170"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The opening estate advertises inherited respectability through architecture, landscaping, and a commemorated patriarch. Marlowe’s description is already testing that public image before he meets his client.",
+        "source": {
+          "label": "Penguin Random House Higher Education, chapter 1",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781400030170"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1942,
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Detective novel",
+        "language": "English"
+      },
+      "setting": "Pasadena and Los Angeles",
+      "distinctiveForm": "The stolen-object commission becomes an inquiry into domestic power. Marlowe’s interviews gradually bring the household’s relationships into focus.",
+      "themes": [
+        "Possession and dependence",
+        "Domestic coercion",
+        "The price of silence"
+      ],
+      "readingNote": "Read Mrs. Murdock’s instructions alongside the way her household treats dependent people. The coin offers a clear financial value; the conversations make it harder to decide what a person is allowed to be worth.",
+      "quotationKind": "passage",
+      "quotationContext": "Asked which Mrs. Murdock he wants to see, Marlowe discovers that even naming the client requires more knowledge of this household than he has brought to its door.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Detective novel",
+        "Possession and dependence",
+        "Domestic coercion",
+        "The price of silence"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House Higher Education, chapter 1",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781400030170"
+        },
+        {
+          "label": "Penguin Random House Higher Education, published excerpt",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781400030170"
+        }
+      ]
+    }
+  },
+  "The Lady in the Lake": {
+    "synopsis": "A businessman asks Marlowe to find his wife, who has apparently left him. The search takes the detective from a polished city office to mountain cabins and a lake, where another disappearance raises new doubts about the accounts people have given of their marriages.",
+    "quote": {
+      "text": "The Treloar Building was, and is, on Olive Street, near Sixth, on the west side.",
+      "attribution": "Raymond Chandler, chapter 1, opening sentence",
+      "source": {
+        "label": "Penguin Random House, Vintage published excerpt",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780394758251"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Before the missing-wife inquiry begins, the opening shows the building’s rubber pavement being removed for the government. Wartime material demands intrude into the commercial city even as the client’s private crisis takes over the narrative.",
+        "source": {
+          "label": "Penguin Random House, chapter 1 excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780394758251"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1943,
+        "firstPublisher": "Alfred A. Knopf, New York",
+        "genreForm": "Detective novel",
+        "language": "English"
+      },
+      "setting": "Los Angeles and a mountain-lake community in Southern California",
+      "distinctiveForm": "Changing geography forces the detective to negotiate new local authorities. Reports, bodies, and names do not necessarily identify the same person with equal reliability.",
+      "themes": [
+        "Disappearance and identity",
+        "Local authority",
+        "The stories spouses tell"
+      ],
+      "readingNote": "Compare the elaborate perfume display in the opening office with the apparently simpler mountain setting. Follow how people use a position, an address, or a relationship to support an account that Marlowe still has to check.",
+      "quotationKind": "passage",
+      "quotationContext": "Marlowe anchors the account in a recognizable city street before the investigation moves into less familiar territory. The retrospective “was, and is” briefly joins the narrator’s time to the reader’s.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Detective novel",
+        "Disappearance and identity",
+        "Local authority",
+        "The stories spouses tell"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, chapter 1 excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780394758251"
+        },
+        {
+          "label": "Penguin Random House, Vintage published excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780394758251"
+        }
+      ]
+    }
+  },
+  "The Little Sister": {
+    "synopsis": "Orfamay Quest comes from Kansas looking for her brother and wants a detective whose fees and habits she can approve. Her commission leads Marlowe into rooming houses, threats, and the management of a film star’s reputation. Family concern and Hollywood publicity prove difficult to keep separate.",
+    "quote": {
+      "text": "Come on in--there's nobody in here but me and a big bluebottle fly.",
+      "attribution": "Raymond Chandler, chapter 1, opening invitation",
+      "source": {
+        "label": "Penguin Random House Library Marketing, published excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781400030194"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The opening puts a busy sex trade beside bright weather and jacaranda blossom. Marlowe’s tourist-like panorama abruptly reveals the exploitation beneath the city’s attractive surface; the joke does not make that commerce harmless.",
+        "source": {
+          "label": "Penguin Random House Library Marketing, opening excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781400030194"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1949,
+        "firstPublisher": "Hamish Hamilton, London; Houghton Mifflin, Boston",
+        "genreForm": "Detective novel",
+        "language": "English"
+      },
+      "setting": "Los Angeles and Hollywood",
+      "distinctiveForm": "Hollywood sharpens the difference between a convincing performance and a reliable account. The detective’s sarcasm becomes both method and defensive reflex.",
+      "themes": [
+        "Family and performance",
+        "Hollywood publicity",
+        "Control of an image"
+      ],
+      "readingNote": "The fly hunt and the first telephone call establish two contests over Marlowe’s attention. Notice who is trying to direct the encounter before discussing the case. Later, compare the language of family duty with the language used to manage a star’s image.",
+      "quotationKind": "passage",
+      "quotationContext": "Marlowe invites the reader into his office before a caller interrupts the fly hunt. The direct address makes the shabby workplace a little stage.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Detective novel",
+        "Family and performance",
+        "Hollywood publicity",
+        "Control of an image"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House Library Marketing, opening excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781400030194"
+        },
+        {
+          "label": "Penguin Random House Library Marketing, published excerpt",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781400030194"
+        }
+      ]
+    }
+  },
+  "The Long Goodbye": {
+    "synopsis": "Marlowe helps Terry Lennox, a charming man whose money and composure are less secure than they appear. Their acquaintance becomes a friendship, and then a problem that police and powerful families want contained. A second involvement with a troubled novelist makes loyalty harder to separate from being used.",
+    "quote": {
+      "text": "He had a young-looking face but his hair was bone white.",
+      "attribution": "Raymond Chandler, chapter 1, first sight of Terry Lennox",
+      "source": {
+        "label": "ReadingGroupGuides, publisher-supplied excerpt",
+        "url": "https://www.readinggroupguides.com/reviews/the-long-goodbye/excerpt"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The opening luxury car does not mean its passenger has money for food. Marlowe’s first act of assistance takes place inside that discrepancy between a prestigious object and a vulnerable person.",
+        "source": {
+          "label": "ReadingGroupGuides, publisher-supplied opening excerpt",
+          "url": "https://www.readinggroupguides.com/reviews/the-long-goodbye/excerpt"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": "1953 (UK); 1954 (US)",
+        "firstPublisher": "Hamish Hamilton, London; Houghton Mifflin, Boston",
+        "genreForm": "Detective novel",
+        "language": "English"
+      },
+      "setting": "Los Angeles, its wealthy households, bars, and literary circle",
+      "distinctiveForm": "An extended relationship, rather than a single paid assignment, supplies the emotional pressure. Detective plotting shares space with authorship, alcoholism, and the management of scandal.",
+      "themes": [
+        "Friendship and obligation",
+        "Alcohol and dependency",
+        "Money and reputation"
+      ],
+      "readingNote": "Keep track of favors that are given without a fee, and of the drinks through which people become close. Compare the men’s courtesy with what they ask Marlowe not to investigate. The pace gives friendship time to acquire obligations a contract could never describe.",
+      "quotationKind": "passage",
+      "quotationContext": "Marlowe notices Lennox’s prematurely white hair during their first encounter. His effort to read a damaged stranger begins before any assignment or friendship has been agreed.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Detective novel",
+        "Friendship and obligation",
+        "Alcohol and dependency",
+        "Money and reputation"
+      ],
+      "sources": [
+        {
+          "label": "ReadingGroupGuides, publisher-supplied opening excerpt",
+          "url": "https://www.readinggroupguides.com/reviews/the-long-goodbye/excerpt"
+        },
+        {
+          "label": "ReadingGroupGuides, publisher-supplied excerpt",
+          "url": "https://www.readinggroupguides.com/reviews/the-long-goodbye/excerpt"
+        }
+      ]
+    }
+  },
+  "Playback": {
+    "synopsis": "An influential lawyer hires Marlowe to follow a woman arriving by train, supplying money and a photograph but little explanation. Watching her encounters makes the detective question the purpose of his assignment. In a coastal resort, he has to choose how much obedience a retainer buys.",
+    "quote": {
+      "text": "Sorry. No idea--except that some people hate me for being alive.",
+      "attribution": "Raymond Chandler, chapter 1, Marlowe to Miss Vermilyea",
+      "source": {
+        "label": "Penguin Random House Higher Education, published excerpt",
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781400030217"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The initial commission advances $250 in fees and $200 in expenses while withholding the woman’s name. Those precise sums make the asymmetry visible: Marlowe is being paid to act before he is allowed to understand.",
+        "source": {
+          "label": "Penguin Random House Higher Education, opening chapters",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781400030217"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1958,
+        "firstPublisher": "Hamish Hamilton, London; Houghton Mifflin, Boston",
+        "genreForm": "Detective novel",
+        "language": "English"
+      },
+      "setting": "Los Angeles and the Southern California resort town of Esmeralda",
+      "distinctiveForm": "Surveillance puts professional obedience under scrutiny. The compact late novel moves from an anonymous commission toward Marlowe’s own decisions about whom to protect.",
+      "themes": [
+        "Surveillance and consent",
+        "The limits of a fee",
+        "Reputation and a usable past"
+      ],
+      "readingNote": "The opening lawyer insists on efficiency while refusing useful information. Compare that demand with what Marlowe learns by watching the woman wait at the station. His client’s instructions and the apparent needs of the person followed pull in different directions.",
+      "quotationKind": "passage",
+      "quotationContext": "Miss Vermilyea has asked Marlowe to guess what she dislikes about him. He answers with defensive exaggeration while negotiating a job whose purpose remains obscure.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Detective novel",
+        "Surveillance and consent",
+        "The limits of a fee",
+        "Reputation and a usable past"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House Higher Education, opening chapters",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781400030217"
+        },
+        {
+          "label": "Penguin Random House Higher Education, published excerpt",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781400030217"
+        }
+      ]
+    }
+  },
+  "Dangling Man": {
+    "synopsis": "Joseph has left his job because he expects to enter the army. Administrative delays leave him waiting in a rented room while his wife supports them. His journal records a freedom he thought he wanted, and the irritation, estrangement, and self-examination that fill the unoccupied days.",
+    "quote": {
+      "text": "Most serious matters are closed to the hard-boiled.",
+      "attribution": "Saul Bellow, entry for 15 December 1942, p. 3 in the linked edition",
+      "source": {
+        "label": "Penguin Modern Classics, publisher’s edition sample",
+        "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188775/9780141188775-sample.pdf"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The first entry argues against an era that treats inner life as bad taste. The later explanation of Joseph’s Canadian citizenship and repeated classification changes makes the suspension administrative as well as philosophical.",
+        "source": {
+          "label": "Penguin Modern Classics, opening journal entries",
+          "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188775/9780141188775-sample.pdf"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1944,
+        "firstPublisher": "Vanguard Press, New York",
+        "genreForm": "Journal novel",
+        "language": "English"
+      },
+      "setting": "Chicago, December 1942–April 1943",
+      "distinctiveForm": "Dated entries make waiting the structure of the novel. Private reflection has to carry the drama that employment and a public task no longer provide.",
+      "themes": [
+        "Freedom without a task",
+        "Introspection and isolation",
+        "War and administrative power"
+      ],
+      "readingNote": "Begin with Joseph’s attack on the ideal of silent masculine toughness. Then compare his declared commitment to candor with the way he describes Iva and his friends. Having permission to think does not ensure he can use the time well.",
+      "quotationKind": "passage",
+      "quotationContext": "Joseph refuses a masculine ideal that makes inward feeling unspeakable. The journal is his practical answer to that restriction.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Journal novel",
+        "Freedom without a task",
+        "Introspection and isolation",
+        "War and administrative power"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Modern Classics, opening journal entries",
+          "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188775/9780141188775-sample.pdf"
+        },
+        {
+          "label": "Penguin Modern Classics, publisher’s edition sample",
+          "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188775/9780141188775-sample.pdf"
+        }
+      ]
+    }
+  },
+  "The Victim": {
+    "synopsis": "With his wife away and a family illness demanding attention, Asa Leventhal is approached by Kirby Allbee, who blames him for the collapse of his career. Allbee’s accusations mix need, resentment, and antisemitism. Leventhal cannot simply establish where his responsibility begins or ends.",
+    "quote": {
+      "text": "On some nights New York is as hot as Bangkok.",
+      "attribution": "Saul Bellow, opening sentence",
+      "source": {
+        "label": "Algis Valiunas, “Bellow’s Progress,” quoting the opening",
+        "url": "https://www.enotes.com/topics/saul-bellow/criticism/bellow-saul-vol-200/algis-valiunas-essay-date-september-2003"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The book’s summer heat is established in its first sentence. It makes New York feel physically displaced and intensifies Leventhal’s insecurity before Allbee’s claims become the center of the story.",
+        "source": {
+          "label": "The Victim, publisher’s description",
+          "url": "https://www.penguinrandomhouse.com/books/323585/the-victim-by-saul-bellow/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1947,
+        "firstPublisher": "Vanguard Press, New York",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "New York City during an oppressive summer",
+      "distinctiveForm": "A constrained relationship turns guilt and persecution into repeated encounters. The oppressive city gives the argument a physical pressure that an abstract moral puzzle would lack.",
+      "themes": [
+        "Guilt and responsibility",
+        "Antisemitism and resentment",
+        "Precarious belonging"
+      ],
+      "readingNote": "Follow the changing meaning of the title: whose account makes someone a victim, and what demand does that account authorize? Set Allbee’s grievance beside Leventhal’s existing fear that his own security might disappear.",
+      "quotationKind": "passage",
+      "quotationContext": "The opening heat makes the familiar city feel displaced. The physical discomfort precedes Leventhal’s confrontation with an accusation he cannot simply dismiss.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Guilt and responsibility",
+        "Antisemitism and resentment",
+        "Precarious belonging"
+      ],
+      "sources": [
+        {
+          "label": "The Victim, publisher’s description",
+          "url": "https://www.penguinrandomhouse.com/books/323585/the-victim-by-saul-bellow/"
+        },
+        {
+          "label": "Algis Valiunas, “Bellow’s Progress,” quoting the opening",
+          "url": "https://www.enotes.com/topics/saul-bellow/criticism/bellow-saul-vol-200/algis-valiunas-essay-date-september-2003"
+        }
+      ]
+    }
+  },
+  "Seize the Day": {
+    "synopsis": "Tommy Wilhelm is separated from his wife, short of money, and living in the same hotel as his successful father. He wants reassurance as urgently as he needs cash. A day of conversations and a speculative investment promise relief while exposing how much he has staked on being approved of.",
+    "quote": {
+      "text": "everyone was supposed to have money",
+      "attribution": "Saul Bellow, Tommy Wilhelm’s reflection, p. 30 in the Penguin reading-guide edition (sentence fragment)",
+      "source": {
+        "label": "Penguin Random House, Seize the Day reading guide",
+        "url": "https://www.penguinrandomhouse.com/books/353599/seize-the-day-by-saul-bellow/9780142437612/readers-guide/"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Wilhelm’s hoped-for new identity began with a stage name and a Hollywood career. The publisher’s reading guide connects his naming of himself with his wish to escape his father’s judgments: self-invention has emotional stakes before it becomes a question of financial success.",
+        "source": {
+          "label": "Penguin Random House, Seize the Day reading guide",
+          "url": "https://www.penguinrandomhouse.com/books/353599/seize-the-day-by-saul-bellow/9780142437612/readers-guide/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1956,
+        "firstPublisher": "Viking Press, New York",
+        "genreForm": "Novella",
+        "language": "English"
+      },
+      "setting": "New York City over a single day",
+      "distinctiveForm": "A single day compresses memory, financial speculation, and family conflict. The close narration lets an attempted self-defense turn into a disclosure of vulnerability.",
+      "themes": [
+        "Money and worth",
+        "Fathers and sons",
+        "Performance and dependence"
+      ],
+      "readingNote": "Notice when Tommy asks for money and when he is really asking to be recognized as a son. Compare his father’s practical judgments with Dr. Tamkin’s fluent explanations: neither voice should settle the question of what Tommy needs.",
+      "quotationKind": "passage",
+      "quotationContext": "Wilhelm’s reflection makes money feel like a social requirement. The sentence fragment is quoted in the publisher’s guide with an edition-specific page reference.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Novella",
+        "Money and worth",
+        "Fathers and sons",
+        "Performance and dependence"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, Seize the Day reading guide",
+          "url": "https://www.penguinrandomhouse.com/books/353599/seize-the-day-by-saul-bellow/9780142437612/readers-guide/"
+        },
+        {
+          "label": "Penguin Random House, Seize the Day reading guide",
+          "url": "https://www.penguinrandomhouse.com/books/353599/seize-the-day-by-saul-bellow/9780142437612/readers-guide/"
+        }
+      ]
+    }
+  },
+  "Henderson the Rain King": {
+    "synopsis": "Rich, physically powerful, and unable to quiet his dissatisfaction, Eugene Henderson leaves his American household for Africa. His wish to help the people he meets repeatedly exceeds his understanding of them. Encounters with a king and a very different account of being alive make his search stranger than he expected.",
+    "quote": {
+      "text": "What made me take this trip to Africa?",
+      "attribution": "Saul Bellow, chapter 1, opening sentence",
+      "source": {
+        "label": "Brattleboro Words Trail, transcript of Bellow reading the opening",
+        "url": "https://brattleboro-words-trail-podcast.simplecast.com/episodes/saul-bellows-good-place/transcript"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Joni Mitchell recalled reading the novel on an airplane while its narrator was also looking at clouds from a plane. That collision of reading and immediate experience helped prompt “Both Sides, Now.” In an early interview she also admitted she had not finished the book.",
+        "source": {
+          "label": "Joni Mitchell Library, 1967 conversation with Gene Shay, rebroadcast in 1974",
+          "url": "https://jonimitchell.com/library/print.cfm?id=604"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1959,
+        "firstPublisher": "Viking Press, New York",
+        "genreForm": "Comic quest novel",
+        "language": "English"
+      },
+      "setting": "An American estate and an imagined African interior",
+      "distinctiveForm": "An extravagant first-person quest brings bodily comedy into a search for spiritual change. The invented geography belongs to that imaginative construction, not to an ethnographic account of Africa.",
+      "themes": [
+        "Wanting and dissatisfaction",
+        "Intervention and damage",
+        "Spiritual hunger"
+      ],
+      "readingNote": "Treat Henderson’s certainty that he can fix things as a recurring question. His imaginary Africa serves an American seeker’s needs; ask what the novel lets its African characters know and what it makes them represent for him.",
+      "quotationKind": "passage",
+      "quotationContext": "Henderson opens by asking a question about his own departure. The account that follows has to find a language for desires he cannot initially explain.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Comic quest novel",
+        "Wanting and dissatisfaction",
+        "Intervention and damage",
+        "Spiritual hunger"
+      ],
+      "sources": [
+        {
+          "label": "Joni Mitchell Library, 1967 conversation with Gene Shay, rebroadcast in 1974",
+          "url": "https://jonimitchell.com/library/print.cfm?id=604"
+        },
+        {
+          "label": "Brattleboro Words Trail, transcript of Bellow reading the opening",
+          "url": "https://brattleboro-words-trail-podcast.simplecast.com/episodes/saul-bellows-good-place/transcript"
+        }
+      ]
+    }
+  },
+  "Mr. Sammler’s Planet": {
+    "synopsis": "Artur Sammler, a Polish Jewish survivor of the Holocaust, observes a New York he finds difficult to comprehend. Relatives, a doctor’s illness, a theft, and arguments about humanity’s future intrude on his attempts to keep an intellectual distance. His historical experience gives his judgments weight without making them infallible.",
+    "quote": {
+      "text": "Intellectual man had become an explaining creature.",
+      "attribution": "Saul Bellow, part I, opening paragraph, p. 3 in the linked edition",
+      "source": {
+        "label": "Penguin Modern Classics, publisher’s edition sample",
+        "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188812/9780141188812-sample.pdf"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Stanley Crouch’s introduction to the linked Penguin edition reads the novel as moving toward compassion and rejects a simple dismissal of it as reactionary. The book’s racial depictions remain disputed; the introduction is an argument to test, not a verdict the reader must adopt.",
+        "source": {
+          "label": "Stanley Crouch, introduction to the Penguin Modern Classics edition",
+          "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188812/9780141188812-sample.pdf"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1970,
+        "firstPublisher": "Viking Press, New York",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "New York City in the 1960s",
+      "distinctiveForm": "The narrative carries philosophical reflection through a highly exposed observing consciousness. Its close relation to Sammler’s perspective makes that perspective powerful and contestable.",
+      "themes": [
+        "Survival and moral authority",
+        "Explanation and responsibility",
+        "Racialized fear"
+      ],
+      "readingNote": "Distinguish Sammler’s observations from the judgments he attaches to them, especially when race and sexuality enter his descriptions. Read the passages of revulsion beside his encounters with other people’s vulnerability; the tension is part of the book’s ethical difficulty.",
+      "quotationKind": "passage",
+      "quotationContext": "Before the day’s encounters begin, Sammler considers the modern habit of explanation and its limits. The reflection opens the distance between knowledge and an ability to live.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Novel",
+        "Survival and moral authority",
+        "Explanation and responsibility",
+        "Racialized fear"
+      ],
+      "sources": [
+        {
+          "label": "Stanley Crouch, introduction to the Penguin Modern Classics edition",
+          "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188812/9780141188812-sample.pdf"
+        },
+        {
+          "label": "Penguin Modern Classics, publisher’s edition sample",
+          "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188812/9780141188812-sample.pdf"
+        }
+      ]
+    }
+  },
+  "Ravelstein": {
+    "synopsis": "Abe Ravelstein, an extravagant professor newly rich from a bestselling book, asks his novelist friend Chick to write about him. Chick must decide how to render the habits, desires, teaching, and vulnerability of someone he loves. The work of remembering gradually exposes the portraitist’s own precarious life.",
+    "quote": {
+      "text": "Odd that mankind’s benefactors should be amusing people.",
+      "attribution": "Saul Bellow, chapter 1, opening sentence, p. 1 in the linked edition",
+      "source": {
+        "label": "Penguin Modern Classics, publisher’s edition sample",
+        "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188850/9780141188850-sample.pdf"
+      },
+      "status": "verified"
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The publication provoked an argument about Allan Bloom, the philosopher behind the central figure. Contemporary reviewers debated the inclusion of gay sexuality and AIDS. The controversy concerns the responsibilities of fictional portraiture as well as the reliability of biographical inferences.",
+        "source": {
+          "label": "Maureen Corrigan, Fresh Air review of Ravelstein, 18 April 2000",
+          "url": "https://freshairarchive.org/segments/saul-bellows-newest-novel-ravelstein"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2000,
+        "firstPublisher": "Viking, New York",
+        "genreForm": "Novel / fictional portrait",
+        "language": "English"
+      },
+      "setting": "Chicago, Paris, and the narrator’s travels",
+      "distinctiveForm": "A novel adopts the intimacy of a memoir while making the portraitist part of the subject. Affection does not remove the problems of selection and exposure.",
+      "themes": [
+        "Friendship and representation",
+        "Desire and privacy",
+        "Mortality and memory"
+      ],
+      "readingNote": "Start with Chick’s remarks about humor and public importance. As the portrait accumulates, distinguish what he has witnessed from what he confidently explains. Ask how a promise to remember another person becomes a claim on that person’s privacy.",
+      "quotationKind": "passage",
+      "quotationContext": "Chick starts his portrait by considering the relationship between public importance and humor. That question frames the extravagant, vulnerable friend he wants to remember.",
+      "quotationStatus": "Verified against the linked published text or a source reproducing the identified passage; no pagination is inferred across editions.",
+      "suggestedTags": [
+        "Novel / fictional portrait",
+        "Friendship and representation",
+        "Desire and privacy",
+        "Mortality and memory"
+      ],
+      "sources": [
+        {
+          "label": "Maureen Corrigan, Fresh Air review of Ravelstein, 18 April 2000",
+          "url": "https://freshairarchive.org/segments/saul-bellows-newest-novel-ravelstein"
+        },
+        {
+          "label": "Penguin Modern Classics, publisher’s edition sample",
+          "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188850/9780141188850-sample.pdf"
         }
       ]
     }
