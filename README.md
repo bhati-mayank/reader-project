@@ -13,6 +13,7 @@ This version removes native npm dependencies (`better-sqlite3` and `bcrypt`) so 
 
 ```bash
 npm ci
+npm run setup:local
 npm start
 ```
 
@@ -62,6 +63,10 @@ The included database is intentionally not shipped; startup seeds a clean demo c
 Copy `.env.example` to `.env` in the project directory and restart Reader after changes. Set `APP_URL` to the exact browser origin, including the port when applicable. Use the same hostname throughout the flow. Keep `.env` outside version control and use your local environment or deployment secret settings for credentials.
 
 ### Local email/password demo
+
+Run `npm run setup:local` before the first start. It creates an ignored `.env`, enables verification links on the local screen, binds the server to localhost, and generates a persistent session secret. It preserves an existing `.env`. Restart Reader after changing configuration, and open **http://localhost:3000** consistently.
+
+After signup, choose **Open local verification link**, confirm the email on that page, and then log in. For an existing unverified account, log in with its existing password to obtain the local verification link, or use **Resend verification email**. Local mode does not send an email; real delivery requires the SMTP configuration below.
 
 Set `DEV_AUTH_LINKS=true` and leave SMTP credentials blank. Use `APP_URL=http://localhost:3000` and open that address on the machine running the app. Reader returns a development link after signup or a reset request. It only returns links for loopback requests to the configured loopback origin, and setting this flag binds the app to localhost by default. Keep this flag disabled on shared and deployed instances.
 

@@ -5,6 +5,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
+    "setup:local": "node scripts/setup-local.cjs",
     "seed": "node db/seed.js",
     "test:recommend": "node db/test-recommend.js",
     "test": "node db/check.js",
