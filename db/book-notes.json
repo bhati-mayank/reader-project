@@ -22371,10 +22371,10 @@
     "notes": [
       {
         "label": "First published in 1961",
-        "text": "Includes “Stranger in the Village,” alongside essays on American race relations and writers.",
+        "text": "Includes “Nobody Knows My Name: A Letter from the South” and “Faulkner and Desegregation,” alongside essays on writers, race, and life abroad.",
         "source": {
-          "label": "Library of America, Collected Essays",
-          "url": "https://www.loa.org/books/121-collected-essays/"
+          "label": "Penguin Random House Higher Education, contents of Nobody Knows My Name",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679744733"
         }
       },
       {
@@ -22398,7 +22398,7 @@
         "language": "English"
       },
       "setting": "The United States and Europe, including the American South and Switzerland",
-      "creationStory": "Includes “Stranger in the Village,” alongside essays on American race relations and writers.",
+      "creationStory": "Includes “Nobody Knows My Name: A Letter from the South” and “Faulkner and Desegregation,” alongside essays on writers, race, and life abroad.",
       "distinctiveForm": "Baldwin’s second essay collection deepens his inquiries into American identity, artistic responsibility, and life abroad.",
       "themes": [
         "Race and belonging",
@@ -22406,15 +22406,13 @@
         "History",
         "Artistic responsibility"
       ],
-      "reception": "First published in 1961. Includes “Stranger in the Village,” alongside essays on American race relations and writers.",
+      "reception": "First published in 1961. Includes “Nobody Knows My Name: A Letter from the South” and “Faulkner and Desegregation,” alongside essays on writers, race, and life abroad.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
-      "whyItMatters": "Baldwin’s second essay collection deepens his inquiries into American identity, artistic responsibility, and life abroad. Includes “Stranger in the Village,” alongside essays on American race relations and writers.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "whyItMatters": "Baldwin’s second essay collection brings the demands of literary work into contact with the urgency of racial justice. His portraits of other writers ask what an artist owes to history and to other people.",
+      "readingNote": "Read “Nobody Knows My Name: A Letter from the South” alongside “Faulkner and Desegregation.” Notice when Baldwin moves from describing a place to challenging the reader’s willingness to wait for change.",
       "quotationKind": "passage",
-      "quotationCandidate": "The suggested essay is a locator only; no page-specific quotation was supplied.",
-      "quotationContext": "The suggested essay is a locator only; no page-specific quotation was supplied.",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "quotationContext": "Baldwin challenges both the South’s claim to know Black Americans and the North’s claim to have liberated them. The sentence asks what freedom demands beyond either regional self-image.",
+      "quotationStatus": "Verified against the linked published excerpt; located by essay, story, or opening passage rather than edition-dependent page numbers.",
       "suggestedTags": [
         "Essay collection",
         "Race and belonging",
@@ -22434,6 +22432,14 @@
         {
           "label": "Morgan State University, A Century of James Baldwin",
           "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        },
+        {
+          "label": "Library of America, passage from “Nobody Knows My Name”",
+          "url": "https://www.loa.org/writers/233-james-baldwin/"
+        },
+        {
+          "label": "Penguin Random House Higher Education, contents of Nobody Knows My Name",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679744733"
         }
       ],
       "sections": [
@@ -22456,6 +22462,14 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "Human freedom is a complex, difficult—and private—thing.",
+      "attribution": "James Baldwin, “Nobody Knows My Name: A Letter from the South,” concluding paragraphs",
+      "source": {
+        "label": "Library of America, passage from “Nobody Knows My Name”",
+        "url": "https://www.loa.org/writers/233-james-baldwin/"
+      }
     }
   },
   "The Fire Next Time": {
@@ -22793,12 +22807,10 @@
       "reception": "First published in 1972. Includes Baldwin’s recollections of Malcolm X, Martin Luther King Jr., and the movement’s changing conditions.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "A personal and political reckoning with racial violence, memory, and the aftermath of the civil-rights era. Includes Baldwin’s recollections of Malcolm X, Martin Luther King Jr., and the movement’s changing conditions.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Follow the opening movement from the scrap of velvet to Baldwin’s memories of his father. The narrator repeatedly questions his own recollections; keep that uncertainty in mind when private memory and public history begin to overlap.",
       "quotationKind": "passage",
-      "quotationCandidate": "The dossier recommends the opening; no precise quotation or edition locator is supplied.",
-      "quotationContext": "The dossier recommends the opening; no precise quotation or edition locator is supplied.",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "quotationContext": "The adult narrator recalls mistaking the word “idea” for the black velvet his mother was holding. His warning about memory comes before the book’s larger political recollections.",
+      "quotationStatus": "Verified against the linked published excerpt; located by essay, story, or opening passage rather than edition-dependent page numbers.",
       "suggestedTags": [
         "Essay collection",
         "Political memory",
@@ -22818,6 +22830,10 @@
         {
           "label": "Morgan State University, A Century of James Baldwin",
           "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        },
+        {
+          "label": "Penguin Random House, Vintage excerpt (ISBN 9780307275929)",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780307275929"
         }
       ],
       "sections": [
@@ -22840,6 +22856,14 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "Much, much, much has been blotted out, coming back only lately in bewildering and untrustworthy flashes.",
+      "attribution": "James Baldwin, opening childhood recollection, first paragraph",
+      "source": {
+        "label": "Penguin Random House, Vintage excerpt (ISBN 9780307275929)",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780307275929"
+      }
     }
   },
   "If Beale Street Could Talk": {
@@ -22964,6 +22988,14 @@
           "label": "Cornell University Library, James Baldwin guide",
           "url": "https://guides.library.cornell.edu/Baldwin/novels"
         }
+      },
+      {
+        "label": "A teacher took a ten-year-old seriously",
+        "text": "Baldwin remembers a white teacher, Orilla “Bill” Miller, who directed his first play, brought him books, and took him to films and plays. She also talked to him about Spain, Ethiopia, and Nazi Germany. In his account, this early friendship made it impossible simply to hate white people, even as the essay confronts Hollywood’s racial fantasies.",
+        "source": {
+          "label": "Penguin Random House, Vintage excerpt (ISBN 9780307275950)",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780307275950"
+        }
       }
     ],
     "dossier": {
@@ -22985,12 +23017,10 @@
       "reception": "First published in 1976. The essay begins in childhood moviegoing and widens into a critique of Hollywood conventions and racial imagination.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "Personal film criticism and cultural analysis. The essay begins in childhood moviegoing and widens into a critique of Hollywood conventions and racial imagination.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Begin with Joan Crawford’s moving image and the woman Baldwin follows out of a shop. Track the difference between recognizing a face and accepting the racial story a film asks its audience to believe.",
       "quotationKind": "passage",
-      "quotationCandidate": "The dossier suggests the childhood moviegoing opening; it is not a verified quotation.",
-      "quotationContext": "The dossier suggests the childhood moviegoing opening; it is not a verified quotation.",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "quotationContext": "Remembering Joan Crawford on screen, Baldwin examines the child spectator’s desires before turning to the racial divisions that shape identification.",
+      "quotationStatus": "Verified against the linked published excerpt; located by essay, story, or opening passage rather than edition-dependent page numbers.",
       "suggestedTags": [
         "Book-length essay",
         "Film and representation",
@@ -23010,6 +23040,10 @@
         {
           "label": "Morgan State University, A Century of James Baldwin",
           "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        },
+        {
+          "label": "Penguin Random House, Vintage excerpt (ISBN 9780307275950)",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780307275950"
         }
       ],
       "sections": [
@@ -23032,6 +23066,14 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "A child is far too self-centered to relate to any dilemma which does not, somehow, relate to him— to his own evolving dilemma.",
+      "attribution": "James Baldwin, section One, “Congo Square,” opening recollection of Dance, Fools, Dance",
+      "source": {
+        "label": "Penguin Random House, Vintage excerpt (ISBN 9780307275950)",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780307275950"
+      }
     }
   },
   "Just Above My Head": {
@@ -23455,7 +23497,7 @@
       "setting": "Ontario communities and other settings",
       "distinctiveForm": "The title story distributes knowledge among children, neighbours and caregivers. Its mystery moves into the ordinary work of care, where knowing something may create an obligation to act.",
       "reception": "Winner of the 1998 Giller Prize, the first of Munro’s two wins.",
-      "readingNote": "Read the opening inventory and discovery closely. Reconsider why those objects are described once the story changes perspective.",
+      "readingNote": "In the title story, follow the changing ownership of knowledge: who sees an object, hears a claim, or has to decide what to do. In “Jakarta,” notice how the women’s apparently private refuge still leaves them measuring themselves against other people.",
       "suggestedTags": [
         "Short story collection",
         "Knowledge and obligation",
@@ -23470,10 +23512,23 @@
         {
           "label": "The Giller Prize, Munro’s two winning collections",
           "url": "https://gillerprize.ca/celebrating-women-authors-who-have-won-the-scotiabank-giller-prize/"
+        },
+        {
+          "label": "ReadingGroupGuides, publisher-supplied excerpt from The Love of a Good Woman",
+          "url": "https://www.readinggroupguides.com/reviews/the-love-of-a-good-woman/excerpt"
         }
       ],
-      "quotationTarget": "“The Love of a Good Woman,” the museum display and the boys’ discovery.",
-      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+      "quotationStatus": "Verified against the linked published excerpt; located by essay, story, or opening passage rather than edition-dependent page numbers.",
+      "quotationKind": "passage",
+      "quotationContext": "This passage comes from “Jakarta,” rather than the title story. The women choose a beach refuge away from the other mothers, whose habits they scrutinize."
+    },
+    "quote": {
+      "text": "Kath and Sonje have a place of their own on the beach, behind some large logs.",
+      "attribution": "Alice Munro, “Jakarta,” opening sentence",
+      "source": {
+        "label": "ReadingGroupGuides, publisher-supplied excerpt from The Love of a Good Woman",
+        "url": "https://www.readinggroupguides.com/reviews/the-love-of-a-good-woman/excerpt"
+      }
     }
   },
   "Hateship, Friendship, Courtship, Loveship, Marriage": {
@@ -23491,7 +23546,7 @@
       "setting": "Small-town Ontario, western Canada, and other settings",
       "distinctiveForm": "Munro lets cruel intentions and unexpected outcomes coexist. The title story’s letters give several characters incompatible ideas of what is about to happen.",
       "reception": "Sarah Polley adapted “The Bear Came Over the Mountain” as Away from Her, which premiered in 2006.",
-      "readingNote": "Start with the title story and then read “The Bear Came Over the Mountain.” Compare the weight a promise carries in each.",
+      "readingNote": "In the title story, attend to the cost and transport of furniture, the buying of clothes, and the effort of travel. These practical decisions give Johanna a presence beyond the story others invent for her. Compare the handling of promises in “The Bear Came Over the Mountain.”",
       "suggestedTags": [
         "Short story collection",
         "Desire and deception",
@@ -23506,10 +23561,15 @@
         {
           "label": "Associated Press, Alice Munro obituary",
           "url": "https://apnews.com/article/f2311484b33c450ab16331aef6548631"
+        },
+        {
+          "label": "Penguin Random House, Vintage title-story excerpt (ISBN 9780375727436)",
+          "url": "https://prhcomics.com/book/?isbn=9780375727436"
         }
       ],
-      "quotationTarget": "The title story’s forged correspondence, or the opening of “The Bear Came Over the Mountain.”",
-      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+      "quotationStatus": "Verified against the linked published excerpt; located by essay, story, or opening passage rather than edition-dependent page numbers.",
+      "quotationKind": "passage",
+      "quotationContext": "The description appears while Johanna arranges to ship furniture. The station agent’s condescension colours the scene before we learn why she is travelling."
     },
     "notes": [
       {
@@ -23520,7 +23580,15 @@
           "url": "https://www.penguin.co.uk/books/356759/hateship-friendship-courtship-loveship-marriage-by-alice-munro/9780099422747"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "Her teeth were crowded to the front of her mouth as if they were ready for an argument.",
+      "attribution": "Alice Munro, title story, opening railway-station scene",
+      "source": {
+        "label": "Penguin Random House, Vintage title-story excerpt (ISBN 9780375727436)",
+        "url": "https://prhcomics.com/book/?isbn=9780375727436"
+      }
+    }
   },
   "The View from Castle Rock": {
     "synopsis": "Munro follows her paternal ancestors from Scotland toward Canada and later generations into the places she knew growing up. Family records provide some of the starting points for imagined lives.",
@@ -23537,7 +23605,7 @@
       "setting": "The Scottish Borders, the Atlantic crossing, and Ontario",
       "distinctiveForm": "The book moves from genealogical materials and migration stories toward memories closer to Munro’s own experience. Gaps in the record are part of what the book asks readers to notice.",
       "reception": "First published in 2006. Its treatment of life writing is discussed in the Cambridge Companion.",
-      "readingNote": "Begin with “No Advantages.” Notice when the narrator can point to a record and when she has to imagine a conversation or motive.",
+      "readingNote": "Read the foreword before “No Advantages.” Compare the official description of the valley with the letters and recollections that give its people individual voices. Notice when Munro names a document and when she begins imagining beyond it.",
       "suggestedTags": [
         "Linked stories / family-history fiction",
         "Migration and inheritance",
@@ -23552,10 +23620,15 @@
         {
           "label": "Cambridge Companion to Alice Munro",
           "url": "https://www.cambridge.org/core/books/cambridge-companion-to-alice-munro/294C9ABE6B5B3DB7D2D0AC07899FDEE2"
+        },
+        {
+          "label": "Penguin Random House Canada, Foreword excerpt",
+          "url": "https://www.penguinrandomhouse.ca/books/118624/the-view-from-castle-rock-by-alice-munro/9781551992716/excerpt"
         }
       ],
-      "quotationTarget": "“No Advantages,” the opening treatment of the Laidlaw family and the Scottish Borders.",
-      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+      "quotationStatus": "Verified against the linked published excerpt; located by essay, story, or opening passage rather than edition-dependent page numbers.",
+      "quotationKind": "passage",
+      "quotationContext": "The phrase describes the Ettrick Valley where Munro’s Laidlaw ancestors lived. An official assessment of a place sits beside the unusually abundant personal records its inhabitants left."
     },
     "notes": [
       {
@@ -23566,7 +23639,15 @@
           "url": "https://www.penguinrandomhouse.ca/books/118624/the-view-from-castle-rock-by-alice-munro/9781551992716/excerpt"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "the Statistical Account of Scotland (1799) describes as having no advantages.",
+      "attribution": "Alice Munro, Foreword, opening paragraph (sentence fragment)",
+      "source": {
+        "label": "Penguin Random House Canada, Foreword excerpt",
+        "url": "https://www.penguinrandomhouse.ca/books/118624/the-view-from-castle-rock-by-alice-munro/9781551992716/excerpt"
+      }
+    }
   },
   "Too Much Happiness": {
     "synopsis": "The title story follows the Russian mathematician and writer Sofia Kovalevskaya in nineteenth-century Europe. The other stories approach family, sexuality, aging, and sudden violence from widely different settings.",
@@ -23583,7 +23664,7 @@
       "setting": "Canada and nineteenth-century Europe",
       "distinctiveForm": "The historically grounded title story extends Munro’s attention to the private costs of public ambition. Its larger geographical range sits alongside intimate contemporary narratives.",
       "reception": "Published in 2009, four years before the Nobel Prize and before Munro’s final collection, Dear Life.",
-      "readingNote": "Read the title story after a contemporary story such as “Dimensions.” Notice how differently the constraints on each central character are made visible.",
+      "readingNote": "In “Wenlock Edge,” watch the narrator revise her own claims about harmlessness, taste, and independence. Then compare how education opens possibilities, while dependence on other people restricts them, in the historical title story.",
       "suggestedTags": [
         "Short story collection",
         "Intellectual independence",
@@ -23594,10 +23675,15 @@
         {
           "label": "Cambridge Companion to Alice Munro, Canadian editions",
           "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-alice-munro/bibliography/4913092EC77AE41BFEB70972CF0005BB"
+        },
+        {
+          "label": "Penguin Random House Canada, “Wenlock Edge” excerpt",
+          "url": "https://www.penguinrandomhouse.ca/books/391967/too-much-happiness-by-alice-munro/9780143171720/excerpt"
         }
       ],
-      "quotationTarget": "“Too Much Happiness,” the early portrait of Kovalevskaya and the demands of an academic career.",
-      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+      "quotationStatus": "Verified against the linked published excerpt; located by essay, story, or opening passage rather than edition-dependent page numbers.",
+      "quotationKind": "passage",
+      "quotationContext": "The student narrator has just recalled the unkind nickname she gave her mother’s cousin. The small retreat from innocence prepares us to question how she tells her own story."
     },
     "notes": [
       {
@@ -23608,7 +23694,15 @@
           "url": "https://tnq.ca/story/on-the-probability-of-happiness/"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "I had a mean tongue. But I believed I meant no harm. Hardly any harm.",
+      "attribution": "Alice Munro, “Wenlock Edge,” opening paragraphs",
+      "source": {
+        "label": "Penguin Random House Canada, “Wenlock Edge” excerpt",
+        "url": "https://www.penguinrandomhouse.ca/books/391967/too-much-happiness-by-alice-munro/9780143171720/excerpt"
+      }
+    }
   },
   "Something I’ve Been Meaning to Tell You": {
     "synopsis": "Thirteen stories follow sisters, mothers, daughters, friends, and former partners reckoning with shared histories. Confidences and withheld remarks can carry consequences long after the moment for speaking has passed.",

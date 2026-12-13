@@ -6268,6 +6268,14 @@
           "label": "Library of Congress, The Good Gray Poet",
           "url": "https://www.loc.gov/exhibits/whitman/goodgraypoet.html"
         }
+      },
+      {
+        "kind": "Elderberry wine with Oscar Wilde",
+        "text": "When Oscar Wilde visited Whitman in Camden on 18 January 1882, Whitman offered him his sister-in-law’s homemade elderberry wine. They talked for two hours. The Whitman Archive records a second visit that May: the flamboyant young visitor’s admiration became an ongoing literary connection rather than a single celebrity encounter.",
+        "source": {
+          "label": "The Walt Whitman Archive, Oscar Wilde encyclopedia entry",
+          "url": "https://whitmanarchive.org/item/encyclopedia_entry72"
+        }
       }
     ]
   },
@@ -6653,6 +6661,14 @@
         "source": {
           "label": "The night job and the six-week novel",
           "url": "https://www.penguinrandomhouse.com/books/48374/as-i-lay-dying-by-william-faulkner-introduction-by-jesmyn-ward/readers-guide/"
+        }
+      },
+      {
+        "kind": "The postmaster who would not put his book down",
+        "text": "In September 1924, a postal inspector sent Faulkner a catalogue of complaints about his work at the University, Mississippi, post office. It accused him of reading instead of serving customers, writing a book on duty, playing golf during office hours, and discarding mail. These are the inspector’s charges, preserved in a letter later printed by The New Yorker; the document makes his literary day job sound like a running battle with the public.",
+        "source": {
+          "label": "The New Yorker, “The Postmaster,” reproducing the inspector’s 1924 letter",
+          "url": "https://www.newyorker.com/magazine/1970/11/21/the-postmaster"
         }
       }
     ]

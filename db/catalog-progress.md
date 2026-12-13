@@ -1,19 +1,20 @@
 # Catalog editorial coverage
 
-This tracker counts the catalog loaded from `catalog-phase-one.json` through `catalog-phase-eight.json`. Book notes match either a title or a `Title (Author)` key. A sourced quote counts only when it has quote text and a source URL. An author profile counts when a catalog author has a supplemental `author-notes.json` entry. Generic book descriptions are the seed descriptions that begin with reusable placeholder language.
+This tracker counts the catalog loaded from `catalog-phase-one.json` through `catalog-phase-eight.json`, plus the starter titles in `seed.js`. Coverage uses `book-editorial.js`: author-qualified keys take priority, and curly title apostrophes also match straight-apostrophe note keys. A sourced quote counts only when it has quote text and a source URL; that structural count does not certify textual verification. An author profile counts when a catalog author has a supplemental `author-notes.json` entry. Generic book descriptions are the seed descriptions that begin with reusable placeholder language.
 
 ## Current coverage
 
-Updated after the user-supplied Gass and Coover dossiers, 11 December 2026:
+Updated 13 December 2026 from a fresh in-memory seed of the current source files. These are reproducible source-catalog counts, not an inspection or modification of the personal database:
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 660 / 660 phase entries | 0 generic |
-| Book synopsis records | 678 / 678 live database entries | 0 missing |
-| Sourced book quotations | 218 / 678 live database entries | 460 missing |
-| Supplemental author profiles | 443 / 443 live database authors | 0 missing |
+| Specific seed descriptions | 786 / 786 phase entries | 0 generic |
+| Book synopsis records | 800 / 800 seeded entries | 0 missing |
+| Sourced book quotations | 361 / 800 seeded entries | 439 missing |
+| Supplemental author profiles | 443 / 443 seeded authors | 0 missing |
+| North American sourced quotations | 189 / 211 seeded entries | 22 missing |
 
-The eight phase files contain 660 entries, 638 distinct titles, and 431 authors. The live database contains 678 books, 656 distinct titles, and 443 authors; it also has 18 legacy starter titles absent from the phase files. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations.
+The eight phase files contain 786 entries, 763 distinct titles, and 435 authors. A fresh seed contains 800 books, 777 distinct titles, and 443 authors. North America has 211 books by 38 authors. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations. Of the 189 North American entries counted as sourced, 31 retain `quote.status: "attributed"`; these need stronger textual or edition-level verification. Earlier batch counts below are historical snapshots.
 
 ## Completed batches
 
@@ -877,6 +878,15 @@ The eight phase files contain 660 entries, 638 distinct titles, and 431 authors.
 - A database-to-source reconciliation found 18 legacy starter titles present in the live catalog but absent from the eight phase files. All 18 are included in the quotation handoff; their synopsis and author life-note records were already present.
 - The user will add the remaining quotations. The live catalog now has 668 books; 450 entries lack a sourced quotation. The existing quote checklist predates the ten user-dossier additions, and no quotation was invented or filled from memory.
 
+### North American quality pass — Baldwin and Munro passages, 13 December 2026
+
+- Verified the UI handoff against Git history: the six listed UI/test files were already committed and pushed in `93b4ddf`, after `c37b372`. Preserved the modified nested checkout.
+- Added seven short, source-checked passages: Baldwin’s *Nobody Knows My Name*, *No Name in the Street*, and *The Devil Finds Work*; Munro’s *The Love of a Good Woman*, *Hateship, Friendship, Courtship, Loveship, Marriage*, *The View from Castle Rock*, and *Too Much Happiness*. Each has an author, essay/story/opening locator, source link, and contextual note. Identified the Munro excerpts as “Jakarta,” the title story, the foreword, and “Wenlock Edge,” respectively.
+- Replaced pending quotation directions on those seven pages and supplied specific reading notes. Corrected the false placement of “Stranger in the Village” under *Nobody Knows My Name* in both editorial notes and phase-two seed content; it belongs to *Notes of a Native Son*.
+- Added sourced stories about Baldwin’s teacher Orilla “Bill” Miller, Whitman’s elderberry-wine visit with Oscar Wilde, and the postal inspector’s charges against Faulkner. Kept the inspector’s accusations explicitly attributed to the document.
+- Re-ran recommendation, schema, and all six account/session tests with in-memory or temporary databases. Checked all seven book detail API responses and both author profiles against a freshly seeded in-memory server. Rendered the Baldwin passage and checked keyboard activation, Escape dismissal, and click toggling on the cover. Existing desktop/320px browser checks are recorded in the prior handoff; this batch did not alter UI code.
+- Recalculated coverage with the actual lookup helper and the starter catalog included: seven fewer quotation gaps overall and in North America. The remaining North American source-link gaps are Le Guin’s *A Wizard of Earthsea*, Chandler’s *The Big Sleep*, three Baldwin books, two Munro collections, and fifteen Carson books. Separately, 31 existing North American excerpts remain marked “attributed,” so source-link coverage must not be presented as verified-passage coverage.
+
 ## Editorial rules
 
 - Keep summaries spoiler-free and specific to the work.
@@ -887,4 +897,4 @@ The eight phase files contain 660 entries, 638 distinct titles, and 431 authors.
 
 ## Next batch
 
-The eight phase files contain 660 entries and 431 authors; the live database contains 678 books and 443 authors, including 18 legacy starter titles outside those phase files. Descriptions and supplemental profiles are present for the phase catalog, and the legacy titles have existing specific synopses and life notes. Quotation sourcing is handed off for the user's own completion; 460 live catalog entries still lack a sourced excerpt. Do not invent text or infer a translator from the author. Keep unverified quote fields explicitly pending. The regional and niche Indian section remains deferred as requested.
+Continue the North American quality pass with the 22 missing source-linked excerpts and the 31 explicitly attributed excerpts that still need stronger verification. Use published text and locators, especially for Carson’s translations and multi-work volumes; do not infer a translator or original author from a catalog grouping. Then enrich remaining North American authors using the next user-supplied dossiers, researching worthwhile major works beyond them. Use temporary or in-memory databases for verification and commit only the relevant source files. The regional and niche Indian section remains deferred as requested.
