@@ -12,7 +12,7 @@ function upsert(table, idColumn, userId, id, delta) {
     ON CONFLICT(user_id, ${idColumn})
     DO UPDATE SET score = score + ?
   `,
-  ).run(userId, id, 1.0 + delta, delta);
+  ).run(userId, id, delta, delta);
 }
 
 function recordFeedback(userId, bookId, rating, reasonType, reasonValueId) {

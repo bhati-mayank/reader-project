@@ -3828,15 +3828,15 @@
             .filter((item) => ids.includes(item.id))
             .map((item) => item.name);
 
-        const genres = match(options.genres, selections.genreIds);
+        const genres = match(book.genres || [], selections.genreIds);
 
-        const moods = match(options.moods, selections.moodIds);
+        const moods = match(book.moods || [], selections.moodIds);
 
         const author = selections.authorIds.includes(
-          options.authors.find((author) => author.name === book.author)?.id,
+          book.author?.id,
         );
 
-        return [...genres, ...moods, ...(author ? [book.author] : [])].slice(
+        return [...genres, ...moods, ...(author ? [book.author.name] : [])].slice(
           0,
           4,
         );
@@ -3934,7 +3934,13 @@
 
         $("#recommendation").innerHTML = details;
 
-        const reasons = bookReasons(book);
+        let reasons = [];
+        try {
+          const bookDetails = await api(`/api/book/${book.id}`);
+          reasons = bookReasons(bookDetails);
+        } catch {
+          // Keep the recommendation and fallback explanation if details are unavailable.
+        }
 
         $("#chips").innerHTML = reasons
           .map((reason) => `<span class="chip">${escapeHtml(reason)}</span>`)
