@@ -2281,6 +2281,13 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: "Something went wrong." });
 });
 
-app.listen(PORT, process.env.HOST || (process.env.DEV_AUTH_LINKS === "true" && !IS_PRODUCTION ? "localhost" : "0.0.0.0"), () =>
-  console.log(`Server running on http://localhost:${PORT}`),
-);
+app.listen(PORT, process.env.HOST || (process.env.DEV_AUTH_LINKS === "true" && !IS_PRODUCTION ? "localhost" : "0.0.0.0"), error => {
+  if (error) {
+    console.error(error.code === "EADDRINUSE"
+      ? `Reader could not start: port ${PORT} is already in use. Stop the Reader process using that port, then run npm start again.`
+      : `Reader could not start: ${error.message}`);
+    process.exitCode = 1;
+    return;
+  }
+  console.log(`Server running on http://localhost:${PORT}`);
+});
