@@ -269,6 +269,14 @@
           "label": "Penguin introduction, quoted correspondence",
           "url": "https://ormistonhorizonacademy.co.uk/admin/wp-content/uploads/sites/19/2023/02/The-Grapes-of-Wrath-by-John-Steinbeck.pdf#page=27"
         }
+      },
+      {
+        "label": "The people behind the westward road",
+        "text": "Steinbeck visited the federal Arvin/Weedpatch camp with manager Tom Collins while reporting on migrant labor in 1936. Collins’s reports, now held by the National Archives, record wages, illnesses, conversations, and camp administration. They place the novel beside a working archive of displacement and labor; the Joad family remains fictional.",
+        "source": {
+          "label": "National Archives, Archival Vintages for The Grapes of Wrath",
+          "url": "https://www.archives.gov/publications/prologue/2008/winter/grapes.html"
+        }
       }
     ],
     "dossier": {
@@ -292,6 +300,10 @@
         {
           "label": "Penguin introduction, quoted correspondence",
           "url": "https://ormistonhorizonacademy.co.uk/admin/wp-content/uploads/sites/19/2023/02/The-Grapes-of-Wrath-by-John-Steinbeck.pdf#page=27"
+        },
+        {
+          "label": "National Archives, Archival Vintages for The Grapes of Wrath",
+          "url": "https://www.archives.gov/publications/prologue/2008/winter/grapes.html"
         }
       ]
     }
@@ -1776,6 +1788,14 @@
           "label": "National Endowment for the Arts, Beloved",
           "url": "https://www.arts.gov/initiatives/nea-big-read/beloved"
         }
+      },
+      {
+        "label": "Freedom across a dangerous border",
+        "text": "The main present is Cincinnati in 1873, with returns to enslavement in Kentucky before the Civil War. Those earlier journeys took place under laws that allowed the pursuit and recapture of people who had escaped into free states. Reaching Ohio therefore did not provide the security a modern map might suggest.",
+        "source": {
+          "label": "National Archives, fugitive-slave laws and the 1850 Act",
+          "url": "https://www.archives.gov/education/lessons/fugitive-slaves.html"
+        }
       }
     ],
     "dossier": {
@@ -1810,6 +1830,14 @@
         {
           "label": "National Endowment for the Arts, Beloved",
           "url": "https://www.arts.gov/initiatives/nea-big-read/beloved"
+        },
+        {
+          "label": "National Archives, fugitive-slave laws and the 1850 Act",
+          "url": "https://www.archives.gov/education/lessons/fugitive-slaves.html"
+        },
+        {
+          "label": "American Library Association, Beloved historical setting",
+          "url": "https://www.ala.org/sites/default/files/tools/content/pastprograms/storylines/files/beloved.pdf#page=2"
         }
       ]
     }
@@ -2311,8 +2339,7 @@
         "language": "English"
       },
       "setting": "Harlem, New York, in the 1930s",
-      "creationStory": "Baldwin’s first novel draws on Harlem, Black Pentecostal life, and his youth without being straightforward autobiography. Its day-long present widens through memories of John’s family.",
-      "distinctiveForm": "A novel of faith, doubt, family inheritance, shame, hope, and a young person’s search for a voice.",
+      "distinctiveForm": "A day in John’s life opens into extended accounts of family history. Biblical rhythms and interior prayers let the same religious language hold different meanings for different speakers.",
       "themes": [
         "Faith and doubt",
         "Family inheritance",
@@ -2322,12 +2349,10 @@
       "reception": "First published in 1953. Baldwin’s first novel draws on Harlem, Black Pentecostal life, and his youth without being straightforward autobiography. Its day-long present widens through memories of John’s family.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "A novel of faith, doubt, family inheritance, shame, hope, and a young person’s search for a voice. Baldwin’s first novel draws on Harlem, Black Pentecostal life, and his youth without being straightforward autobiography. Its day-long present widens through memories of John’s family.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Track whose memories interrupt John’s birthday. The church’s language can offer expression and impose authority in the same scene; distinguish a character’s prayer from an account the family would accept as fact.",
       "quotationKind": "passage",
-      "quotationCandidate": "The dossier locates the featured passage on pp. 20–21 of the edition represented in the PRH educator guide; pagination varies.",
-      "quotationContext": "The dossier locates the featured passage on pp. 20–21 of the edition represented in the PRH educator guide; pagination varies.",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "See quote attribution and locator below.",
+      "quotationContext": "John looks at his reflection while struggling with inherited ideas about his appearance and worth. The mirror makes the distance between knowing oneself and accepting another person’s judgment visible.",
+      "quotationStatus": "Wording reproduced in the linked PRH educator guide; its page reference is edition-specific.",
       "suggestedTags": [
         "Novel",
         "Faith and doubt",
@@ -2373,7 +2398,7 @@
     "quote": {
       "text": "He stared at his face as though it were, as indeed it soon appeared to be, the face of a stranger",
       "attribution": "Narration",
-      "note": "The dossier locates this passage on pp. 20–21 in the edition represented in the PRH educator guide. Pagination varies by edition.",
+      "note": "The PRH educator guide reproduces the passage with a reference to pp. 20–21 of its cited edition. Page numbers differ across editions.",
       "source": {
         "label": "Penguin Random House educator guide",
         "url": "https://assetbucketpublic.7169.prh.com/9781/101/908/471/sales-assets/9781101908471_Baldwin%20TG%20241213a.pdf"
@@ -2412,8 +2437,7 @@
         "language": "English"
       },
       "setting": "Paris, France",
-      "creationStory": "Baldwin centers a white American narrator, examining sexuality and shame from a different narrative position than his first novel.",
-      "distinctiveForm": "A psychological novel about desire, self-deception, masculinity, belonging, and the cost of refusing intimacy.",
+      "distinctiveForm": "David tells the story retrospectively. His movement between remembered encounters and present explanation makes self-justification part of the narrative form.",
       "themes": [
         "Desire and shame",
         "Exile and belonging",
@@ -2423,10 +2447,9 @@
       "reception": "First published in 1956. Baldwin centers a white American narrator, examining sexuality and shame from a different narrative position than his first novel.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "A psychological novel about desire, self-deception, masculinity, belonging, and the cost of refusing intimacy. Baldwin centers a white American narrator, examining sexuality and shame from a different narrative position than his first novel.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Listen for the distance between David’s description of an encounter and the explanation he supplies afterward. His shame shapes the evidence he gives you, including his account of the people he desires.",
       "quotationKind": "passage",
-      "quotationCandidate": "A short line is available in the publisher synopsis; no edition-specific page locator is supplied.",
-      "quotationContext": "A short line is available in the publisher synopsis; no edition-specific page locator is supplied.",
+      "quotationContext": "Short excerpt in publisher synopsis; no edition page locator supplied.",
       "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
       "quotationStatus": "See quote attribution and locator below.",
       "suggestedTags": [
@@ -2513,8 +2536,7 @@
         "language": "English"
       },
       "setting": "Harlem, Greenwich Village, and France",
-      "creationStory": "Baldwin worked on it for years and completed it in Istanbul. Its shifting focus lets private relationships expose wider social arrangements.",
-      "distinctiveForm": "An ensemble novel about love, race, sexuality, art, grief, and the difficulty of knowing another person.",
+      "distinctiveForm": "The narrative moves among an ensemble rather than giving one character final authority. Shifts of viewpoint expose unequal knowledge within apparently intimate relationships.",
       "themes": [
         "Intimacy and difference",
         "Race and belonging",
@@ -2524,9 +2546,8 @@
       "reception": "First published in 1962. Baldwin worked on it for years and completed it in Istanbul. Its shifting focus lets private relationships expose wider social arrangements.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "An ensemble novel about love, race, sexuality, art, grief, and the difficulty of knowing another person. Baldwin worked on it for years and completed it in Istanbul. Its shifting focus lets private relationships expose wider social arrangements.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Follow who can offer comfort and who expects to receive it. Changes of viewpoint expose differences that an intimate relationship alone cannot resolve.",
       "quotationKind": "passage",
-      "quotationCandidate": "Chicago Public Library lists a short quotation, but does not supply an edition or page locator.",
       "quotationContext": "Chicago Public Library lists a short quotation, but does not supply an edition or page locator.",
       "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
       "quotationStatus": "See quote attribution and locator below.",
@@ -2853,12 +2874,18 @@
     },
     "quote": {
       "text": "All this happened, more or less.",
-      "attribution": "Chapter 1, opening sentence",
+      "attribution": "Kurt Vonnegut, author-narrator, Chapter One, opening sentence",
       "source": {
-        "label": "Library of America, Vonnegut and Slaughterhouse-Five",
-        "url": "https://www.loa.org/writers/249-kurt-vonnegut/"
+        "label": "Penguin Random House, Slaughterhouse-Five, Chapter One excerpt",
+        "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780385312080"
       }
-    },
+    ,
+      "status": "verified",
+      "verification": {
+  "basis": "publisher-excerpt",
+  "checked": "2026-12-13",
+  "detail": "Exact opening sentence checked in the linked publisher excerpt; no edition-independent page number is claimed."
+}},
     "notes": [
       {
         "label": "A school furnace, then a letter to the school board",
@@ -2886,6 +2913,10 @@
         {
           "label": "Index on Censorship, Vonnegut’s correspondence",
           "url": "https://journals.sagepub.com/doi/full/10.1177/03064220221085930"
+        },
+        {
+          "label": "Penguin Random House, Slaughterhouse-Five, Chapter One excerpt",
+          "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780385312080"
         }
       ]
     }
@@ -3877,7 +3908,8 @@
         "url": "https://www.newyorker.com/magazine/1978/05/22/the-moons-of-jupiter"
       }
     }
-  },
+  ,
+  "notes": []},
   "Fifth Business": {
     "synopsis": "In Deptford, Ontario, a boy ducks a snowball. It hits Mary Dempster, who gives birth prematurely that night. Decades later, schoolmaster Dunstan Ramsay writes to his headmaster about Mary, her son Paul and the boy who threw it. A slight in the school magazine has given him a reason to explain the life his colleagues missed.",
     "titleNote": {
@@ -4962,7 +4994,8 @@
         "url": "https://blogs.dickinson.edu/everythinginbetween/files/2021/02/Carson-Autobiography-of-Red-Part-1.pdf#page=14"
       }
     }
-  },
+  ,
+  "notes": []},
   "Nox": {
     "synopsis": "Carson remembers her estranged brother Michael through family photographs, letters, scraps and her attempt to translate Catullus’s elegy for his own brother.",
     "cover": {
@@ -21333,13 +21366,20 @@
   "A Farewell to Arms": {
     "synopsis": "Frederic Henry, an American ambulance officer serving in Italy during the First World War, falls in love with British nurse Catherine Barkley. Their plans change with wounds, orders and a retreat that makes even the next night’s lodging uncertain.",
     "quote": {
-      "text": "In the late summer of that year we lived in a house in a village that looked across the river and the plain to the mountains.",
-      "attribution": "Book One, Chapter I, opening sentence",
+      "text": "The world breaks every one and afterward many are strong at the broken places.",
+      "attribution": "Frederic Henry, Book Four, Chapter XXXIV",
       "source": {
-        "label": "Project Gutenberg, 1929 Scribner text",
+        "label": "Project Gutenberg, 1929 Scribner text, Chapter XXXIV",
         "url": "https://www.gutenberg.org/files/75201/75201-h/75201-h.htm"
       }
-    },
+    ,
+      "status": "verified",
+      "context": "Henry’s reflection immediately turns from survival to the world’s indiscriminate killing. The sentence is not an uncomplicated promise that suffering improves everyone.",
+      "verification": {
+  "basis": "edition-transcription",
+  "checked": "2026-12-13",
+  "detail": "Checked against the 1929 Scribner text transcribed by Project Gutenberg; “every one” is two words in this text."
+}},
     "notes": [
       {
         "label": "The ending kept changing",
@@ -21388,7 +21428,9 @@
         }
       ],
       "connections": "For Whom the Bell Tolls gives more room to the people around its central American volunteer and to the ways they remember the war."
-    }
+    ,
+      "quotationContext": "Henry’s reflection immediately turns from survival to the world’s indiscriminate killing. The sentence is not an uncomplicated promise that suffering improves everyone.",
+      "quotationStatus": "Checked against the 1929 Scribner text transcribed by Project Gutenberg; “every one” is two words in this text."}
   },
   "For Whom the Bell Tolls": {
     "synopsis": "Robert Jordan, an American volunteer fighting for the Spanish Republic, joins a guerrilla band before a planned offensive. Over a few days in the mountains he must earn the band’s trust and weigh his orders against what they will cost the people helping him.",
@@ -22200,7 +22242,7 @@
     },
     "synopsis": "Aspiring playwright Oscar Crease believes a film has appropriated his play, while other lawsuits and arguments spread through his family and associates. Gaddis uses the litigation to examine copyright, ownership, legal language, bureaucracy, and the absurdity of a society in which almost every conflict becomes a case.",
     "titleNote": {
-      "text": "The title draws on the legal expression 'a frolic of his own,' used in tort law to describe an employee's independent venture outside the scope of employment. The phrase fits a novel preoccupied with responsibility, liability, and legal interpretation. The legal doctrine of 'frolic and detour' is useful context; verify the exact legal source before storing an extended explanation.",
+      "text": "The title draws on the legal expression ‘a frolic of his own’: an employee’s personal venture outside the scope of employment. That distinction between acting for oneself and acting for another fits the novel’s arguments about responsibility and liability.",
       "source": {
         "label": "Cornell Legal Information Institute, frolic and detour",
         "url": "https://www.law.cornell.edu/wex/frolic_and_detour"
@@ -22213,10 +22255,10 @@
       },
       {
         "label": "A second National Book Award",
-        "text": "A Frolic of His Own was Gaddis’s second National Book Award winner for Fiction, after J R.",
+        "text": "Winner of the 1994 National Book Award for Fiction, Gaddis’s second after J R won in 1976.",
         "source": {
-          "label": "National Book Foundation, William Gaddis",
-          "url": "https://www.nationalbook.org/people/william-gaddis/"
+          "label": "National Book Foundation, 1994 Fiction winner",
+          "url": "https://www.nationalbook.org/books/a-frolic-of-his-own/"
         }
       },
       {
@@ -22232,7 +22274,7 @@
         "genreForm": "Comic novel; legal satire; postmodern fiction",
         "language": "English"
       },
-      "titleOrigin": "The title uses the legal expression 'a frolic of his own,' associated with an employee's independent venture outside the scope of employment. The related doctrine of 'frolic and detour' should be checked against a legal reference before expanding the explanation.",
+      "titleOrigin": "The title uses a legal expression for an employee’s personal venture outside the scope of employment. The related distinction between a frolic and a detour concerns when an employer may be responsible for an employee’s conduct.",
       "creationStory": "Gaddis builds the novel around legal disputes and the way institutions turn human conflict into elaborate textual argument. The fictional play and alleged film appropriation extend his recurring concerns with originality and ownership.",
       "centralConflict": "Playwright Oscar Crease alleges that a film appropriated his work; family litigation and arguments multiply around the claim.",
       "distinctiveForm": "Conventional narrative collides with legal documents, judicial opinions, and dense argument. Comedy comes from ordinary motives meeting the machinery of law.",
@@ -22244,7 +22286,6 @@
         "Artistic originality",
         "Institutional absurdity"
       ],
-      "reception": "A Frolic of His Own was Gaddis’s second National Book Award winner for Fiction. The supplied dossier gives conflicting award years, 1994 and 1995.",
       "connections": "The novel's concern with artistic appropriation and ownership can be read alongside The Recognitions. Both ask who defines authenticity and who profits from a work; in A Frolic of His Own those questions move into copyright law and litigation.",
       "whyItMatters": "The novel makes the legal system a subject of comedy and serious criticism, asking how law can protect rights while multiplying complexity, expense, and absurdity.",
       "readingNote": "Use Oscar’s claim about the film as an anchor when other disputes enter the story. When a legal document interrupts the narrative, ask how it changes the account of what someone made, owns, or owes.",
@@ -22261,9 +22302,9 @@
       "databaseFields": {
         "publication_year": "1994",
         "publisher_first_edition": "Poseidon Press",
-        "title_origin": "Legal phrase 'a frolic of his own'; verify legal etymology",
+        "title_origin": "Legal expression for a personal venture outside the scope of employment",
         "central_conflict": "Playwright alleges film appropriated his work; family litigation",
-        "award": "Dossier conflict: 1994 in narrative; 1995 in database-ready table; verify against cited award record",
+        "award": "National Book Award for Fiction, 1994",
         "themes": "Copyright; legal bureaucracy; ownership; originality; family"
       },
       "sources": [
@@ -22274,6 +22315,10 @@
         {
           "label": "National Book Foundation, William Gaddis",
           "url": "https://www.nationalbook.org/people/william-gaddis/"
+        },
+        {
+          "label": "National Book Foundation, 1994 Fiction winner",
+          "url": "https://www.nationalbook.org/books/a-frolic-of-his-own/"
         }
       ]
     }
@@ -22680,9 +22725,9 @@
     "notes": [
       {
         "label": "WESAC and computing culture",
-        "text": "The novel's central computer system is not merely futuristic. The dossier connects its treatment of computerised knowledge to real 1950s–60s experiments in humanities computing, including IBM-supported work and computational concordances.",
+        "text": "David Lawrence Shepard’s study reads the novel’s computer-assisted treatment of sacred texts beside real experiments in humanities computing and computational concordances. This is a scholarly interpretation of the novel’s technological setting, rather than evidence that its fictional computer existed.",
         "source": {
-          "label": "University of California eScholarship, Re-placing the Founder's Scrolls",
+          "label": "David Lawrence Shepard, Parsing Fiction, chapter on Giles Goat-Boy",
           "url": "https://escholarship.org/content/qt85x154gw/qt85x154gw.pdf"
         }
       },
@@ -22690,7 +22735,7 @@
         "label": "The Founder's Scrolls and the Dead Sea Scrolls",
         "text": "A scholarly study identifies the novel's fictional recovery and analysis of sacred scrolls as an engagement with the then-recent Dead Sea Scrolls discoveries and computer-assisted scholarship surrounding them.",
         "source": {
-          "label": "University of California eScholarship, Re-placing the Founder's Scrolls",
+          "label": "David Lawrence Shepard, Parsing Fiction, chapter on Giles Goat-Boy",
           "url": "https://escholarship.org/content/qt85x154gw/qt85x154gw.pdf"
         }
       },
@@ -22759,7 +22804,7 @@
       },
       "sources": [
         {
-          "label": "University of California eScholarship, Re-placing the Founder's Scrolls",
+          "label": "David Lawrence Shepard, Parsing Fiction, chapter on Giles Goat-Boy",
           "url": "https://escholarship.org/content/qt85x154gw/qt85x154gw.pdf"
         },
         {
@@ -22972,7 +23017,6 @@
         "Heroism",
         "Creative renewal"
       ],
-      "reception": "Chimera won the 1973 National Book Award for Fiction, shared with John Edward Williams's Augustus.",
       "connections": "The book links Scheherazade and The Arabian Nights with Greek heroic myth. Its genie resembles a middle-aged American writer from the future, a playful self-representation that makes authorship part of the story.",
       "whyItMatters": "The linked myths turn the storyteller's need to keep an audience listening into a figure for the writer's need to keep readers engaged and renew inherited stories.",
       "readingNote": "Start with the storyteller in “Dunyazadiad.” In the Greek-myth sections that follow, compare what each storyteller needs from their audience.",
@@ -23066,9 +23110,8 @@
         "Perception",
         "Modernism"
       ],
-      "quotationCandidate": "The path took Henry Pimber past the slag across the meadow creek where his only hornbeam hardened slowly",
       "quotationContext": "The Sprachsalz excerpt follows Henry Pimber. Its string of sounds and place names conveys his loneliness. Page 63 refers to the edition used by Sprachsalz.",
-      "quotationStatus": "Sourced in the dossier; check pagination against the edition displayed.",
+      "quotationStatus": "Source-linked passage; attribution and textual location are recorded with the quotation. Pagination depends on the edition.",
       "sources": [
         {
           "label": "Sprachsalz, William H. Gass text excerpt",
@@ -23119,9 +23162,8 @@
         "Perception",
         "Place"
       ],
-      "quotationCandidate": "I want to rise so high that when I shit I won’t miss anybody.",
       "quotationContext": "A character speaks this line in the title story. Gass identifies it as the character’s line in his 1977 Paris Review interview.",
-      "quotationStatus": "The dossier attributes the line to the title story via the interview. It supplies no page for a named book edition.",
+      "quotationStatus": "Source-linked passage; attribution and textual location are recorded with the quotation. Pagination depends on the edition.",
       "sources": [
         {
           "label": "The Paris Review, The Art of Fiction No. 65: William Gass",
@@ -23226,14 +23268,10 @@
       },
       {
         "label": "Same title, different novel",
-        "text": "This is William H. Gass's 1995 novel, distinct from Ernesto Sábato's 1948 novel also titled The Tunnel."
-      },
-      {
-        "label": "Gass reads his own novel",
-        "text": "In 2005, Gass recorded the audiobook himself. Washington University preserves the 46-disc master set alongside drafts, outlines, and layout instructions.",
+        "text": "This is William H. Gass's 1995 novel, distinct from Ernesto Sábato's 1948 novel also titled The Tunnel.",
         "source": {
-          "label": "Washington University Libraries, The Soul Inside the Sentence",
-          "url": "https://digitalexhibits.library.wustl.edu/s/gass/page/home"
+          "label": "Washington University, The Tunnel, publication history",
+          "url": "https://digitalexhibits.library.washu.edu/s/gass/page/fiction-the-tunnel"
         }
       }
     ],
@@ -23254,9 +23292,8 @@
         "Self-deception",
         "Language"
       ],
-      "quotationCandidate": "What I have to tell you is as long as life, but I shall run as swiftly",
-      "quotationContext": "The dossier reproduces only the opening clause from the publisher-authorized preview.",
-      "quotationStatus": "Sourced in the dossier; page varies by edition.",
+      "quotationContext": "This excerpt stops before the end of the opening sentence.",
+      "quotationStatus": "Source-linked passage; attribution and textual location are recorded with the quotation. Pagination depends on the edition.",
       "sources": [
         {
           "label": "Everand, The Tunnel preview",
@@ -23265,6 +23302,10 @@
         {
           "label": "Washington University digital exhibition, William H. Gass",
           "url": "https://digitalexhibits.library.wustl.edu/s/gass/page/home"
+        },
+        {
+          "label": "Instituto Cervantes, Sábato bibliography, El túnel (1948)",
+          "url": "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/budapest_ernesto_sabato_1.htm"
         }
       ],
       "creationStory": "Gass began the novel in the mid-1960s and worked on it for nearly three decades. Washington University’s archive holds drafts, layout instructions and the master recordings of his 2005 audiobook.",
@@ -23274,16 +23315,23 @@
     }
   },
   "Cartesian Sonata and Other Novellas": {
-    "quote": {"text": "How much bitten skin does a man collect in his life? Let’s see.", "attribution": "Opening of the published excerpt", "source": {"label": "The Green Lantern Press, “Something from ‘Cartesian Sonata’”", "url": "https://greenlanternpress.wordpress.com/2009/02/16/something-from-cartesian-sonata/"}, "note": "The excerpt source does not give a page in the 1998 collection."},
+    "quote": {"text": "What is this art but the art of appearance? I make bright falsehoods to blind the eye.", "attribution": "William H. Gass, the author-narrator in “Cartesian Sonata,” “The Writing on the Wall”", "source": {"label": "Everand, published ebook preview of Cartesian Sonata", "url": "https://www.everand.com/book/769549863/Cartesian-Sonata-And-Other-Novellas"},
+      "status": "verified",
+      "context": "An intrusive narrator exposes how he invents and revises Ella. The claim concerns the manufacture of a fictional appearance, not a biographical confession by Gass.",
+      "verification": {
+  "basis": "published-edition-preview",
+  "checked": "2026-12-13",
+  "detail": "Wording and section heading checked in the linked ebook preview. No page number is inferred for the 1998 edition."
+}},
     "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/225478-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL701139M"}},
-    "synopsis": "Four novellas—'The Clairvoyant,' 'Bed and Breakfast,' 'Emma Enters a Sentence of Elizabeth Bishop's,' and 'The Master of Secret Revenges'—explore consciousness, language, and the strange systems people make to explain themselves.",
+    "synopsis": "Four novellas follow a clairvoyant woman and the people trying to explain her, a traveling accountant drawn into a house full of possessions, a young woman absorbed in Elizabeth Bishop’s poetry, and a man cultivating private revenge. Philosophical questions become bodily habits, rooms, objects, and voices that will not stay under their narrator’s control.",
     "notes": [
       {
         "label": "A novella with a much earlier life",
-        "text": "“The Clairvoyant” appeared as a short story in 1964, more than three decades before this collection. Gass’s papers preserve both early typescripts and revisions from the 1990s.",
+        "text": "Material first published as “The Clairvoyant” in 1964 was revised into the title novella, “Cartesian Sonata.” In the 1998 collection, “The Clairvoyant” is an internal section, not the title of one of the four novellas. The others are “Bed and Breakfast,” “Emma Enters a Sentence of Elizabeth Bishop’s,” and “The Master of Secret Revenges.”",
         "source": {
-          "label": "Washington University Libraries, The Soul Inside the Sentence",
-          "url": "https://digitalexhibits.library.wustl.edu/s/gass/page/home"
+          "label": "Knopf edition record and contents, Google Books",
+          "url": "https://books.google.com/books?id=ga5aAAAAMAAJ"
         }
       }
     ],
@@ -23303,9 +23351,8 @@
         "Revenge",
         "Art"
       ],
-      "quotationCandidate": "How much bitten skin does a man collect in his life? Let's see.",
-      "quotationContext": "The Green Lantern Press labels the excerpt as from “Cartesian Sonata.” The dossier supplies no page or unambiguous mapping to a novella title in the 1998 volume.",
-      "quotationStatus": "Sourced in the dossier; verify against the chosen edition before attaching a page.",
+      "quotationContext": "An intrusive narrator exposes how he invents and revises Ella. The claim concerns the manufacture of a fictional appearance, not a biographical confession by Gass.",
+      "quotationStatus": "Wording and section heading checked in the linked ebook preview. No page number is inferred for the 1998 edition.",
       "sources": [
         {
           "label": "Green Lantern Press, Something from Cartesian Sonata",
@@ -23314,10 +23361,22 @@
         {
           "label": "Washington University Libraries, The Soul Inside the Sentence",
           "url": "https://digitalexhibits.library.wustl.edu/s/gass/page/home"
+        },
+        {
+          "label": "Knopf edition record and contents, Google Books",
+          "url": "https://books.google.com/books?id=ga5aAAAAMAAJ"
+        },
+        {
+          "label": "Everand, published ebook preview of Cartesian Sonata",
+          "url": "https://www.everand.com/book/769549863/Cartesian-Sonata-And-Other-Novellas"
+        },
+        {
+          "label": "Gass and Michael Silverblatt, 1998 interview on Cartesian Sonata",
+          "url": "https://medium.com/the-william-h-gass-interviews/william-h-gass-interview-with-michael-silverbatt-1998-ab8cdbe33563"
         }
       ],
       "titleOrigin": "The title invokes René Descartes and the divide between mind and matter. The book makes that divide part of domestic and imaginative life.",
-      "creationStory": "Washington University’s exhibition notes that “The Clairvoyant” appeared as a short story in 1964. Gass’s papers preserve early typescripts and revisions from the 1990s.",
+      "creationStory": "The title novella reworks pieces published decades earlier. Its three sections, “The Writing on the Wall,” “The Clairvoyant,” and “I Wish You Wouldn’t,” distribute the story among an intrusive author, Ella, and her husband. These are movements within “Cartesian Sonata,” rather than three additional novellas.",
       "whyItMatters": "The four novellas give philosophical problems a physical and social form through rooms, habits, possessions and relationships.",
       "readingNote": "Try “Emma Enters a Sentence of Elizabeth Bishop’s” for a concentrated example of how the collection connects literature and lived experience."
     }
@@ -23350,7 +23409,11 @@
       {
         "label": "Publication and award",
         "text": "Published by G. P. Putnam's Sons in 1966; won the 1966 William Faulkner Foundation Award for Best First Novel."
-      }
+      ,
+        "source": {
+  "label": "Grove Atlantic, original publication and award",
+  "url": "https://groveatlantic.com/book/the-origin-of-the-brunists/"
+}}
     ],
     "dossier": {
       "publication": {
@@ -23427,7 +23490,11 @@
       {
         "label": "Publication",
         "text": "Published by Random House in 1968."
-      }
+      ,
+        "source": {
+  "label": "Brown University, Robert Coover bibliography",
+  "url": "https://literaryarts.brown.edu/people/robert-coover"
+}}
     ],
     "dossier": {
       "publication": {
@@ -23490,8 +23557,12 @@
     "notes": [
       {
         "label": "Publication and recognition",
-        "text": "Published by E. P. Dutton in 1969. The dossier notes a Clifton Fadiman Award in 2006."
-      }
+        "text": "First published by E. P. Dutton in 1969; received the Clifton Fadiman Medal in 2006."
+      ,
+        "source": {
+  "label": "Grove Atlantic, original publication and Fadiman Medal",
+  "url": "https://groveatlantic.com/book/pricksongs-descants/"
+}}
     ],
     "dossier": {
       "publication": {
@@ -23508,7 +23579,7 @@
         "Narrative form",
         "Everyday life"
       ],
-      "reception": "The dossier records a Clifton Fadiman Award in 2006.",
+      "reception": "The collection received the Clifton Fadiman Medal in 2006, decades after its first publication in 1969.",
       "quotationContext": "An unanswered call unsettles the babysitter in one of the story’s shifting versions of the evening.",
       "quotationStatus": "Contiguous wording checked in Cathy Lynn Preston’s Contemporary Legend article, p. 109. Replaced the editorially elided composite from p. 221 with a continuous excerpt from the second passage.",
       "sources": [
@@ -23519,6 +23590,14 @@
         {
           "label": "Cathy Lynn Preston, Babysitting and the Man Upstairs (1999)",
           "url": "https://scholarworks.iu.edu/journals/index.php/cl/article/download/34939/38132"
+        },
+        {
+          "label": "Brown University, Coover honors and selected books",
+          "url": "https://literaryarts.brown.edu/people/robert-coover"
+        },
+        {
+          "label": "Grove Atlantic, Pricksongs & Descants, Fadiman Medal",
+          "url": "https://groveatlantic.com/book/pricksongs-descants/"
         }
       ],
       "titleOrigin": "A descant is a melody set above a principal tune. The title’s musical language and bawdy double edge suit stories that vary familiar narrative patterns.",
@@ -23562,7 +23641,19 @@
       },
       {
         "label": "Publication",
-        "text": "Published by Viking in 1977."
+        "text": "Published by Viking in 1977.",
+        "source": {
+          "label": "Brown University, Robert Coover bibliography",
+          "url": "https://literaryarts.brown.edu/people/robert-coover"
+        }
+      },
+      {
+        "label": "History and the invented public spectacle",
+        "text": "Julius and Ethel Rosenberg were executed at Sing Sing Prison in Ossining on 19 June 1953. Coover relocates the execution to a fantastic Times Square spectacle. His Nixon’s private thoughts and encounters belong to the satire; they are not recovered testimony about the historical vice president.",
+        "source": {
+          "label": "Federal Judicial Center, The Rosenberg Trial",
+          "url": "https://www.fjc.gov/sites/default/files/trials/Rosenberg_Trial.pdf#page=13"
+        }
       }
     ],
     "dossier": {
@@ -23594,12 +23685,24 @@
         {
           "label": "Jamie Calhoun, Alluding to Protest (2009)",
           "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=miami1250023062&disposition=inline"
+        },
+        {
+          "label": "National Book Foundation, Robert Coover, 1978 Fiction finalist",
+          "url": "https://www.nationalbook.org/people/robert-coover/"
+        },
+        {
+          "label": "Associated Press, Robert Coover obituary and publication history",
+          "url": "https://apnews.com/article/4436e04ca65643ea91b3eee8e2e465cb"
+        },
+        {
+          "label": "Federal Judicial Center, The Rosenberg Trial",
+          "url": "https://www.fjc.gov/sites/default/files/trials/Rosenberg_Trial.pdf#page=13"
         }
       ],
       "setting": "Early-1950s America, around the Rosenberg case.",
-      "creationStory": "The manuscript took years to find a publisher. The dossier links the delay in part to its provocative treatment of the executions and real political figures.",
+      "creationStory": "Publishers hesitated over the manuscript’s treatment of living public figures, including Richard Nixon and Roy Cohn. The possibility of legal action was part of the publication problem, alongside the novel’s deliberately provocative transformation of political history.",
       "distinctiveForm": "The novel alternates between Nixon’s first-person voice and a third-person account. Its Uncle Sam turns a national emblem into a grotesque character.",
-      "reception": "The Brown University account cited by the dossier records a National Book Award shortlist.",
+      "reception": "Finalist for the 1978 National Book Award for Fiction; the novel was published in 1977.",
       "whyItMatters": "Coover examines how politicians, media and popular symbols turn historical events into national stories.",
       "readingNote": "Knowing the broad outline of the Rosenberg case and the early Cold War gives context for the liberties the satire takes."
     }
@@ -23612,7 +23715,11 @@
       {
         "label": "Publication",
         "text": "Published by Grove Press in 1996; also appeared in Conjunctions 26 that year."
-      }
+      ,
+        "source": {
+  "label": "Conjunctions 26, spring 1996",
+  "url": "https://conjunctions.com/articles/robert-coover-c26/"
+}}
     ],
     "dossier": {
       "publication": {
@@ -23628,9 +23735,8 @@
         "Heroism",
         "Narrative revision"
       ],
-      "quotationCandidate": "He has undertaken this great adventure, not for the supposed reward—but in order to provoke a confrontation with the awful powers of enchantment itself.",
       "quotationContext": "The prince wants to take on enchantment itself, and his ambition changes the familiar rescue story.",
-      "quotationStatus": "Candidate excerpt identified in the dossier; verify exact wording and edition pagination before formal quotation use.",
+      "quotationStatus": "Source-linked passage; attribution and textual location are recorded with the quotation. Pagination depends on the edition.",
       "sources": [
         {
           "label": "Conjunctions 26, Robert Coover’s Briar Rose",
@@ -23680,8 +23786,7 @@
         "language": "English"
       },
       "setting": "Harlem, the United States, and Europe",
-      "creationStory": "The title essay brings together his father’s death, a Harlem riot, and Baldwin’s experience of racism; the collection also includes “Stranger in the Village.”",
-      "distinctiveForm": "A landmark collection joining autobiography, cultural criticism, literary criticism, and political argument.",
+      "distinctiveForm": "Autobiographical essays share the volume with literary criticism and accounts of expatriate life. A personal encounter repeatedly becomes the occasion for testing a public explanation.",
       "themes": [
         "Race and history",
         "Family",
@@ -23691,12 +23796,11 @@
       "reception": "First published in 1955. The title essay brings together his father’s death, a Harlem riot, and Baldwin’s experience of racism; the collection also includes “Stranger in the Village.”",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "A landmark collection joining autobiography, cultural criticism, literary criticism, and political argument. The title essay brings together his father’s death, a Harlem riot, and Baldwin’s experience of racism; the collection also includes “Stranger in the Village.”",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Read “Autobiographical Notes” before the title essay, then compare the private and public occasions for anger. Baldwin’s movement from an incident to an argument is part of the evidence, not a break from it.",
       "quotationKind": "passage",
-      "quotationCandidate": "The dossier suggests “Autobiographical Notes” and the title essay; it supplies no edition-specific locator.",
-      "quotationContext": "The dossier suggests “Autobiographical Notes” and the title essay; it supplies no edition-specific locator.",
+      "quotationContext": "James Baldwin, ‘Autobiographical Notes’",
       "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "quotationStatus": "Source-linked passage; attribution and textual location are recorded with the quotation. Pagination depends on the edition.",
       "suggestedTags": [
         "Essay collection",
         "Race and history",
@@ -23780,7 +23884,6 @@
         "language": "English"
       },
       "setting": "The United States and Europe, including the American South and Switzerland",
-      "creationStory": "Includes “Nobody Knows My Name: A Letter from the South” and “Faulkner and Desegregation,” alongside essays on writers, race, and life abroad.",
       "distinctiveForm": "Baldwin’s second essay collection deepens his inquiries into American identity, artistic responsibility, and life abroad.",
       "themes": [
         "Race and belonging",
@@ -23852,7 +23955,13 @@
         "label": "Library of America, passage from “Nobody Knows My Name”",
         "url": "https://www.loa.org/writers/233-james-baldwin/"
       }
-    }
+    ,
+      "status": "verified",
+      "verification": {
+  "basis": "publisher-reproduction",
+  "checked": "2026-12-13",
+  "detail": "Checked the exact sentence in the Library of America author page’s reproduced passage from the title essay. The general author URL contains the passage itself."
+}}
   },
   "The Fire Next Time": {
     "synopsis": "Two linked essays address a young relative and the nation, joining family counsel to an account of race, religion, and the possibility of change.",
@@ -23894,8 +24003,7 @@
         "language": "English"
       },
       "setting": "The United States, especially Harlem and the South",
-      "creationStory": "“My Dungeon Shook” takes the form of a letter to Baldwin’s nephew; “Down at the Cross” reflects on his religious upbringing and encounters with religious communities.",
-      "distinctiveForm": "A compact work about racial history, Christianity, Black Muslim thought, and the moral choices facing the United States.",
+      "distinctiveForm": "A short letter addressed to Baldwin’s nephew precedes a much longer autobiographical and political essay. Their different addressees give intimacy and public argument different rhythms.",
       "themes": [
         "Race and history",
         "Religion",
@@ -23905,12 +24013,11 @@
       "reception": "First published in 1963. “My Dungeon Shook” takes the form of a letter to Baldwin’s nephew; “Down at the Cross” reflects on his religious upbringing and encounters with religious communities.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "A compact work about racial history, Christianity, Black Muslim thought, and the moral choices facing the United States. “My Dungeon Shook” takes the form of a letter to Baldwin’s nephew; “Down at the Cross” reflects on his religious upbringing and encounters with religious communities.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Read the letter to Baldwin’s nephew before the longer essay. Notice how changing the addressee changes the force of “you,” and how religious language becomes both a resource and an object of criticism.",
       "quotationKind": "passage",
-      "quotationCandidate": "The dossier recommends the opening of “My Dungeon Shook”; no edition-specific page locator is supplied.",
-      "quotationContext": "The dossier recommends the opening of “My Dungeon Shook”; no edition-specific page locator is supplied.",
+      "quotationContext": "James Baldwin, ‘My Dungeon Shook’",
       "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "quotationStatus": "Source-linked passage; attribution and textual location are recorded with the quotation. Pagination depends on the edition.",
       "suggestedTags": [
         "Two linked essays",
         "Race and history",
@@ -23963,7 +24070,7 @@
     }
   },
   "Going to Meet the Man": {
-    "synopsis": "Eight stories follow people negotiating racism, family, sexuality, work, and violence across different moments of Black American life.",
+    "synopsis": "Eight stories move among childhood, music, love, work, and racial violence. A pianist’s brother struggles to hear what his music carries; a white deputy sheriff’s memories expose the intimacy of racist terror. Baldwin enters the lives of both those harmed by discrimination and those who perpetuate it.",
     "notes": [
       {
         "label": "First published in 1965",
@@ -23994,8 +24101,7 @@
         "language": "English"
       },
       "setting": "Black communities in the United States, especially the South and Harlem",
-      "creationStory": "The stories first appeared separately; together they range from family and artistic ambition to the inheritance of racial violence.",
-      "distinctiveForm": "Baldwin’s only short-story collection, including “Sonny’s Blues” and the title story.",
+      "distinctiveForm": "Eight independent stories change narrative distance and perspective. Musical performance, remembered childhood, and a racist officer’s intimate thoughts demand different kinds of listening.",
       "themes": [
         "Race and violence",
         "Family",
@@ -24005,7 +24111,7 @@
       "reception": "First published in 1965. The stories first appeared separately; together they range from family and artistic ambition to the inheritance of racial violence.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "Baldwin’s only short-story collection, including “Sonny’s Blues” and the title story. The stories first appeared separately; together they range from family and artistic ambition to the inheritance of racial violence.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Read “Sonny’s Blues” and the title story as different uses of close perspective. Entering a consciousness does not require accepting its explanations or excusing its violence.",
       "quotationKind": "passage",
       "quotationContext": "The collection opens by fixing a dangerous play space directly across from a family home.",
       "quotationStatus": "Checked against the published excerpt linked here.",
@@ -24028,6 +24134,10 @@
         {
           "label": "Morgan State University, A Century of James Baldwin",
           "url": "https://www.morgan.edu/english/centennial-james-baldwin-celebration/a-century-of-james-baldwin"
+        },
+        {
+          "label": "Penguin, Going to Meet the Man, collection description",
+          "url": "https://www.penguin.co.uk/books/17070/going-to-meet-the-man-by-baldwin-james/9780140184495"
         }
       ],
       "sections": [
@@ -24093,8 +24203,7 @@
         "language": "English"
       },
       "setting": "Harlem, New York, and the world of theater",
-      "creationStory": "Baldwin completed it while living in Turkey. Its actor-narrator connects the public stage to roles people are asked to play in family and society.",
-      "distinctiveForm": "A novel about Black artistic identity, sexuality, memory, love, and performance.",
+      "distinctiveForm": "A physical collapse interrupts an actor’s career and opens a retrospective first-person account. Memory moves between childhood, theater, love, and political experience.",
       "themes": [
         "Art and identity",
         "Race",
@@ -24104,7 +24213,7 @@
       "reception": "First published in 1968. Baldwin completed it while living in Turkey. Its actor-narrator connects the public stage to roles people are asked to play in family and society.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "A novel about Black artistic identity, sexuality, memory, love, and performance. Baldwin completed it while living in Turkey. Its actor-narrator connects the public stage to roles people are asked to play in family and society.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Keep Leo’s public life beside the private memories that follow his collapse. Stage performance and the stories he tells about relationships offer different forms of self-presentation.",
       "quotationKind": "passage",
       "quotationContext": "The first sentence links Leo’s physical emergency to the novel’s investigation of fear and performance.",
       "quotationStatus": "Opening wording checked in Virginia Tufte’s published stylistic study and corroborated by the publicly visible ebook excerpt. Pagination belongs to the cited study.",
@@ -24192,7 +24301,6 @@
         "language": "English"
       },
       "setting": "The United States, including the South, Harlem, and the civil-rights movement",
-      "creationStory": "Includes Baldwin’s recollections of Malcolm X, Martin Luther King Jr., and the movement’s changing conditions.",
       "distinctiveForm": "A personal and political reckoning with racial violence, memory, and the aftermath of the civil-rights era.",
       "themes": [
         "Political memory",
@@ -24294,8 +24402,7 @@
         "language": "English"
       },
       "setting": "Harlem and New York City",
-      "creationStory": "Baldwin centers Tish’s direct voice; the family’s struggle exposes racism in the justice system.",
-      "distinctiveForm": "A love story and family narrative about racial injustice, wrongful accusation, care, and endurance.",
+      "distinctiveForm": "Tish’s first-person narration moves between the family’s present work and the lovers’ shared past. Institutional delay becomes a pressure felt inside an intimate account.",
       "themes": [
         "Love and family",
         "Injustice",
@@ -24305,12 +24412,11 @@
       "reception": "First published in 1974. Baldwin centers Tish’s direct voice; the family’s struggle exposes racism in the justice system.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "A love story and family narrative about racial injustice, wrongful accusation, care, and endurance. Baldwin centers Tish’s direct voice; the family’s struggle exposes racism in the justice system.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Follow what Tish can witness and what the family must discover through other people. Her intimate narration keeps love and practical work in view while institutions try to reduce Fonny to a case.",
       "quotationKind": "passage",
-      "quotationCandidate": "The dossier points to Tish’s opening narration, without an exact quote or edition locator.",
-      "quotationContext": "The dossier points to Tish’s opening narration, without an exact quote or edition locator.",
+      "quotationContext": "James Baldwin, ‘Troubled About My Soul’",
       "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "quotationStatus": "Source-linked passage; attribution and textual location are recorded with the quotation. Pagination depends on the edition.",
       "suggestedTags": [
         "Novel",
         "Love and family",
@@ -24402,7 +24508,6 @@
         "language": "English"
       },
       "setting": "The United States, through moviegoing and film culture",
-      "creationStory": "The essay begins in childhood moviegoing and widens into a critique of Hollywood conventions and racial imagination.",
       "distinctiveForm": "Personal film criticism and cultural analysis.",
       "themes": [
         "Film and representation",
@@ -24504,8 +24609,7 @@
         "language": "English"
       },
       "setting": "Harlem, the United States, and the gospel and touring world",
-      "creationStory": "Baldwin’s final novel gathers recurring concerns into a multigenerational story, with music and a surviving brother’s narration carrying its memories.",
-      "distinctiveForm": "A large family novel about gospel, sexuality, Black artistic life, memory, and grief.",
+      "distinctiveForm": "Hall’s retrospective account of his brother Arthur gathers family memory, music, and conversation. The surviving narrator’s own life remains entangled with the portrait he is making.",
       "themes": [
         "Music and faith",
         "Family",
@@ -24515,7 +24619,7 @@
       "reception": "First published in 1979. Baldwin’s final novel gathers recurring concerns into a multigenerational story, with music and a surviving brother’s narration carrying its memories.",
       "connections": "Across Baldwin’s work, questions of race, intimacy, faith, family, artistic responsibility, and American history return in different forms and voices.",
       "whyItMatters": "A large family novel about gospel, sexuality, Black artistic life, memory, and grief. Baldwin’s final novel gathers recurring concerns into a multigenerational story, with music and a surviving brother’s narration carrying its memories.",
-      "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
+      "readingNote": "Listen to Hall’s voice beside the voices he remembers singing. His account of Arthur is also a surviving brother’s attempt to locate his own life within a shared history.",
       "quotationKind": "passage",
       "quotationContext": "Hall realizes that his inability to speak about his brother holds the rest of the family inside his grief.",
       "quotationStatus": "Checked against the published excerpt linked here.",
@@ -24942,7 +25046,8 @@
         "url": "https://www.readinggroupguides.com/reviews/the-love-of-a-good-woman/excerpt"
       }
     }
-  },
+  ,
+  "notes": []},
   "Hateship, Friendship, Courtship, Loveship, Marriage": {
     "synopsis": "A practical joke sends a housekeeper into a correspondence and journey she takes seriously. In other stories, aging, desire, and illness put apparently settled relationships under pressure.",
     "cover": {
@@ -25160,7 +25265,8 @@
       },
       "status": "verified"
     }
-  },
+  ,
+  "notes": []},
   "Eros the Bittersweet (Anne Carson)": {
     "synopsis": "Carson reads Sappho, Plato and other Greek writers to ask why desire can feel sweet and painful at once, and why distance makes the beloved more vivid.",
     "cover": {
@@ -25268,7 +25374,8 @@
       },
       "isbn": "9780811213028"
     }
-  },
+  ,
+  "notes": []},
   "Plainwater: Essays and Poetry (Anne Carson)": {
     "synopsis": "Travel, classical inquiry and close observations of bodies and places recur across poems, invented encounters and essays.",
     "cover": {
@@ -25305,7 +25412,8 @@
       },
       "status": "verified"
     }
-  },
+  ,
+  "notes": []},
   "Men in the Off Hours (Anne Carson)": {
     "synopsis": "Poems, epitaphs and script-like pieces bring private moments into contact with historical figures and literary voices.",
     "cover": {
@@ -25495,7 +25603,8 @@
       },
       "status": "verified"
     }
-  },
+  ,
+  "notes": []},
   "Red Doc> (Anne Carson)": {
     "synopsis": "Geryon and Herakles return under changed names, older and carrying different histories. Their travels bring friendship, war trauma and aging into the earlier myth’s orbit.",
     "cover": {
@@ -25615,7 +25724,8 @@
       },
       "status": "verified"
     }
-  },
+  ,
+  "notes": []},
   "Antigonick (Anne Carson)": {
     "synopsis": "Sophocles’s Antigone defies a decree withholding burial from her brother. Carson’s version makes the timing and the physical act of reading part of the conflict.",
     "cover": {
@@ -25844,7 +25954,8 @@
       },
       "status": "verified"
     }
-  },
+  ,
+  "notes": []},
   "Grief Lessons: Four Plays by Euripides (Anne Carson)": {
     "synopsis": "Four plays bring families and communities under extreme pressure: Herakles, Hekabe, Hippolytos and Alkestis.",
     "cover": {
@@ -26032,7 +26143,8 @@
       },
       "status": "verified"
     }
-  },
+  ,
+  "notes": []},
   "Antigone (Anne Carson)": {
     "synopsis": "Antigone challenges a ruler’s order that her brother remain unburied. The dispute forces the city and its ruling family to confront the reach of public authority.",
     "cover": {
@@ -26093,7 +26205,8 @@
       },
       "status": "verified"
     }
-  },
+  ,
+  "notes": []},
   "Bakkhai (Anne Carson)": {
     "synopsis": "Dionysos returns to Thebes, where its young ruler Pentheus resists the god’s followers and their rites. The confrontation draws the city into a struggle over whose authority counts.",
     "cover": {
@@ -26149,7 +26262,8 @@
       },
       "status": "verified"
     }
-  },
+  ,
+  "notes": []},
   "Norma Jeane Baker of Troy (Anne Carson)": {
     "synopsis": "Helen of Troy and Marilyn Monroe are brought together through stories told about their beauty, credibility and public lives.",
     "cover": {
@@ -26279,7 +26393,8 @@
       },
       "status": "verified"
     }
-  },
+  ,
+  "notes": []},
   "The Fire-Dwellers (Margaret Laurence)": {
     "synopsis": "Stacey MacAindra, Rachel Cameron’s sister, lives in Vancouver with her husband and children. Family work and fears about the world beyond the house press on her at once.",
     "cover": {
@@ -30631,6 +30746,14 @@
           "label": "Public radio, Roth on writing The Plot Against America",
           "url": "https://www.ideastream.org/news/2004-09-23/roth-rewrites-history-with-a-plot-against-america"
         }
+      },
+      {
+        "label": "Where the alternate history begins",
+        "text": "Lindbergh’s election is Roth’s invention. In the actual 1940 presidential election, Franklin D. Roosevelt defeated Republican Wendell Willkie. The novel builds its imagined administration out of real American antisemitism and isolationist politics, but its policies and the experiences of Roth’s fictionalized family are not a record of events that occurred.",
+        "source": {
+          "label": "National Archives, 1940 Electoral College results",
+          "url": "https://www.archives.gov/electoral-college/1940"
+        }
       }
     ],
     "dossier": {
@@ -30651,6 +30774,10 @@
         {
           "label": "Public radio, Roth on writing The Plot Against America",
           "url": "https://www.ideastream.org/news/2004-09-23/roth-rewrites-history-with-a-plot-against-america"
+        },
+        {
+          "label": "National Archives, 1940 Electoral College results",
+          "url": "https://www.archives.gov/electoral-college/1940"
         }
       ]
     }
@@ -32998,7 +33125,7 @@
     }
   },
   "The Unvanquished (William Faulkner)": {
-    "synopsis": "Bayard Sartoris recalls growing up during the Civil War beside Ringo, an enslaved boy of his own age. Their grandmother’s resourceful dealings with armies turn survival into a series of improbable ventures. As the boys grow, family legends about courage become harder to reconcile with the violence and unequal freedoms around them.",
+    "synopsis": "Bayard Sartoris recalls growing up during the Civil War beside Ringo, an enslaved boy of his own age. Bayard’s grandmother’s resourceful dealings with armies turn survival into a series of improbable ventures. As the boys grow, family legends about courage become harder to reconcile with the violence and unequal freedoms around them.",
     "quote": {
       "text": "it went further than just having been learned",
       "attribution": "William Faulkner, “An Odor of Verbena”; Bayard reflecting on moral knowledge",
@@ -33311,17 +33438,17 @@
     "notes": [
       {
         "label": "Behind the work",
-        "text": "The supplement’s title page dates it 1865–6 and identifies it as material arriving after Drum-Taps had gone to press. It is presented here as a historically separate publication, while the notes acknowledge its later place inside Leaves of Grass.",
+        "text": "The title page dates the supplement 1865–6, but a separate title page does not make it an independently issued volume. Whitman bound its eighteen poems with the second issue of Drum-Taps. Its distinct title and arrangement justify a separate reading entry here; much of the material later entered Leaves of Grass.",
         "source": {
-          "label": "Walt Whitman Archive, Drum-Taps and Sequel to Drum-Taps (1865–66), page images and transcription",
-          "url": "https://whitmanarchive.org/item/ppp.01865"
+          "label": "Library of Congress, Poet of the Nation: Two Laments",
+          "url": "https://www.loc.gov/exhibits/whitman/poetofthenation.html"
         }
       }
     ],
     "dossier": {
       "publication": {
         "firstPublication": "1865–1866",
-        "genreForm": "Poetry collection",
+        "genreForm": "Separately titled poetry supplement, issued with Drum-Taps",
         "language": "English"
       },
       "setting": "The United States at the end of the Civil War and after Lincoln’s assassination",
@@ -33345,6 +33472,14 @@
         {
           "label": "Walt Whitman Archive, Drum-Taps and Sequel to Drum-Taps (1865–66), page images and transcription",
           "url": "https://whitmanarchive.org/item/ppp.01865"
+        },
+        {
+          "label": "Library of Congress, Poet of the Nation: Two Laments",
+          "url": "https://www.loc.gov/exhibits/whitman/poetofthenation.html"
+        },
+        {
+          "label": "Morgan Library, first edition, second issue, with Sequel",
+          "url": "https://www.themorgan.org/printed-books/165007"
         }
       ]
     }
@@ -33373,6 +33508,14 @@
         "source": {
           "label": "Project Gutenberg, Complete Prose Works (1892 text)",
           "url": "https://www.gutenberg.org/cache/epub/8813/pg8813-images.html"
+        }
+      },
+      {
+        "label": "A democracy still being reconstructed",
+        "text": "The 1871 pamphlet belongs to Reconstruction after the Civil War, not to an already settled national reconciliation. Whitman asks what democratic institutions can achieve without a corresponding culture. His expansive ideal has to be read alongside the racial exclusions and assumptions that the Whitman Archive documents in his postwar correspondence.",
+        "source": {
+          "label": "University of Iowa Press, Democratic Vistas, historical context",
+          "url": "https://uipress.uiowa.edu/books/democratic-vistas"
         }
       }
     ],
@@ -33403,6 +33546,14 @@
         {
           "label": "Project Gutenberg, Complete Prose Works (1892 text)",
           "url": "https://www.gutenberg.org/cache/epub/8813/pg8813-images.html"
+        },
+        {
+          "label": "University of Iowa Press, Democratic Vistas, historical context",
+          "url": "https://uipress.uiowa.edu/books/democratic-vistas"
+        },
+        {
+          "label": "Whitman Archive, Reconstruction correspondence, 1866–1876",
+          "url": "https://whitmanarchive.org/letters/correspondence/reconstruction"
         }
       ]
     }
@@ -33928,6 +34079,14 @@
           "label": "Ursula K. Le Guin Literary Trust, The Word for World Is Forest",
           "url": "https://www.ursulakleguin.com/the-word-for-world-is-forest"
         }
+      },
+      {
+        "label": "Vietnam behind the imagined occupation",
+        "text": "Le Guin wrote the first version in England in 1968 while opposing the Vietnam War. The logging colony gives that anger a speculative setting: its forest and people are treated as resources for an occupying power. Athshe is an invented world, and its people should not be treated as an ethnographic substitute for the Vietnamese.",
+        "source": {
+          "label": "Bérose, Ursula K. Le Guin and anthropology, discussion of her introduction",
+          "url": "https://www.berose.fr/article4314.html"
+        }
       }
     ],
     "dossier": {
@@ -33961,6 +34120,10 @@
         {
           "label": "LitCharts, The Word for World Is Forest: chapter Two passage and locator",
           "url": "https://www.litcharts.com/lit/the-word-for-world-is-forest/quotes"
+        },
+        {
+          "label": "Bérose, Ursula K. Le Guin and anthropology, discussion of her introduction",
+          "url": "https://www.berose.fr/article4314.html"
         }
       ]
     }

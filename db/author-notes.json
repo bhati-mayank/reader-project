@@ -7859,7 +7859,7 @@
       "sections": [
         {
           "heading": "Further paths through the work",
-          "text": "The fifteen detailed selections include the dossier’s eleven books plus The Unvanquished, The Wild Palms, Collected Stories, and Requiem for a Nun. Further routes include the early Soldiers’ Pay and Mosquitoes, Sartoris and the restored Flags in the Dust, the aviation novel Pylon, Knight’s Gambit, and A Fable. Sartoris (1929) is an abridgment of the manuscript later published as Flags in the Dust (1973); they should not be treated as interchangeable edition titles."
+          "text": "The fifteen detailed selections include eleven central books plus The Unvanquished, The Wild Palms, Collected Stories, and Requiem for a Nun. Further routes include the early Soldiers’ Pay and Mosquitoes, Sartoris and the restored Flags in the Dust, the aviation novel Pylon, Knight’s Gambit, and A Fable. Sartoris (1929) is an abridgment of the manuscript later published as Flags in the Dust (1973); they should not be treated as interchangeable edition titles."
         }
       ],
       "sources": [
@@ -19618,11 +19618,38 @@
           "url": "https://library.washu.edu/spec/gaddis/"
         }
       },
-      {"kind":"Harvard Lampoon editor and president","text":"Gaddis joined the Harvard Lampoon and eventually served as its president. He left Harvard in 1945 after an incident involving a drinking companion and Cambridge police; the university asked him to leave.","source":{"label":"American National Biography, William Gaddis","url":"https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570383269"}},
-      {"kind":"A childhood shaped by separation and boarding school","text":"His parents separated when he was three. He was raised on Long Island by his mother and sent to the Merricourt boarding school in Connecticut at about age five; this context should not be treated as a simple explanation for his fiction.","source":{"label":"Washington University Libraries, William Gaddis Papers","url":"https://library.washu.edu/spec/gaddis/"}},
-      {"kind":"Travel before his first novel","text":"After leaving Harvard, Gaddis travelled and lived in Mexico, Panama, Spain, and France. He returned to New York in 1951 and developed The Recognitions during this period.","source":{"label":"Washington University Libraries, William Gaddis Papers","url":"https://library.washu.edu/spec/gaddis/"}},
-      {"kind":"Work in public relations and industrial writing","text":"Biographical accounts describe Gaddis working in public relations and industrial writing for organizations including Pfizer, Eastman Kodak, IBM, and the U.S. Army. These jobs inform a useful context for his attention to corporate language, without making any single company a direct subject of a novel.","source":{"label":"Washington University Libraries, William Gaddis Papers","url":"https://library.washu.edu/spec/gaddis/"}},
-      {"kind":"Two National Book Awards","text":"Gaddis won the National Book Award for Fiction for J R and again for A Frolic of His Own.","source":{"label":"National Book Foundation, William Gaddis","url":"https://www.nationalbook.org/people/william-gaddis/"}}
+      {
+        "kind": "Harvard Lampoon editor and president",
+        "text": "Gaddis joined the Harvard Lampoon and eventually served as its president. He left Harvard in 1945 after an incident involving a drinking companion and Cambridge police; the university asked him to leave.",
+        "source": {
+          "label": "American National Biography, William Gaddis",
+          "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570383269"
+        }
+      },
+      {
+        "kind": "A childhood shaped by separation and boarding school",
+        "text": "His parents separated when he was three. He was raised on Long Island by his mother and sent to the Merricourt boarding school in Connecticut at about age five; this context should not be treated as a simple explanation for his fiction.",
+        "source": {
+          "label": "Washington University Libraries, William Gaddis Papers",
+          "url": "https://library.washu.edu/spec/gaddis/"
+        }
+      },
+      {
+        "kind": "Travel before his first novel",
+        "text": "After leaving Harvard, Gaddis travelled and lived in Mexico, Panama, Spain, and France. He returned to New York in 1951 and developed The Recognitions during this period.",
+        "source": {
+          "label": "Washington University Libraries, William Gaddis Papers",
+          "url": "https://library.washu.edu/spec/gaddis/"
+        }
+      },
+      {
+        "kind": "Two National Book Awards",
+        "text": "Gaddis won the National Book Award for Fiction for J R and again for A Frolic of His Own.",
+        "source": {
+          "label": "National Book Foundation, William Gaddis",
+          "url": "https://www.nationalbook.org/people/william-gaddis/"
+        }
+      }
     ],
     "dossier": {
       "identity": {
@@ -19685,11 +19712,38 @@
           "url": "https://www.baltimoremagazine.com/section/artsentertainment/john-barth-maryland-novelist-author-passes-away/"
         }
       },
-      {"kind":"Music before literature","text":"Barth initially pursued music and studied briefly at Juilliard before transferring to Johns Hopkins. His musical interests remained relevant to his sense of form, pattern, and composition.","source":{"label":"Johns Hopkins University, Lost & Found in the Funhouse","url":"https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"}},
-      {"kind":"A university library shaped his reading","text":"While at Johns Hopkins, Barth worked in the university's library. He later recalled the importance of discovering large narrative traditions and story cycles, an apt background for a writer drawn to nested tales and frames.","source":{"label":"Johns Hopkins University, Lost & Found in the Funhouse","url":"https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"}},
-      {"kind":"Jack and Jill","text":"Barth was known as Jack and had a twin sister named Jill. The dossier treats this as a biographical detail, not an explanation for recurring doubles and paired identities in his fiction.","source":{"label":"Encyclopedia.com, John Barth","url":"https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/john-barth"}},
-      {"kind":"The Chesapeake landscape","text":"Cambridge and Maryland's Eastern Shore remained important imaginative territory in Barth's later work and became central to his Chesapeake novels.","source":{"label":"Oxford Research Encyclopedia, Barth, John","url":"https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"}},
-      {"kind":"Chimera won the National Book Award","text":"Chimera won the 1973 National Book Award for Fiction, shared with John Edward Williams's Augustus.","source":{"label":"Penguin Random House, John Barth","url":"https://www.penguinrandomhouse.com/authors/1542/john-barth/"}}
+      {
+        "kind": "Music before literature",
+        "text": "Barth initially pursued music and studied briefly at Juilliard before transferring to Johns Hopkins. His musical interests remained relevant to his sense of form, pattern, and composition.",
+        "source": {
+          "label": "Johns Hopkins University, Lost & Found in the Funhouse",
+          "url": "https://exhibits.library.jhu.edu/exhibits/show/lost-and-found-in-the-funhouse/publication"
+        }
+      },
+      {
+        "kind": "Jack and Jill",
+        "text": "Barth was known as Jack and had a twin sister named Jill. The matching names are a biographical detail; they do not establish the source of the doubles and paired identities in his fiction.",
+        "source": {
+          "label": "Encyclopedia.com, John Barth",
+          "url": "https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/john-barth"
+        }
+      },
+      {
+        "kind": "The Chesapeake landscape",
+        "text": "Cambridge and Maryland's Eastern Shore remained important imaginative territory in Barth's later work and became central to his Chesapeake novels.",
+        "source": {
+          "label": "Oxford Research Encyclopedia, Barth, John",
+          "url": "https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"
+        }
+      },
+      {
+        "kind": "Chimera won the National Book Award",
+        "text": "Chimera won the 1973 National Book Award for Fiction, shared with John Edward Williams's Augustus.",
+        "source": {
+          "label": "Penguin Random House, John Barth",
+          "url": "https://www.penguinrandomhouse.com/authors/1542/john-barth/"
+        }
+      }
     ],
     "factSources":[
       {"label":"Oxford Research Encyclopedia, Barth, John","url":"https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"},

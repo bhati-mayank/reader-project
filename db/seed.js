@@ -336,6 +336,19 @@ const library = [
         genres: ["Literary Fiction"],
 
         moods: ["Emotional", "Dark"],
+
+        content: {
+          atmosphere: "Grieving, indignant, resilient",
+          pacing: "A westward journey interrupted by chapters that widen the social view",
+          difficulty: "Moderate; dialect and shifts between family story and social panorama",
+          length: "Long novel",
+        },
+
+        themes: [
+          { theme: "Displacement and labor", description: "The Joads’ journey connects the loss of a farm with a market that needs cheap, movable workers." },
+          { theme: "Family and solidarity", description: "Care must widen beyond the household when many families face the same pressures." },
+          { theme: "Ownership and responsibility", description: "Banks and growers act through systems that make individual accountability difficult to locate." },
+        ],
       },
     ],
   },
@@ -357,6 +370,19 @@ const library = [
         genres: ["Literary Fiction"],
 
         moods: ["Emotional", "Cozy"],
+
+        content: {
+          atmosphere: "Glittering, restless, elegiac",
+          pacing: "A measured social portrait that tightens into a rapid final movement",
+          difficulty: "Approachable to moderate; irony and the narrator’s judgments reward attention",
+          length: "Short novel",
+        },
+
+        themes: [
+          { theme: "Wealth and belonging", description: "Gatsby can buy a mansion and a crowd without securing the status he wants." },
+          { theme: "Memory and desire", description: "An imagined recovery of the past directs Gatsby’s plans for the present." },
+          { theme: "Narration and judgment", description: "Nick’s claim to reserve judgment sits uneasily beside the portraits he gives his readers." },
+        ],
       },
     ],
   },

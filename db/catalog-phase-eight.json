@@ -80,8 +80,6 @@
           ],
           "content": {
             "about": "Ishmael can move from a description of a tool to a sermon, a play scene or a dispute with a book he has read. Each form gives him another way of questioning what a whale can mean.",
-            "story_behind": "The Smithsonian records a first American printing of 2,915 copies at $1.50 each and lifetime earnings for Melville of $556.37. The museum’s own copy is a much later illustrated edition, evidence of the readership the book acquired after his death.",
-            "historical_context": "New Bedford, Nantucket and the oceans crossed by the Pequod",
             "author_bio": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
             "atmosphere": "Oceanic, comic and ominous.",
             "pacing": "Accumulates through voyages, work scenes and digressions before the chase closes in.",
@@ -110,8 +108,6 @@
           ],
           "content": {
             "about": "The lawyer tells his own story of being baffled. Bartleby’s repeated phrase changes its effect as the lawyer changes the instructions that precede it.",
-            "story_behind": "Readers of Putnam’s first met Bartleby in two installments without Melville’s name attached. Three years later they could find the story under his name in The Piazza Tales.",
-            "historical_context": "A law office on Wall Street in mid-nineteenth-century New York",
             "author_bio": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
             "atmosphere": "Close, dryly comic and increasingly uneasy.",
             "pacing": "Repeated requests move a very small office toward an impasse.",
@@ -140,8 +136,6 @@
           "description": "After months on a whaler, Tommo and Toby leave the ship in the Marquesas. Tommo tries to make sense of the valley where he finds shelter, relying on people whose intentions his seafaring companions have taught him to fear.",
           "content": {
             "about": "It reads in the first person and borrows from Melville’s voyage, while the narrator’s predictions and uncertainties give it the movement of a romance.",
-            "story_behind": "Richard Tobias Greene, the man behind Toby, resurfaced after the book came out. The revised American edition includes “The Story of Toby,” extending a book about an uncertain disappearance with new testimony.",
-            "historical_context": "Nuku Hiva in the Marquesas Islands",
             "author_bio": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
             "atmosphere": "Sensuous, curious and full of apprehension.",
             "pacing": "Rest, observation and movement through the valley alternate with anxious questions about escape.",
@@ -170,8 +164,6 @@
           "description": "American captain Amasa Delano boards a stalled Spanish ship to offer help. Its captain, Benito Cereno, keeps close to an enslaved attendant named Babo. Delano tries to make the scene fit his assumptions about who can speak, give orders and plan a course of action.",
           "content": {
             "about": "A point of view that seems hospitable at first limits much of what the reader can know. The shift to documentary prose changes the terms on which the scene can be understood.",
-            "story_behind": "Amasa Delano’s 1817 narrative included papers about the seizure of the Spanish ship Tryal. Melville changed the year, people’s names and details of the encounter, then made the language of the depositions part of the fiction.",
-            "historical_context": "Off the coast of Chile, late eighteenth century",
             "author_bio": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
             "atmosphere": "Hushed, watchful and claustrophobic.",
             "pacing": "One prolonged boarding builds suspense, followed by a change into documentary prose.",
@@ -200,8 +192,6 @@
           "description": "Billy Budd is transferred from a merchant ship to a British warship. The crew takes to him, but an accusation puts his fate in the hands of officers afraid of anything that might look like a challenge to discipline.",
           "content": {
             "about": "Melville’s draft grew in several stages and he left it unprepared for publication. The text’s shifts in emphasis sometimes look different as you move between editions.",
-            "story_behind": "The papers remained in the family after Melville’s death. His granddaughter shared them with Raymond Weaver in 1919, and readers first saw a transcription in 1924. The improvised storage kept an unfinished book in reach of a later generation.",
-            "historical_context": "A British naval vessel in 1797, in the shadow of recent mutinies",
             "author_bio": "Melville worked as a clerk and teacher before sailing from New Bedford on the whaler Acushnet. Typee made his name. He later wrote novels, stories and poems that ranged from a Wall Street office to the decks of a British warship, and spent nineteen years as a New York customs inspector.",
             "atmosphere": "Clear-eyed, severe and occasionally tender.",
             "pacing": "A portrait of the sailor gives way to a fast crisis and its formal aftermath.",
@@ -247,13 +237,12 @@
           ],
           "content": {
             "about": "After giving birth in Puritan Boston, Hester Prynne must wear a scarlet A in public. She earns a living with her needle and raises her daughter Pearl under the town’s gaze, while people bound to her by secrets contend with the private costs of her punishment.",
-            "story_behind": "The Custom-House sketch drew complaints about Hawthorne’s portraits of his former colleagues. In the second-edition preface he joked that the response could hardly have been worse if he had burned the building down.",
-            "historical_context": "Seventeenth-century Boston, framed by a nineteenth-century Salem Custom House sketch",
             "author_bio": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
-            "atmosphere": "Public scenes on a scaffold punctuate the story, and the meanings people attach to a single embroidered letter change as Hester’s place in the town changes.",
-            "pacing": "Read the Custom-House sketch for its mixture of bureaucratic satire and storytelling. When the crowd first sees Hester, pay attention to how quickly it disagrees about the punishment.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Severe, watchful, morally unsettled",
+            "pacing": "Measured; public confrontations punctuate reflection",
+            "length": "Medium-length novel"
+          ,
+            "difficulty": "Moderate to demanding; nineteenth-century syntax"},
           "themes": [
             {
               "theme": "Public shame and private responsibility",
@@ -276,13 +265,12 @@
           ],
           "content": {
             "about": "Hepzibah Pyncheon opens a little shop in her family’s decaying house and hopes the income will support her household. Her young cousin Phoebe and a lodger named Holgrave bring new company, while the property’s disputed history bears down on the people still living there.",
-            "story_behind": "Caroline Emmerton bought and restored Salem’s Turner–Ingersoll Mansion, which is associated with the novel. Admission fees supported her settlement program, which provided educational and social services to immigrant families. A Gothic literary landmark helped fund a neighborhood institution.",
-            "historical_context": "A Massachusetts town modeled in part on Salem, with roots in a seventeenth-century property dispute",
             "author_bio": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
-            "atmosphere": "A family portrait, an old story about a curse and the new medium of daguerreotype photography offer different ways to see the same family.",
-            "pacing": "Watch for who can afford to stay idle and who has to take in money at the shop counter. The house’s social rank depends on everyday work the family would prefer to leave invisible.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Gloomy, gently comic, expectant",
+            "pacing": "Deliberate; household routines precede sharper confrontations",
+            "length": "Medium-length novel"
+          ,
+            "difficulty": "Moderate; long descriptive and reflective passages"},
           "themes": [
             {
               "theme": "Inherited property",
@@ -306,13 +294,12 @@
           ],
           "content": {
             "about": "An essay about an old Concord parsonage opens a collection in which a Salem villager goes into the forest at dusk, a physician raises a daughter among poisonous plants and an inventor tries to make an object of pure beauty. The stories let desires for knowledge and improvement reach disturbing extremes.",
-            "story_behind": "Melville reviewed the collection in 1850 under the guise of a Virginian visiting Vermont. His own copy still bears a piece of seaweed gathered at Salem, which he attached inside the front cover as a play on Hawthorne’s title.",
-            "historical_context": "Concord, Salem, an imagined Padua and other places shaped by each story’s experiment",
-            "atmosphere": "The collection moves between local sketches, historical tales and fables about art or science. Concrete details such as Faith’s ribbons leave room for incompatible readings.",
-            "pacing": "Read ‘Young Goodman Brown’ beside ‘Rappaccini’s Daughter.’ Both contain a man certain he can interpret a woman’s actions, and both reward checking what he actually saw.",
+            "atmosphere": "Uncanny, meditative, darkly playful",
+            "pacing": "Self-contained tales and sketches; varied tempos",
             "author_bio": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
-            "length": "Varies by edition."
-          },
+            "length": "Substantial story and sketch collection"
+          ,
+            "difficulty": "Moderate; allegory and period syntax"},
           "themes": [
             {
               "theme": "Moral certainty",
@@ -336,13 +323,12 @@
           ],
           "content": {
             "about": "Poet Miles Coverdale joins a farming commune where people hope to live and work on equal terms. His fascination with the reformer Hollingsworth, the outspoken Zenobia and the guarded Priscilla turns the commune into a study in what happens when other people’s lives become raw material for a spectator.",
-            "story_behind": "Hawthorne briefly joined Brook Farm in 1841. In a letter he complained that he could not bear being a cow’s chambermaid. The work of keeping the real commune alive gave his fictional reformers something to contend with besides one another.",
-            "historical_context": "A fictional rural Massachusetts commune and a nearby city",
-            "atmosphere": "Coverdale narrates in retrospect. His habit of watching from a distance makes his own intrusions and guesses part of the story.",
-            "pacing": "Separate what Coverdale actually hears from what he decides it means. He becomes most revealing when he insists he is only observing.",
+            "atmosphere": "Idealistic, suspicious, increasingly uneasy",
+            "pacing": "Measured observation interrupted by personal crises",
             "author_bio": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
-            "length": "Varies by edition."
-          },
+            "length": "Medium-length novel"
+          ,
+            "difficulty": "Moderate; an unreliable, reflective narrator"},
           "themes": [
             {
               "theme": "The limits of reform",
@@ -365,13 +351,12 @@
           ],
           "content": {
             "about": "In the Berkshire hills, college student Eustace Bright tells a group of children six Greek myths. Medusa, King Midas and the old couple with the miraculous pitcher belong to the tales, while the children listening supply questions, objections and requests for the next story.",
-            "story_behind": "Hawthorne dated the preface at Lenox, Massachusetts, in July 1851. He describes the summer work as a pleasure and makes a point of letting the tales range as far as their subjects will carry them, even with young listeners in view.",
-            "historical_context": "The Berkshires and the worlds of six Greek myths",
-            "atmosphere": "Hawthorne sets each myth inside a loosely connected episode about an audience. The first edition includes illustrations designed by Hammatt Billings and engraved by William Jay Baker.",
-            "pacing": "Read the Berkshire scenes along with the tales. Eustace’s audience gives him someone to amuse and occasionally someone to answer back.",
+            "atmosphere": "Companionable, playful, occasionally frightening",
+            "pacing": "Six myths separated by conversations with their listeners",
             "author_bio": "Nathaniel Hawthorne (1804–1864) was an American novelist and short-story writer. His New England fiction follows people whose private lives collide with the stories their families and towns tell about themselves.",
-            "length": "Varies by edition."
-          },
+            "length": "Short illustrated story collection"
+          ,
+            "difficulty": "Approachable; nineteenth-century language"},
           "themes": [
             {
               "theme": "The cost of a wish",
@@ -411,13 +396,12 @@
           ],
           "content": {
             "about": "Huck Finn escapes an abusive father and travels down the Mississippi with Jim, a man escaping enslavement. On the raft they can help each other, but each landing brings them into contact with people and laws that endanger Jim’s freedom and teach Huck to distrust his own care for his friend.",
-            "story_behind": "The first half of Twain’s manuscript was missing for more than a century. It turned up in a steamer trunk in the attic of a granddaughter of James Fraser Gluck, the Buffalo collector who had sought the manuscript for the library.",
-            "historical_context": "The Mississippi River and its towns in the antebellum United States",
             "author_bio": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction.",
-            "atmosphere": "Huck speaks in the first person. Twain gives several communities distinctive ways of speaking and lets remarks that Huck takes for common sense reveal what he has been taught.",
-            "pacing": "Notice how often Jim has to decide whether it is safe to explain himself to Huck. The novel contests slavery while using racist language and conventions that have shaped debate over how to read it.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Adventurous, comic, morally disturbing",
+            "pacing": "Episodic; drifting on the river alternates with shore encounters",
+            "length": "Medium-length novel"
+          ,
+            "difficulty": "Moderate; dialect and historical racial language"},
           "themes": [
             {
               "theme": "Conscience under slavery",
@@ -440,13 +424,12 @@
           ],
           "content": {
             "about": "Tom Sawyer turns chores, school and courtship into chances to impress other children. Then he and Huck witness a crime, and the rules of a made-up adventure stop being enough to decide what they owe the people around them.",
-            "story_behind": "In his preface Twain says he combined traits of three boys he had known to make Tom. He treats the result as a feat of composite architecture.",
-            "historical_context": "St. Petersburg, a fictional Missouri river town modeled on Hannibal",
             "author_bio": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction.",
-            "atmosphere": "The narrator moves between a child’s sense of high drama and an adult’s eye for what the child has misunderstood.",
-            "pacing": "Read the whitewashing scene beside Tom’s later decisions about what he has witnessed. Both depend on his ability to control what other people know.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Playful, suspenseful, occasionally frightening",
+            "pacing": "Short adventures linked by an unfolding crime story",
+            "length": "Medium-length novel"
+          ,
+            "difficulty": "Approachable; dialect and period vocabulary"},
           "themes": [
             {
               "theme": "The value of a chore",
@@ -470,13 +453,12 @@
           ],
           "content": {
             "about": "Twain recounts his apprenticeship on a Mississippi steamboat, when a slight change in the water could tell a pilot where a sandbar had moved. Years later he returns as a passenger and tries to reconcile his professional memory with a river transformed by the Civil War and by new transport and trade.",
-            "story_behind": "Seven pieces about learning to pilot ran in The Atlantic in 1875. Twain returned to the river in 1882 to collect material for the expanded book, where the aging traveler can test his earlier recollections against the altered waterway.",
-            "historical_context": "The Mississippi River before the Civil War and on Twain’s 1882 return journey",
-            "atmosphere": "Episodes from Twain’s pilot training sit alongside stories, observations and local histories collected on the return trip. The river he remembers and the one he revisits require different kinds of attention.",
-            "pacing": "Read the passage about seeing danger in a beautiful sunset next to the later travel observations. Both ask what new knowledge lets a person see and what it makes harder to enjoy.",
-            "length": "Varies by edition.",
+            "atmosphere": "Nostalgic, observant, irreverent",
+            "pacing": "Apprenticeship episodes give way to a looser return journey",
+            "length": "Long travel memoir with sketches",
             "author_bio": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction."
-          },
+          ,
+            "difficulty": "Moderate; technical detail and digressions"},
           "themes": [
             {
               "theme": "Knowledge as a trade",
@@ -500,13 +482,12 @@
           ],
           "content": {
             "about": "A blow sends Hartford mechanic Hank Morgan to the age of King Arthur. He survives by exploiting a difference in knowledge, then sets about installing the tools and institutions he thinks will improve the kingdom. The people he hopes to modernize have their own commitments and ways of using power.",
-            "story_behind": "In a notebook entry Twain imagined a knight in armor struggling to scratch an itch and dealing with the heat of a suit of metal. The ordinary discomforts supplied material for his collision between chivalry and a mechanic’s sense of how things work.",
-            "historical_context": "Arthurian Britain seen through the eyes of a nineteenth-century American mechanic",
-            "atmosphere": "A visitor tells his story inside a frame narrative. The collision of Hank’s industrial vocabulary with chivalric conventions drives the comedy and gives his own claims a distinct period accent.",
-            "pacing": "Follow Hank’s claim to speak for progress as his power grows. His ingenuity and his right to put it to use are separate questions the novel keeps raising.",
-            "length": "Varies by edition.",
+            "atmosphere": "Comic, combative, increasingly grim",
+            "pacing": "Inventions and adventures accumulate toward a faster final movement",
+            "length": "Medium-length novel",
             "author_bio": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction."
-          },
+          ,
+            "difficulty": "Moderate; satire and nineteenth-century references"},
           "themes": [
             {
               "theme": "Who decides what counts as progress?",
@@ -530,13 +511,12 @@
           ],
           "content": {
             "about": "In a Missouri river town, an enslaved mother named Roxy switches two infants who look alike to spare her own son from being sold. Years later a killing tests the town’s confidence in family names and reputations, and a lawyer dismissed as a fool has evidence the town has overlooked.",
-            "story_behind": "Twain started with a comedy about conjoined twins. As Roxy and a lawyer named Wilson took over the story, he separated their tragedy from the comic plot. The American first edition published the two works together.",
-            "historical_context": "Dawson’s Landing, a fictional Missouri town before the Civil War",
-            "atmosphere": "An exchange of identities intersects with a courtroom plot. Epigraphs from Wilson’s calendar set terse jokes against the town’s confidence in what it thinks it knows.",
-            "pacing": "Watch which kinds of proof the townspeople accept. The fingerprint plot exposes one set of false assumptions while leaving the laws that made the switch so consequential in plain view.",
-            "length": "Varies by edition.",
+            "atmosphere": "Satirical, tense, bitterly ironic",
+            "pacing": "Compressed family history leads into a courtroom plot",
+            "length": "Short novel",
             "author_bio": "Mark Twain (1835–1910), born Samuel Langhorne Clemens, was an American humorist, novelist, lecturer and travel writer who made the speech and social life of the Mississippi Valley central to American fiction."
-          },
+          ,
+            "difficulty": "Moderate; identity changes require attention"},
           "themes": [
             {
               "theme": "Race and legal status",
@@ -794,16 +774,20 @@
             "atmosphere": "Playful, spare and alert to sudden shifts in feeling.",
             "pacing": "Read a few lyrics at a time, allowing a rereading for the changes in sound.",
             "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition."
+            "length": "Collected poetry; selection and arrangement vary by edition"
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "The unstable self",
+              "description": "Speakers try out startling positions of authority, doubt, grief, and refusal rather than one continuous identity."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Belief and uncertainty",
+              "description": "An image of death or immortality can sustain an argument while refusing to settle it."
+            },
+            {
+              "theme": "Language and perception",
+              "description": "A dash, broken measure, or unexpected comparison makes a small observation alter its scale."
             }
           ]
         },
@@ -818,10 +802,27 @@
           ],
           "content": {
             "about": "The surviving letters follow Dickinson from schooldays to her late years in Amherst. They address friends, relatives and literary correspondents in a voice that can move quickly from a practical message to a poem or a startling question.",
-            "story_behind": "Mabel Loomis Todd edited the first collection of letters for Roberts Brothers. The Library of Congress’s copy lets readers see how the nineteenth-century edition presented Dickinson’s voice.",
             "historical_context": "Private correspondence from 1842 to 1886, first collected in 1894."
-          }
-        }
+          ,
+            "atmosphere": "Intimate, playful, startlingly intense",
+            "pacing": "Individual exchanges; correspondents and occasions change the voice",
+            "difficulty": "Moderate to demanding; allusions and editorial dating",
+            "length": "Collected correspondence; scope varies by edition"}
+        ,
+          "themes": [
+  {
+    "theme": "Address and intimacy",
+    "description": "A change of recipient can change the confidence, joke, or challenge carried by a sentence."
+  },
+  {
+    "theme": "Gifts and language",
+    "description": "A flower or household object can participate in the meaning of an accompanying message."
+  },
+  {
+    "theme": "Editorial mediation",
+    "description": "Selection, dating, and omitted replies shape the life a collected correspondence seems to reveal."
+  }
+]}
       ]
     },
     {
@@ -850,8 +851,6 @@
           ],
           "content": {
             "about": "James places Isabel at the center without giving her immediate access to every plan made about her. Conversation and changes of viewpoint allow the reader to learn different things at different speeds.",
-            "story_behind": "In the preface, James recalls writing in rooms on the Riva Schiavoni. The passing voices and the water outside his window were part of the conditions under which he wrote a novel that often depends on what somebody hears from another room.",
-            "historical_context": "England and Italy in the late nineteenth century",
             "author_bio": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
             "atmosphere": "Elegant, observant and increasingly confined.",
             "pacing": "Social encounters establish motives before the novel begins revisiting them under pressure.",
@@ -880,8 +879,6 @@
           ],
           "content": {
             "about": "The manuscript arrives as a story handed from one person to another. The frame tells you who is willing to believe it before the governess begins to tell you what she saw.",
-            "story_behind": "James’s notebook dates the seed of the story to an evening at Addington. Archbishop Edward White Benson told him a brief tale of children and dead servants. The uncertainty that James called attention to in his note became a condition of reading the finished story.",
-            "historical_context": "Bly, an English country estate, inside a Christmas storytelling frame",
             "author_bio": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
             "atmosphere": "Intimate, eerie and increasingly urgent.",
             "pacing": "Reports and half-answers speed up as the governess becomes more certain.",
@@ -910,8 +907,6 @@
           "description": "Winterbourne meets a young American traveler whose frankness puzzles him. Daisy’s willingness to go where she likes draws the attention of expatriates who think they know how an American woman ought to behave. Winterbourne has to decide whether he knows her any better than the people talking about her.",
           "content": {
             "about": "The distance between Daisy’s conduct and the stories about it grows across two places. James gives the judgments considerable room and leaves their subject more room than her critics expect.",
-            "story_behind": "Lippincott’s declined the story. Leslie Stephen accepted it for The Cornhill Magazine, whose two installments were followed almost immediately by unauthorized American reprints. The young woman one editor had passed on helped make James’s reputation.",
-            "historical_context": "Vevey, Switzerland, and Rome",
             "author_bio": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
             "atmosphere": "Sunny, sociable and increasingly severe.",
             "pacing": "Two short settings let casual encounters turn quickly into questions of reputation.",
@@ -940,8 +935,6 @@
           "description": "Doctor Sloper suspects Morris Townsend of courting Catherine for her inheritance. Catherine has her own reasons to want the marriage. Her aunt encourages it, adding a third account of what is happening in a house where Catherine is often the last person asked.",
           "content": {
             "about": "The narrator moves between a doctor’s deductions, an aunt’s romances and Catherine’s quieter experience. The same marriage proposal can look like an experiment, a story, or a decision about an entire life.",
-            "story_behind": "In February 1879 James recorded an anecdote told by Fanny Kemble about a wealthy woman courted by Kemble’s brother. The tale gave him the first arrangement of people and money. Moving it to New York let him give Catherine that neighborhood and family of her own.",
-            "historical_context": "A wealthy household in nineteenth-century New York",
             "author_bio": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
             "atmosphere": "Dry, domestic and quietly painful.",
             "pacing": "Tight scenes and long silences give small changes in Catherine’s conduct their force.",
@@ -970,8 +963,6 @@
           "description": "Lambert Strether travels to Paris to bring a young American home. He finds someone who seems to have made a life worth staying for. As Strether spends time with the people he was expected to disapprove of, it becomes harder for him to tell whose wishes he is representing.",
           "content": {
             "about": "Most of Paris reaches the reader through Strether’s attention. The comedy follows a man who can describe an assignment quite clearly and still discover its purpose has changed while he was talking.",
-            "story_behind": "The early Methuen and Harper editions put two late chapters in opposite orders. The Cambridge editor traces how the extra chapter traveled between serial and book publication. Scholars have disagreed about which order captures James’s intention.",
-            "historical_context": "Paris and its surroundings, with New England exerting pressure from afar",
             "author_bio": "James grew up moving between the United States and Europe, published fiction on both sides of the Atlantic and made his later home in England. He wrote plays, travel essays and criticism as well as novels. He took British citizenship in 1915, during the First World War.",
             "atmosphere": "Airy, witty and full of late regrets.",
             "pacing": "Long scenes turn on tiny adjustments in what Strether is prepared to believe.",
@@ -1017,22 +1008,24 @@
           ],
           "content": {
             "about": "A shift from the Riviera back to Dick’s early career changes whose experience the reader can see. Glamour works partly because Fitzgerald delays the information that would make it look like labor.",
-            "historical_context": "The French Riviera, Paris and Switzerland in the years after the First World War",
             "author_bio": "F. Scott Fitzgerald was an American novelist and short-story writer.",
             "atmosphere": "Sunlit, watchful and increasingly intimate.",
             "pacing": "The novel moves back in time after the Riviera opening, then returns to the Divers with a different perspective.",
             "difficulty": "Moderate. Changes of perspective and chronology reward careful reading.",
-            "length": "Long novel.",
-            "story_behind": "An early version centered on a young film technician named Francis Melarky. Fitzgerald worked through other versions before the young visitor became an actress and the Divers moved to the center."
+            "length": "Long novel."
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Care and dependence",
+              "description": "Dick’s professional and intimate roles become difficult to distinguish inside the marriage."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Wealth and apparent ease",
+              "description": "The Divers’ social grace depends on resources and arrangements that Rosemary initially cannot see."
+            },
+            {
+              "theme": "Time and judgment",
+              "description": "The return to an earlier period changes what the reader can infer from a seemingly assured couple."
             }
           ]
         },
@@ -1047,11 +1040,27 @@
           ],
           "content": {
             "about": "The novel borrows formats as readily as Amory borrows identities. It switches among narrative, poems and scenes written like plays.",
-            "story_behind": "Scribner’s turned down an early manuscript titled The Romantic Egotist. Fitzgerald returned to it, reworked it and made the book that launched his career.",
-            "historical_context": "The American Midwest, Princeton and New York in the years around the First World War",
             "author_bio": "F. Scott Fitzgerald was an American novelist and short-story writer."
-          }
-        },
+          ,
+            "atmosphere": "Romantic, self-conscious, disillusioned",
+            "pacing": "Episodes of growing up alternate with verse and dramatic passages",
+            "difficulty": "Moderate; literary allusions and changes of form",
+            "length": "Medium-length novel"}
+        ,
+          "themes": [
+  {
+    "theme": "Self-invention",
+    "description": "Amory tests clothes, books, and acquaintances as ways of making a distinctive self."
+  },
+  {
+    "theme": "Class and aspiration",
+    "description": "Education and money give social ambition opportunities that personal confidence cannot guarantee."
+  },
+  {
+    "theme": "Romance and disappointment",
+    "description": "Encounters with other people unsettle the roles Amory expects his life to follow."
+  }
+]},
         {
           "title": "Tales of the Jazz Age",
           "description": "This collection puts glittering parties beside stories that take wealth or age to impossible extremes. In “May Day,” separate groups move through a city unsettled by the end of the war. In “The Curious Case of Benjamin Button,” a family has to make room for a child who ages in reverse.",
@@ -1063,11 +1072,27 @@
           ],
           "content": {
             "about": "Fitzgerald groups stories with very different rules and tones and supplies his own brief, often mischievous accounts of how he wrote them.",
-            "story_behind": "In the collection’s note to “Benjamin Button,” Fitzgerald credits a remark by Mark Twain with inspiring the premise. He also reprints a reader’s letter insulting the story and its author.",
-            "historical_context": "Settings range from nineteenth-century Baltimore to postwar New York and an imaginary Montana estate",
             "author_bio": "F. Scott Fitzgerald was an American novelist and short-story writer."
-          }
-        },
+          ,
+            "atmosphere": "Glittering, absurd, sometimes desolate",
+            "pacing": "Independent stories vary from compact jokes to longer social panoramas",
+            "difficulty": "Moderate; irony and period references",
+            "length": "Story collection"}
+        ,
+          "themes": [
+  {
+    "theme": "Wealth as fantasy",
+    "description": "Impossible fortunes and spectacular entertainments expose the desires beneath social prestige."
+  },
+  {
+    "theme": "Age and social roles",
+    "description": "Benjamin Button’s reversed aging disturbs the expectations attached to childhood and adulthood."
+  },
+  {
+    "theme": "A divided public world",
+    "description": "The movements of separate groups in “May Day” give postwar celebration an uneasy social geography."
+  }
+]},
         {
           "title": "The Last Tycoon",
           "description": "Cecelia Brady grew up around the movie business. From her position near its inner circle, she introduces producer Monroe Stahr, whose attention moves between studio work and a private longing that work cannot address.",
@@ -1079,11 +1104,27 @@
           ],
           "content": {
             "about": "A studio can keep many stories moving at once. The unfinished manuscript moves between Cecelia’s account and episodes that put Stahr at the center of that machinery.",
-            "story_behind": "Fitzgerald died after drafting seventeen episodes of a projected thirty. Edmund Wilson prepared the unfinished work for publication in 1941. The Cambridge edition distinguishes the surviving draft from the author’s plans.",
-            "historical_context": "Hollywood studio system in the 1930s",
             "author_bio": "F. Scott Fitzgerald was an American novelist and short-story writer."
-          }
-        }
+          ,
+            "atmosphere": "Glamorous, observant, elegiac",
+            "pacing": "An unfinished narrative with gaps that editions handle differently",
+            "difficulty": "Moderate; studio relationships and an incomplete text",
+            "length": "Unfinished novel with editorial material"}
+        ,
+          "themes": [
+  {
+    "theme": "Art and industrial work",
+    "description": "Stahr’s creative judgment has to operate inside a business built on schedules, money, and competing authority."
+  },
+  {
+    "theme": "Work and private desire",
+    "description": "Professional control does not give the producer a comparable command of his emotional life."
+  },
+  {
+    "theme": "Limited testimony",
+    "description": "Cecelia’s proximity to studio power supplies access without complete knowledge."
+  }
+]}
       ]
     },
     {
@@ -1112,8 +1153,6 @@
           ],
           "content": {
             "about": "Time at sea is measured by what the fish does to the line. Santiago’s memories and spoken thoughts fill the long intervals between small movements.",
-            "story_behind": "Hemingway’s 1936 Esquire dispatch told of a Cuban fisherman pulled far out by a marlin. In the novella he can stay with the fisherman long enough for an anecdote about a catch to become a story about judgment and endurance.",
-            "historical_context": "A Cuban fishing village and the Gulf Stream",
             "author_bio": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
             "atmosphere": "Solitary, exacting and quietly affectionate.",
             "pacing": "Slow stretches of attention alternate with sudden, decisive movements.",
@@ -1122,12 +1161,16 @@
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Skill and limits",
+              "description": "Santiago’s knowledge of line, weather, and strength cannot remove the sea’s uncertainty."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Dignity and dependence",
+              "description": "The fisherman’s pride exists beside his need for practical care and companionship."
+            },
+            {
+              "theme": "Kinship and conflict",
+              "description": "Respect for the marlin makes the act of catching it morally more complex."
             }
           ]
         },
@@ -1142,8 +1185,6 @@
           ],
           "content": {
             "about": "Frederic tells the story looking back. Roads, weather and fragments of conversation carry much of the emotional force before he names what he feels.",
-            "story_behind": "Hemingway recalled rewriting the last page thirty-nine times. The Morgan Library describes how later editors identified forty-seven alternative endings among his papers. What counts as a separate ending depends on how you read the drafts.",
-            "historical_context": "The Italian front and Switzerland during the First World War",
             "author_bio": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
             "atmosphere": "Intimate, restless and increasingly grave.",
             "pacing": "Quiet pauses give way to fast movement on crowded roads.",
@@ -1152,12 +1193,16 @@
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Private shelter and public war",
+              "description": "Frederic and Catherine try to make an intimate life within forces that keep determining where they can stay."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Courage and vulnerability",
+              "description": "Physical endurance does not protect people from loss or settle what bravery means."
+            },
+            {
+              "theme": "The failure of grand language",
+              "description": "Abstract claims about duty encounter the bodily realities of marching, wounds, and retreat."
             }
           ]
         },
@@ -1172,8 +1217,6 @@
           ],
           "content": {
             "about": "A mission with a short timetable contains much longer memories. The shifts between planning and storytelling let different people reckon with the same war.",
-            "story_behind": "Hemingway began a second Spanish Civil War story after completing “Under the Ridge.” By about fifteen thousand words, he realized the new story needed the space of a novel.",
-            "historical_context": "The mountains of central Spain during the Spanish Civil War",
             "author_bio": "American novelist and short-story writer whose spare prose shaped twentieth-century fiction.",
             "atmosphere": "Watchful and compressed, with eruptions of remembered violence.",
             "pacing": "A short countdown repeatedly gives way to longer memories.",
@@ -1182,12 +1225,16 @@
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Orders and responsibility",
+              "description": "Robert Jordan has to weigh a military objective against the people who must help carry it out."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Trust within a cause",
+              "description": "Shared political allegiance does not erase the guerrillas’ conflicting fears and judgments."
+            },
+            {
+              "theme": "Time and attachment",
+              "description": "A few days of immediate danger give love and ordinary plans an intensified value."
             }
           ]
         },
@@ -1201,11 +1248,27 @@
             "Emotional"
           ],
           "content": {
-            "about": "Jake Barnes and a circle of expatriates travel from Paris to Spain for fishing and the Pamplona fiesta. The trip gives their friendships and rivalries a public stage, while Jake’s narration often leaves his own feelings to be inferred.",
-            "story_behind": "Hemingway described the initial draft as a six-week sprint. A surviving notebook bears the working title Fiesta, which later appeared on the British edition.",
-            "historical_context": "Paris and Spain in the 1920s"
-          }
-        },
+            "about": "Jake Barnes and a circle of expatriates travel from Paris to Spain for fishing and the Pamplona fiesta. The trip gives their friendships and rivalries a public stage, while Jake’s narration often leaves his own feelings to be inferred."
+          ,
+            "atmosphere": "Restless, bruised, dryly comic",
+            "pacing": "Conversations and travel accumulate tension before the fiesta",
+            "difficulty": "Approachable to moderate; emotional stakes remain indirect",
+            "length": "Medium-length novel"}
+        ,
+          "themes": [
+  {
+    "theme": "Injury and desire",
+    "description": "What Jake can say about intimacy is shaped by a wound he rarely describes directly."
+  },
+  {
+    "theme": "Performance and codes",
+    "description": "Fishing, bullfighting, and social rituals offer standards that the travelers struggle to apply to themselves."
+  },
+  {
+    "theme": "Expatriate belonging",
+    "description": "Movement between countries creates temporary companionship without settling the question of home."
+  }
+]},
         {
           "title": "In Our Time",
           "description": "Short stories of childhood, travel, work and strained relationships alternate with brief scenes of war and other public violence. Nick Adams appears at different points in his life, leaving readers to work out what the gaps between stories contain.",
@@ -1216,11 +1279,27 @@
             "Emotional"
           ],
           "content": {
-            "about": "Short stories of childhood, travel, work and strained relationships alternate with brief scenes of war and other public violence. Nick Adams appears at different points in his life, leaving readers to work out what the gaps between stories contain.",
-            "story_behind": "The 1924 Three Mountains Press in our time was a small book of vignettes. The expanded 1925 American collection set short scenes among longer stories, including “Big Two-Hearted River.”",
-            "historical_context": "Northern Michigan, European wartime settings and other locations"
-          }
-        }
+            "about": "Short stories of childhood, travel, work and strained relationships alternate with brief scenes of war and other public violence. Nick Adams appears at different points in his life, leaving readers to work out what the gaps between stories contain."
+          ,
+            "atmosphere": "Spare, exposed, intermittently violent",
+            "pacing": "Stories alternate with very brief scenes of public violence",
+            "difficulty": "Moderate; implication carries what the narration omits",
+            "length": "Short story collection"}
+        ,
+          "themes": [
+  {
+    "theme": "Learning through gaps",
+    "description": "Nick’s changing circumstances are separated by intervals the reader has to interpret."
+  },
+  {
+    "theme": "Private and public violence",
+    "description": "Brief wartime scenes disturb the apparent separation between domestic experience and historical catastrophe."
+  },
+  {
+    "theme": "The limits of speech",
+    "description": "Characters often reveal distress through action, repetition, or an avoided subject."
+  }
+]}
       ]
     },
     {
@@ -1598,7 +1677,7 @@
         },
         {
           "title": "The Unvanquished",
-          "description": "Bayard Sartoris recalls growing up during the Civil War beside Ringo, an enslaved boy of his own age. Their grandmother’s resourceful dealings with armies turn survival into a series of improbable ventures. As the boys grow, family legends about courage become harder to reconcile with the violence and unequal freedoms around them.",
+          "description": "Bayard Sartoris recalls growing up during the Civil War beside Ringo, an enslaved boy of his own age. Bayard’s grandmother’s resourceful dealings with armies turn survival into a series of improbable ventures. As the boys grow, family legends about courage become harder to reconcile with the violence and unequal freedoms around them.",
           "genres": [
             "Literary Fiction"
           ],
@@ -1607,7 +1686,7 @@
             "Emotional"
           ],
           "content": {
-            "about": "Bayard Sartoris recalls growing up during the Civil War beside Ringo, an enslaved boy of his own age. Their grandmother’s resourceful dealings with armies turn survival into a series of improbable ventures. As the boys grow, family legends about courage become harder to reconcile with the violence and unequal freedoms around them.",
+            "about": "Bayard Sartoris recalls growing up during the Civil War beside Ringo, an enslaved boy of his own age. Bayard’s grandmother’s resourceful dealings with armies turn survival into a series of improbable ventures. As the boys grow, family legends about courage become harder to reconcile with the violence and unequal freedoms around them.",
             "author_bio": "Raised in Oxford, Mississippi, Faulkner began with poetry and drawing, worked at jobs he did not always perform diligently, and developed a career that included magazine fiction and Hollywood screenwriting. His invented county drew on the world around him while rearranging its geography and histories. International recognition, including the 1949 Nobel Prize in Literature, did not make his relationship to the South’s racial order consistent or adequate. Both the work’s revelations and its author’s limits belong in the account.",
             "atmosphere": "Adventurous, ironic, increasingly grave",
             "pacing": "Seven episodes move from boyhood toward adulthood",
@@ -1755,22 +1834,25 @@
           ],
           "content": {
             "about": "The Hamilton and Trask families make very different lives in California’s Salinas Valley. Rivalries across generations invite comparison with Cain and Abel, while the people living through them still have to decide what they owe to their families and what choices are theirs.",
-            "historical_context": "The Salinas Valley, with earlier episodes in the eastern United States",
             "author_bio": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems.",
             "atmosphere": "Vivid, character-led, and attentive to its setting.",
             "pacing": "Led by voice and the choices facing its characters.",
             "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition.",
+            "length": "Long novel",
             "story_behind": "While writing East of Eden, Steinbeck noted in his work journal that his pencils had worn short and celebrated by bringing out twelve new ones. His son later remembered twenty-four at the start of a morning. The two accounts capture different occasions rather than a fixed daily count."
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Family and moral choice",
+              "description": "The Cain-and-Abel pattern offers an inheritance that the characters must still decide how to interpret."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Land and unequal opportunity",
+              "description": "The Hamiltons and Trasks begin their California lives with sharply different resources."
+            },
+            {
+              "theme": "Naming and expectation",
+              "description": "Parents and siblings assign roles that can become obstacles to seeing another person clearly."
             }
           ]
         },
@@ -1785,22 +1867,24 @@
           ],
           "content": {
             "about": "George and Lennie arrive at a California ranch hoping to earn enough to live on land of their own. Their private dream draws other workers in, but life in the bunkhouse gives them very little room to protect one another.",
-            "historical_context": "A ranch and a riverside clearing near Soledad, California",
             "author_bio": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems.",
             "atmosphere": "Vivid, character-led, and attentive to its setting.",
             "pacing": "Led by voice and the choices facing its characters.",
             "difficulty": "Approachable; historical and cultural context can add depth.",
-            "length": "Varies by edition.",
-            "story_behind": "Steinbeck wrote that his puppy Toby had chewed up much of the manuscript. Carol saved a fragment and labeled its envelope as the bit the puppy had left behind. The fragment resurfaced at auction in 2023."
+            "length": "Novella"
           },
           "themes": [
             {
-              "theme": "Identity and belonging",
-              "description": "Characters negotiate who they are and where they belong."
+              "theme": "Companionship and dependence",
+              "description": "George and Lennie’s bond gives them protection and obligations a solitary worker can avoid."
             },
             {
-              "theme": "Power and society",
-              "description": "Private lives meet wider social expectations and historical change."
+              "theme": "Land and precarious labor",
+              "description": "A place of their own remains a dream measured against wages and the insecurity of ranch work."
+            },
+            {
+              "theme": "Exclusion and vulnerability",
+              "description": "The bunkhouse’s informal hierarchies leave some people with little room to ask for help."
             }
           ]
         }
@@ -2438,13 +2522,12 @@
           "moods": ["Mind-Bending"],
           "content": {
             "about": "Around Wyatt, Gaddis builds a sprawling network of artists, writers, intellectuals, religious figures, patrons, and opportunists. The novel examines how people forge art, identity, belief, and reputation.",
-            "story_behind": "Gaddis said the novel began as a short, rather undirected piece based on Faust. As the idea of a forger developed, falsification and the cheapening of values became central to the project.",
             "historical_context": "Published in 1955, the novel entered a postwar literary culture preoccupied with art, belief, intellectual authority, and commercial value.",
             "author_bio": "William Gaddis was an American novelist known for experimental fiction, satire, allusion, complex dialogue, and postwar institutional critique.",
             "atmosphere": "Allusive, satirical, crowded, and deliberately demanding.",
             "pacing": "A sprawling, interconnected cast and dense dialogue reward patient reading.",
             "difficulty": "Challenging; references and shifting speakers are not always identified immediately.",
-            "length": "Varies by edition."
+            "length": "Very long novel"
           },
           "themes": [
             {"theme":"Forgery and authenticity","description":"The novel tests how people distinguish genuine art, identity, belief, and reputation from convincing imitations."},
@@ -2465,7 +2548,7 @@
             "atmosphere": "Noisy, comic, bewildering, and driven by overlapping conversations.",
             "pacing": "A dialogue-heavy narrative with minimal speaker attribution recreates the speed and confusion of its systems.",
             "difficulty": "Challenging; readers must identify speakers from voice and context.",
-            "length": "Varies by edition."
+            "length": "Very long novel"
           },
           "themes": [
             {"theme":"Corporate capitalism","description":"A child entrepreneur's business empire exposes the incentives and absurdity of shareholder-driven systems."},
@@ -2486,7 +2569,7 @@
             "atmosphere": "Claustrophobic, fragmented, and alert to the pressures entering private life.",
             "pacing": "A compact, dialogue-led narrative unfolds through rapid exchanges and partial information.",
             "difficulty": "Challenging; conversations and fragments gradually reveal the surrounding conflicts.",
-            "length": "Varies by edition."
+            "length": "Short novel"
           },
           "themes": [
             {"theme":"Home and power","description":"The rented house becomes a fragile private space repeatedly penetrated by public systems."},
@@ -2496,18 +2579,18 @@
         },
         {
           "title": "A Frolic of His Own",
-          "description": "Aspiring playwright Oscar Crease becomes entangled in legal disputes after he believes a film has appropriated his play, drawing his family into arguments about copyright, ownership, and the law.",
+          "description": "Aspiring playwright Oscar Crease believes a film has appropriated his play, while other lawsuits and arguments spread through his family and associates. Gaddis uses the litigation to examine copyright, ownership, legal language, bureaucracy, and the absurdity of a society in which almost every conflict becomes a case.",
           "genres": ["Literary Fiction"],
           "moods": ["Mind-Bending"],
           "content": {
-            "about": "Gaddis uses litigation to examine copyright, legal language, bureaucracy, artistic originality, and the absurdity of a society in which almost every conflict becomes a case.",
+            "about": "Aspiring playwright Oscar Crease believes a film has appropriated his play, while other lawsuits and arguments spread through his family and associates. Gaddis uses the litigation to examine copyright, ownership, legal language, bureaucracy, and the absurdity of a society in which almost every conflict becomes a case.",
             "story_behind": "The novel builds on Gaddis's recurring concern with authenticity and ownership, moving those questions into copyright law and family litigation.",
             "historical_context": "Published in 1994, the novel makes legal institutions and intellectual-property disputes the machinery of its comedy and social criticism.",
             "author_bio": "William Gaddis was an American novelist known for experimental fiction, satire, allusion, complex dialogue, and postwar institutional critique.",
             "atmosphere": "Comic, argumentative, and full of institutional language.",
             "pacing": "Narrative scenes collide with legal documents, opinions, and extended arguments.",
             "difficulty": "Challenging; legal reasoning and dense argument are part of the satire.",
-            "length": "Varies by edition."
+            "length": "Long novel"
           },
           "themes": [
             {"theme":"Copyright and ownership","description":"The dispute tests who can claim a work and what legal ownership means for creative expression."},
@@ -2536,14 +2619,14 @@
           "title":"The Floating Opera",
           "description":"Maryland lawyer Todd Andrews looks back from 1954 on a day in 1937 that became a turning point in his life. Intellectually restless and preoccupied with mortality, he revisits family memories, friendships, and a long-running effort to understand his father's past.",
           "genres":["Literary Fiction"],"moods":["Mind-Bending","Emotional"],
-          "content":{"about":"A digressive first-person narrator turns philosophical inquiry into a story about memory and interpretation. A travelling showboat becomes an unexpectedly important point of reference as Todd tries to make sense of the fragments that make up a life.","story_behind":"Barth traced the central showboat image to a childhood memory and a photograph of a vessel he recalled as Captain Adams' Original Unparalleled Floating Opera.","historical_context":"Published in 1956, the novel moves retrospectively between Cambridge and Maryland's Eastern Shore and reflects the postwar philosophical novel.","author_bio":"John Barth was an American novelist and short-story writer whose fiction developed from realist narratives to self-conscious experiments with storytelling.","atmosphere":"Philosophical, digressive, wry, and concerned with mortality.","pacing":"Retrospective and reflective, following associations and arguments as much as external events.","difficulty":"Moderate; the narrator's philosophical digressions are central to the reading experience.","length":"Varies by edition."},
+          "content":{"about":"A digressive first-person narrator turns philosophical inquiry into a story about memory and interpretation. A travelling showboat becomes an unexpectedly important point of reference as Todd tries to make sense of the fragments that make up a life.","story_behind":"Barth traced the central showboat image to a childhood memory and a photograph of a vessel he recalled as Captain Adams' Original Unparalleled Floating Opera.","historical_context":"Published in 1956, the novel moves retrospectively between Cambridge and Maryland's Eastern Shore and reflects the postwar philosophical novel.","author_bio":"John Barth was an American novelist and short-story writer whose fiction developed from realist narratives to self-conscious experiments with storytelling.","atmosphere":"Philosophical, digressive, wry, and concerned with mortality.","pacing":"Retrospective and reflective, following associations and arguments as much as external events.","difficulty":"Moderate; the narrator's philosophical digressions are central to the reading experience.","length":"Medium-length novel"},
           "themes":[{"theme":"Mortality and meaning","description":"Todd's reflections ask whether a person can make coherent meaning from a life made of fragments."},{"theme":"Choice and responsibility","description":"The novel connects philosophical arguments to the practical difficulty of deciding how to live."},{"theme":"Narration and memory","description":"A retrospective narrator shapes and revises the story he tells about his own past."}]
         },
         {
           "title":"The End of the Road",
           "description":"Jacob Horner is a young man who experiences an incapacitating difficulty making decisions and committing himself to action. After an encounter with a mysterious therapist known as the Doctor, he is given a practical prescription: take a job and enter ordinary life.",
           "genres":["Literary Fiction"],"moods":["Mind-Bending","Emotional"],
-          "content":{"about":"As an English teacher, Horner is drawn into the domestic and intellectual world of fellow teacher Joe Morgan and Joe's wife, Rennie. The novel follows the pressures that develop when abstract ideas meet human obligations.","story_behind":"Barth completed The Floating Opera and The End of the Road in 1955, although they appeared two years apart. He described the second as a pair with the first, not a sequel.","historical_context":"Published in 1958, the novel brings existential questions about choice, ethics, and responsibility into a campus and marriage story.","author_bio":"John Barth was an American novelist and short-story writer whose fiction developed from realist narratives to self-conscious experiments with storytelling.","atmosphere":"Darkly comic, philosophical, and increasingly uncomfortable.","pacing":"A compact narrative organized around the consequences of paralysis and attempted treatment.","difficulty":"Moderate; philosophical ideas are tied to an ethically difficult personal conflict.","length":"Varies by edition."},
+          "content":{"about":"As an English teacher, Horner is drawn into the domestic and intellectual world of fellow teacher Joe Morgan and Joe's wife, Rennie. The novel follows the pressures that develop when abstract ideas meet human obligations.","story_behind":"Barth completed The Floating Opera and The End of the Road in 1955, although they appeared two years apart. He described the second as a pair with the first, not a sequel.","historical_context":"Published in 1958, the novel brings existential questions about choice, ethics, and responsibility into a campus and marriage story.","author_bio":"John Barth was an American novelist and short-story writer whose fiction developed from realist narratives to self-conscious experiments with storytelling.","atmosphere":"Darkly comic, philosophical, and increasingly uncomfortable.","pacing":"A compact narrative organized around the consequences of paralysis and attempted treatment.","difficulty":"Moderate; philosophical ideas are tied to an ethically difficult personal conflict.","length":"Short novel"},
           "themes":[{"theme":"Indecision and action","description":"Horner's paralysis makes choosing and committing the central practical and philosophical problem."},{"theme":"Ethics and responsibility","description":"The novel tests what abstract arguments can justify when other people bear the consequences."},{"theme":"Marriage and desire","description":"Intellectual theories encounter intimate relationships and human obligations."}]
         },
         {
@@ -2555,23 +2638,23 @@
         },
         {
           "title":"Giles Goat-Boy; or, The Revised New Syllabus",
-          "description":"A child known as George is raised away from ordinary human society and later enters a university whose campus, authorities, and technological systems resemble an entire world. As he grows into the identity of Giles, he becomes entangled in the institution's rivalries and competing explanations of its history.",
+          "description":"A child known as George is raised away from ordinary human society and later enters a university whose campus, authorities, and technological systems resemble an entire world. As he grows into the identity of Giles, he becomes entangled in institutional rivalries and competing explanations of history.",
           "genres":["Literary Fiction"],"moods":["Mind-Bending"],
-          "content":{"about":"The novel uses a university-world as an allegory for the formation of a person and a society, transforming academic departments, ideologies, and technology into geography and myth.","story_behind":"The novel's mock-scriptural style and enormous scale rework the questing hero and the university as a model of the world.","historical_context":"Published in 1966, the novel draws on postwar universities, computing, education, ideology, and disputes over authority.","author_bio":"John Barth was an American novelist and short-story writer whose fiction developed from realist narratives to self-conscious experiments with storytelling.","atmosphere":"Mock-epic, comic, allegorical, and deliberately immense.","pacing":"Long and digressive, with competing versions of history and elaborate narrative apparatus.","difficulty":"Very challenging; its scale, parodies, and competing accounts reward patient reading.","length":"Very long; the first edition runs to roughly 700 pages."},
+          "content":{"about":"A child known as George is raised away from ordinary human society and later enters a university whose campus, authorities, and technological systems resemble an entire world. As he grows into the identity of Giles, he becomes entangled in institutional rivalries and competing explanations of history.","story_behind":"The novel's mock-scriptural style and enormous scale rework the questing hero and the university as a model of the world.","historical_context":"Published in 1966, the novel draws on postwar universities, computing, education, ideology, and disputes over authority.","author_bio":"John Barth was an American novelist and short-story writer whose fiction developed from realist narratives to self-conscious experiments with storytelling.","atmosphere":"Mock-epic, comic, allegorical, and deliberately immense.","pacing":"Long and digressive, with competing versions of history and elaborate narrative apparatus.","difficulty":"Very challenging; its scale, parodies, and competing accounts reward patient reading.","length":"Very long; the first edition runs to roughly 700 pages."},
           "themes":[{"theme":"Education and authority","description":"The university-world turns systems of teaching and power into a mythic struggle over how people are formed."},{"theme":"Technology and knowledge","description":"A central computer system connects the novel's satirical treatment of knowledge and institutional control."},{"theme":"History and identity","description":"Competing explanations shape the hero's identity and the world's account of itself."}]
         },
         {
           "title":"Lost in the Funhouse: Fiction for Print, Tape, Live Voice",
           "description":"This collection brings together stories about growing up, desire, memory, myth, and the act of making stories. Its best-known title story follows a boy named Ambrose on a family outing, where an ordinary amusement attraction becomes a setting for self-conscious reflection.",
           "genres":["Literary Fiction"],"moods":["Mind-Bending"],
-          "content":{"about":"Other pieces move into mythic retellings and unusual narrative experiments. The collection is best approached as a sequence of related formal experiments rather than as a single continuous plot.","story_behind":"The title story first appeared in The Atlantic Monthly in November 1967, before the collection appeared in 1968.","historical_context":"Published in 1968, the collection explores narrative as language that can be read, recorded, or performed aloud.","author_bio":"John Barth was an American novelist and short-story writer whose fiction developed from realist narratives to self-conscious experiments with storytelling.","atmosphere":"Playful, self-conscious, formally inventive, and sometimes disorienting.","pacing":"Varies across interconnected stories, each built around a distinct narrative experiment.","difficulty":"Moderate to challenging; the stories call attention to their own construction.","length":"Varies by edition."},
+          "content":{"about":"Other pieces move into mythic retellings and unusual narrative experiments. The collection is best approached as a sequence of related formal experiments rather than as a single continuous plot.","historical_context":"Published in 1968, the collection explores narrative as language that can be read, recorded, or performed aloud.","author_bio":"John Barth was an American novelist and short-story writer whose fiction developed from realist narratives to self-conscious experiments with storytelling.","atmosphere":"Playful, self-conscious, formally inventive, and sometimes disorienting.","pacing":"Varies across interconnected stories, each built around a distinct narrative experiment.","difficulty":"Moderate to challenging; the stories call attention to their own construction.","length":"Story collection"},
           "themes":[{"theme":"Storytelling and authorship","description":"Narrators discuss how stories are made and what details a writer chooses to include."},{"theme":"Adolescence and desire","description":"Ambrose's outing makes embarrassment, self-consciousness, and growing up part of the story's form."},{"theme":"Reader participation","description":"Some pieces make the reader notice the mechanics of reading and the possibility of altering a story."}]
         },
         {
           "title":"Chimera",
           "description":"Chimera brings together three linked retellings: 'Dunyazadiad,' 'Perseid,' and 'Bellerophoniad.' The first turns toward Scheherazade and the art of keeping an audience listening; the second revisits the mythic world of Perseus; the third returns to Bellerophon.",
           "genres":["Literary Fiction"],"moods":["Mind-Bending"],
-          "content":{"about":"Each novella has its own narrative identity, but together they form a larger meditation on the hero, the artist, and the stories that sustain both.","story_behind":"Barth brings ancient myth into contact with a modern writer's anxieties about originality, artistic exhaustion, and the need to keep telling stories.","historical_context":"Published in 1972, Chimera reworks Greek myth and The Arabian Nights through metafictional storytelling.","author_bio":"John Barth was an American novelist and short-story writer whose fiction developed from realist narratives to self-conscious experiments with storytelling.","atmosphere":"Mythic, playful, self-conscious, and attentive to the storyteller's audience.","pacing":"Three linked novellas with distinct voices and a shared concern with storytelling.","difficulty":"Moderate to challenging; mythic references and nested narration enrich the reading.","length":"Varies by edition."},
+          "content":{"about":"Each novella has its own narrative identity, but together they form a larger meditation on the hero, the artist, and the stories that sustain both.","historical_context":"Published in 1972, Chimera reworks Greek myth and The Arabian Nights through metafictional storytelling.","author_bio":"John Barth was an American novelist and short-story writer whose fiction developed from realist narratives to self-conscious experiments with storytelling.","atmosphere":"Mythic, playful, self-conscious, and attentive to the storyteller's audience.","pacing":"Three linked novellas with distinct voices and a shared concern with storytelling.","difficulty":"Moderate to challenging; mythic references and nested narration enrich the reading.","length":"Three linked novellas"},
           "themes":[{"theme":"Storytelling and audience","description":"Scheherazade's need to hold the king's attention mirrors the writer's need to keep a reader engaged."},{"theme":"Artistic identity and originality","description":"The stories ask how an artist can renew inherited myths and continue after apparent exhaustion."},{"theme":"Heroism and self-consciousness","description":"Mythic heroes meet narrators who know they are retelling familiar stories."}]
         }
       ]
@@ -2593,7 +2676,7 @@
       "books": [
         {
           "title": "Omensetter’s Luck",
-          "description": "A seemingly fortunate newcomer arrives with his family in a small Ohio town and unsettles its social and spiritual order.",
+          "description": "In the fictional Ohio town of Gilean in the 1890s, the arrival of Brackett Omensetter unsettles the Reverend Jethro Furber and the community around them. The novel moves among distinct voices and consciousnesses.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2601,14 +2684,14 @@
             "Mind-Bending"
           ],
           "content": {
-            "about": "Brackett Omensetter’s ease, vitality, and apparent goodness fascinate and disturb a local preacher whose inner life is far less secure than his public role suggests.",
+            "about": "In the fictional Ohio town of Gilean in the 1890s, the arrival of Brackett Omensetter unsettles the Reverend Jethro Furber and the community around them. The novel moves among distinct voices and consciousnesses.",
             "story_behind": "Gass worked on the novel for many years. Fragments appeared in Accent in 1958 before the complete book was published in 1966; Washington University archival correspondence documents the manuscript history.",
             "historical_context": "Fictional Gilean, Ohio, in the 1890s; the novel examines how a community makes meaning in the face of uncertainty.",
             "author_bio": "William Howard Gass (1924–2017) was an American novelist, short-story writer, essayist, literary critic, philosopher, and teacher. His fiction makes language palpable through sound, rhythm, image, syntax, and verbal texture.",
             "atmosphere": "Intellectually alert, attentive to language, and formally self-conscious.",
             "pacing": "Driven by voice, sentence, memory, and shifts in consciousness.",
             "difficulty": "Moderate to challenging; verbal texture and formal choices reward close reading.",
-            "length": "Varies by edition."
+            "length": "Medium-length novel"
           },
           "themes": [
             {
@@ -2627,7 +2710,7 @@
         },
         {
           "title": "In the Heart of the Heart of the Country",
-          "description": "A collection of two novellas and three short stories turns the American Midwest into a landscape of emotional weather, memory, loneliness, desire, and violence.",
+          "description": "Two novellas and three stories attend to lives and perceptions in the American Midwest, examining how place and consciousness shape one another.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2635,14 +2718,14 @@
             "Emotional"
           ],
           "content": {
-            "about": "The pieces are joined less by plot than by an attention to place, consciousness, and the effort to make a life out of limited circumstances.",
+            "about": "Two novellas and three stories attend to lives and perceptions in the American Midwest, examining how place and consciousness shape one another.",
             "story_behind": "Gass used a specific Indiana town as a setting, while later explaining that its residents were not direct portraits. The collection’s title nests one heart inside another to suggest an imaginative centre as well as a geographic one.",
             "historical_context": "Rural Midwestern United States; published in 1968 by Harper & Row.",
             "author_bio": "William Howard Gass (1924–2017) was an American novelist, short-story writer, essayist, literary critic, philosopher, and teacher. His fiction makes language palpable through sound, rhythm, image, syntax, and verbal texture.",
             "atmosphere": "Intellectually alert, attentive to language, and formally self-conscious.",
             "pacing": "Driven by voice, sentence, memory, and shifts in consciousness.",
             "difficulty": "Moderate to challenging; verbal texture and formal choices reward close reading.",
-            "length": "Varies by edition."
+            "length": "Two novellas and three stories"
           },
           "themes": [
             {
@@ -2676,7 +2759,7 @@
             "atmosphere": "Intellectually alert, attentive to language, and formally self-conscious.",
             "pacing": "Driven by voice, sentence, memory, and shifts in consciousness.",
             "difficulty": "Moderate to challenging; verbal texture and formal choices reward close reading.",
-            "length": "Varies by edition."
+            "length": "Substantial essay collection"
           },
           "themes": [
             {
@@ -2695,7 +2778,7 @@
         },
         {
           "title": "The Tunnel",
-          "description": "William Frederick Kohler, a historian of Nazi Germany, begins writing about his own life instead of the introduction he is expected to provide for a scholarly study.",
+          "description": "Historian William Frederick Kohler writes a preface to his scholarly history of Nazi Germany but instead pours his attention into a long, angry manuscript about his life, marriage, work, and buried resentments.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2703,7 +2786,7 @@
             "Dark"
           ],
           "content": {
-            "about": "The novel moves through memory, resentment, marriage, childhood, historical reflection, and self-justification as Kohler struggles to explain himself.",
+            "about": "Historian William Frederick Kohler writes a preface to his scholarly history of Nazi Germany but instead pours his attention into a long, angry manuscript about his life, marriage, work, and buried resentments.",
             "story_behind": "Gass began developing the novel in the mid-1960s. It occupied him for nearly three decades; archival drafts and layout materials document its long making.",
             "historical_context": "Published in 1995 by Alfred A. Knopf; a historian’s private account unfolds alongside his work on Nazi Germany.",
             "author_bio": "William Howard Gass (1924–2017) was an American novelist, short-story writer, essayist, literary critic, philosopher, and teacher. His fiction makes language palpable through sound, rhythm, image, syntax, and verbal texture.",
@@ -2729,7 +2812,7 @@
         },
         {
           "title": "Cartesian Sonata and Other Novellas",
-          "description": "Four interconnected novellas use philosophical problems as imaginative engines, ranging across mind and matter, God and evil, and action and thought.",
+          "description": "Four novellas follow a clairvoyant woman and the people trying to explain her, a traveling accountant drawn into a house full of possessions, a young woman absorbed in Elizabeth Bishop’s poetry, and a man cultivating private revenge. Philosophical questions become bodily habits, rooms, objects, and voices that will not stay under their narrator’s control.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2737,14 +2820,14 @@
             "Mind-Bending"
           ],
           "content": {
-            "about": "In the title novella, the mind–matter division becomes an unsettling domestic drama; the other pieces explore salvation through possessions, a woman’s absorption in poetry, and a figure associated with evil and revenge.",
+            "about": "Four novellas follow a clairvoyant woman and the people trying to explain her, a traveling accountant drawn into a house full of possessions, a young woman absorbed in Elizabeth Bishop’s poetry, and a man cultivating private revenge. Philosophical questions become bodily habits, rooms, objects, and voices that will not stay under their narrator’s control.",
             "story_behind": "The collection gathers “The Clairvoyant,” “Bed and Breakfast,” “Emma Enters a Sentence of Elizabeth Bishop’s,” and “The Master of Secret Revenges.” “The Clairvoyant” began as a short story in 1964 and was revised for the volume.",
             "historical_context": "Published by Alfred A. Knopf in 1998 as four interconnected philosophical and experimental novellas.",
             "author_bio": "William Howard Gass (1924–2017) was an American novelist, short-story writer, essayist, literary critic, philosopher, and teacher. His fiction makes language palpable through sound, rhythm, image, syntax, and verbal texture.",
             "atmosphere": "Intellectually alert, attentive to language, and formally self-conscious.",
             "pacing": "Driven by voice, sentence, memory, and shifts in consciousness.",
             "difficulty": "Moderate to challenging; verbal texture and formal choices reward close reading.",
-            "length": "Varies by edition."
+            "length": "Four-novella collection"
           },
           "themes": [
             {
@@ -2780,7 +2863,7 @@
       "books": [
         {
           "title": "The Origin of the Brunists",
-          "description": "A mining disaster leaves one survivor, Giovanni Bruno, whose silence and strange visions become the focus of a new religious movement.",
+          "description": "After a mine disaster in West Condon, Giovanni Bruno is the sole survivor. His survival becomes the center of a growing religious movement, while the novel tracks the community's competing motives and beliefs.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2788,14 +2871,14 @@
             "Mind-Bending"
           ],
           "content": {
-            "about": "As the town tries to make sense of catastrophe, Bruno becomes a figure of prophecy through other people’s interpretations. The novel follows the movement’s growth and the town’s response.",
+            "about": "After a mine disaster in West Condon, Giovanni Bruno is the sole survivor. His survival becomes the center of a growing religious movement, while the novel tracks the community's competing motives and beliefs.",
             "story_behind": "Coover began inventing the novel after editors asked whether he had another story like an earlier coal-mine piece. A 1966 interview described a rapid first draft followed by months of revision.",
             "historical_context": "Fictional West Condon, a Midwestern coal-mining town; published in 1966 by G. P. Putnam’s Sons.",
             "author_bio": "Robert Coover (1932–2024) was an American novelist, short-story writer, playwright, essayist, and teacher. His fiction remakes familiar forms and stories, exposing how narrative shapes reality and public memory.",
             "atmosphere": "Playful, unsettling, and alert to the stories people use to make sense of events.",
             "pacing": "Formal shifts and competing accounts guide the reading experience.",
             "difficulty": "Moderate to challenging; narrative experiments ask readers to compare versions.",
-            "length": "Varies by edition."
+            "length": "Long novel"
           },
           "themes": [
             {
@@ -2814,7 +2897,7 @@
         },
         {
           "title": "The Universal Baseball Association, Inc., J. Henry Waugh, Prop.",
-          "description": "Accountant J. Henry Waugh invents an elaborate tabletop baseball league whose dice, cards, statistics, personalities, and records become more real to him than ordinary life.",
+          "description": "Accountant J. Henry Waugh invents and runs an elaborate tabletop baseball league. As chance, rules, and imagined lives gain force, his private game begins to challenge the boundary between creator and creation.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2822,14 +2905,14 @@
             "Mind-Bending"
           ],
           "content": {
-            "about": "As the game grows vivid, the boundary between creator and creation becomes unstable; the rules and players take on emotional and moral stakes.",
+            "about": "Accountant J. Henry Waugh invents and runs an elaborate tabletop baseball league. As chance, rules, and imagined lives gain force, his private game begins to challenge the boundary between creator and creation.",
             "story_behind": "Coover was a devoted baseball fan. The novel transforms statistics, chance, and records into a metaphysical experiment about making a world and living inside it.",
             "historical_context": "Philosophical black comedy; published in 1968 by Random House.",
             "author_bio": "Robert Coover (1932–2024) was an American novelist, short-story writer, playwright, essayist, and teacher. His fiction remakes familiar forms and stories, exposing how narrative shapes reality and public memory.",
             "atmosphere": "Playful, unsettling, and alert to the stories people use to make sense of events.",
             "pacing": "Formal shifts and competing accounts guide the reading experience.",
             "difficulty": "Moderate to challenging; narrative experiments ask readers to compare versions.",
-            "length": "Varies by edition."
+            "length": "Medium-length novel"
           },
           "themes": [
             {
@@ -2848,7 +2931,7 @@
         },
         {
           "title": "Pricksongs & Descants",
-          "description": "This collection remakes fairy tales, domestic situations, popular genres, and familiar narrative patterns. Its best-known story, “The Babysitter,” follows an ordinary suburban evening through fragments that offer competing possibilities.",
+          "description": "A short-story collection that disrupts familiar narrative patterns through fantasy, parody, myth, and metafiction. It includes 'The Babysitter,' a story assembled from overlapping possible scenes and outcomes.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2856,14 +2939,14 @@
             "Mind-Bending"
           ],
           "content": {
-            "about": "Pieces turn familiar tales into strange, comic, or unsettling variations, joined by restless invention and a challenge to conventional storytelling.",
+            "about": "A short-story collection that disrupts familiar narrative patterns through fantasy, parody, myth, and metafiction. It includes 'The Babysitter,' a story assembled from overlapping possible scenes and outcomes.",
             "story_behind": "The title uses musical language: a descant is a melody set above a principal tune, while “prick” carries a deliberately bawdy double edge.",
             "historical_context": "A 1969 E. P. Dutton short-fiction collection that includes “The Babysitter.”",
             "author_bio": "Robert Coover (1932–2024) was an American novelist, short-story writer, playwright, essayist, and teacher. His fiction remakes familiar forms and stories, exposing how narrative shapes reality and public memory.",
             "atmosphere": "Playful, unsettling, and alert to the stories people use to make sense of events.",
             "pacing": "Formal shifts and competing accounts guide the reading experience.",
             "difficulty": "Moderate to challenging; narrative experiments ask readers to compare versions.",
-            "length": "Varies by edition."
+            "length": "Story collection"
           },
           "themes": [
             {
@@ -2882,7 +2965,7 @@
         },
         {
           "title": "The Public Burning",
-          "description": "Coover reimagines the events surrounding the execution of Julius and Ethel Rosenberg through a grotesque mixture of historical narrative, political satire, popular myth, and theatrical spectacle.",
+          "description": "A vast political satire revisits the execution of Julius and Ethel Rosenberg through a mixture of historical figures, popular culture, spectacle, and the fictional voice of Richard Nixon.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2890,14 +2973,14 @@
             "Dark"
           ],
           "content": {
-            "about": "Richard Nixon appears as a first-person narrator, while Uncle Sam becomes a monstrous national emblem. The novel asks how a country turns history into a story about itself.",
+            "about": "A vast political satire revisits the execution of Julius and Ethel Rosenberg through a mixture of historical figures, popular culture, spectacle, and the fictional voice of Richard Nixon.",
             "story_behind": "The manuscript took years to find a publisher, partly because of its provocative treatment of political figures and the Rosenberg executions.",
             "historical_context": "Viking Press, 1977; Cold War America and the Rosenberg case.",
             "author_bio": "Robert Coover (1932–2024) was an American novelist, short-story writer, playwright, essayist, and teacher. His fiction remakes familiar forms and stories, exposing how narrative shapes reality and public memory.",
             "atmosphere": "Playful, unsettling, and alert to the stories people use to make sense of events.",
             "pacing": "Formal shifts and competing accounts guide the reading experience.",
             "difficulty": "Moderate to challenging; narrative experiments ask readers to compare versions.",
-            "length": "Varies by edition."
+            "length": "Very long novel"
           },
           "themes": [
             {
@@ -2916,7 +2999,7 @@
         },
         {
           "title": "Briar Rose",
-          "description": "Coover retells “Sleeping Beauty” as a dreamlike, unsettling exploration of desire, memory, enchantment, and inherited narratives.",
+          "description": "A retelling of 'Sleeping Beauty' follows a prince toward an enchanted castle and turns the fairy tale toward questions of desire, danger, and the purpose of heroic adventure.",
           "genres": [
             "Literary Fiction"
           ],
@@ -2924,14 +3007,14 @@
             "Dark"
           ],
           "content": {
-            "about": "A prince struggles through the briars while the sleeping princess dreams through possible awakenings and the old fairy tales. The promise of rescue becomes unstable.",
+            "about": "A retelling of 'Sleeping Beauty' follows a prince toward an enchanted castle and turns the fairy tale toward questions of desire, danger, and the purpose of heroic adventure.",
             "story_behind": "Briar Rose appeared in Conjunctions 26, “Sticks & Stones,” in Spring 1996, and in a Grove Press book edition that year.",
             "historical_context": "A novella / short novel, published by Grove Press in 1996; reworks the Grimm tradition.",
             "author_bio": "Robert Coover (1932–2024) was an American novelist, short-story writer, playwright, essayist, and teacher. His fiction remakes familiar forms and stories, exposing how narrative shapes reality and public memory.",
             "atmosphere": "Playful, unsettling, and alert to the stories people use to make sense of events.",
             "pacing": "Formal shifts and competing accounts guide the reading experience.",
             "difficulty": "Moderate to challenging; narrative experiments ask readers to compare versions.",
-            "length": "Varies by edition."
+            "length": "Novella"
           },
           "themes": [
             {
@@ -2977,8 +3060,6 @@
           ],
           "content": {
             "about": "Dates in the log measure survival in Martian days. The shift to Earth changes what the reader can know. Someone at mission control can spot a danger that has yet to make it into Watney’s diary.",
-            "story_behind": "James Green describes the serial’s use of NASA’s public Mars research. Watney’s voice belongs to Weir, but a reader following him across Mars can recognize a landscape that missions had already visited and measured.",
-            "historical_context": "The Ares 3 landing site on Mars, the Hermes spacecraft and mission operations on Earth",
             "author_bio": "Andy Weir was a software engineer before becoming a full-time science-fiction writer.",
             "atmosphere": "Sardonic, solitary and increasingly communal.",
             "pacing": "Sol-by-sol entries make small gains measurable. Earth scenes widen the interval between a decision and its result.",
@@ -3003,8 +3084,6 @@
           ],
           "content": {
             "about": "Jazz knows two maps of the same city. One shows tourists the sights. The other tells a porter which passages, customers and favors can get a delivery where it needs to go. A caper gives her reasons to use both.",
-            "story_behind": "A slug entitles its holder to ship one gram from Earth to the Moon. Weir thought through the economy in a separate paper. A porter who knows what a parcel weighs therefore knows something about its price before she opens it.",
-            "historical_context": "Artemis, a tourist and industrial settlement on the Moon",
             "author_bio": "Andy Weir was a software engineer before becoming a full-time science-fiction writer.",
             "atmosphere": "Bustling, irreverent and alert to differences in class.",
             "pacing": "Quick chapters alternate between deliveries, negotiations and the unforeseen costs of a job.",
@@ -3030,8 +3109,6 @@
           ],
           "content": {
             "about": "The spacecraft story moves forward while the memories fill in what came before. A recovered scene can answer a scientific question and open a harder one about why Grace is aboard.",
-            "story_behind": "Weir had been carrying around an amnesiac astronaut and the possibility of a first encounter for years. His thought experiment about a new spacecraft fuel gave the separate ideas a reason to share a story.",
-            "historical_context": "A spacecraft far from Earth, intercut with memories of classrooms, laboratories and mission planning",
             "author_bio": "Andy Weir was a software engineer before becoming a full-time science-fiction writer.",
             "atmosphere": "Curious, intimate and expansive.",
             "pacing": "Short experiments carry the opening. Recovered memories gradually change the meaning of the mission.",
@@ -3073,11 +3150,27 @@
             "Mind-Bending"
           ],
           "content": {
-            "about": "Paul Atreides moves with his family to Arrakis after his father receives control of the desert planet. Its spice makes the transfer look like a prize. The people who know how to live there have reasons of their own to distrust the new rulers.",
-            "story_behind": "After other houses passed, Sterling Lanier persuaded Chilton, better known for car repair manuals, to publish the hefty novel. The illustrations, maps and appendices would have been an unusual proposition even for many fiction publishers.",
-            "historical_context": "Caladan and Arrakis, in a far-future empire"
-          }
-        },
+            "about": "Paul Atreides moves with his family to Arrakis after his father receives control of the desert planet. Its spice makes the transfer look like a prize. The people who know how to live there have reasons of their own to distrust the new rulers."
+          ,
+            "atmosphere": "Austere, prophetic, politically dangerous",
+            "pacing": "Deliberate world-building gives way to accelerating conflict",
+            "difficulty": "Moderate to demanding; unfamiliar vocabulary and competing plans",
+            "length": "Long science-fiction novel"}
+        ,
+          "themes": [
+  {
+    "theme": "Ecology and power",
+    "description": "Water, spice, and knowledge of the desert determine what political control can mean."
+  },
+  {
+    "theme": "Charisma and belief",
+    "description": "Religious expectation gives a leader power that may exceed his ability to direct it."
+  },
+  {
+    "theme": "Empire and local knowledge",
+    "description": "Imperial plans depend on a world whose inhabitants understand resources and survival differently."
+  }
+]},
         {
           "title": "Dune Messiah",
           "description": "Paul Atreides now has an empire and followers who treat him as sacred. A coalition works against him while the institutions that sustain his authority make it harder for him to escape the consequences of his own rule.",
@@ -3089,11 +3182,27 @@
             "Mind-Bending"
           ],
           "content": {
-            "about": "Paul Atreides now has an empire and followers who treat him as sacred. A coalition works against him while the institutions that sustain his authority make it harder for him to escape the consequences of his own rule.",
-            "story_behind": "Analog had published the original Dune serials. Brian Herbert recounts that editor John W. Campbell rejected the sequel, which offers a much darker view of Paul’s triumph. Galaxy ran it before the book appeared.",
-            "historical_context": "Arrakis and the court of Muad’Dib, after Dune"
-          }
-        }
+            "about": "Paul Atreides now has an empire and followers who treat him as sacred. A coalition works against him while the institutions that sustain his authority make it harder for him to escape the consequences of his own rule."
+          ,
+            "atmosphere": "Conspiratorial, constrained, tragic",
+            "pacing": "A compact political plot interrupted by visions and reflection",
+            "difficulty": "Moderate to demanding; assumes knowledge of Dune",
+            "length": "Short science-fiction novel"}
+        ,
+          "themes": [
+  {
+    "theme": "The cost of victory",
+    "description": "Paul’s success has produced institutions and consequences that resist his personal wishes."
+  },
+  {
+    "theme": "Foreknowledge and freedom",
+    "description": "Seeing possible futures does not make choosing among them an uncomplicated exercise of power."
+  },
+  {
+    "theme": "Faith and political machinery",
+    "description": "People who sustain the sacred ruler also acquire interests of their own."
+  }
+]}
       ]
     },
     {
@@ -3121,11 +3230,27 @@
             "Dark"
           ],
           "content": {
-            "about": "Raised by a great-uncle who expected him to become a prophet, young Francis Marion Tarwater faces another future when the old man dies. His schoolteacher uncle thinks he can reason the boy out of that inheritance. Tarwater has to decide what freedom means when both men have spent years naming his choices for him.",
-            "story_behind": "After years of rewriting, O’Connor told a friend that she wished the book were better but was glad it had become something other than another Wise Blood.",
-            "historical_context": "Rural Georgia and a nearby city"
-          }
-        },
+            "about": "Raised by a great-uncle who expected him to become a prophet, young Francis Marion Tarwater faces another future when the old man dies. His schoolteacher uncle thinks he can reason the boy out of that inheritance. Tarwater has to decide what freedom means when both men have spent years naming his choices for him."
+          ,
+            "atmosphere": "Feverish, coercive, spiritually charged",
+            "pacing": "A short sequence of confrontations repeatedly returns to inherited commands",
+            "difficulty": "Demanding; theological language and disturbing violence",
+            "length": "Short novel"}
+        ,
+          "themes": [
+  {
+    "theme": "Vocation and coercion",
+    "description": "Tarwater’s possible futures arrive through adults who claim the right to name his obligations."
+  },
+  {
+    "theme": "Reason and prophecy",
+    "description": "The schoolteacher’s confidence and the great-uncle’s commands offer rival kinds of authority."
+  },
+  {
+    "theme": "Freedom and inheritance",
+    "description": "Rejecting an inherited role does not automatically release a person from its language or demands."
+  }
+]},
         {
           "title": "Everything That Rises Must Converge",
           "description": "In the title story, Julian accompanies his mother on a newly integrated bus. Elsewhere a waiting-room conversation or a dispute over a tattoo gives a character occasion to judge everybody else in the room. The nine stories give those judges far less privacy than they think they have.",
@@ -3136,11 +3261,27 @@
             "Dark"
           ],
           "content": {
-            "about": "In the title story, Julian accompanies his mother on a newly integrated bus. Elsewhere a waiting-room conversation or a dispute over a tattoo gives a character occasion to judge everybody else in the room. The nine stories give those judges far less privacy than they think they have.",
-            "story_behind": "Robert Fitzgerald told the scholar Forrest Ingram that O’Connor had chosen an order for most of the book. The publisher placed the last two stories, “Parker’s Back” and “Judgment Day,” after her death.",
-            "historical_context": "The American South amid desegregation and social change"
-          }
-        }
+            "about": "In the title story, Julian accompanies his mother on a newly integrated bus. Elsewhere a waiting-room conversation or a dispute over a tattoo gives a character occasion to judge everybody else in the room. The nine stories give those judges far less privacy than they think they have."
+          ,
+            "atmosphere": "Combative, grotesque, darkly comic",
+            "pacing": "Nine stories build toward abrupt confrontations",
+            "difficulty": "Moderate; irony, theology, and historical racial language",
+            "length": "Story collection"}
+        ,
+          "themes": [
+  {
+    "theme": "Judgment and self-deception",
+    "description": "Characters who confidently classify other people repeatedly misunderstand their own position."
+  },
+  {
+    "theme": "Racial hierarchy",
+    "description": "The title story’s integrated bus makes a family argument part of a changing public order."
+  },
+  {
+    "theme": "Grace and disturbance",
+    "description": "An unwelcome encounter can interrupt a character’s settled moral picture without offering an easy lesson."
+  }
+]}
       ]
     },
     {
@@ -3169,11 +3310,27 @@
           "description": "A marine biologist called Doc, a grocer and a group of men led by Mack share Monterey’s canning district. Mack’s plan to do something generous for Doc sets people, animals and borrowed goods in motion through a neighborhood that looks after its own in peculiar ways.",
           "content": {
             "about": "A marine biologist called Doc, a grocer and a group of men led by Mack share Monterey’s canning district. Mack’s plan to do something generous for Doc sets people, animals and borrowed goods in motion through a neighborhood that looks after its own in peculiar ways.",
-            "story_behind": "Monterey renamed Ocean View Avenue in honor of the name Steinbeck had made famous. A literary address became a civic one, even as the sardine industry itself was disappearing from the waterfront.",
-            "historical_context": "The Monterey waterfront in the 1930s",
             "author_bio": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems."
-          }
-        },
+          ,
+            "atmosphere": "Affectionate, earthy, ruefully comic",
+            "pacing": "Loose episodes gather around a neighborhood’s plans",
+            "difficulty": "Approachable; shifts of tone carry the complexity",
+            "length": "Short novel"}
+        ,
+          "themes": [
+  {
+    "theme": "Care and failed generosity",
+    "description": "Mack’s wish to honor Doc brings the practical difficulties of doing good into view."
+  },
+  {
+    "theme": "Work and marginal lives",
+    "description": "The canning district holds people whose value exceeds their place in the wage economy."
+  },
+  {
+    "theme": "A neighborhood’s interdependence",
+    "description": "Animals, businesses, borrowed objects, and favors connect households that appear independent."
+  }
+]},
         {
           "title": "The Pearl",
           "genres": [
@@ -3185,11 +3342,27 @@
           "description": "Kino and Juana seek help for their infant son. When Kino finds an extraordinary pearl, the discovery appears to give them a way to pay for care and change their future. It also gives their neighbors, the doctor and the pearl buyers reasons to take an interest.",
           "content": {
             "about": "Kino and Juana seek help for their infant son. When Kino finds an extraordinary pearl, the discovery appears to give them a way to pay for care and change their future. It also gives their neighbors, the doctor and the pearl buyers reasons to take an interest.",
-            "story_behind": "Before the novella’s 1947 book publication, a version appeared in Woman’s Home Companion. The Viking first edition records the magazine title on its copyright page and includes drawings by José Clemente Orozco.",
-            "historical_context": "A pearl-diving community on the Gulf of California",
             "author_bio": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems."
-          }
-        },
+          ,
+            "atmosphere": "Hopeful, ominous, increasingly desperate",
+            "pacing": "A concentrated sequence with the movement of a parable",
+            "difficulty": "Approachable; symbolic meanings remain open to argument",
+            "length": "Novella"}
+        ,
+          "themes": [
+  {
+    "theme": "Wealth and imagined freedom",
+    "description": "Kino’s discovery enlarges his hopes before it gives him any secure power."
+  },
+  {
+    "theme": "Care and exclusion",
+    "description": "The need to protect an infant exposes the family to institutions that price their services unequally."
+  },
+  {
+    "theme": "A community’s appetite",
+    "description": "Other people’s expectations turn a private find into a public struggle over its value."
+  }
+]},
         {
           "title": "Travels with Charley in Search of America",
           "genres": [
@@ -3201,11 +3374,27 @@
           "description": "Steinbeck leaves home in a camper truck with his French poodle Charley to see what a country he has spent years writing about looks like from its roads. He records encounters with strangers, old friends and places that challenge the America he expected to find.",
           "content": {
             "about": "Steinbeck leaves home in a camper truck with his French poodle Charley to see what a country he has spent years writing about looks like from its roads. He records encounters with strangers, old friends and places that challenge the America he expected to find.",
-            "story_behind": "The truck was Rocinante. Steinbeck gave his vehicle the name of the loyal mount from Cervantes before he set out with Charley, making his own curiosity and his tendency to see an adventure everywhere part of the joke.",
-            "historical_context": "A circuit of the United States in 1960",
             "author_bio": "Steinbeck grew up in California’s Salinas Valley and attended Stanford intermittently. He wrote about farm labor, friendship, marine life and the choices families make under economic pressure. His reporting on migrant labor and friendship with marine biologist Ed Ricketts helped him attend to both social and natural systems."
-          }
-        }
+          ,
+            "atmosphere": "Curious, nostalgic, sometimes disenchanted",
+            "pacing": "A road journey punctuated by conversations and reflection",
+            "difficulty": "Approachable; read its reconstructed encounters critically",
+            "length": "Medium-length travel memoir"}
+        ,
+          "themes": [
+  {
+    "theme": "Home and estrangement",
+    "description": "Returning to familiar places tests the country Steinbeck carries in memory."
+  },
+  {
+    "theme": "Encounter and reconstruction",
+    "description": "A travel narrative’s conversations are shaped by selection, memory, and the teller’s purposes."
+  },
+  {
+    "theme": "Who speaks for a country",
+    "description": "Local voices repeatedly complicate the traveler’s wish to recognize one national character."
+  }
+]}
       ]
     },
     {
@@ -3234,11 +3423,27 @@
           "description": "Engineer Paul Proteus has a secure place in a city where machines do much of the work. When he seeks another way to live, he encounters people whose skills have been rendered unnecessary and discovers how little freedom the system affords even to one of its beneficiaries.",
           "content": {
             "about": "Engineer Paul Proteus has a secure place in a city where machines do much of the work. When he seeks another way to live, he encounters people whose skills have been rendered unnecessary and discovers how little freedom the system affords even to one of its beneficiaries.",
-            "story_behind": "Bantam reissued Player Piano as Utopia 14 in 1954 to appeal to science-fiction readers. The book had moved genres on the newsstand without changing the machine-run city inside.",
-            "historical_context": "Ilium, New York, in an automated postwar America",
             "author_bio": "Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable."
-          }
-        },
+          ,
+            "atmosphere": "Satirical, dispirited, increasingly rebellious",
+            "pacing": "Measured institutional satire develops into a broader social conflict",
+            "difficulty": "Approachable to moderate; political and technological argument",
+            "length": "Medium-length novel"}
+        ,
+          "themes": [
+  {
+    "theme": "Work and dignity",
+    "description": "Automation removes tasks without supplying an equivalent sense of usefulness or standing."
+  },
+  {
+    "theme": "Privilege and dependence",
+    "description": "Paul’s secure role gives him advantages while binding him to the system he questions."
+  },
+  {
+    "theme": "Rebellion and habit",
+    "description": "Alternatives to the established order remain entangled with its standards of efficiency."
+  }
+]},
         {
           "title": "Mother Night",
           "genres": [
@@ -3250,11 +3455,27 @@
           "description": "Howard W. Campbell Jr. writes his account while awaiting trial in Israel. He says his broadcasts for Nazi Germany secretly carried information for the Allies. The confession asks how anybody can weigh a hidden intention against the public work it took to carry it out.",
           "content": {
             "about": "Howard W. Campbell Jr. writes his account while awaiting trial in Israel. He says his broadcasts for Nazi Germany secretly carried information for the Allies. The confession asks how anybody can weigh a hidden intention against the public work it took to carry it out.",
-            "story_behind": "The novel first came out as a paperback in 1962. The later introduction supplied the sentence about pretending that became closely associated with the book. Early readers had to confront Campbell’s account without that sentence to guide them.",
-            "historical_context": "Wartime Germany, postwar New York and an Israeli prison cell",
             "author_bio": "Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable."
-          }
-        },
+          ,
+            "atmosphere": "Confessional, bitter, morally unstable",
+            "pacing": "A prison memoir circles through wartime and postwar recollections",
+            "difficulty": "Moderate; the narrator’s defense needs scrutiny",
+            "length": "Short novel"}
+        ,
+          "themes": [
+  {
+    "theme": "Intention and responsibility",
+    "description": "Campbell asks hidden allegiance to outweigh the public harm his broadcasts enabled."
+  },
+  {
+    "theme": "Performance and identity",
+    "description": "A role sustained for years becomes difficult to separate from the person performing it."
+  },
+  {
+    "theme": "Confession and self-defense",
+    "description": "A prisoner’s attempt to explain himself also controls the evidence his reader receives."
+  }
+]},
         {
           "title": "Breakfast of Champions",
           "genres": [
@@ -3266,11 +3487,27 @@
           "description": "An invitation sends obscure science-fiction writer Kilgore Trout to a Midwestern arts festival. A car dealer named Dwayne Hoover is already coming apart when their paths draw close. Between their stories, a narrator interrupts with sketches and explanations of American habits.",
           "content": {
             "about": "An invitation sends obscure science-fiction writer Kilgore Trout to a Midwestern arts festival. A car dealer named Dwayne Hoover is already coming apart when their paths draw close. Between their stories, a narrator interrupts with sketches and explanations of American habits.",
-            "story_behind": "The drawings were part of Vonnegut’s original book, not later decorations. The Library of America edition preserves them alongside a narrator who explains everyday objects, symbols and manners as if his reader had never visited Earth.",
-            "historical_context": "The fictional Midland City and the roads leading to it",
             "author_bio": "Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable."
-          }
-        }
+          ,
+            "atmosphere": "Absurd, abrasive, darkly playful",
+            "pacing": "Short scenes repeatedly interrupted by drawings and explanations",
+            "difficulty": "Approachable in syntax; deliberately unsettling in structure",
+            "length": "Medium-length illustrated novel"}
+        ,
+          "themes": [
+  {
+    "theme": "Stories and consequences",
+    "description": "A science-fiction writer’s words acquire an unintended force in another man’s life."
+  },
+  {
+    "theme": "Commerce and human value",
+    "description": "Brands, products, and habitual classifications intrude on how people understand one another."
+  },
+  {
+    "theme": "The creator’s authority",
+    "description": "The narrator’s interruptions make control over invented lives an explicit ethical problem."
+  }
+]}
       ]
     },
     {
@@ -3300,13 +3537,12 @@
           ],
           "content": {
             "about": "In a San Francisco thinned by radioactive fallout, bounty hunter Rick Deckard takes on a hunt for fugitive androids. The money could buy a live animal to replace his electric sheep, but the assignment forces him to decide whether empathy can be measured and who gets to judge it.",
-            "story_behind": "The film’s title traveled through two unrelated books: Alan E. Nourse used it for a novel about medical smugglers, and William S. Burroughs used it for his adaptation of that novel. Ridley Scott’s film took the title while adapting Dick’s story.",
-            "historical_context": "A depopulated San Francisco after World War Terminus",
-            "atmosphere": "Dick shifts between Deckard’s investigation and the life of John Isidore, a man pushed to society’s margins. The overlapping stories turn the official tests of empathy into questions about the people doing the testing.",
-            "pacing": "Watch who is allowed to own a live animal, who has to settle for a replica and who cares for someone with nothing to offer in return.",
+            "atmosphere": "Depleted, anxious, morally uncertain",
+            "pacing": "A concentrated investigation with an alternating secondary viewpoint",
             "author_bio": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
-            "length": "Varies by edition."
-          },
+            "length": "Short novel"
+          ,
+            "difficulty": "Moderate; unstable tests of reality and empathy"},
           "themes": [
             {
               "theme": "Empathy as evidence",
@@ -3330,13 +3566,12 @@
           ],
           "content": {
             "about": "In an America divided after an Axis victory, a San Francisco antiques dealer, a Japanese trade official and a woman traveling through the neutral buffer zone find their assumptions unsettled by fragile alliances, fake relics and a forbidden novel about a different outcome to the war.",
-            "story_behind": "Characters consult the I Ching for guidance. So did Dick as he wrote the novel, using the oracle’s responses in developing the story. The characters’ uncertainties became part of his working method.",
-            "historical_context": "A divided former United States, mainly Japanese-controlled San Francisco and the Rocky Mountain States",
-            "atmosphere": "An ensemble plot gives different characters access to different parts of the occupation. A novel within the novel introduces another history for them to argue over.",
-            "pacing": "Follow the antiques and their certificates. The details of who made an object and who calls it genuine carry much of the book’s argument about history.",
+            "atmosphere": "Occupied, uneasy, quietly uncanny",
+            "pacing": "Several lives interweave; political tension builds gradually",
             "author_bio": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
-            "length": "Varies by edition."
-          },
+            "length": "Medium-length novel"
+          ,
+            "difficulty": "Moderate; alternate history and multiple viewpoints"},
           "themes": [
             {
               "theme": "Authenticity and empire",
@@ -3360,13 +3595,12 @@
           ],
           "content": {
             "about": "Joe Chip works for a company that sells protection from psychic intrusion. After a job on the Moon goes wrong, ordinary objects start to age backward and messages arrive in places they should never be. Joe has to work out which changes are clues before his own supplies run out.",
-            "story_behind": "In 1974 director Jean-Pierre Gorin asked Dick to adapt Ubik. Dick wrote the screenplay himself. The movie went unmade, but the script eventually appeared in book form.",
-            "historical_context": "The future United States, a lunar installation and a world of deteriorating objects",
-            "atmosphere": "The chapters open with mock advertisements that promise comfort even as things grow harder to explain. Dick turns purchasing, storage and upkeep into ways to register what time is doing.",
-            "pacing": "Keep track of the condition of a coin or a machine. The smallest thing on the page can tell you more about where Joe is than a character’s explanation.",
+            "atmosphere": "Absurd, paranoid, increasingly urgent",
+            "pacing": "Fast reversals; each explanation opens another problem",
             "author_bio": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
-            "length": "Varies by edition."
-          },
+            "length": "Short novel"
+          ,
+            "difficulty": "Moderate to demanding; deliberately unstable reality"},
           "themes": [
             {
               "theme": "Goods and dependence",
@@ -3390,13 +3624,12 @@
           ],
           "content": {
             "about": "In a Southern California drug investigation, undercover officer Bob Arctor lives among the people he is assigned to watch. A disguise obscures his identity at work, and surveillance of his house makes him a target of his own investigation just as Substance D begins to alter what he can perceive.",
-            "story_behind": "Dick ends the book with a list of people close to him who died or suffered lasting harm associated with drug use. Richard Linklater carried the memorial into the closing credits of his 2006 adaptation. In the film, animation drawn over live action turns the scramble suit into a shifting crowd of faces.",
-            "historical_context": "A near-future Orange County household and its network of dealers, police and clinics",
-            "atmosphere": "Household jokes and compulsive conversations run alongside police reports. The scramble suit blurs the wearer’s face, while the surveillance footage leaves plenty of room for an investigator to misread a life.",
-            "pacing": "Notice how often the housemates make each other laugh. Their jokes and failures of communication give the book its affection as well as its dread.",
+            "atmosphere": "Bleak, disoriented, darkly comic",
+            "pacing": "Loose household conversations tighten into surveillance and breakdown",
             "author_bio": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
-            "length": "Varies by edition."
-          },
+            "length": "Medium-length novel"
+          ,
+            "difficulty": "Moderate; drug slang and fractured perception"},
           "themes": [
             {
               "theme": "Surveillance and intimacy",
@@ -3420,13 +3653,12 @@
           ],
           "content": {
             "about": "Horselover Fat tries to account for an experience that seems to have sent information directly into his mind. He and his friends pursue explanations in ancient religion, philosophy and a strange film, while the narrator’s relation to Fat complicates what counts as independent testimony.",
-            "story_behind": "The story draws on experiences Dick reported in 1974. He returned to them repeatedly in private writings that later appeared in an edited selection as The Exegesis of Philip K. Dick.",
-            "historical_context": "1970s California, with excursions into early Christianity and film culture",
-            "atmosphere": "Diary-like narrative takes turns with arguments about time and divine communication. The search is personal, and several of its explanations compete within the same voice.",
-            "pacing": "Keep Fat’s distress and his theories in view together. His friends’ responses give the conceptual puzzles a human scale.",
+            "atmosphere": "Grieving, obsessive, argumentative",
+            "pacing": "Digressive inquiry; conversations interrupt the narrative",
             "author_bio": "Philip K. Dick (1928–1982) was an American science-fiction novelist whose alternate histories, invented commodities and unstable narrators probe the evidence people use to decide what is real.",
-            "length": "Varies by edition."
-          },
+            "length": "Medium-length novel"
+          ,
+            "difficulty": "Demanding; theological references and unstable identity"},
           "themes": [
             {
               "theme": "Belief after grief",
@@ -3467,13 +3699,12 @@
           ],
           "content": {
             "about": "In a world where earthquakes and long winters periodically bring civilization to the edge of collapse, Essun searches for her missing daughter after a continent-spanning disaster. Two other lives open onto the institutions that train people with the power to move stone and treat those same people as a threat.",
-            "story_behind": "Jemisin dreamed about an angry woman walking straight toward her with a mountain floating behind her. After testing different voices and a preliminary story, she turned that image into the seed of a world shaped by tectonic upheaval.",
-            "historical_context": "The Stillness, a continent whose communities plan for years of darkness and scarcity",
-            "atmosphere": "Jemisin moves among three lives in different voices and uses second person for Essun. The arrangement changes which things the reader can understand from one chapter to the next.",
-            "pacing": "Watch the practical details first. Who can enter a community, who has access to supplies and who is taught to fear their own abilities? The answers give the later revelations their force.",
-            "length": "Varies by edition.",
+            "atmosphere": "Harsh, grieving, suspenseful",
+            "pacing": "Three interwoven lives; revelations gather across the strands",
+            "length": "Long fantasy novel",
             "author_bio": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility."
-          },
+          ,
+            "difficulty": "Moderate to demanding; second person and unfamiliar terminology"},
           "themes": [
             {
               "theme": "Knowledge under coercion",
@@ -3497,13 +3728,12 @@
           ],
           "content": {
             "about": "As the new Season deepens, Essun shelters with a community in a vast underground geode. Her daughter Nassun meets people who offer a different account of what an orogene can become. Each learns that surviving a disaster means making decisions about who gets protected and who is asked to pay for it.",
-            "story_behind": "When she was revising The Obelisk Gate, Jemisin posted an entire discarded Fifth Season chapter written from Alabaster’s point of view. She explained that she removed it to keep the first book centered on Essun. Reading the draft shows how much a change in narrator can give away.",
-            "historical_context": "The underground community of Castrima and Nassun’s route through the Stillness",
-            "atmosphere": "Essun’s second-person narrative alternates with Nassun’s story in the third person. The novel can show their different relations to authority even when mother and daughter cannot see one another’s choices.",
-            "pacing": "Compare who gives Essun information with who offers Nassun protection. Notice the moments when kindness, training and control come from the same person.",
-            "length": "Varies by edition.",
+            "atmosphere": "Besieged, intimate, distrustful",
+            "pacing": "Alternating mother-and-daughter narratives; sustained pressure",
+            "length": "Long fantasy novel",
             "author_bio": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility."
-          },
+          ,
+            "difficulty": "Moderate to demanding; read after The Fifth Season"},
           "themes": [
             {
               "theme": "Shelter and belonging",
@@ -3527,13 +3757,12 @@
           ],
           "content": {
             "about": "Essun and Nassun move toward a confrontation over what to do with a damaged world. Their journeys are intercut with the account of an ancient civilization whose achievements depended on force and extraction. As the old story becomes clearer, mother and daughter have to decide what kind of future they are willing to save.",
-            "story_behind": "When The Stone Sky won the 2018 Best Novel Hugo, Jemisin became the first author to win that award three years running. Each of the three winners belonged to the same trilogy.",
-            "historical_context": "The Stillness during the Season and the ancient empire of Syl Anagist",
-            "atmosphere": "A long historical strand changes the scale of the novel, placing the choices of one family beside events that altered the entire planet.",
-            "pacing": "Pay attention to the shift in voice when the novel goes back to Syl Anagist. The history makes the inherited names for people and powers harder to take at face value.",
-            "length": "Varies by edition.",
+            "atmosphere": "Devastated, urgent, elegiac",
+            "pacing": "Present journeys alternate with an ancient history",
+            "length": "Long fantasy novel",
             "author_bio": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility."
-          },
+          ,
+            "difficulty": "Moderate to demanding; concludes the Broken Earth trilogy"},
           "themes": [
             {
               "theme": "Extraction and historical responsibility",
@@ -3557,13 +3786,12 @@
           ],
           "content": {
             "about": "Yeine Darr is called to the floating city of Sky after her mother’s death and named a possible successor to the empire. Her new relatives expect her to play their game of inheritance, while the gods bound to serve the ruling family offer dangerous ways to find out what happened to her mother.",
-            "story_behind": "Jemisin said she treated her earlier version as an unusually detailed outline and rewrote the book. She tried out voices, points of view and tones in test chapters before committing to the new version.",
-            "historical_context": "Sky, the floating capital of the Arameri empire",
-            "atmosphere": "Yeine tells her story with interruptions, jumps and self-corrections. Her way of remembering challenges the family’s polished account of its right to rule.",
-            "pacing": "Keep asking who can issue an order and who has to obey it. The rules that bind the gods offer a concrete way to read the court’s claim to civilization.",
-            "length": "Varies by edition.",
+            "atmosphere": "Confining, seductive, politically dangerous",
+            "pacing": "Court intrigue punctuated by remembered events and revelations",
+            "length": "Medium-length fantasy novel",
             "author_bio": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility."
-          },
+          ,
+            "difficulty": "Moderate; nonlinear narration and divine politics"},
           "themes": [
             {
               "theme": "Divinity in captivity",
@@ -3586,13 +3814,12 @@
           ],
           "content": {
             "about": "When New York comes alive, people across its five boroughs begin to embody the places where they live. A presence in white uses the city’s own prejudices and rivalries against them. To find the missing avatar of the city as a whole, the boroughs have to learn to recognize one another.",
-            "story_behind": "The City Born Great appeared on Tor.com in 2016. Jemisin reworked that story of New York’s birth into the prologue of a novel that gives the rest of the city a much larger role.",
-            "historical_context": "Contemporary New York City and the five boroughs",
-            "atmosphere": "The novel hands the story between boroughs whose inhabitants hear and recognize different things. Street art, music and local landmarks become ways of reaching one another.",
-            "pacing": "Listen for what each character notices first about their borough. The city’s competing voices make its cooperation more difficult and more interesting.",
-            "length": "Varies by edition.",
+            "atmosphere": "Combative, exuberant, unsettling",
+            "pacing": "Borough narratives converge through fast-moving confrontations",
+            "length": "Long fantasy novel",
             "author_bio": "N. K. Jemisin is an American writer of speculative fiction. Her novels use narrative voice, physical environments and unusual systems of magic to examine how societies distribute power and responsibility."
-          },
+          ,
+            "difficulty": "Moderate; multiple voices and local cultural references"},
           "themes": [
             {
               "theme": "Belonging and the right to the city",
@@ -3633,13 +3860,12 @@
           ],
           "content": {
             "about": "The detective’s steady voice holds together overlapping lines of blackmail and disappearance. Describing a room is often his first act of interrogation.",
-            "story_behind": "Two earlier pulp stories, “Killer in the Rain” and “The Curtain,” supplied material that Chandler recomposed into his first novel. The seams are part of its compositional history, not proof that every ambiguity was deliberately planned.",
-            "historical_context": "Los Angeles and its wealthy hillside enclaves",
             "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
-            "atmosphere": "Marlowe announces his carefully prepared appearance before visiting a rich client. His joking emphasis on sobriety makes professional respectability something he is deliberately performing.",
-            "pacing": "Begin with the stained-glass knight in the entrance hall and the General’s overheated greenhouse. Both offer images of privilege that Marlowe finds difficult to take at face value. Track how often a new room changes the terms of an interview.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Sardonic, corrupt, claustrophobic",
+            "pacing": "Interviews and discoveries repeatedly redirect the investigation",
+            "length": "Medium-length detective novel"
+          ,
+            "difficulty": "Moderate; densely tangled motives"},
           "themes": [
             {
               "theme": "Wealth and concealment",
@@ -3667,13 +3893,12 @@
           ],
           "content": {
             "about": "An episodic search carries Marlowe between social worlds. His descriptive certainty can hold the narrative together while exposing the prejudices built into his way of seeing.",
-            "story_behind": "The opening moves from a minor domestic commission to Malloy’s violent interruption. The dramatic change of scale is visible in the published excerpt: Marlowe’s curiosity draws him into a matter he says is not his business.",
-            "historical_context": "Los Angeles, its nightclubs, wealthy homes, and coastal criminal networks",
             "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
-            "atmosphere": "Marlowe has just seen a man violently ejected from Florian’s. His observation about professional boundaries lasts exactly as long as it takes him to open the door.",
-            "pacing": "Watch Malloy’s entrance and the reactions around him. The opening makes racial domination visible while also reproducing it through Marlowe’s dehumanizing language about Black people. Keep the gap between the detective’s sympathy and his exclusions in view as he follows a remembered love.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Melancholy, violent, mordantly comic",
+            "pacing": "A search branches into intersecting assignments",
+            "length": "Medium-length detective novel"
+          ,
+            "difficulty": "Moderate; slang, racial slurs, and concealed connections"},
           "themes": [
             {
               "theme": "Memory and reinvention",
@@ -3701,13 +3926,12 @@
           ],
           "content": {
             "about": "The stolen-object commission becomes an inquiry into domestic power. Marlowe’s interviews gradually bring the household’s relationships into focus.",
-            "story_behind": "The opening estate advertises inherited respectability through architecture, landscaping, and a commemorated patriarch. Marlowe’s description is already testing that public image before he meets his client.",
-            "historical_context": "Pasadena and Los Angeles",
             "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
-            "atmosphere": "Asked which Mrs. Murdock he wants to see, Marlowe discovers that even naming the client requires more knowledge of this household than he has brought to its door.",
-            "pacing": "Read Mrs. Murdock’s instructions alongside the way her household treats dependent people. The coin offers a clear financial value; the conversations make it harder to decide what a person is allowed to be worth.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Suspicious, brittle, oppressive",
+            "pacing": "Patient interviews interrupted by sudden violence",
+            "length": "Medium-length detective novel"
+          ,
+            "difficulty": "Moderate; household relationships require attention"},
           "themes": [
             {
               "theme": "Possession and dependence",
@@ -3735,13 +3959,12 @@
           ],
           "content": {
             "about": "Changing geography forces the detective to negotiate new local authorities. Reports, bodies, and names do not necessarily identify the same person with equal reliability.",
-            "story_behind": "Before the missing-wife inquiry begins, the opening shows the building’s rubber pavement being removed for the government. Wartime material demands intrude into the commercial city even as the client’s private crisis takes over the narrative.",
-            "historical_context": "Los Angeles and a mountain-lake community in Southern California",
             "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
-            "atmosphere": "Marlowe anchors the account in a recognizable city street before the investigation moves into less familiar territory. The retrospective “was, and is” briefly joins the narrator’s time to the reader’s.",
-            "pacing": "Compare the elaborate perfume display in the opening office with the apparently simpler mountain setting. Follow how people use a position, an address, or a relationship to support an account that Marlowe still has to check.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Watchful, isolated, threatening",
+            "pacing": "The search shifts between city interviews and mountain discoveries",
+            "length": "Medium-length detective novel"
+          ,
+            "difficulty": "Moderate; competing identities and accounts"},
           "themes": [
             {
               "theme": "Disappearance and identity",
@@ -3769,13 +3992,12 @@
           ],
           "content": {
             "about": "Hollywood sharpens the difference between a convincing performance and a reliable account. The detective’s sarcasm becomes both method and defensive reflex.",
-            "story_behind": "The opening puts a busy sex trade beside bright weather and jacaranda blossom. Marlowe’s tourist-like panorama abruptly reveals the exploitation beneath the city’s attractive surface; the joke does not make that commerce harmless.",
-            "historical_context": "Los Angeles and Hollywood",
             "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
-            "atmosphere": "Marlowe invites the reader into his office before a caller interrupts the fly hunt. The direct address makes the shabby workplace a little stage.",
-            "pacing": "The fly hunt and the first telephone call establish two contests over Marlowe’s attention. Notice who is trying to direct the encounter before discussing the case. Later, compare the language of family duty with the language used to manage a star’s image.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Sour, theatrical, sardonic",
+            "pacing": "A small commission accelerates through threats and reversals",
+            "length": "Medium-length detective novel"
+          ,
+            "difficulty": "Moderate; tangled family and publicity interests"},
           "themes": [
             {
               "theme": "Family and performance",
@@ -3803,13 +4025,12 @@
           ],
           "content": {
             "about": "An extended relationship, rather than a single paid assignment, supplies the emotional pressure. Detective plotting shares space with authorship, alcoholism, and the management of scandal.",
-            "story_behind": "The opening luxury car does not mean its passenger has money for food. Marlowe’s first act of assistance takes place inside that discrepancy between a prestigious object and a vulnerable person.",
-            "historical_context": "Los Angeles, its wealthy households, bars, and literary circle",
             "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
-            "atmosphere": "Marlowe notices Lennox’s prematurely white hair during their first encounter. His effort to read a damaged stranger begins before any assignment or friendship has been agreed.",
-            "pacing": "Keep track of favors that are given without a fee, and of the drinks through which people become close. Compare the men’s courtesy with what they ask Marlowe not to investigate. The pace gives friendship time to acquire obligations a contract could never describe.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Melancholy, disenchanted, intimate",
+            "pacing": "Deliberate; friendship develops before the investigation widens",
+            "length": "Long detective novel"
+          ,
+            "difficulty": "Moderate; emotional subtext beneath the banter"},
           "themes": [
             {
               "theme": "Friendship and obligation",
@@ -3837,13 +4058,12 @@
           ],
           "content": {
             "about": "Surveillance puts professional obedience under scrutiny. The compact late novel moves from an anonymous commission toward Marlowe’s own decisions about whom to protect.",
-            "story_behind": "The initial commission advances $250 in fees and $200 in expenses while withholding the woman’s name. Those precise sums make the asymmetry visible: Marlowe is being paid to act before he is allowed to understand.",
-            "historical_context": "Los Angeles and the Southern California resort town of Esmeralda",
             "author_bio": "Raymond Chandler made the private detective’s voice as important as the crime. His Philip Marlowe notices who can afford a view, who is frightened behind an expensive desk, and when a joke is the only protection a room will allow. The sentences can make Los Angeles beautiful and repulsive at once.",
-            "atmosphere": "Miss Vermilyea has asked Marlowe to guess what she dislikes about him. He answers with defensive exaggeration while negotiating a job whose purpose remains obscure.",
-            "pacing": "The opening lawyer insists on efficiency while refusing useful information. Compare that demand with what Marlowe learns by watching the woman wait at the station. His client’s instructions and the apparent needs of the person followed pull in different directions.",
-            "length": "Varies by edition."
-          },
+            "atmosphere": "Wry, suspicious, autumnal",
+            "pacing": "A compact surveillance assignment becomes a personal inquiry",
+            "length": "Short detective novel"
+          ,
+            "difficulty": "Approachable to moderate; concise plotting"},
           "themes": [
             {
               "theme": "Surveillance and consent",
