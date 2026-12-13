@@ -3421,8 +3421,7 @@
       }
       async function loadBrowseFilters() {
         try {
-          const [data,regions,countries]=await Promise.all([api('/api/options'),api('/api/regions'),api('/api/countries')]);
-          options={genres:data.genres||[],moods:data.moods||[],authors:data.authors||[],regions,countries};
+          options=await readerCatalogOptions(api);
           for(const key of ['genres','moods']) activeFilters[key]=[...new Set(activeFilters[key].map(value=>options[key].find(item=>normalizeReaderSearch(item.name)===normalizeReaderSearch(value))?.name || value))];
           document.getElementById('filter-feedback')?.remove();renderFilters();
         }catch(error){
@@ -3647,7 +3646,7 @@
     ========================= */
 
       async function loadOptions() {
-        options = await api("/api/options");
+        options = await readerCatalogOptions(api);
 
         renderChoices("#genres", options.genres, "genreIds");
 

@@ -14,7 +14,18 @@ function readerCatalogPage(data) {
   return data;
 }
 
-if (typeof module !== 'undefined' && module.exports) module.exports = { readerCatalogPage };
+async function readerCatalogOptions(request) {
+  const [data, regions, countries] = await Promise.all([
+    request('/api/options'), request('/api/regions'), request('/api/countries')
+  ]);
+  if (!data || !['genres','moods','authors'].every(key => Array.isArray(data[key])) ||
+      !Array.isArray(regions) || !Array.isArray(countries)) {
+    throw new Error('Reader could not load the filter options. Please try again.');
+  }
+  return { ...data, regions, countries };
+}
+
+if (typeof module !== 'undefined' && module.exports) module.exports = { readerCatalogPage, readerCatalogOptions };
 
 function readerCatalogControls({ options, read, change }) {
   const panel = document.querySelector('#catalog-filters');
@@ -25,6 +36,7 @@ function readerCatalogControls({ options, read, change }) {
   const mobile = matchMedia('(max-width: 700px)');
   const groups = [['genres','Genre'],['moods','Mood'],['region','Region'],['country','Country'],['author','Author']];
   let draft = null;
+  const renderedOptions = new Map();
   const clone = () => Object.fromEntries(groups.map(([key]) => [key, [...read().filters[key]]]));
   const escape = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   host.innerHTML = groups.map(([key,label]) => `<details class="filter-section" ${key==='genres'||read().filters[key].length?'open':''}><summary>${label}<span id="selected-count-${key}"></span></summary><fieldset class="filter-group" aria-label="${label}"><input type="search" class="filter-search" aria-label="Search ${label.toLowerCase()} options" placeholder="Find ${label.toLowerCase()}…" data-search-options="${key}"><p class="option-count" id="count-${key}" role="status"></p><div class="filter-options" id="options-${key}"></div></fieldset></details>`).join('') + '<button type="button" id="clear-filters" class="secondary">Clear all filters</button>';
@@ -39,10 +51,17 @@ function readerCatalogControls({ options, read, change }) {
     const all = options[key] || [];
     const matches = all.filter(item => normalizeReaderSearch(item.name).includes(q));
     const container = host.querySelector(`#options-${key}`);
-    container.innerHTML = matches.length ? matches.map(item => {
+    const signature = JSON.stringify(matches.map(({id,name}) => [id,name]));
+    if (renderedOptions.get(key) !== signature) {
+      container.innerHTML = matches.length ? matches.map(item => {
       const value = String(['genres','moods'].includes(key) ? item.name : item.id);
       return `<label class="filter-option"><input type="checkbox" data-filter="${key}" value="${escape(value)}" ${selected[key].includes(value) ? 'checked' : ''}><span>${escape(item.name)}</span></label>`;
     }).join('') : '<p class="option-empty">No options match. Try another name.</p>';
+      renderedOptions.set(key, signature);
+    }
+    container.querySelectorAll('input[data-filter]').forEach(input => {
+      input.checked = selected[key].includes(input.value);
+    });
     host.querySelector(`#count-${key}`).textContent = `${matches.length} of ${all.length} options`;
     host.querySelector(`#selected-count-${key}`).textContent=selected[key].length ? ` (${selected[key].length})` : "";
   }

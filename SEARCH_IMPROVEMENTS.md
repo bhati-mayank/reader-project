@@ -54,3 +54,9 @@ Final verification used a disposable in-memory database and a local copy without
 ## Limits
 
 Checks used the available Chromium browser and viewport emulation. Other browser engines, physical devices, live email/OAuth/SMS providers and offline failure simulations were not verified. Reduced-motion behavior is implemented in CSS and JavaScript; a native OS preference change was not exercised. No production data was used for account or TBR interaction checks. `tmp/` and the nested old checkout were left alone.
+
+## Country filter follow-up
+
+The authenticated homepage also initializes preference choices. Its loader previously replaced the options with genre/mood/author data alone, leaving country and region groups empty. Both entry points now use one shared options loader that retains all five groups. Redraws update existing checkboxes instead of replacing their elements, preserving selection and focus.
+
+Verified the exact authenticated `/?genres=Adventure` flow using a disposable in-memory account: 78 countries and 8 regions load; adding France returns The Count of Monte Cristo and The Three Musketeers. At 390 px, the country remains pending until Apply and survives refresh; the same combined filter works at 1280 px. Also checked India on the live site's signed-out Books page. Added two options-loader regression tests; all 11 catalogue tests pass. This fix changes frontend files only and needs a browser refresh, not a backend restart.
