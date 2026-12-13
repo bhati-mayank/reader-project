@@ -305,6 +305,7 @@
     </style>
     <script src="/session-nav.js" defer></script>
     <link rel="stylesheet" href="/layout.css" />
+    <link rel="stylesheet" href="/reading-room.css" />
   </head>
 
   <body class="reader-site">
@@ -329,6 +330,7 @@
     </main>
 
     <script src="/search.js"></script>
+    <script src="/reading-flow.js"></script>
     <script>
       const browseContext = new URLSearchParams();
       for (const key of ["genres", "moods", "q", "region", "country", "author", "sort", "page"]) {
@@ -745,7 +747,7 @@
 
 
     `;
-          readerEnhanceLists(authorPage);authorPage.setAttribute('aria-busy','false');
+          readerEnhanceLists(authorPage);authorPage.setAttribute('aria-busy','false');readerArticleGuide(authorPage);
         } catch (error) {
           console.error(error);
 

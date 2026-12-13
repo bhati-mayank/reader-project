@@ -169,6 +169,7 @@
       }
     </style>
     <link rel="stylesheet" href="/layout.css" />
+    <link rel="stylesheet" href="/reading-room.css" />
   </head>
   <body class="reader-site">
     <div class="shell">
@@ -199,6 +200,7 @@
       </main>
     </div>
 
+    <script src="/reading-flow.js"></script>
     <script>
       const params = new URLSearchParams(location.search);
       const match = location.pathname.match(/^\/book\/(\d+)\/?$/);
@@ -431,6 +433,7 @@
           }
           loading.hidden = true;
           content.hidden = false;
+          readerArticleGuide(content);
         } catch (error) {
           document.querySelector("#error-message").textContent = error.message;
           loading.hidden = true;
