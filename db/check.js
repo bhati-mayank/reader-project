@@ -13,6 +13,7 @@ const expected = [
   "book_genres",
   "book_moods",
   "feedback",
+  "user_tbr",
 ];
 const tables = db
   .prepare("SELECT name FROM sqlite_master WHERE type='table'")

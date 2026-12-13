@@ -240,3 +240,10 @@ CREATE TABLE IF NOT EXISTS book_themes (
   FOREIGN KEY (book_id)
     REFERENCES books(id)
 );
+
+CREATE TABLE IF NOT EXISTS user_tbr (
+  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  book_id INTEGER NOT NULL REFERENCES books(id) ON DELETE CASCADE,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (user_id, book_id)
+);

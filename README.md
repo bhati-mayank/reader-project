@@ -41,6 +41,14 @@ npm run test:recommend
 8. Get another recommendation and see the ranking adapt.
 9. Use Skip to move past a book without changing preference scores.
 
+## To-be-read list and Roll
+
+Signed-in readers can add or remove books from the catalog, recommendation, or book page using **Add to TBR** / **Remove from TBR**. Home shows a short preview; **TBR** opens the full list at `/tbr`.
+
+**Roll a book** picks one saved book with equal probability. Repeated picks are possible, and rolling does not remove a book or change recommendations, preferences, or reading history. Each account has its own persistent list; an empty list cannot be rolled. Startup creates the `user_tbr` table for existing installations.
+
+Run `npm run test:tbr` to check saves, duplicate prevention, account isolation, random-pick membership, empty lists, and persistence using a disposable database. The existing schema, recommendation, and account tests remain available as `npm test`, `npm run test:recommend`, and `npm run test:auth`.
+
 ## Storage
 
 The app still uses SQLite and keeps the schema in `db/schema.sql`. The database file is generated as `db/reader.db` on first run.

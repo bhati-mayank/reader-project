@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f4f2e9" />
     <title>Book — Reader</title>
+    <link rel="stylesheet" href="/tbr.css" />
+    <script src="/tbr.js" defer></script>
     <style>
       @view-transition { navigation: auto; }
       @keyframes route-fade-in { from { opacity: 0; } to { opacity: 1; } }
@@ -358,6 +360,7 @@
               <div>
                 <h1>${escapeHtml(book.title)}</h1>
                 <p class="author-line">by <a href="${escapeHtml(withBrowseContext(`/author.html?id=${Number(book.author.id)}`))}">${escapeHtml(book.author.name)}</a></p>
+                <div class="tbr-actions"><button type="button" data-tbr-book="${Number(book.id)}">Add to TBR</button><a href="/tbr">Your TBR →</a></div>
                 ${authorPlace ? `<p class="author-line">${escapeHtml(authorPlace)}</p>` : ""}
                 <p class="synopsis-label">Spoiler-free synopsis</p>
                 ${textBlock(book.description || "A fuller spoiler-free introduction is being researched for this title.")}

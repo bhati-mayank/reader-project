@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Reader — Discover your next book</title>
+    <link rel="stylesheet" href="/tbr.css" />
+    <script src="/tbr.js" defer></script>
 
     <style id="page-transitions">@view-transition { navigation: auto; }</style>
     <script>
@@ -1915,6 +1917,7 @@
           <a href="/authors.html"> Authors </a>
 
           <a href="/regions.html"> Regions </a>
+          <a href="/tbr"> TBR </a>
         </div>
 
         <div class="nav-actions">
@@ -2363,6 +2366,10 @@
         <div id="recommendation" class="card hidden"></div>
       </section>
 
+      <section data-tbr-home hidden aria-label="Your to-be-read list">
+        <div class="tbr-panel" data-tbr-list data-tbr-preview></div>
+      </section>
+
       <!-- TOAST -->
 
       <div id="toast" class="toast hidden"></div>
@@ -2702,6 +2709,8 @@
             ${moods}
           </div>
 
+          <button type="button" data-tbr-book="${Number(book.id)}">Add to TBR</button>
+
         </article>
 
       `;
@@ -2711,7 +2720,7 @@
         $$("#book-grid .book-card").forEach((card) => {
           const title = card.querySelector(".book-title-link");
           card.onclick = (event) => {
-            if (!event.target.closest("a") && !window.getSelection()?.toString()) title.click();
+            if (!event.target.closest("a, button") && !window.getSelection()?.toString()) title.click();
           };
           card.querySelectorAll("a").forEach((link) => {
             link.onclick = (event) => {
@@ -3877,6 +3886,8 @@
 
 
         <div class="feedback-row">
+
+          <button type="button" data-tbr-book="${Number(book.id)}">Add to TBR</button>
 
           <button
             class="green"

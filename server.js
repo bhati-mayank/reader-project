@@ -200,6 +200,10 @@ app.get("/book/:id", (req, res) => {
   res.sendFile(path.join(__dirname, "public", "book.html"));
 });
 
+app.get("/tbr", (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "tbr.html"));
+});
+
 app.get(["/login", "/signup", "/forgot-password", "/books"], (req, res) => {
   res.sendFile(path.join(__dirname, "public", "index.html"));
 });
@@ -241,6 +245,55 @@ function requireSameOrigin(req, res, next) {
 
   next();
 }
+
+// A personal reading list, independent of recommendation feedback and preferences.
+app.use("/api/tbr", (req, res, next) => {
+  res.set("Cache-Control", "no-store");
+  requireAuth(req, res, next);
+});
+
+const tbrBookSelect = `SELECT b.id, b.title, a.name AS author, t.created_at AS savedAt
+  FROM user_tbr t JOIN books b ON b.id = t.book_id
+  JOIN authors a ON a.id = b.author_id WHERE t.user_id = ?`;
+
+app.get("/api/tbr", (req, res) => {
+  const books = db.prepare(tbrBookSelect + " ORDER BY t.created_at DESC, b.id DESC")
+    .all(req.session.userId);
+  res.json({ books });
+});
+
+app.post("/api/tbr/roll", writeLimiter, requireSameOrigin, (req, res) => {
+  const { count } = db.prepare("SELECT COUNT(*) AS count FROM user_tbr WHERE user_id = ?")
+    .get(req.session.userId);
+  if (!count) return res.status(409).json({ error: "Add a book to your TBR before rolling." });
+  const book = db.prepare(tbrBookSelect + " ORDER BY b.id LIMIT 1 OFFSET ?")
+    .get(req.session.userId, crypto.randomInt(count));
+  res.json({ book });
+});
+
+function validateTbrBook(req, res, next) {
+  const id = Number(req.params.bookId);
+  if (!/^[1-9]\d*$/.test(req.params.bookId) || !Number.isSafeInteger(id)) {
+    return res.status(400).json({ error: "Invalid book." });
+  }
+  req.tbrBookId = id;
+  next();
+}
+
+app.put("/api/tbr/:bookId", writeLimiter, requireSameOrigin, validateTbrBook, (req, res) => {
+  if (!db.prepare("SELECT id FROM books WHERE id = ?").get(req.tbrBookId)) {
+    return res.status(404).json({ error: "Book not found." });
+  }
+  const result = db.prepare("INSERT INTO user_tbr (user_id, book_id) VALUES (?, ?) ON CONFLICT DO NOTHING")
+    .run(req.session.userId, req.tbrBookId);
+  res.status(result.changes ? 201 : 200).json({ saved: true });
+});
+
+app.delete("/api/tbr/:bookId", writeLimiter, requireSameOrigin, validateTbrBook, (req, res) => {
+  db.prepare("DELETE FROM user_tbr WHERE user_id = ? AND book_id = ?")
+    .run(req.session.userId, req.tbrBookId);
+  res.sendStatus(204);
+});
 
 function normalizeEmail(email) {
   return String(email || "")

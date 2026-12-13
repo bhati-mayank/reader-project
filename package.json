@@ -8,7 +8,8 @@
     "seed": "node db/seed.js",
     "test:recommend": "node db/test-recommend.js",
     "test": "node db/check.js",
-    "test:auth": "node --test test/auth.test.js"
+    "test:auth": "node --test test/auth.test.js",
+    "test:tbr": "node --test test/tbr.test.js"
   },
   "keywords": [],
   "author": "",
