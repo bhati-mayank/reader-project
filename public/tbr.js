@@ -7,8 +7,10 @@
   const panels = [...document.querySelectorAll('[data-tbr-list]')];
   let lastError = '';
   async function request(path, method = 'GET') {
-    const response = await fetch(path, { method, credentials: 'same-origin', cache: 'no-store' });
-    const data = response.status === 204 ? {} : await response.json();
+    let response;
+    try { response = await fetch(path, { method, credentials: 'same-origin', cache: 'no-store', signal: AbortSignal.timeout(10000) }); }
+    catch { throw new Error('Could not reach Reader. Check your connection and try again.'); }
+    const data = response.status === 204 ? {} : await response.json().catch(() => ({ error: 'Reader could not complete the request. Please try again.' }));
     if (!response.ok) { const error = new Error(data.error || 'Please try again.'); error.status = response.status; throw error; }
     return data;
   }
@@ -16,11 +18,11 @@
     const saved = new Set(books.map(b => b.id));
     document.querySelectorAll('[data-tbr-book]').forEach(button => {
       const id = Number(button.dataset.tbrBook), selected = saved.has(id);
-      const label = pending.has(id) ? 'Saving…' : state === 'loading' ? 'Loading TBR…' : selected ? 'Remove from TBR' : 'Add to TBR';
+      const label = pending.has(id) ? (selected ? 'Removing…' : 'Saving…') : state === 'loading' ? 'Loading TBR…' : selected ? 'Remove from TBR' : 'Add to TBR';
       if (button.textContent !== label) button.textContent = label;
       button.classList.add('tbr-toggle');
       button.type = 'button';
-      button.disabled = pending.has(id) || rolling || state === 'loading';
+      button.disabled = pending.size > 0 || rolling || state === 'loading';
       button.setAttribute('aria-pressed', String(selected));
     });
     document.querySelectorAll('.tbr-roll').forEach(button => {
@@ -34,6 +36,7 @@
     for (const panel of panels) {
       const preview = panel.hasAttribute('data-tbr-preview');
       panel.innerHTML = `<div class="tbr-heading"><div><h2>${preview ? 'Your TBR' : 'To be read'}</h2><p>${state === 'ready' ? `${books.length} ${books.length === 1 ? 'book' : 'books'} saved for later.` : 'Your personal reading bucket list.'}</p></div><div class="tbr-actions">${preview ? '<a href="/tbr">Open your TBR →</a>' : '<a href="/books">Find books to add →</a>'}<button class="tbr-roll" type="button" ${state !== 'ready' || !books.length || rolling ? 'disabled' : ''}>${rolling ? 'Picking…' : 'Roll a book'}</button></div></div><p class="tbr-status ${lastError ? 'tbr-error' : ''}" role="status">${escape(lastError)}</p>`;
+      if (state === 'stale') panel.insertAdjacentHTML('beforeend', '<button class="tbr-retry" type="button">Refresh your saved list</button>');
       if (state === 'loading') panel.insertAdjacentHTML('beforeend', '<p>Loading your TBR…</p>');
       else if (state === 'guest') panel.insertAdjacentHTML('beforeend', '<p><a href="/login">Log in</a> or <a href="/signup">create an account</a> to keep your TBR saved across visits.</p>');
       else if (state === 'error') panel.insertAdjacentHTML('beforeend', '<p>Your TBR could not be loaded.</p><button class="tbr-retry" type="button">Try again</button>');
@@ -46,7 +49,10 @@
   }
   async function load() {
     try { books = (await request('/api/tbr')).books; state = 'ready'; lastError = ''; if (chosen && !books.some(b => b.id === chosen.id)) chosen = null; }
-    catch (error) { state = error.status === 401 ? 'guest' : 'error'; books = []; chosen = null; lastError = state === 'error' ? 'Please try again when your connection is back.' : ''; }
+    catch (error) {
+      if (error.status === 401) { state = 'guest'; books = []; chosen = null; lastError = ''; }
+      else { state = books.length ? 'stale' : 'error'; lastError = books.length ? 'Could not refresh. Showing your last loaded list; refresh before making another choice.' : 'Please try again when your connection is back.'; }
+    }
     render();
   }
   function announce(message) {
@@ -70,18 +76,18 @@
     }
     event.preventDefault(); event.stopPropagation();
     const id = Number(button.dataset.tbrBook);
-    if (pending.has(id) || state === 'loading') return;
+    if (pending.size || rolling || state === 'loading') return;
     if (state === 'guest') { location.assign('/login'); return; }
-    if (state === 'error') { await load(); if (state !== 'ready') { announce('Your TBR could not be loaded. Please try again.'); return; } }
+    // Keep the action the visible button promised, even if refreshing changes membership.
     const selected = books.some(b => b.id === id);
+    if (state === 'error' || state === 'stale') { await load(); if (state !== 'ready') { announce('Your TBR could not be loaded. Please try again.'); return; } }
     pending.add(id); updateButtons();
     const panel = button.closest('[data-tbr-list]');
     try {
       await request(`/api/tbr/${id}`, selected ? 'DELETE' : 'PUT');
       await load(); announce(state !== 'ready' ? 'Your change was saved. Reload your TBR to see it.' : selected ? 'Removed from your TBR.' : 'Added to your TBR.');
-      if (panel) (panel.querySelector('[data-tbr-book]') || panel.querySelector('a'))?.focus({ preventScroll: true });
-    } catch (error) { if (error.status === 401) { state = 'guest'; render(); } announce(error.message); }
-    finally { pending.delete(id); updateButtons(); }
+    } catch (error) { if (error.status === 401) { state = 'guest'; books = []; chosen = null; render(); } announce(error.message); }
+    finally { pending.delete(id); updateButtons(); if (panel) (panel.querySelector('[data-tbr-book]') || panel.querySelector('a'))?.focus({ preventScroll: true }); }
   });
   new MutationObserver(updateButtons).observe(document.body, { childList: true, subtree: true });
   window.addEventListener('pageshow', event => { if (event.persisted) load(); });
