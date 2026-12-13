@@ -548,8 +548,14 @@
       }
     },
     "quote": {
-      "text": "Only in silence the word, only in dark the light.",
-      "attribution": "The Creation of Éa"
+      "text": "Only in silence the word,\nonly in dark the light,",
+      "attribution": "Ursula K. Le Guin, opening epigraph, “The Creation of Éa” (first two lines)",
+      "source": {
+        "label": "National Endowment for the Arts, Teacher’s Guide, Handout One",
+        "url": "https://www.arts.gov/sites/default/files/Teachers-Guide-LeGuin.pdf#page=11"
+      },
+      "status": "verified",
+      "context": "The invented creation song announces the book’s concern with interdependent opposites before Ged’s story begins."
     },
     "notes": [
       {
@@ -4725,17 +4731,23 @@
           "url": "https://www.encyclopedia.com/arts/culture-magazines/laurence-margaret-1926-1987"
         }
       ],
-      "connections": "Part 2 of the five-book Manawaka cycle in publication order. Each volume can be read on its own."
+      "connections": "Part 2 of the five-book Manawaka cycle in publication order. Each volume can be read on its own.",
+      "quotationStatus": "Wording and context checked in Isla Duncan’s Studies in Canadian Literature article. This is Rachel’s imagined possibility, not something the minister actually says.",
+      "quotationContext": "Rachel’s fantasy of a minister abandoning his polished routine exposes her own hunger for an unguarded expression of feeling."
     },
     "quote": {
       "text": "should suddenly lose his mind and speak of God with anguish or joy",
-      "attribution": "Rachel Cameron, imagining the minister departing from his routine",
-      "note": "McClelland, 1988, p. 10, as cited by the source.",
+      "attribution": "Margaret Laurence, Rachel Cameron imagining the minister’s sermon (McClelland, 1988, p. 10)",
       "source": {
         "label": "Studies in Canadian Literature, Rachel’s narrative voice",
         "url": "https://journals.lib.unb.ca/index.php/SCL/article/download/11213/11954?inline=1"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and context checked in Isla Duncan’s Studies in Canadian Literature article. This is Rachel’s imagined possibility, not something the minister actually says."
+      }
     }
   },
   "Autobiography of Red": {
@@ -4869,18 +4881,24 @@
             }
           ]
         }
-      ]
+      ],
+      "quotationStatus": "Wording and numbered locator checked in Samantha Wallace’s Rare Book School/UVA paper, PDF pp. 4–5. The accordion book’s numbered entry is used instead of an invented page.",
+      "quotationContext": "Entry 1.0 begins with the wish to illuminate an elegy for Carson’s brother, immediately setting that wish against the difficulties of mourning."
     },
     "quote": {
       "text": "I wanted to fill my elegy with light of all kinds.",
-      "attribution": "Anne Carson, Nox",
-      "note": "Opening numbered prose sequence, New Directions accordion-fold edition, ISBN 9780811218702.",
+      "attribution": "Anne Carson, numbered prose entry 1.0, opening sentence",
       "source": {
-        "label": "Anne Carson: The Glass Essayist, introduction",
-        "url": "https://dokumen.pub/anne-carson-the-glass-essayist-0197680917-9780197680919.html"
+        "label": "Samantha Wallace, Artifact, Assemblage, and the Composite Work",
+        "url": "https://rarebookschool.org/wp-content/uploads/2017/08/Wallace_Artifact_Assemblage_Composite.pdf#page=4"
       },
       "isbn": "9780811218702",
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and numbered locator checked in Samantha Wallace’s Rare Book School/UVA paper, PDF pp. 4–5. The accordion book’s numbered entry is used instead of an invented page."
+      }
     },
     "notes": [
       {
@@ -21440,11 +21458,37 @@
     }
   },
   "The Recognitions": {
-    "quote": {"text": "What’s any artist but the dregs of his work?", "attribution": "William Gaddis, The Recognitions", "source": {"label": "LibQuotes, excerpt from The Recognitions", "url": "https://libquotes.com/william-gaddis/works/the-recognitions"}, "note": "The quotation locator reproduces this wording without an edition or page.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/97727-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/works/OL3412512W"}},
-    "synopsis":"Painter Wyatt Gwyon turns away from the religious vocation expected of him and becomes involved in producing accomplished copies that pass into the art market as genuine works. Around Wyatt, Gaddis builds a sprawling network of artists, writers, intellectuals, religious figures, patrons, and opportunists.",
-    "titleNote":{"text":"The title alludes to the early Christian Recognitions, traditionally associated with Clement of Rome. In a Paris Review interview, Gaddis connects it to the Faust story, the Clementine work, the persistence of myth, and a pilgrimage toward salvation. The title also suggests recognizing genuine art, identity, and truth; that connection to anagnorisis is a useful interpretation, not the sole documented origin.","source":{"label":"The Paris Review, William Gaddis, Art of Fiction No. 101","url":"https://www.theparisreview.org/interviews/2577/the-art-of-fiction-no-101-william-gaddis"}},
-    "notes":[
+    "quote": {
+      "text": "What’s any artist, but the dregs of his work?",
+      "attribution": "William Gaddis, Part I, Wyatt Gwyon speaking about an artist’s work",
+      "source": {
+        "label": "Ali Chetwynd, Gaddis centenary introduction, discussion of Wyatt’s line",
+        "url": "https://electronicbookreview.com/publications/gaddis-knowledge-after-the-very-small-audience-era-introduction-to-the-special-issue-on-william-gaddis-at-his-centenary/"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording, comma after “artist,” and speaker checked in Ali Chetwynd’s electronic book review study; the article cites p. 97 in its edition, while pagination differs in other editions."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/97727-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/works/OL3412512W"
+      }
+    },
+    "synopsis": "Painter Wyatt Gwyon turns away from the religious vocation expected of him and becomes involved in producing accomplished copies that pass into the art market as genuine works. Around Wyatt, Gaddis builds a sprawling network of artists, writers, intellectuals, religious figures, patrons, and opportunists.",
+    "titleNote": {
+      "text": "The title alludes to the early Christian Recognitions, traditionally associated with Clement of Rome. In a Paris Review interview, Gaddis connects it to the Faust story, the Clementine work, the persistence of myth, and a pilgrimage toward salvation. The title also suggests recognizing genuine art, identity, and truth; that connection to anagnorisis is a useful interpretation, not the sole documented origin.",
+      "source": {
+        "label": "The Paris Review, William Gaddis, Art of Fiction No. 101",
+        "url": "https://www.theparisreview.org/interviews/2577/the-art-of-fiction-no-101-william-gaddis"
+      }
+    },
+    "notes": [
       {
         "label": "A reader put the reviewers on trial",
         "text": "A reader writing as Jack Green went through the reviews and issued a mimeographed rebuttal in 1962 under the title Fire the Bastards! A novel that critics largely dismissed had inspired a second publication devoted to how they read it.",
@@ -21474,35 +21518,92 @@
         }
       }
     ],
-    "dossier":{
-      "publication":{"firstPublication":1955,"firstPublisher":"Harcourt, Brace","genreForm":"Experimental literary fiction; satire; postmodern fiction","language":"English"},
-      "titleOrigin":"The title alludes to early Christian Recognitions associated with Clement of Rome and connects, in Gaddis's account, to Faust and pilgrimage. Reading it as a reference to recognizing genuine art, identity, and truth is an interpretation rather than a single settled origin.",
-      "creationStory":"Gaddis said the novel began as a short piece based on Faust; the figure of the forger expanded into an examination of falsification and the cheapening of values.",
-      "distinctiveForm":"A huge interconnected cast, dense dialogue with speakers not always immediately identified, and allusions to art history, theology, literature, and music link personal deception to institutional fraud.",
-      "themes":["Forgery and authenticity","Art and commerce","Religion and salvation","Identity and performance","Knowledge and intellectual pretension"],
-      "reception":"The 1955 novel received largely negative or bewildered reviews. It later developed an underground readership and became widely discussed as a major postwar experimental novel. William H. Gass's famous line about 'fifty-three stupid reviews' is his joke about the hostile reception, not an objective audit.",
-      "connections":"Painter John Napper, with whom Gaddis was friends in Europe, appears to have provided a partial real-life echo for Wyatt Gwyon. Gaddis also met Robert Graves in Majorca; Graves later supplied a blurb. These are biographical resonances, not direct portraits.",
-      "whyItMatters":"The novel turns forgery into a cultural metaphor and asks how people decide what is authentic, why institutions reward convincing surfaces, and what happens when art, faith, and knowledge become commodities.",
-      "readingNote":"Follow Wyatt Gwyon and the paintings first. As the cast grows, watch for moments when someone values a convincing imitation. That question connects the art plot to the novel’s arguments about faith and commerce.",
-      "quotationCandidate":"What’s any artist, but the dregs of his work?",
+    "dossier": {
+      "publication": {
+        "firstPublication": 1955,
+        "firstPublisher": "Harcourt, Brace",
+        "genreForm": "Experimental literary fiction; satire; postmodern fiction",
+        "language": "English"
+      },
+      "titleOrigin": "The title alludes to early Christian Recognitions associated with Clement of Rome and connects, in Gaddis's account, to Faust and pilgrimage. Reading it as a reference to recognizing genuine art, identity, and truth is an interpretation rather than a single settled origin.",
+      "creationStory": "Gaddis said the novel began as a short piece based on Faust; the figure of the forger expanded into an examination of falsification and the cheapening of values.",
+      "distinctiveForm": "A huge interconnected cast, dense dialogue with speakers not always immediately identified, and allusions to art history, theology, literature, and music link personal deception to institutional fraud.",
+      "themes": [
+        "Forgery and authenticity",
+        "Art and commerce",
+        "Religion and salvation",
+        "Identity and performance",
+        "Knowledge and intellectual pretension"
+      ],
+      "reception": "The 1955 novel received largely negative or bewildered reviews. It later developed an underground readership and became widely discussed as a major postwar experimental novel. William H. Gass's famous line about 'fifty-three stupid reviews' is his joke about the hostile reception, not an objective audit.",
+      "connections": "Painter John Napper, with whom Gaddis was friends in Europe, appears to have provided a partial real-life echo for Wyatt Gwyon. Gaddis also met Robert Graves in Majorca; Graves later supplied a blurb. These are biographical resonances, not direct portraits.",
+      "whyItMatters": "The novel turns forgery into a cultural metaphor and asks how people decide what is authentic, why institutions reward convincing surfaces, and what happens when art, faith, and knowledge become commodities.",
+      "readingNote": "Follow Wyatt Gwyon and the paintings first. As the cast grows, watch for moments when someone values a convincing imitation. That question connects the art plot to the novel’s arguments about faith and commerce.",
       "quotationContext": "The line asks what remains of an artist after the work is made.",
-      "quotationStatus":"Candidate passage requires exact wording, punctuation, source, and page verification against the selected edition; omitted from the live quote field until checked.",
-      "suggestedTags":["Postmodernism","Art and authenticity","Forgery","Religious symbolism","Experimental fiction","American literature"],
-      "databaseFields":{"publication_year":"1955","publisher_first_edition":"Harcourt, Brace","title_origin":"Clementine Recognitions; Faust; pilgrimage toward salvation","creation_story":"Began as a short Faust-based piece; grew into a novel about falsification","themes":"Forgery; authenticity; art and commerce; religion; identity"},
-      "sources":[
-        {"label":"The Paris Review, William Gaddis, Art of Fiction No. 101","url":"https://www.theparisreview.org/interviews/2577/the-art-of-fiction-no-101-william-gaddis"},
-        {"label":"Kirkus Reviews, The Recognitions","url":"https://www.kirkusreviews.com/book-reviews/william-gaddis/the-recognitions/"},
-        {"label":"Jonathan Raban, The New York Review of Books","url":"https://www.nybooks.com/articles/2013/10/10/william-gaddis-americas-best-unknown-writer/"},
-        {"label":"The New Yorker, 'Fire the Bastards!'","url":"https://www.newyorker.com/books/page-turner/fire-the-bastards-the-great-defender-of-william-gaddis"}
+      "quotationStatus": "Wording, comma after “artist,” and speaker checked in Ali Chetwynd’s electronic book review study; the article cites p. 97 in its edition, while pagination differs in other editions.",
+      "suggestedTags": [
+        "Postmodernism",
+        "Art and authenticity",
+        "Forgery",
+        "Religious symbolism",
+        "Experimental fiction",
+        "American literature"
+      ],
+      "databaseFields": {
+        "publication_year": "1955",
+        "publisher_first_edition": "Harcourt, Brace",
+        "title_origin": "Clementine Recognitions; Faust; pilgrimage toward salvation",
+        "creation_story": "Began as a short Faust-based piece; grew into a novel about falsification",
+        "themes": "Forgery; authenticity; art and commerce; religion; identity"
+      },
+      "sources": [
+        {
+          "label": "The Paris Review, William Gaddis, Art of Fiction No. 101",
+          "url": "https://www.theparisreview.org/interviews/2577/the-art-of-fiction-no-101-william-gaddis"
+        },
+        {
+          "label": "Kirkus Reviews, The Recognitions",
+          "url": "https://www.kirkusreviews.com/book-reviews/william-gaddis/the-recognitions/"
+        },
+        {
+          "label": "Jonathan Raban, The New York Review of Books",
+          "url": "https://www.nybooks.com/articles/2013/10/10/william-gaddis-americas-best-unknown-writer/"
+        },
+        {
+          "label": "The New Yorker, 'Fire the Bastards!'",
+          "url": "https://www.newyorker.com/books/page-turner/fire-the-bastards-the-great-defender-of-william-gaddis"
+        }
       ]
     }
   },
   "J R": {
-    "quote": {"text": "Not talking about any damn ethics Beaton talking about the price of the damn stock", "attribution": "William Gaddis, J R", "source": {"label": "Gaddis Annotations, “What Work They Do and What It Does To Them”", "url": "https://gaddisannotations.hcommons.org/critinterpessays/zeidlerworkalienationjr/"}, "note": "The essay cites page 435 of the edition it uses.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/97726-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL1044441M"}},
-    "synopsis":"Eleven-year-old J R Vansant builds a business empire with phone calls, mail-order schemes, and corporate paperwork. The adults around him scramble to handle the fallout. Gaddis tells much of the story through overlapping conversations, so readers piece together what happened from the same scraps of information the characters juggle.",
-    "titleNote":{"text":"The title is the abbreviated name of child entrepreneur J R Vansant. Its stark, almost bureaucratic initials suit a novel in which a child becomes a corporate force through impersonal systems and communication."},
-    "notes":[
+    "quote": {
+      "text": "anything is worth whatever some damn fool will pay for it",
+      "attribution": "William Gaddis, stockbroker’s dialogue, p. 201 in the edition cited by Dini",
+      "source": {
+        "label": "Rachele Dini, Consumerism, Waste, and Re-Use in Twentieth-Century Fiction",
+        "url": "https://www.academia.edu/43366498/Consumerism_Waste_and_Re_Use_in_Twentieth_Century_Fiction"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Replacement passage checked in Rachele Dini’s Consumerism, Waste, and Re-Use in Twentieth-Century Fiction, which explicitly quotes J R and identifies the stockbroker’s maxim."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/97726-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL1044441M"
+      }
+    },
+    "synopsis": "Eleven-year-old J R Vansant builds a business empire with phone calls, mail-order schemes, and corporate paperwork. The adults around him scramble to handle the fallout. Gaddis tells much of the story through overlapping conversations, so readers piece together what happened from the same scraps of information the characters juggle.",
+    "titleNote": {
+      "text": "The title is the abbreviated name of child entrepreneur J R Vansant. Its stark, almost bureaucratic initials suit a novel in which a child becomes a corporate force through impersonal systems and communication."
+    },
+    "notes": [
       {
         "label": "A business empire built through communication",
         "text": "Telephone calls, paperwork, jargon, speculation, and opportunism drive the plot. The narrative makes the reader experience the noisy, fragmented communication system that powers the business story."
@@ -21520,31 +21621,88 @@
         }
       }
     ],
-    "dossier":{
-      "publication":{"firstPublication":1975,"firstPublisher":"Alfred A. Knopf","genreForm":"Experimental fiction; satire; postmodern novel","language":"English"},
-      "titleOrigin":"The initials/name of child entrepreneur J R Vansant; do not infer an expanded symbolic meaning for the initials without a supporting source.",
-      "creationStory":"Gaddis drew on his observations of American business, corporate language, and the institutional world encountered through industrial and public-relations writing.",
-      "centralDevice":"An eleven-year-old builds a business empire through telephone calls and schemes while the adults around him struggle with the consequences.",
-      "distinctiveForm":"Dialogue-heavy narrative with minimal speaker attribution; voice and context guide readers through overlapping conversations.",
-      "themes":["Corporate capitalism","Bureaucracy","Language and miscommunication","Education","Art under commercial pressure","The absurdity of systems"],
-      "reception":"J R won the 1976 National Book Award for Fiction. Its experimental dialogue and satire made it a landmark in Gaddis's career.",
-      "connections":"The critique of corporate language and financial abstraction draws on Gaddis's own experience writing for large organisations. This is context about his working life, not a claim that a specific company or executive is directly portrayed.",
-      "whyItMatters":"J R turns the corporate economy into a comic, bewildering machine. Its unusual form makes readers feel how systems can operate at enormous scale even when no individual fully understands them.",
-      "readingNote":"Start by following what each speaker wants. The dialogue often drops speaker tags, but changes in topic, vocabulary, and who has something to gain can help you recognize the voices. Keep the phone calls and deals in view when the business jargon piles up.",
-      "quotationCandidate":"...all these people owning you want is dividends and running their stock up...",
-      "quotationContext": "The dialogue sets a question about ethics against the price of a stock.",
-      "quotationStatus":"Partial candidate requires the complete passage and edition page verification; omitted from the live quote field until checked.",
-      "suggestedTags":["American postmodernism","Corporate satire","Capitalism","Experimental dialogue","Bureaucracy","National Book Award"],
-      "databaseFields":{"publication_year":"1975","publisher_first_edition":"Alfred A. Knopf","title_origin":"The initials/name of child entrepreneur J R Vansant","central_device":"Eleven-year-old builds a business empire through calls and schemes","formal_innovation":"Dialogue-heavy narrative with minimal speaker attribution","award":"1976 National Book Award for Fiction","themes":"Capitalism; bureaucracy; language; education; art and commerce"},
-      "sources":[{"label":"National Book Foundation, William Gaddis","url":"https://www.nationalbook.org/people/william-gaddis/"},{"label":"MacArthur Foundation, William Gaddis","url":"https://www.macfound.org/fellows/class-of-1982/william-gaddis"}]
+    "dossier": {
+      "publication": {
+        "firstPublication": 1975,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Experimental fiction; satire; postmodern novel",
+        "language": "English"
+      },
+      "titleOrigin": "The initials/name of child entrepreneur J R Vansant; do not infer an expanded symbolic meaning for the initials without a supporting source.",
+      "creationStory": "Gaddis drew on his observations of American business, corporate language, and the institutional world encountered through industrial and public-relations writing.",
+      "centralDevice": "An eleven-year-old builds a business empire through telephone calls and schemes while the adults around him struggle with the consequences.",
+      "distinctiveForm": "Dialogue-heavy narrative with minimal speaker attribution; voice and context guide readers through overlapping conversations.",
+      "themes": [
+        "Corporate capitalism",
+        "Bureaucracy",
+        "Language and miscommunication",
+        "Education",
+        "Art under commercial pressure",
+        "The absurdity of systems"
+      ],
+      "reception": "J R won the 1976 National Book Award for Fiction. Its experimental dialogue and satire made it a landmark in Gaddis's career.",
+      "connections": "The critique of corporate language and financial abstraction draws on Gaddis's own experience writing for large organisations. This is context about his working life, not a claim that a specific company or executive is directly portrayed.",
+      "whyItMatters": "J R turns the corporate economy into a comic, bewildering machine. Its unusual form makes readers feel how systems can operate at enormous scale even when no individual fully understands them.",
+      "readingNote": "Start by following what each speaker wants. The dialogue often drops speaker tags, but changes in topic, vocabulary, and who has something to gain can help you recognize the voices. Keep the phone calls and deals in view when the business jargon piles up.",
+      "quotationContext": "The maxim gives a compressed version of the market logic the novel subjects to sustained comic pressure.",
+      "quotationStatus": "Replacement passage checked in Rachele Dini’s Consumerism, Waste, and Re-Use in Twentieth-Century Fiction, which explicitly quotes J R and identifies the stockbroker’s maxim.",
+      "suggestedTags": [
+        "American postmodernism",
+        "Corporate satire",
+        "Capitalism",
+        "Experimental dialogue",
+        "Bureaucracy",
+        "National Book Award"
+      ],
+      "databaseFields": {
+        "publication_year": "1975",
+        "publisher_first_edition": "Alfred A. Knopf",
+        "title_origin": "The initials/name of child entrepreneur J R Vansant",
+        "central_device": "Eleven-year-old builds a business empire through calls and schemes",
+        "formal_innovation": "Dialogue-heavy narrative with minimal speaker attribution",
+        "award": "1976 National Book Award for Fiction",
+        "themes": "Capitalism; bureaucracy; language; education; art and commerce"
+      },
+      "sources": [
+        {
+          "label": "National Book Foundation, William Gaddis",
+          "url": "https://www.nationalbook.org/people/william-gaddis/"
+        },
+        {
+          "label": "MacArthur Foundation, William Gaddis",
+          "url": "https://www.macfound.org/fellows/class-of-1982/william-gaddis"
+        }
+      ]
     }
   },
   "Carpenter's Gothic": {
-    "quote": {"text": "Rio? Isn’t that Argentina?", "attribution": "William Gaddis, Carpenter’s Gothic", "source": {"label": "Gaddis Annotations, notes on chapter 1", "url": "https://gaddisannotations.hcommons.org/gothic/gothicnotes1/"}, "note": "The annotations locate this line at page 2, line 12.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/107769-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL7358879M"}},
-    "synopsis":"In a rented New York house, Liz and her husband Paul find their strained domestic life entangled with business, political, religious, and international intrigues. Conversations, visitors, phone calls, and fragments of information reveal the links between private relationships and global power structures.",
-    "titleNote":{"text":"Carpenter Gothic names a nineteenth-century American architectural tradition that adapted Gothic forms using relatively inexpensive wooden construction. The house becomes more than a setting: its fragile, imitation-Gothic appearance resonates with the novel's interest in surfaces, decay, imitation, and the structures people inhabit."},
-    "notes":[
+    "quote": {
+      "text": "Rio? Isn’t that Argentina?",
+      "attribution": "William Gaddis, chapter 1: Liz Booth on the telephone",
+      "source": {
+        "label": "Dennis Cooper’s Blog, reproduced opening of Carpenter’s Gothic",
+        "url": "https://denniscooperblog.com/spotlight-on-william-gaddis-carpenters-gothic-1985/"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and telephone context checked in the reproduced opening excerpt on Dennis Cooper’s author site; chapter locator replaces the inaccessible annotations page."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/107769-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL7358879M"
+      }
+    },
+    "synopsis": "In a rented New York house, Liz and her husband Paul find their strained domestic life entangled with business, political, religious, and international intrigues. Conversations, visitors, phone calls, and fragments of information reveal the links between private relationships and global power structures.",
+    "titleNote": {
+      "text": "Carpenter Gothic names a nineteenth-century American architectural tradition that adapted Gothic forms using relatively inexpensive wooden construction. The house becomes more than a setting: its fragile, imitation-Gothic appearance resonates with the novel's interest in surfaces, decay, imitation, and the structures people inhabit."
+    },
+    "notes": [
       {
         "label": "A compressed change of scale",
         "text": "The novel's short length and restricted domestic setting contrast with the immense scale of The Recognitions and J R. Its outside world continually intrudes through conversation and media."
@@ -21562,29 +21720,88 @@
         }
       }
     ],
-    "dossier":{ "quotationContext": "The book introduces confusion about faraway places in a passing question.",
-      "publication":{"firstPublication":1985,"firstPublisher":"Viking Press","genreForm":"Novel; literary satire; late postmodern fiction","language":"English"},
-      "titleOrigin":"The title refers to Carpenter Gothic, a nineteenth-century American building tradition that adapted Gothic forms with relatively inexpensive wooden construction.",
-      "creationStory":"Gaddis compressed his recurring social concerns into a confined domestic space, creating a marked contrast with the scale of The Recognitions and J R.",
-      "distinctiveForm":"A much shorter and more concentrated novel than Gaddis's earlier major works. Its restricted setting, rapid exchanges, and fragments of information create a claustrophobic atmosphere without relying on enormous length.",
-      "themes":["Marriage and power","Religion","Politics","Media","Exploitation","Global inequality","Private life and public systems"],
-      "reception":"The novel was shortlisted for the 1986 National Book Critics Circle Award for Fiction. It retains Gaddis's demanding dialogue and allusive method in a more compact form.",
-      "connections":"The title draws on a real American architectural tradition, making the building itself an interpretive key to questions of imitation, appearances, and unstable structures.",
-      "whyItMatters":"The novel compresses Gaddis's large-scale concerns into a domestic setting and shows how institutions, ideology, money, and distant political events shape supposedly private life.",
-      "readingNote":"Start with Liz and the house. Track what visitors and phone calls bring into the room. The wider political story comes through those fragments, so the shifts from domestic conversation to distant events are worth noticing.",
-      "quotationStatus":"No verified excerpt supplied; check the selected edition before adding a quotation.",
-      "quotationTarget":"A passage should capture the collision between domestic intimacy and political, religious, or economic forces; verify exact wording and page in the selected edition.",
-      "suggestedTags":["Carpenter Gothic architecture","Domestic space","Political satire","Religion","Media","Power","Postmodern fiction"],
-      "databaseFields":{"publication_year":"1985","publisher_first_edition":"Viking Press","title_origin":"Carpenter Gothic architectural style","structure":"Compressed narrative largely centred in a rented New York house","award_recognition":"Shortlisted for 1986 National Book Critics Circle Award for Fiction","themes":"Marriage; power; religion; politics; media; exploitation"},
-      "sources":[{"label":"National Book Critics Circle, Awards","url":"https://www.bookcritics.org/awards/"}]
+    "dossier": {
+      "quotationContext": "The book introduces confusion about faraway places in a passing question.",
+      "publication": {
+        "firstPublication": 1985,
+        "firstPublisher": "Viking Press",
+        "genreForm": "Novel; literary satire; late postmodern fiction",
+        "language": "English"
+      },
+      "titleOrigin": "The title refers to Carpenter Gothic, a nineteenth-century American building tradition that adapted Gothic forms with relatively inexpensive wooden construction.",
+      "creationStory": "Gaddis compressed his recurring social concerns into a confined domestic space, creating a marked contrast with the scale of The Recognitions and J R.",
+      "distinctiveForm": "A much shorter and more concentrated novel than Gaddis's earlier major works. Its restricted setting, rapid exchanges, and fragments of information create a claustrophobic atmosphere without relying on enormous length.",
+      "themes": [
+        "Marriage and power",
+        "Religion",
+        "Politics",
+        "Media",
+        "Exploitation",
+        "Global inequality",
+        "Private life and public systems"
+      ],
+      "reception": "The novel was shortlisted for the 1986 National Book Critics Circle Award for Fiction. It retains Gaddis's demanding dialogue and allusive method in a more compact form.",
+      "connections": "The title draws on a real American architectural tradition, making the building itself an interpretive key to questions of imitation, appearances, and unstable structures.",
+      "whyItMatters": "The novel compresses Gaddis's large-scale concerns into a domestic setting and shows how institutions, ideology, money, and distant political events shape supposedly private life.",
+      "readingNote": "Start with Liz and the house. Track what visitors and phone calls bring into the room. The wider political story comes through those fragments, so the shifts from domestic conversation to distant events are worth noticing.",
+      "quotationStatus": "Wording and telephone context checked in the reproduced opening excerpt on Dennis Cooper’s author site; chapter locator replaces the inaccessible annotations page.",
+      "suggestedTags": [
+        "Carpenter Gothic architecture",
+        "Domestic space",
+        "Political satire",
+        "Religion",
+        "Media",
+        "Power",
+        "Postmodern fiction"
+      ],
+      "databaseFields": {
+        "publication_year": "1985",
+        "publisher_first_edition": "Viking Press",
+        "title_origin": "Carpenter Gothic architectural style",
+        "structure": "Compressed narrative largely centred in a rented New York house",
+        "award_recognition": "Shortlisted for 1986 National Book Critics Circle Award for Fiction",
+        "themes": "Marriage; power; religion; politics; media; exploitation"
+      },
+      "sources": [
+        {
+          "label": "National Book Critics Circle, Awards",
+          "url": "https://www.bookcritics.org/awards/"
+        }
+      ]
     }
   },
   "A Frolic of His Own": {
-    "quote": {"text": "You get justice in the next world, in this world you have the law", "attribution": "William Gaddis, A Frolic of His Own", "source": {"label": "Gaddis Annotations, opening pages", "url": "https://gaddisannotations.hcommons.org/frolic/frolicnotes1/"}, "note": "The annotations record the opening line and identify Gaddis’s own comments about the saying behind it.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/3938926-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL1416542M"}},
-    "synopsis":"Aspiring playwright Oscar Crease believes a film has appropriated his play, while other lawsuits and arguments spread through his family and associates. Gaddis uses the litigation to examine copyright, ownership, legal language, bureaucracy, and the absurdity of a society in which almost every conflict becomes a case.",
-    "titleNote":{"text":"The title draws on the legal expression 'a frolic of his own,' used in tort law to describe an employee's independent venture outside the scope of employment. The phrase fits a novel preoccupied with responsibility, liability, and legal interpretation. The legal doctrine of 'frolic and detour' is useful context; verify the exact legal source before storing an extended explanation.","source":{"label":"Cornell Legal Information Institute, frolic and detour","url":"https://www.law.cornell.edu/wex/frolic_and_detour"}},
-    "notes":[
+    "quote": {
+      "text": "You get justice in the next world, in this world you have the law",
+      "attribution": "William Gaddis, opening dialogue: Harry speaking",
+      "source": {
+        "label": "Ali Chetwynd, Gaddis centenary introduction, discussion of the opening",
+        "url": "https://electronicbookreview.com/publications/gaddis-knowledge-after-the-very-small-audience-era-introduction-to-the-special-issue-on-william-gaddis-at-his-centenary/"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Text checked in Ali Chetwynd’s electronic book review study, which identifies the opening and Harry’s voice. Gaddis adapted a saying he heard from his divorce lawyer; this is not presented as his original maxim."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/3938926-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL1416542M"
+      }
+    },
+    "synopsis": "Aspiring playwright Oscar Crease believes a film has appropriated his play, while other lawsuits and arguments spread through his family and associates. Gaddis uses the litigation to examine copyright, ownership, legal language, bureaucracy, and the absurdity of a society in which almost every conflict becomes a case.",
+    "titleNote": {
+      "text": "The title draws on the legal expression 'a frolic of his own,' used in tort law to describe an employee's independent venture outside the scope of employment. The phrase fits a novel preoccupied with responsibility, liability, and legal interpretation. The legal doctrine of 'frolic and detour' is useful context; verify the exact legal source before storing an extended explanation.",
+      "source": {
+        "label": "Cornell Legal Information Institute, frolic and detour",
+        "url": "https://www.law.cornell.edu/wex/frolic_and_detour"
+      }
+    },
+    "notes": [
       {
         "label": "Law turns conflict into text",
         "text": "The novel mixes conventional narrative with legal documents, opinions, and dense argumentative passages. Its comedy comes from the collision between ordinary human motives and the elaborate machinery of law."
@@ -21602,30 +21819,92 @@
         "text": "The novel's concern with artistic appropriation and ownership can be read alongside The Recognitions: both ask who gets to define authenticity and who profits from a work."
       }
     ],
-    "dossier":{ "quotationContext": "The novel opens with the distinction between seeking justice and working through the law.",
-      "publication":{"firstPublication":1994,"firstPublisher":"Poseidon Press","genreForm":"Comic novel; legal satire; postmodern fiction","language":"English"},
-      "titleOrigin":"The title uses the legal expression 'a frolic of his own,' associated with an employee's independent venture outside the scope of employment. The related doctrine of 'frolic and detour' should be checked against a legal reference before expanding the explanation.",
-      "creationStory":"Gaddis builds the novel around legal disputes and the way institutions turn human conflict into elaborate textual argument. The fictional play and alleged film appropriation extend his recurring concerns with originality and ownership.",
-      "centralConflict":"Playwright Oscar Crease alleges that a film appropriated his work; family litigation and arguments multiply around the claim.",
-      "distinctiveForm":"Conventional narrative collides with legal documents, judicial opinions, and dense argument. Comedy comes from ordinary motives meeting the machinery of law.",
-      "themes":["Copyright and intellectual property","Legal bureaucracy","Ownership","Family conflict","Artistic originality","Institutional absurdity"],
-      "reception":"A Frolic of His Own was Gaddis’s second National Book Award winner for Fiction. The supplied dossier gives conflicting award years, 1994 and 1995.",
-      "connections":"The novel's concern with artistic appropriation and ownership can be read alongside The Recognitions. Both ask who defines authenticity and who profits from a work; in A Frolic of His Own those questions move into copyright law and litigation.",
-      "whyItMatters":"The novel makes the legal system a subject of comedy and serious criticism, asking how law can protect rights while multiplying complexity, expense, and absurdity.",
-      "readingNote":"Use Oscar’s claim about the film as an anchor when other disputes enter the story. When a legal document interrupts the narrative, ask how it changes the account of what someone made, owns, or owes.",
-      "quotationStatus":"No verified excerpt supplied; document the exact text, legal or narrative context, edition, and page before adding a quotation.",
-      "quotationTarget":"A passage should capture the satire of legal reasoning or ownership. The title phrase itself is memorable, but its legal source and context should be documented.",
-      "suggestedTags":["Legal satire","Copyright","Intellectual property","Bureaucracy","Family","Art and ownership","National Book Award"],
-      "databaseFields":{"publication_year":"1994","publisher_first_edition":"Poseidon Press","title_origin":"Legal phrase 'a frolic of his own'; verify legal etymology","central_conflict":"Playwright alleges film appropriated his work; family litigation","award":"Dossier conflict: 1994 in narrative; 1995 in database-ready table; verify against cited award record","themes":"Copyright; legal bureaucracy; ownership; originality; family"},
-      "sources":[{"label":"Cornell Legal Information Institute, frolic and detour","url":"https://www.law.cornell.edu/wex/frolic_and_detour"},{"label":"National Book Foundation, William Gaddis","url":"https://www.nationalbook.org/people/william-gaddis/"}]
+    "dossier": {
+      "quotationContext": "The novel opens with the distinction between seeking justice and working through the law.",
+      "publication": {
+        "firstPublication": 1994,
+        "firstPublisher": "Poseidon Press",
+        "genreForm": "Comic novel; legal satire; postmodern fiction",
+        "language": "English"
+      },
+      "titleOrigin": "The title uses the legal expression 'a frolic of his own,' associated with an employee's independent venture outside the scope of employment. The related doctrine of 'frolic and detour' should be checked against a legal reference before expanding the explanation.",
+      "creationStory": "Gaddis builds the novel around legal disputes and the way institutions turn human conflict into elaborate textual argument. The fictional play and alleged film appropriation extend his recurring concerns with originality and ownership.",
+      "centralConflict": "Playwright Oscar Crease alleges that a film appropriated his work; family litigation and arguments multiply around the claim.",
+      "distinctiveForm": "Conventional narrative collides with legal documents, judicial opinions, and dense argument. Comedy comes from ordinary motives meeting the machinery of law.",
+      "themes": [
+        "Copyright and intellectual property",
+        "Legal bureaucracy",
+        "Ownership",
+        "Family conflict",
+        "Artistic originality",
+        "Institutional absurdity"
+      ],
+      "reception": "A Frolic of His Own was Gaddis’s second National Book Award winner for Fiction. The supplied dossier gives conflicting award years, 1994 and 1995.",
+      "connections": "The novel's concern with artistic appropriation and ownership can be read alongside The Recognitions. Both ask who defines authenticity and who profits from a work; in A Frolic of His Own those questions move into copyright law and litigation.",
+      "whyItMatters": "The novel makes the legal system a subject of comedy and serious criticism, asking how law can protect rights while multiplying complexity, expense, and absurdity.",
+      "readingNote": "Use Oscar’s claim about the film as an anchor when other disputes enter the story. When a legal document interrupts the narrative, ask how it changes the account of what someone made, owns, or owes.",
+      "quotationStatus": "Text checked in Ali Chetwynd’s electronic book review study, which identifies the opening and Harry’s voice. Gaddis adapted a saying he heard from his divorce lawyer; this is not presented as his original maxim.",
+      "suggestedTags": [
+        "Legal satire",
+        "Copyright",
+        "Intellectual property",
+        "Bureaucracy",
+        "Family",
+        "Art and ownership",
+        "National Book Award"
+      ],
+      "databaseFields": {
+        "publication_year": "1994",
+        "publisher_first_edition": "Poseidon Press",
+        "title_origin": "Legal phrase 'a frolic of his own'; verify legal etymology",
+        "central_conflict": "Playwright alleges film appropriated his work; family litigation",
+        "award": "Dossier conflict: 1994 in narrative; 1995 in database-ready table; verify against cited award record",
+        "themes": "Copyright; legal bureaucracy; ownership; originality; family"
+      },
+      "sources": [
+        {
+          "label": "Cornell Legal Information Institute, frolic and detour",
+          "url": "https://www.law.cornell.edu/wex/frolic_and_detour"
+        },
+        {
+          "label": "National Book Foundation, William Gaddis",
+          "url": "https://www.nationalbook.org/people/william-gaddis/"
+        }
+      ]
     }
   },
   "The Floating Opera": {
-    "quote": {"text": "To carry the ‘meandering stream’ conceit a bit further, if I may:", "attribution": "John Barth, The Floating Opera", "source": {"label": "SuperSummary, Important Quotes", "url": "https://www.supersummary.com/the-floating-opera/important-quotes/"}, "note": "Opening fragment from the passage reproduced by the guide.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/6900973-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL6201046M"}},
-    "synopsis":"Maryland lawyer Todd Andrews looks back from 1954 on a day in 1937 that became a turning point in his life. He revisits family memories, friendships, intimate complications, and a long effort to understand his father's past.",
-    "titleNote":{"text":"The central image came from a childhood memory and a photograph of a showboat Barth recalled as Captain Adams' Original Unparalleled Floating Opera.","source":{"label":"The Paris Review, The Art of Fiction No. 86: John Barth","url":"https://www.theparisreview.org/interviews/2910/the-art-of-fiction-no-86-john-barth"}},
-    "notes":[
+    "quote": {
+      "text": "To carry the \"meandering stream\" conceit a bit further, if I may:",
+      "attribution": "John Barth, chapter 1: Todd Andrews discussing how to tell his story",
+      "source": {
+        "label": "SuperSummary, Important Quotes",
+        "url": "https://www.supersummary.com/the-floating-opera/important-quotes/"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording checked in the visible study-guide quotation and corroborated by the reproduced revised-edition passage. Uses the chapter locator in place of edition-specific pagination."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/6900973-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL6201046M"
+      }
+    },
+    "synopsis": "Maryland lawyer Todd Andrews looks back from 1954 on a day in 1937 that became a turning point in his life. He revisits family memories, friendships, intimate complications, and a long effort to understand his father's past.",
+    "titleNote": {
+      "text": "The central image came from a childhood memory and a photograph of a showboat Barth recalled as Captain Adams' Original Unparalleled Floating Opera.",
+      "source": {
+        "label": "The Paris Review, The Art of Fiction No. 86: John Barth",
+        "url": "https://www.theparisreview.org/interviews/2910/the-art-of-fiction-no-86-john-barth"
+      }
+    },
+    "notes": [
       {
         "label": "The showboat began as a real memory",
         "text": "In a 1985 Paris Review interview, Barth traced the central image to a childhood memory and a photograph of a vessel bearing the name Captain Adams' Original Unparalleled Floating Opera. This is a primary-source anecdote from Barth.",
@@ -21651,14 +21930,92 @@
         }
       }
     ],
-    "dossier":{"publication":{"firstPublication":1956,"firstPublisher":"Appleton-Century-Crofts","genreForm":"Philosophical fiction; psychological realism; existential comedy","language":"English"},"titleOrigin":"The title recalls a showboat image Barth traced to a childhood memory and photograph.","creationStory":"The showboat's image grew from Barth's recollection of a childhood photograph and became a point of reference for Todd's attempts to interpret a life.","distinctiveForm":"A digressive first-person narrator turns philosophical inquiry into a story about memory and interpretation. The showboat is both a place in the story and a metaphor for partial glimpses through which people experience one another.","themes":["Mortality","Nihilism","Meaning","Choice","Family memory","Chance","Storytelling","Incomplete knowledge"],"reception":"The publisher requested a changed ending for the first edition; Barth restored his original ending in the 1967 revised edition.","connections":"The novel is paired with The End of the Road as an early phase of Barth's fiction. Barth described the pairing as a useful reading guide, not a rigid formula.","whyItMatters":"Todd's attempts to explain his life make the reader ask whether a coherent meaning can be made from memory, chance, and incomplete knowledge.","readingNote":"Pay attention to the moments when Todd stops to explain how he is telling the story. Even his uncertainty about the date helps you read this as a recollection shaped by its narrator.","quotationCandidate":"To carry the 'meandering stream' conceit a little further, if I may…","quotationContext": "The narrator turns the movement of the story into something the reader is invited to notice.","quotationStatus":"Locator candidate only; verify wording, punctuation, and page in the selected print edition. No verified quote is published.","suggestedTags":["Maryland","Existential fiction","Mortality","Retrospective narration","Unreliable memory","Altered ending"],"databaseFields":{"publication_year":"1956","first_publisher":"Appleton-Century-Crofts","setting":"Cambridge and Maryland's Eastern Shore","narrative_frame":"Retrospective narration between 1937 and 1954","edition_history":"First-edition ending changed at publisher request; original restored in 1967 revision","themes":"Mortality; nihilism; choice; family memory; chance"},"sources":[{"label":"The Paris Review, The Art of Fiction No. 86: John Barth","url":"https://www.theparisreview.org/interviews/2910/the-art-of-fiction-no-86-john-barth"},{"label":"Heide Ziegler, John Barth: Routledge Revivals","url":"https://www.perlego.com/book/1665999/john-barth-routledge-revivals-pdf"},{"label":"SuperSummary, The Floating Opera: Important Quotes (locator only)","url":"https://www.supersummary.com/the-floating-opera/important-quotes/"}]}
+    "dossier": {
+      "publication": {
+        "firstPublication": 1956,
+        "firstPublisher": "Appleton-Century-Crofts",
+        "genreForm": "Philosophical fiction; psychological realism; existential comedy",
+        "language": "English"
+      },
+      "titleOrigin": "The title recalls a showboat image Barth traced to a childhood memory and photograph.",
+      "creationStory": "The showboat's image grew from Barth's recollection of a childhood photograph and became a point of reference for Todd's attempts to interpret a life.",
+      "distinctiveForm": "A digressive first-person narrator turns philosophical inquiry into a story about memory and interpretation. The showboat is both a place in the story and a metaphor for partial glimpses through which people experience one another.",
+      "themes": [
+        "Mortality",
+        "Nihilism",
+        "Meaning",
+        "Choice",
+        "Family memory",
+        "Chance",
+        "Storytelling",
+        "Incomplete knowledge"
+      ],
+      "reception": "The publisher requested a changed ending for the first edition; Barth restored his original ending in the 1967 revised edition.",
+      "connections": "The novel is paired with The End of the Road as an early phase of Barth's fiction. Barth described the pairing as a useful reading guide, not a rigid formula.",
+      "whyItMatters": "Todd's attempts to explain his life make the reader ask whether a coherent meaning can be made from memory, chance, and incomplete knowledge.",
+      "readingNote": "Pay attention to the moments when Todd stops to explain how he is telling the story. Even his uncertainty about the date helps you read this as a recollection shaped by its narrator.",
+      "quotationContext": "The narrator turns the movement of the story into something the reader is invited to notice.",
+      "quotationStatus": "Wording checked in the visible study-guide quotation and corroborated by the reproduced revised-edition passage. Uses the chapter locator in place of edition-specific pagination.",
+      "suggestedTags": [
+        "Maryland",
+        "Existential fiction",
+        "Mortality",
+        "Retrospective narration",
+        "Unreliable memory",
+        "Altered ending"
+      ],
+      "databaseFields": {
+        "publication_year": "1956",
+        "first_publisher": "Appleton-Century-Crofts",
+        "setting": "Cambridge and Maryland's Eastern Shore",
+        "narrative_frame": "Retrospective narration between 1937 and 1954",
+        "edition_history": "First-edition ending changed at publisher request; original restored in 1967 revision",
+        "themes": "Mortality; nihilism; choice; family memory; chance"
+      },
+      "sources": [
+        {
+          "label": "The Paris Review, The Art of Fiction No. 86: John Barth",
+          "url": "https://www.theparisreview.org/interviews/2910/the-art-of-fiction-no-86-john-barth"
+        },
+        {
+          "label": "Heide Ziegler, John Barth: Routledge Revivals",
+          "url": "https://www.perlego.com/book/1665999/john-barth-routledge-revivals-pdf"
+        },
+        {
+          "label": "SuperSummary, The Floating Opera: Important Quotes (locator only)",
+          "url": "https://www.supersummary.com/the-floating-opera/important-quotes/"
+        }
+      ]
+    }
   },
   "The End of the Road": {
-    "quote": {"text": "Everyone is necessarily the hero of his own life story.", "attribution": "John Barth, The End of the Road", "source": {"label": "LibQuotes, excerpt from The End of the Road", "url": "https://libquotes.com/john-barth/works/the-end-of-the-road"}, "note": "The quotation listing identifies the novel. Edition and page are unconfirmed.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/6976606-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL24935158M"}},
-    "synopsis":"Jacob Horner experiences an incapacitating difficulty making decisions and committing himself to action. After meeting a mysterious therapist known as the Doctor, he is given a practical prescription: take a job and enter ordinary life. He becomes an English teacher and is drawn into the domestic and intellectual world of fellow teacher Joe Morgan and Joe's wife, Rennie.",
-    "titleNote":{"text":"The title suggests a literal terminus and the exhaustion of a route through life: familiar ways of choosing and acting no longer seem to work. This is an interpretive reading, not a documented authorial explanation."},
-    "notes":[
+    "quote": {
+      "text": "Everyone is necessarily the hero of his own life story.",
+      "attribution": "John Barth, the Doctor’s account of personal roles (1958 edition, pp. 86–87)",
+      "source": {
+        "label": "Tenbrunsel and Messick, “Ethical Fading,” p. 231",
+        "url": "https://www.researchgate.net/profile/David-Messick/publication/227229550_Ethical_Fading_The_Role_of_Self-Deception_in_Unethical_Behavior/links/0046353a03d74bc359000000/Ethical-Fading-The-Role-of-Self-Deception-in-Unethical-Behavior.pdf#page=9"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording, speaker, and cited page range checked in Ann Tenbrunsel and David Messick’s Social Justice Research article (2004), p. 231. This is the Doctor’s theory, not an opening line."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/6976606-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL24935158M"
+      }
+    },
+    "synopsis": "Jacob Horner experiences an incapacitating difficulty making decisions and committing himself to action. After meeting a mysterious therapist known as the Doctor, he is given a practical prescription: take a job and enter ordinary life. He becomes an English teacher and is drawn into the domestic and intellectual world of fellow teacher Joe Morgan and Joe's wife, Rennie.",
+    "titleNote": {
+      "text": "The title suggests a literal terminus and the exhaustion of a route through life: familiar ways of choosing and acting no longer seem to work. This is an interpretive reading, not a documented authorial explanation."
+    },
+    "notes": [
       {
         "label": "A companion to the first novel",
         "text": "Barth completed both The Floating Opera and The End of the Road in 1955, although they appeared two years apart. He described the second as a pair with the first, not a sequel.",
@@ -21684,14 +22041,96 @@
         }
       }
     ],
-    "dossier":{"publication":{"firstPublication":1958,"firstPublisher":"Doubleday","genreForm":"Philosophical fiction; psychological novel; existential comedy","language":"English"},"titleOrigin":"The title can suggest both a literal terminus and the exhaustion of familiar ways of choosing and acting. This is an interpretive reading, not a documented explanation by Barth.","creationStory":"Barth completed this novel alongside The Floating Opera in 1955; it appeared in 1958 and should be understood as a companion work rather than a sequel.","distinctiveForm":"A compact philosophical narrative places theories of choice and commitment beside difficult human obligations.","themes":["Indecision","Paralysis","Responsibility","Marriage","Desire","Ethics","Existentialism","Limits of rational systems"],"reception":"A revised edition appeared in 1967; bibliographic records distinguish that text from the original publication.","connections":"The second of Barth's paired early novels, followed by later works that expand into historical satire and metafiction.","whyItMatters":"The novel asks what happens when a person cannot reliably choose how to live and how abstract ideas fare when they meet human obligations.","readingNote":"Notice when Jacob Horner answers a decision with a theory about why he cannot make it. That habit connects the narrator’s voice to the book’s questions about responsibility.","quotationCandidate":"In a sense I am Jacob Horner.","quotationContext": "The line asks how much our accounts of ourselves depend on the roles we assign ourselves.","quotationStatus":"Opening-line candidate; verify exact punctuation and page in the selected edition. No verified quote is published.","suggestedTags":["Indecision","Paralysis","Mythotherapy","Moral responsibility","Existential fiction","Maryland","Marriage"],"databaseFields":{"publication_year":"1958","first_publisher":"Doubleday","edition_history":"Revised edition published 1967","central_method":"Fictional 'mythotherapy' prescribed by the Doctor","themes":"Indecision; paralysis; responsibility; ethics; existentialism"},"sources":[{"label":"Oxford Research Encyclopedia, Barth, John","url":"https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"},{"label":"Google Books, The End of the Road bibliographic record","url":"https://books.google.com/books/about/The_End_of_the_Road.html?id=o38GAQAAIAAJ"},{"label":"Kirkus Reviews, The End of the Road","url":"https://www.kirkusreviews.com/book-reviews/john-barth/end-road-2/"}]}
+    "dossier": {
+      "publication": {
+        "firstPublication": 1958,
+        "firstPublisher": "Doubleday",
+        "genreForm": "Philosophical fiction; psychological novel; existential comedy",
+        "language": "English"
+      },
+      "titleOrigin": "The title can suggest both a literal terminus and the exhaustion of familiar ways of choosing and acting. This is an interpretive reading, not a documented explanation by Barth.",
+      "creationStory": "Barth completed this novel alongside The Floating Opera in 1955; it appeared in 1958 and should be understood as a companion work rather than a sequel.",
+      "distinctiveForm": "A compact philosophical narrative places theories of choice and commitment beside difficult human obligations.",
+      "themes": [
+        "Indecision",
+        "Paralysis",
+        "Responsibility",
+        "Marriage",
+        "Desire",
+        "Ethics",
+        "Existentialism",
+        "Limits of rational systems"
+      ],
+      "reception": "A revised edition appeared in 1967; bibliographic records distinguish that text from the original publication.",
+      "connections": "The second of Barth's paired early novels, followed by later works that expand into historical satire and metafiction.",
+      "whyItMatters": "The novel asks what happens when a person cannot reliably choose how to live and how abstract ideas fare when they meet human obligations.",
+      "readingNote": "Notice when Jacob Horner answers a decision with a theory about why he cannot make it. That habit connects the narrator’s voice to the book’s questions about responsibility.",
+      "quotationContext": "The line asks how much our accounts of ourselves depend on the roles we assign ourselves.",
+      "quotationStatus": "Wording, speaker, and cited page range checked in Ann Tenbrunsel and David Messick’s Social Justice Research article (2004), p. 231. This is the Doctor’s theory, not an opening line.",
+      "suggestedTags": [
+        "Indecision",
+        "Paralysis",
+        "Mythotherapy",
+        "Moral responsibility",
+        "Existential fiction",
+        "Maryland",
+        "Marriage"
+      ],
+      "databaseFields": {
+        "publication_year": "1958",
+        "first_publisher": "Doubleday",
+        "edition_history": "Revised edition published 1967",
+        "central_method": "Fictional 'mythotherapy' prescribed by the Doctor",
+        "themes": "Indecision; paralysis; responsibility; ethics; existentialism"
+      },
+      "sources": [
+        {
+          "label": "Oxford Research Encyclopedia, Barth, John",
+          "url": "https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"
+        },
+        {
+          "label": "Google Books, The End of the Road bibliographic record",
+          "url": "https://books.google.com/books/about/The_End_of_the_Road.html?id=o38GAQAAIAAJ"
+        },
+        {
+          "label": "Kirkus Reviews, The End of the Road",
+          "url": "https://www.kirkusreviews.com/book-reviews/john-barth/end-road-2/"
+        }
+      ]
+    }
   },
   "The Sot-Weed Factor": {
-    "quote": {"text": "More history’s made by secret handshakes than by battles, bills, and proclamations.", "attribution": "Part 2, chapter 1", "source": {"label": "Wikiquote, The Sot-Weed Factor quotations", "url": "https://en.wikiquote.org/wiki/John_Barth#The_Sot-Weed_Factor_(1960)"}, "note": "The quotation listing identifies the chapter. Page numbering varies by edition.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/238466-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL2373319M"}},
-    "synopsis":"Ebenezer Cooke, a young Englishman appointed poet laureate of Maryland, is commissioned to write an epic poem celebrating the colony. His journey to the New World becomes a sprawling sequence of adventures, encounters, and competing accounts of the past.",
-    "titleNote":{"text":"The title existed before Barth's novel: it comes from a satirical poem published in London in 1708 and attributed to the historical Ebenezer Cooke. 'Sot-weed' was slang for tobacco; a 'factor' was a commercial agent or middleman. The title evokes tobacco trade and the colony's reputation for drink and disorder.","source":{"label":"Maryland Historical Magazine, The Sot-Weed Factor as Social Document","url":"https://msa.maryland.gov/megafile/msa/speccol/sc5800/sc5881/000001/000000/000313/pdf/msa_sc_5881_1_313.pdf"}},
-    "notes":[
+    "quote": {
+      "text": "more ambitious than talented, and yet more talented than prudent",
+      "attribution": "John Barth, Part I, chapter 1, opening description of Ebenezer Cooke",
+      "source": {
+        "label": "Dennis Cooper’s Blog, reproduced opening of The Sot-Weed Factor",
+        "url": "https://denniscooperblog.com/spotlight-on-john-barth-the-sot-weed-factor-1961/"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Replacement wording checked in the reproduced opening excerpt on Dennis Cooper’s author site. The fragment describes Ebenezer rather than supplying the previous uncollated historical maxim."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/238466-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL2373319M"
+      }
+    },
+    "synopsis": "Ebenezer Cooke, a young Englishman appointed poet laureate of Maryland, is commissioned to write an epic poem celebrating the colony. His journey to the New World becomes a sprawling sequence of adventures, encounters, and competing accounts of the past.",
+    "titleNote": {
+      "text": "The title existed before Barth's novel: it comes from a satirical poem published in London in 1708 and attributed to the historical Ebenezer Cooke. 'Sot-weed' was slang for tobacco; a 'factor' was a commercial agent or middleman. The title evokes tobacco trade and the colony's reputation for drink and disorder.",
+      "source": {
+        "label": "Maryland Historical Magazine, The Sot-Weed Factor as Social Document",
+        "url": "https://msa.maryland.gov/megafile/msa/speccol/sc5800/sc5881/000001/000000/000313/pdf/msa_sc_5881_1_313.pdf"
+      }
+    },
+    "notes": [
       {
         "label": "The revised edition was advertised as unexpurgated",
         "text": "A Bantam cover advertised the revised novel as a new unexpurgated edition. The scholarly comparison of the texts notes that the changes also include the stylistic revisions Barth described. A small line on a paperback can make the history of a large book sound simpler than it was.",
@@ -21733,14 +22172,107 @@
         }
       }
     ],
-    "dossier":{"publication":{"firstPublication":1960,"firstPublisher":"Doubleday","genreForm":"Historical satire; picaresque fiction; comic epic; postmodern historical fiction","language":"English"},"titleOrigin":"The title comes from a satirical poem published in London in 1708 and attributed to the historical Ebenezer Cooke. 'Sot-weed' was slang for tobacco; a 'factor' was a commercial agent or middleman.","creationStory":"Barth used the sparsely documented colonial poet as a point of departure, inventing a comic fictional life and a much larger story around him.","distinctiveForm":"The novel imitates eighteenth-century picaresque fiction, especially the digressive, bawdy, episodic tradition associated with Fielding, Sterne, and Smollett. It combines documents, rumours, and self-serving narrators whose stories may be invented or distorted.","themes":["History and myth","Innocence and experience","Colonialism","Truth and fabrication","Sexuality","Authorship","National identity","Satire"],"reception":"Barth revised the novel in 1967; later editions may use that revised text.","connections":"The 1708 poem is a separate, short satirical voyage narrative. Edward Gorey illustrated the original hardcover jacket. Barth's novel belongs to the long comic and mythic reworking of the questing hero.","whyItMatters":"The book turns colonial history into a question about how documents, rumours, self-fashioning, and unreliable storytelling produce the stories a nation tells about its past.","readingNote":"Follow Ebenezer’s journey as the main thread. When a document, rumor, or competing account interrupts it, ask who benefits from that version of the past.","quotationKind":"chapterHeading","quotationCandidate":"The Poet Is Introduced and Differentiated From His Fellows","quotationContext": "The passage gives the novel’s suspicion of official accounts of history a concise form.","quotationStatus":"Chapter-heading locator only; verify the selected edition and section before recording. No passage quotation is published.","suggestedTags":["Ebenezer Cooke","1708 poem","Tobacco","Colonial Maryland","Picaresque","Satire","Historiographic metafiction","Edward Gorey"],"databaseFields":{"publication_year":"1960","first_publisher":"Doubleday","title_origin":"1708 satirical poem and tobacco-trade terminology","historical_subject":"Ebenezer Cooke, colonial poet; novel is fiction, not biography","edition_history":"Revised in 1967; edition should be recorded","themes":"History; myth; colonialism; truth; fabrication; authorship"},"sources":[{"label":"Maryland Historical Magazine, The Sot-Weed Factor as Social Document","url":"https://msa.maryland.gov/megafile/msa/speccol/sc5800/sc5881/000001/000000/000313/pdf/msa_sc_5881_1_313.pdf"},{"label":"Historical facsimile and introduction to the 1708 poem","url":"https://upload.wikimedia.org/wikipedia/commons/9/95/Fund_publication_%28A_fundpublication3537mary%29.pdf"},{"label":"Christopher Conti, The Sot-Weed Factor, John Barth (1960)","url":"https://researchers.westernsydney.edu.au/en/publications/the-sot-weed-factor-john-barth-1960/"},{"label":"Museum of Fine Arts Houston, The Sot-Weed Factor handout","url":"https://static.mfah.com/documents/sot-weed-handout.201459869073329762289.pdf"},{"label":"Encyclopedia.com, John Barth bibliography","url":"https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/john-barth"},{"label":"Google Books, The Sot-Weed Factor first-edition record","url":"https://books.google.com/books/about/The_Sot_Weed_Factor.html?id=ZdQ9AQAAMAAJ"}]}
+    "dossier": {
+      "publication": {
+        "firstPublication": 1960,
+        "firstPublisher": "Doubleday",
+        "genreForm": "Historical satire; picaresque fiction; comic epic; postmodern historical fiction",
+        "language": "English"
+      },
+      "titleOrigin": "The title comes from a satirical poem published in London in 1708 and attributed to the historical Ebenezer Cooke. 'Sot-weed' was slang for tobacco; a 'factor' was a commercial agent or middleman.",
+      "creationStory": "Barth used the sparsely documented colonial poet as a point of departure, inventing a comic fictional life and a much larger story around him.",
+      "distinctiveForm": "The novel imitates eighteenth-century picaresque fiction, especially the digressive, bawdy, episodic tradition associated with Fielding, Sterne, and Smollett. It combines documents, rumours, and self-serving narrators whose stories may be invented or distorted.",
+      "themes": [
+        "History and myth",
+        "Innocence and experience",
+        "Colonialism",
+        "Truth and fabrication",
+        "Sexuality",
+        "Authorship",
+        "National identity",
+        "Satire"
+      ],
+      "reception": "Barth revised the novel in 1967; later editions may use that revised text.",
+      "connections": "The 1708 poem is a separate, short satirical voyage narrative. Edward Gorey illustrated the original hardcover jacket. Barth's novel belongs to the long comic and mythic reworking of the questing hero.",
+      "whyItMatters": "The book turns colonial history into a question about how documents, rumours, self-fashioning, and unreliable storytelling produce the stories a nation tells about its past.",
+      "readingNote": "Follow Ebenezer’s journey as the main thread. When a document, rumor, or competing account interrupts it, ask who benefits from that version of the past.",
+      "quotationKind": "chapterHeading",
+      "quotationContext": "The first sentence balances the young poet’s ambition, ability, and poor judgment in a miniature comic portrait.",
+      "quotationStatus": "Replacement wording checked in the reproduced opening excerpt on Dennis Cooper’s author site. The fragment describes Ebenezer rather than supplying the previous uncollated historical maxim.",
+      "suggestedTags": [
+        "Ebenezer Cooke",
+        "1708 poem",
+        "Tobacco",
+        "Colonial Maryland",
+        "Picaresque",
+        "Satire",
+        "Historiographic metafiction",
+        "Edward Gorey"
+      ],
+      "databaseFields": {
+        "publication_year": "1960",
+        "first_publisher": "Doubleday",
+        "title_origin": "1708 satirical poem and tobacco-trade terminology",
+        "historical_subject": "Ebenezer Cooke, colonial poet; novel is fiction, not biography",
+        "edition_history": "Revised in 1967; edition should be recorded",
+        "themes": "History; myth; colonialism; truth; fabrication; authorship"
+      },
+      "sources": [
+        {
+          "label": "Maryland Historical Magazine, The Sot-Weed Factor as Social Document",
+          "url": "https://msa.maryland.gov/megafile/msa/speccol/sc5800/sc5881/000001/000000/000313/pdf/msa_sc_5881_1_313.pdf"
+        },
+        {
+          "label": "Historical facsimile and introduction to the 1708 poem",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Fund_publication_%28A_fundpublication3537mary%29.pdf"
+        },
+        {
+          "label": "Christopher Conti, The Sot-Weed Factor, John Barth (1960)",
+          "url": "https://researchers.westernsydney.edu.au/en/publications/the-sot-weed-factor-john-barth-1960/"
+        },
+        {
+          "label": "Museum of Fine Arts Houston, The Sot-Weed Factor handout",
+          "url": "https://static.mfah.com/documents/sot-weed-handout.201459869073329762289.pdf"
+        },
+        {
+          "label": "Encyclopedia.com, John Barth bibliography",
+          "url": "https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/john-barth"
+        },
+        {
+          "label": "Google Books, The Sot-Weed Factor first-edition record",
+          "url": "https://books.google.com/books/about/The_Sot_Weed_Factor.html?id=ZdQ9AQAAMAAJ"
+        }
+      ]
+    }
   },
   "Giles Goat-Boy; or, The Revised New Syllabus": {
-    "quote": {"text": "He’ll oversee the Trial-by-Turnstile this morning", "attribution": "Eierkopf speaking to George", "source": {"label": "David Lawrence Shepard, Parsing Fiction, UCLA", "url": "https://escholarship.org/uc/item/85x154gw"}, "note": "Shepard quotes the passage from pages 337–338 of the edition he uses.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/7129008-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL5985819M"}},
-    "synopsis":"A child known as George is raised away from ordinary human society and later enters a university whose campus, authorities, and technological systems resemble an entire world. As he grows into the identity of Giles, he becomes entangled in institutional rivalries and competing explanations of history.",
-    "titleNote":{"text":"'The Revised New Syllabus' makes the book sound like an official educational document. It frames the novel as a curriculum, a guide, or a newly issued account of how the world works."},
-    "notes":[
+    "quote": {
+      "text": "He’ll oversee the Trial-by-Turnstile this morning",
+      "attribution": "John Barth, Eierkopf speaking to George about the Trial-by-Turnstile",
+      "source": {
+        "label": "David Lawrence Shepard, Parsing Fiction, reproduced dialogue",
+        "url": "https://escholarship.org/content/qt85x154gw/qt85x154gw.pdf#page=68"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording checked in David Lawrence Shepard’s UCLA dissertation, Parsing Fiction, PDF p. 68; the study cites pp. 337–338 of its edition."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/7129008-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL5985819M"
+      }
+    },
+    "synopsis": "A child known as George is raised away from ordinary human society and later enters a university whose campus, authorities, and technological systems resemble an entire world. As he grows into the identity of Giles, he becomes entangled in institutional rivalries and competing explanations of history.",
+    "titleNote": {
+      "text": "'The Revised New Syllabus' makes the book sound like an official educational document. It frames the novel as a curriculum, a guide, or a newly issued account of how the world works."
+    },
+    "notes": [
       {
         "label": "WESAC and computing culture",
         "text": "The novel's central computer system is not merely futuristic. The dossier connects its treatment of computerised knowledge to real 1950s–60s experiments in humanities computing, including IBM-supported work and computational concordances.",
@@ -21774,14 +22306,96 @@
         }
       }
     ],
-    "dossier":{"publication":{"firstPublication":1966,"firstPublisher":"Doubleday","genreForm":"Allegorical fiction; comic epic; campus novel; speculative satire","language":"English"},"titleOrigin":"The subtitle, The Revised New Syllabus, makes the novel sound like an official educational document and frames it as a curriculum or account of how the world works.","creationStory":"The enormous mock-scriptural narrative turns the university and its systems into an allegorical world and reworks the questing hero.","centralDevice":"A child raised outside ordinary human society enters a university-world whose campuses, authorities, and technologies model a society. As he grows into Giles, competing accounts shape his identity.","distinctiveForm":"Long, mock-scriptural, and digressive, with elaborate apparatus and competing versions of history. The university becomes a model of the world, and academic departments, ideology, institutional power, and technology become geography and myth.","themes":["Education","Authority","Technology","Institutional power","Innocence and experience","Religion","Ideology","Identity","Myth"],"reception":"The first edition runs to roughly 700 pages; the scale and apparatus are part of the novel's mock-epic ambition.","connections":"The Founder’s Scrolls and their computer-assisted study echo contemporary interest in the Dead Sea Scrolls and humanities computing. The novel shares a long comic quest pattern with The Sot-Weed Factor.","whyItMatters":"The allegory turns education, technology, and institutional authority into a contest over who gets to define knowledge, identity, and history.","readingNote":"Use the university as your point of orientation. Keep track of how the campus, its computer, and its rules translate the language of quest stories into institutional life.","quotationKind":"subtitle","quotationCandidate":"The Revised New Syllabus","quotationContext": "The campus turns a trial of worthiness into a procedure with a turnstile.","quotationStatus":"Title/subtitle locator only; do not treat as a narrative quotation.","suggestedTags":["Campus novel","Allegory","WESAC","Computing","Education","Ideology","Quest narrative","Dead Sea Scrolls"],"databaseFields":{"publication_year":"1966","first_publisher":"Doubleday","setting":"University-world organised around rival campuses and a central computer","form":"Mock-scriptural, long comic allegory","themes":"Education; authority; technology; institutional power; myth"},"sources":[{"label":"University of California eScholarship, Re-placing the Founder's Scrolls","url":"https://escholarship.org/content/qt85x154gw/qt85x154gw.pdf"},{"label":"Google Books, Giles Goat-Boy first-edition record","url":"https://books.google.com/books?id=gO11AAAAMAAJ"},{"label":"Oxford Research Encyclopedia, Barth, John","url":"https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"}]}
+    "dossier": {
+      "publication": {
+        "firstPublication": 1966,
+        "firstPublisher": "Doubleday",
+        "genreForm": "Allegorical fiction; comic epic; campus novel; speculative satire",
+        "language": "English"
+      },
+      "titleOrigin": "The subtitle, The Revised New Syllabus, makes the novel sound like an official educational document and frames it as a curriculum or account of how the world works.",
+      "creationStory": "The enormous mock-scriptural narrative turns the university and its systems into an allegorical world and reworks the questing hero.",
+      "centralDevice": "A child raised outside ordinary human society enters a university-world whose campuses, authorities, and technologies model a society. As he grows into Giles, competing accounts shape his identity.",
+      "distinctiveForm": "Long, mock-scriptural, and digressive, with elaborate apparatus and competing versions of history. The university becomes a model of the world, and academic departments, ideology, institutional power, and technology become geography and myth.",
+      "themes": [
+        "Education",
+        "Authority",
+        "Technology",
+        "Institutional power",
+        "Innocence and experience",
+        "Religion",
+        "Ideology",
+        "Identity",
+        "Myth"
+      ],
+      "reception": "The first edition runs to roughly 700 pages; the scale and apparatus are part of the novel's mock-epic ambition.",
+      "connections": "The Founder’s Scrolls and their computer-assisted study echo contemporary interest in the Dead Sea Scrolls and humanities computing. The novel shares a long comic quest pattern with The Sot-Weed Factor.",
+      "whyItMatters": "The allegory turns education, technology, and institutional authority into a contest over who gets to define knowledge, identity, and history.",
+      "readingNote": "Use the university as your point of orientation. Keep track of how the campus, its computer, and its rules translate the language of quest stories into institutional life.",
+      "quotationKind": "subtitle",
+      "quotationContext": "The campus turns a trial of worthiness into a procedure with a turnstile.",
+      "quotationStatus": "Wording checked in David Lawrence Shepard’s UCLA dissertation, Parsing Fiction, PDF p. 68; the study cites pp. 337–338 of its edition.",
+      "suggestedTags": [
+        "Campus novel",
+        "Allegory",
+        "WESAC",
+        "Computing",
+        "Education",
+        "Ideology",
+        "Quest narrative",
+        "Dead Sea Scrolls"
+      ],
+      "databaseFields": {
+        "publication_year": "1966",
+        "first_publisher": "Doubleday",
+        "setting": "University-world organised around rival campuses and a central computer",
+        "form": "Mock-scriptural, long comic allegory",
+        "themes": "Education; authority; technology; institutional power; myth"
+      },
+      "sources": [
+        {
+          "label": "University of California eScholarship, Re-placing the Founder's Scrolls",
+          "url": "https://escholarship.org/content/qt85x154gw/qt85x154gw.pdf"
+        },
+        {
+          "label": "Google Books, Giles Goat-Boy first-edition record",
+          "url": "https://books.google.com/books?id=gO11AAAAMAAJ"
+        },
+        {
+          "label": "Oxford Research Encyclopedia, Barth, John",
+          "url": "https://academic.oup.com/edited-volume/61883/chapter-abstract/547764855"
+        }
+      ]
+    }
   },
   "Lost in the Funhouse: Fiction for Print, Tape, Live Voice": {
-    "quote": {"text": "Once upon a time there was a story that began.", "attribution": "“Frame-Tale”", "source": {"label": "SuperSummary, Important Quotes", "url": "https://www.supersummary.com/lost-in-the-funhouse/important-quotes/"}, "note": "The guide reproduces the opening text of the collection’s “Frame-Tale.”", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/4124066-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL2396454M"}},
-    "synopsis":"This collection brings together stories about growing up, desire, memory, myth, and the act of making stories. Its best-known title story follows Ambrose on a family outing, where an ordinary amusement attraction becomes a setting for self-conscious reflection.",
-    "titleNote":{"text":"The subtitle Fiction for Print, Tape, Live Voice is unusually literal: it points to different modes of delivering fiction as language that can be read, recorded, or spoken aloud."},
-    "notes":[
+    "quote": {
+      "text": "Once upon a time there was a story that began",
+      "attribution": "John Barth, “Frame-Tale,” text on the paper strip",
+      "source": {
+        "label": "Owen Mahoney, McMaster University, discussion of “Frame-Tale”",
+        "url": "https://macsphere.mcmaster.ca/bitstream/11375/9673/1/fulltext.pdf#page=101"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Words checked in Owen Mahoney’s McMaster study, PDF p. 101. Removed the terminal period: the physical strip loops back into its beginning rather than completing a conventional sentence."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/4124066-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL2396454M"
+      }
+    },
+    "synopsis": "This collection brings together stories about growing up, desire, memory, myth, and the act of making stories. Its best-known title story follows Ambrose on a family outing, where an ordinary amusement attraction becomes a setting for self-conscious reflection.",
+    "titleNote": {
+      "text": "The subtitle Fiction for Print, Tape, Live Voice is unusually literal: it points to different modes of delivering fiction as language that can be read, recorded, or spoken aloud."
+    },
+    "notes": [
       {
         "label": "The book asks readers to alter it",
         "text": "The collection opens with 'Frame-Tale', a page designed to be cut out, twisted, and joined into a Möbius strip. The resulting loop repeats a beginning without reaching a conventional ending.",
@@ -21815,14 +22429,98 @@
         }
       }
     ],
-    "dossier":{"publication":{"firstPublication":1968,"firstPublisher":"Doubleday","genreForm":"Metafiction; experimental short fiction; postmodern fiction","language":"English"},"titleOrigin":"The title story turns an ordinary amusement attraction into a figure for self-consciousness and the difficulty of finding one's way through a story. The subtitle advertises fiction for print, tape, and live voice.","creationStory":"The title story first appeared in The Atlantic Monthly in November 1967; the collection followed in 1968.","distinctiveForm":"Interconnected stories interrupt the illusion that a story is a transparent window onto events. Narrators discuss how stories begin, what details writers choose, and how readers participate in meaning. 'Frame-Tale' invites readers to cut and join the page into a Möbius strip.","themes":["Adolescence","Desire","Memory","Storytelling","Authorship","Narrative form","Myth","Language","Reader participation"],"reception":"The collection was a finalist for the National Book Award in 1969.","connections":"The collection's print, tape, and live-voice subtitle connects written fiction with performance and recorded speech. Its self-conscious forms anticipate later discussions of metafiction.","whyItMatters":"The collection makes the construction of fiction part of the reader's experience and shows how form can ask questions about authorship, audience, and participation.","readingNote":"Try the title story first, then return to “Frame-Tale.” Read a passage aloud to see how the collection’s interest in voice changes with the medium.","quotationCandidate":"For whom is the funhouse fun?","quotationContext": "The words lead back to their own beginning when the reader makes the loop the book describes.","quotationStatus":"Quotation locator only; verify exact wording, punctuation, and page in the selected edition.","suggestedTags":["Frame-Tale","Möbius strip","Ambrose","Metafiction","Adolescence","Print-tape-live voice","Narrative self-consciousness"],"databaseFields":{"publication_year":"1968","first_publisher":"Doubleday","first_publication_of_title_story":"The Atlantic Monthly, November 1967","subtitle":"Fiction for Print, Tape, Live Voice","form":"Interconnected experimental stories","themes":"Metafiction; adolescence; memory; authorship; reader participation"},"sources":[{"label":"First-edition information, Lost in the Funhouse","url":"https://www.laits.utexas.edu/doherty/60s/barthfunhouse.pdf"},{"label":"Encyclopedia.com, Lost in the Funhouse","url":"https://www.encyclopedia.com/education/encyclopedias-almanacs-transcripts-and-maps/lost-funhouse"},{"label":"Google Books, Lost in the Funhouse","url":"https://books.google.com/books/about/Lost_in_the_Funhouse.html?id=T3y-OBKPxJsC"},{"label":"Penguin Random House, John Barth","url":"https://www.penguinrandomhouse.com/authors/1542/john-barth/"}]}
+    "dossier": {
+      "publication": {
+        "firstPublication": 1968,
+        "firstPublisher": "Doubleday",
+        "genreForm": "Metafiction; experimental short fiction; postmodern fiction",
+        "language": "English"
+      },
+      "titleOrigin": "The title story turns an ordinary amusement attraction into a figure for self-consciousness and the difficulty of finding one's way through a story. The subtitle advertises fiction for print, tape, and live voice.",
+      "creationStory": "The title story first appeared in The Atlantic Monthly in November 1967; the collection followed in 1968.",
+      "distinctiveForm": "Interconnected stories interrupt the illusion that a story is a transparent window onto events. Narrators discuss how stories begin, what details writers choose, and how readers participate in meaning. 'Frame-Tale' invites readers to cut and join the page into a Möbius strip.",
+      "themes": [
+        "Adolescence",
+        "Desire",
+        "Memory",
+        "Storytelling",
+        "Authorship",
+        "Narrative form",
+        "Myth",
+        "Language",
+        "Reader participation"
+      ],
+      "reception": "The collection was a finalist for the National Book Award in 1969.",
+      "connections": "The collection's print, tape, and live-voice subtitle connects written fiction with performance and recorded speech. Its self-conscious forms anticipate later discussions of metafiction.",
+      "whyItMatters": "The collection makes the construction of fiction part of the reader's experience and shows how form can ask questions about authorship, audience, and participation.",
+      "readingNote": "Try the title story first, then return to “Frame-Tale.” Read a passage aloud to see how the collection’s interest in voice changes with the medium.",
+      "quotationContext": "The words lead back to their own beginning when the reader makes the loop the book describes.",
+      "quotationStatus": "Words checked in Owen Mahoney’s McMaster study, PDF p. 101. Removed the terminal period: the physical strip loops back into its beginning rather than completing a conventional sentence.",
+      "suggestedTags": [
+        "Frame-Tale",
+        "Möbius strip",
+        "Ambrose",
+        "Metafiction",
+        "Adolescence",
+        "Print-tape-live voice",
+        "Narrative self-consciousness"
+      ],
+      "databaseFields": {
+        "publication_year": "1968",
+        "first_publisher": "Doubleday",
+        "first_publication_of_title_story": "The Atlantic Monthly, November 1967",
+        "subtitle": "Fiction for Print, Tape, Live Voice",
+        "form": "Interconnected experimental stories",
+        "themes": "Metafiction; adolescence; memory; authorship; reader participation"
+      },
+      "sources": [
+        {
+          "label": "First-edition information, Lost in the Funhouse",
+          "url": "https://www.laits.utexas.edu/doherty/60s/barthfunhouse.pdf"
+        },
+        {
+          "label": "Encyclopedia.com, Lost in the Funhouse",
+          "url": "https://www.encyclopedia.com/education/encyclopedias-almanacs-transcripts-and-maps/lost-funhouse"
+        },
+        {
+          "label": "Google Books, Lost in the Funhouse",
+          "url": "https://books.google.com/books/about/Lost_in_the_Funhouse.html?id=T3y-OBKPxJsC"
+        },
+        {
+          "label": "Penguin Random House, John Barth",
+          "url": "https://www.penguinrandomhouse.com/authors/1542/john-barth/"
+        }
+      ]
+    }
   },
   "Chimera": {
-    "quote": {"text": "The key to the treasure is the treasure.", "attribution": "“Dunyazadiad”", "source": {"label": "McMaster University, Authorial Self-Consciousness in the Fiction of John Barth", "url": "https://macsphere.mcmaster.ca/bitstream/11375/9673/1/fulltext.pdf"}, "note": "The study reproduces this wording and cites page 64 in the edition it uses.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/393455-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL3953597M"}},
-    "synopsis":"Chimera brings together three linked retellings: 'Dunyazadiad,' 'Perseid,' and 'Bellerophoniad.' The first turns toward Scheherazade and the art of keeping an audience listening; the second revisits the mythic world of Perseus; the third returns to Bellerophon.",
-    "titleNote":{"text":"Chimera names a hybrid creature in Greek mythology, an apt image for a book made from three distinct but interrelated narratives."},
-    "notes":[
+    "quote": {
+      "text": "The key to the treasure is the treasure.",
+      "attribution": "John Barth, “Dunyazadiad,” Scheherazade speaking to Dunyazade (Fawcett Crest, 1972, p. 64)",
+      "source": {
+        "label": "McMaster University, Authorial Self-Consciousness in the Fiction of John Barth",
+        "url": "https://macsphere.mcmaster.ca/bitstream/11375/9673/1/fulltext.pdf"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording, novella, and speaker checked in Owen Mahoney’s McMaster study, PDF p. 149; bibliography identifies the Fawcett Crest edition."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/393455-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL3953597M"
+      }
+    },
+    "synopsis": "Chimera brings together three linked retellings: 'Dunyazadiad,' 'Perseid,' and 'Bellerophoniad.' The first turns toward Scheherazade and the art of keeping an audience listening; the second revisits the mythic world of Perseus; the third returns to Bellerophon.",
+    "titleNote": {
+      "text": "Chimera names a hybrid creature in Greek mythology, an apt image for a book made from three distinct but interrelated narratives."
+    },
+    "notes": [
       {
         "label": "Three novellas make one composite work",
         "text": "The sections are 'Dunyazadiad,' 'Perseid,' and 'Bellerophoniad.' Their sequence links Arabic storytelling tradition with Greek heroic myth.",
@@ -21848,7 +22546,67 @@
         }
       }
     ],
-    "dossier":{"publication":{"firstPublication":1972,"firstPublisher":"Random House","genreForm":"Mythic fiction; metafiction; experimental novella cycle","language":"English"},"titleOrigin":"In Greek mythology the Chimera combines different animal parts. The title offers a compact image for a book made from three distinct but interrelated narratives.","creationStory":"Barth brings ancient myth into contact with a modern writer's anxieties about originality, artistic exhaustion, and the need to keep telling stories.","distinctiveForm":"Three linked novellas—'Dunyazadiad,' 'Perseid,' and 'Bellerophoniad'—retain distinct narrative identities while forming a larger meditation on the hero, the artist, and the stories that sustain both.","themes":["Storytelling","Artistic identity","Myth","Authorship","Gender and power","Repetition","Self-consciousness","Heroism","Creative renewal"],"reception":"Chimera won the 1973 National Book Award for Fiction, shared with John Edward Williams's Augustus.","connections":"The book links Scheherazade and The Arabian Nights with Greek heroic myth. Its genie resembles a middle-aged American writer from the future, a playful self-representation that makes authorship part of the story.","whyItMatters":"The linked myths turn the storyteller's need to keep an audience listening into a figure for the writer's need to keep readers engaged and renew inherited stories.","readingNote":"Start with the storyteller in “Dunyazadiad.” In the Greek-myth sections that follow, compare what each storyteller needs from their audience.","quotationKind":"editorialDescription","quotationCandidate":"The story of a story-teller","quotationContext": "The line makes the act of telling a story part of what the characters are searching for.","quotationStatus":"Not a verified quotation. Choose a line from a named edition and record page and novella section before adding a formal quote.","suggestedTags":["Dunyazadiad","Perseid","Bellerophoniad","Scheherazade","Greek myth","Chimera","Metafiction","National Book Award"],"databaseFields":{"publication_year":"1972","first_publisher":"Random House","form":"Three linked mythic novellas","sources_of_myth":"The Arabian Nights; Greek myth","award":"1973 National Book Award for Fiction, shared with Augustus","themes":"Storytelling; artistic identity; myth; authorship; creative renewal"},"sources":[{"label":"EBSCO Research Starters, Chimera by John Barth","url":"https://www.ebsco.com/research-starters/literature-and-writing/chimera-john-barth"},{"label":"E. M. Edelstein, The Function of Self-Consciousness in John Barth's Chimera","url":"https://scholarcommons.sc.edu/engl/93/"},{"label":"Penguin Random House, John Barth","url":"https://www.penguinrandomhouse.com/authors/1542/john-barth/"}]}
+    "dossier": {
+      "publication": {
+        "firstPublication": 1972,
+        "firstPublisher": "Random House",
+        "genreForm": "Mythic fiction; metafiction; experimental novella cycle",
+        "language": "English"
+      },
+      "titleOrigin": "In Greek mythology the Chimera combines different animal parts. The title offers a compact image for a book made from three distinct but interrelated narratives.",
+      "creationStory": "Barth brings ancient myth into contact with a modern writer's anxieties about originality, artistic exhaustion, and the need to keep telling stories.",
+      "distinctiveForm": "Three linked novellas—'Dunyazadiad,' 'Perseid,' and 'Bellerophoniad'—retain distinct narrative identities while forming a larger meditation on the hero, the artist, and the stories that sustain both.",
+      "themes": [
+        "Storytelling",
+        "Artistic identity",
+        "Myth",
+        "Authorship",
+        "Gender and power",
+        "Repetition",
+        "Self-consciousness",
+        "Heroism",
+        "Creative renewal"
+      ],
+      "reception": "Chimera won the 1973 National Book Award for Fiction, shared with John Edward Williams's Augustus.",
+      "connections": "The book links Scheherazade and The Arabian Nights with Greek heroic myth. Its genie resembles a middle-aged American writer from the future, a playful self-representation that makes authorship part of the story.",
+      "whyItMatters": "The linked myths turn the storyteller's need to keep an audience listening into a figure for the writer's need to keep readers engaged and renew inherited stories.",
+      "readingNote": "Start with the storyteller in “Dunyazadiad.” In the Greek-myth sections that follow, compare what each storyteller needs from their audience.",
+      "quotationKind": "editorialDescription",
+      "quotationContext": "The line makes the act of telling a story part of what the characters are searching for.",
+      "quotationStatus": "Wording, novella, and speaker checked in Owen Mahoney’s McMaster study, PDF p. 149; bibliography identifies the Fawcett Crest edition.",
+      "suggestedTags": [
+        "Dunyazadiad",
+        "Perseid",
+        "Bellerophoniad",
+        "Scheherazade",
+        "Greek myth",
+        "Chimera",
+        "Metafiction",
+        "National Book Award"
+      ],
+      "databaseFields": {
+        "publication_year": "1972",
+        "first_publisher": "Random House",
+        "form": "Three linked mythic novellas",
+        "sources_of_myth": "The Arabian Nights; Greek myth",
+        "award": "1973 National Book Award for Fiction, shared with Augustus",
+        "themes": "Storytelling; artistic identity; myth; authorship; creative renewal"
+      },
+      "sources": [
+        {
+          "label": "EBSCO Research Starters, Chimera by John Barth",
+          "url": "https://www.ebsco.com/research-starters/literature-and-writing/chimera-john-barth"
+        },
+        {
+          "label": "E. M. Edelstein, The Function of Self-Consciousness in John Barth's Chimera",
+          "url": "https://scholarcommons.sc.edu/engl/93/"
+        },
+        {
+          "label": "Penguin Random House, John Barth",
+          "url": "https://www.penguinrandomhouse.com/authors/1542/john-barth/"
+        }
+      ]
+    }
   },
   "Omensetter's Luck": {
     "quote": {
@@ -21978,8 +22736,28 @@
     }
   },
   "The World Within the Word": {
-    "quote": {"status": "attributed", "text": "We must take our sentences seriously, which means we must understand them philosophically.", "attribution": "“The Ontology of the Sentence”", "source": {"label": "Goodreads, quotes attributed to the collection", "url": "https://www.goodreads.com/work/quotes/157812"}, "note": "The dossier cites secondary quotation references for this line. Edition and page are unconfirmed."},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/298576-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL7593436M"}},
+    "quote": {
+      "status": "verified",
+      "text": "We must take our sentences seriously, which means we must understand them philosophically",
+      "attribution": "William H. Gass, “The Ontology of the Sentence,” opening clause of the quoted passage",
+      "source": {
+        "label": "John Madera, Big Other, reproduced passage from “The Ontology of the Sentence”",
+        "url": "https://bigother.com/2016/07/30/happy-92nd-birthday-william-h-gass/amp/"
+      },
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and essay title checked in John Madera’s Big Other selection. Removed a full stop that incorrectly turned a clause of a much longer sentence into a complete sentence."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/298576-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL7593436M"
+      }
+    },
     "synopsis": "A collection of essays on literature, language, criticism, and the difficult relation between words and the worlds they make available.",
     "notes": [
       {
@@ -22005,9 +22783,8 @@
         "Criticism",
         "Sentence and style"
       ],
-      "quotationCandidate": "We must take our sentences seriously, which means we must understand them philosophically.",
       "quotationContext": "Attributed to 'The Ontology of the Sentence'; pagination depends on edition.",
-      "quotationStatus": "Quote text is identified in the dossier; no stable page is supplied.",
+      "quotationStatus": "Wording and essay title checked in John Madera’s Big Other selection. Removed a full stop that incorrectly turned a clause of a much longer sentence into a complete sentence.",
       "sources": [
         {
           "label": "A-Z Quotes, William H. Gass",
@@ -22141,8 +22918,28 @@
     }
   },
   "The Origin of the Brunists": {
-    "quote": {"text": "The shoeless foot stuck out screaming nude on the end of the black leg", "attribution": "Robert Coover, The Origin of the Brunists", "source": {"label": "Robert Moor, “Strange Loop,” Harper’s Magazine", "url": "https://harpers.org/archive/2014/07/strange-loop/"}, "note": "The supplied dossier transcribes the line from Moor’s essay. The edition page is unconfirmed.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/569054-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL6784906M"}},
+    "quote": {
+      "text": "The shoeless foot stuck out screaming nude on the end of the black leg",
+      "attribution": "Robert Coover, mining-disaster morgue scene: a woman inspecting a body’s foot",
+      "source": {
+        "label": "Robert Moor, “Strange Loop,” Harper’s Magazine",
+        "url": "https://harpers.org/archive/2014/07/strange-loop/"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording and scene checked in Robert Moor’s Harper’s essay “Strange Loop.” This is the opening clause of a longer description, without an added sentence ending."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/569054-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL6784906M"
+      }
+    },
     "synopsis": "After a mine disaster in West Condon, Giovanni Bruno is the sole survivor. His survival becomes the center of a growing religious movement, while the novel tracks the community's competing motives and beliefs.",
     "notes": [
       {
@@ -22166,9 +22963,8 @@
         "Disaster"
       ],
       "reception": "Won the 1966 William Faulkner Foundation Award for Best First Novel.",
-      "quotationCandidate": "The shoeless foot stuck out screaming nude on the end of the black leg",
       "quotationContext": "The description makes the human cost of the mining disaster immediate.",
-      "quotationStatus": "Candidate sourced through secondary discussion; no stable edition page supplied.",
+      "quotationStatus": "Wording and scene checked in Robert Moor’s Harper’s essay “Strange Loop.” This is the opening clause of a longer description, without an added sentence ending.",
       "sources": [
         {
           "label": "Grove Atlantic, The Origin of the Brunists",
@@ -22191,8 +22987,28 @@
     }
   },
   "The Universal Baseball Association, Inc., J. Henry Waugh, Prop.": {
-    "quote": {"text": "Henry was always careful about names, for they were what gave the league its sense of fulfillment and failure, its emotions.", "attribution": "Robert Coover, The Universal Baseball Association", "source": {"label": "GradeSaver, quotation guide", "url": "https://www.gradesaver.com/the-universal-baseball-association-inc-j-henry-waugh-prop/study-guide/quotes"}, "note": "The guide reproduces the passage without an edition-specific page.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/490749-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL7966758M"}},
+    "quote": {
+      "text": "Henry was always careful about names, for they were what gave the league its sense of fulfillment and failure",
+      "attribution": "Robert Coover, narration on Henry’s choice of player names (pp. 46–47 in the edition cited by the Lehigh study)",
+      "source": {
+        "label": "Lehigh University, study reproducing the naming passage",
+        "url": "https://preserve.lehigh.edu/system/files/derivatives/coverpage/425345.pdf#page=176"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Compared with the passage reproduced by the Lehigh University study. Retained the exact shared clause and omitted the disputed final “emotion”/“emotions” wording rather than silently choosing between secondary transcriptions."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/490749-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL7966758M"
+      }
+    },
     "synopsis": "Accountant J. Henry Waugh invents and runs an elaborate tabletop baseball league. As chance, rules, and imagined lives gain force, his private game begins to challenge the boundary between creator and creation.",
     "notes": [
       {
@@ -22223,9 +23039,8 @@
         "Fate",
         "Solitude"
       ],
-      "quotationCandidate": "Henry was always careful about names, for they were what gave the league its sense of fulfillment and failure, its emotions.",
       "quotationContext": "The names help Henry experience an invented league as a world with emotional stakes.",
-      "quotationStatus": "The study guide does not give an edition-specific page.",
+      "quotationStatus": "Compared with the passage reproduced by the Lehigh University study. Retained the exact shared clause and omitted the disputed final “emotion”/“emotions” wording rather than silently choosing between secondary transcriptions.",
       "sources": [
         {
           "label": "Brown University, Robert Coover",
@@ -22244,8 +23059,28 @@
     }
   },
   "Pricksongs & Descants": {
-    "quote": {"text": "The phone rings. … “Hello?” No answer.", "attribution": "“The Babysitter”", "source": {"label": "Cathy Lynn Preston, “Babysitting and the Man Upstairs”", "url": "https://scholarworks.iu.edu/journals/index.php/cl/article/download/34939/38132"}, "note": "Preston cites page 221 of the 1969 edition.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/568985-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL49100M"}},
+    "quote": {
+      "text": "\"Hello?\" A soft click. Strange.",
+      "attribution": "Robert Coover, “The Babysitter,” telephone scene (1969 edition, p. 225)",
+      "source": {
+        "label": "Cathy Lynn Preston, “Babysitting and the Man Upstairs,” p. 109",
+        "url": "https://scholarworks.iu.edu/journals/index.php/cl/article/download/34939/38132/90535#page=1"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Contiguous wording checked in Cathy Lynn Preston’s Contemporary Legend article, p. 109. Replaced the editorially elided composite from p. 221 with a continuous excerpt from the second passage."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/568985-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL49100M"
+      }
+    },
     "synopsis": "A short-story collection that disrupts familiar narrative patterns through fantasy, parody, myth, and metafiction. It includes 'The Babysitter,' a story assembled from overlapping possible scenes and outcomes.",
     "notes": [
       {
@@ -22269,9 +23104,8 @@
         "Everyday life"
       ],
       "reception": "The dossier records a Clifton Fadiman Award in 2006.",
-      "quotationCandidate": "The phone rings. 'Hello?' No answer. She glances at the window—is somebody out there?",
-      "quotationContext": "The phone keeps drawing the reader back to a scene that can play out in different ways.",
-      "quotationStatus": "The scholarly citation identifies a page for the story. Match the cited edition before attaching the page to a Reader quotation.",
+      "quotationContext": "An unanswered call unsettles the babysitter in one of the story’s shifting versions of the evening.",
+      "quotationStatus": "Contiguous wording checked in Cathy Lynn Preston’s Contemporary Legend article, p. 109. Replaced the editorially elided composite from p. 221 with a continuous excerpt from the second passage.",
       "sources": [
         {
           "label": "Google Books, Pricksongs & Descants",
@@ -22289,8 +23123,28 @@
     }
   },
   "The Public Burning": {
-    "quote": {"text": "Well, lemme tell you, Hoss, backward in time is one place Americans don’t never go, grand climacteric or no!", "attribution": "Uncle Sam speaking to Richard Nixon", "source": {"label": "Jamie Calhoun, Alluding to Protest", "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=miami1250023062&disposition=inline"}, "note": "Calhoun cites page 331 in the edition used in the dissertation.", "status": "attributed"},
-    "cover": {"hidden": true, "url": "https://covers.openlibrary.org/b/id/568852-M.jpg?default=false","source": {"label": "Open Library","url": "https://openlibrary.org/books/OL682279M"}},
+    "quote": {
+      "text": "Well, lemme tell you, Hoss, backward in time is one place Americans don’t never go, grand climacteric or no!",
+      "attribution": "Robert Coover, Uncle Sam speaking to Richard Nixon (p. 331 in the edition cited by Calhoun)",
+      "source": {
+        "label": "Jamie Calhoun, Alluding to Protest",
+        "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=miami1250023062&disposition=inline"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording, speaker, and scene checked in Jamie Calhoun’s Miami University dissertation, PDF p. 123; the page number belongs to the novel edition cited there."
+      }
+    },
+    "cover": {
+      "hidden": true,
+      "url": "https://covers.openlibrary.org/b/id/568852-M.jpg?default=false",
+      "source": {
+        "label": "Open Library",
+        "url": "https://openlibrary.org/books/OL682279M"
+      }
+    },
     "synopsis": "A vast political satire revisits the execution of Julius and Ethel Rosenberg through a mixture of historical figures, popular culture, spectacle, and the fictional voice of Richard Nixon.",
     "notes": [
       {
@@ -22321,9 +23175,8 @@
         "Power",
         "Popular culture"
       ],
-      "quotationCandidate": "Well, lemme tell you, Hoss, backward in time is one place Americans don’t never go, grand climacteric or no!",
       "quotationContext": "The line puts the satire’s argument about national memory into Uncle Sam’s voice.",
-      "quotationStatus": "The dissertation provides an edition-dependent page. Match the edition before using it as a Reader citation.",
+      "quotationStatus": "Wording, speaker, and scene checked in Jamie Calhoun’s Miami University dissertation, PDF p. 123; the page number belongs to the novel edition cited there.",
       "sources": [
         {
           "label": "Brown University, Robert Coover",
@@ -22749,10 +23602,8 @@
       "whyItMatters": "Baldwin’s only short-story collection, including “Sonny’s Blues” and the title story. The stories first appeared separately; together they range from family and artistic ambition to the inheritance of racial violence.",
       "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
       "quotationKind": "passage",
-      "quotationCandidate": "The dossier recommends the music scene in “Sonny’s Blues”; no verified excerpt or edition locator is supplied.",
-      "quotationContext": "The dossier recommends the music scene in “Sonny’s Blues”; no verified excerpt or edition locator is supplied.",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "quotationContext": "The collection opens by fixing a dangerous play space directly across from a family home.",
+      "quotationStatus": "Checked against the published excerpt linked here.",
       "suggestedTags": [
         "Short-story collection",
         "Race and violence",
@@ -22794,6 +23645,15 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "Across the street from their house, in an empty lot between two houses, stood the rockpile.",
+      "attribution": "James Baldwin, “The Rockpile,” opening sentence",
+      "source": {
+        "label": "Library of America, authorized story excerpt",
+        "url": "https://storyoftheweek.loa.org/2024/07/the-rockpile.html"
+      },
+      "status": "verified"
     }
   },
   "Tell Me How Long the Train’s Been Gone": {
@@ -22841,10 +23701,8 @@
       "whyItMatters": "A novel about Black artistic identity, sexuality, memory, love, and performance. Baldwin completed it while living in Turkey. Its actor-narrator connects the public stage to roles people are asked to play in family and society.",
       "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
       "quotationKind": "passage",
-      "quotationCandidate": "The dossier suggests Leo’s opening frame but gives no exact text or edition locator.",
-      "quotationContext": "The dossier suggests Leo’s opening frame but gives no exact text or edition locator.",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "quotationContext": "The first sentence links Leo’s physical emergency to the novel’s investigation of fear and performance.",
+      "quotationStatus": "Opening wording checked in Virginia Tufte’s published stylistic study and corroborated by the publicly visible ebook excerpt. Pagination belongs to the cited study.",
       "suggestedTags": [
         "Novel",
         "Art and identity",
@@ -22886,6 +23744,15 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "The heart attack was strange—fear is strange.",
+      "attribution": "James Baldwin, opening sentence: Leo Proudhammer narrating",
+      "source": {
+        "label": "Virginia Tufte, Grammar as Style, quoted opening line",
+        "url": "https://elibrary.mediu.edu.my/books/2015/MEDIU11451.pdf#page=27"
+      },
+      "status": "verified"
     }
   },
   "No Name in the Street": {
@@ -23245,10 +24112,8 @@
       "whyItMatters": "A large family novel about gospel, sexuality, Black artistic life, memory, and grief. Baldwin’s final novel gathers recurring concerns into a multigenerational story, with music and a surviving brother’s narration carrying its memories.",
       "readingNote": "This page uses a spoiler-light synopsis. First publication is distinguished from later editions; pagination varies by edition.",
       "quotationKind": "passage",
-      "quotationCandidate": "The dossier suggests early descriptions of Arthur and gospel; no text or edition locator is supplied.",
-      "quotationContext": "The dossier suggests early descriptions of Arthur and gospel; no text or edition locator is supplied.",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "No verified extract added. The supplied dossier gives a passage direction only; revisit with an identified edition.",
+      "quotationContext": "Hall realizes that his inability to speak about his brother holds the rest of the family inside his grief.",
+      "quotationStatus": "Checked against the published excerpt linked here.",
       "suggestedTags": [
         "Novel",
         "Music and faith",
@@ -23290,6 +24155,15 @@
           ]
         }
       ]
+    },
+    "quote": {
+      "text": "I know I'm wrong to trap them in my silence.",
+      "attribution": "James Baldwin, Book One, opening section: Hall remembering Arthur",
+      "source": {
+        "label": "Penguin Random House, Delta excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385334563"
+      },
+      "status": "verified"
     }
   },
   "Dance of the Happy Shades": {
@@ -23324,8 +24198,8 @@
           "url": "https://www.canada.ca/en/women-gender-equality/commemorations-celebrations/women-impact/arts/alice-munro.html"
         }
       ],
-      "quotationTarget": "“Boys and Girls,” early descriptions of work on the farm, or “The Shining Houses,” the neighbourhood discussion.",
-      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+      "quotationStatus": "Checked in the publisher’s Selected Stories reproduction of “Walker Brothers Cowboy,” originally collected in Dance of the Happy Shades; page 1 refers to that selected edition.",
+      "quotationContext": "A father’s apparently ordinary invitation sets a child moving between familiar landscape and unfamiliar adult history."
     },
     "notes": [
       {
@@ -23336,7 +24210,16 @@
           "url": "https://imprintingcanada.library.torontomu.ca/chapters/chapter-3/case-studies/alice-munro/"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "Want to go down and see if the Lake’s still there?",
+      "attribution": "Alice Munro, “Walker Brothers Cowboy,” opening paragraph: the narrator’s father",
+      "source": {
+        "label": "Vintage, Selected Stories 1968–1994, excerpt, p. 1",
+        "url": "https://cdn.penguin.co.uk/dam-assets/books/9781784876883/9781784876883-sample.pdf#page=14"
+      },
+      "status": "verified"
+    }
   },
   "Lives of Girls and Women": {
     "synopsis": "Del Jordan grows up listening to family stories, testing what she has been taught about religion and desire, and wondering what kind of life she might make as a writer.",
@@ -23860,8 +24743,17 @@
           "url": "https://www.penguinrandomhouse.com/books/118618/something-ive-been-meaning-to-tell-you-by-alice-munro/"
         }
       ],
-      "quotationTarget": "“Material,” the opening address and the narrator’s account of reading someone else’s fiction.",
-      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+      "quotationStatus": "Checked against the published excerpt linked here.",
+      "quotationContext": "The conversation begins with an apparently casual remark about Blaikie Noble; the sisters’ reactions make it anything but casual."
+    },
+    "quote": {
+      "text": "Anyway he knows how to fascinate the women",
+      "attribution": "Alice Munro, title story, opening dialogue: Et speaking to Char",
+      "source": {
+        "label": "Penguin Random House, Vintage excerpt",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780375707483"
+      },
+      "status": "verified"
     }
   },
   "Eros the Bittersweet (Anne Carson)": {
@@ -23995,7 +24887,18 @@
           "label": "Swedish Academy, Anne Carson bibliography",
           "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
         }
-      ]
+      ],
+      "quotationContext": "The interviewer and Carson’s invented Mimnermos finish with incompatible desires. The exchange is a literary invention, not a surviving ancient interview.",
+      "quotationStatus": "Exact exchange and Plainwater page reference checked in the scholarly article’s quotation; speaker labels retained."
+    },
+    "quote": {
+      "text": "I: I wanted to know you\nM: I wanted far more",
+      "attribution": "Anne Carson, “Mimnermos: The Brainsex Paintings,” end of the imagined interviews, p. 26",
+      "source": {
+        "label": "Canadian Literature 176, Spring 2003, p. 38",
+        "url": "https://canlit.ca/wp-content/uploads/2015/09/CL176-Full-Issue.pdf#page=40"
+      },
+      "status": "verified"
     }
   },
   "Men in the Off Hours (Anne Carson)": {
@@ -24174,7 +25077,18 @@
           "label": "Swedish Academy, Anne Carson bibliography",
           "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
         }
-      ]
+      ],
+      "quotationContext": "The opening lyric makes distance from the speaker’s mother feel like an intimate, bodily connection.",
+      "quotationStatus": "Wording checked in the Montreal Review of Books quotation and corroborated by Charles Simic’s review in The New York Review of Books; poem locator replaces uncertain edition pagination."
+    },
+    "quote": {
+      "text": "Who can sleep when she—\nhundreds of miles away I feel that vast breath.",
+      "attribution": "Anne Carson, “Stops”: “Sleepchains,” opening lines",
+      "source": {
+        "label": "Montreal Review of Books, reproduced passage",
+        "url": "https://mtlreviewofbooks.ca/reviews/decreation-poetry-essays-opera/"
+      },
+      "status": "verified"
     }
   },
   "Red Doc> (Anne Carson)": {
@@ -24201,7 +25115,9 @@
           "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
         }
       ],
-      "connections": "Read alongside Autobiography of Red."
+      "connections": "Read alongside Autobiography of Red.",
+      "quotationContext": "The passage tests successive images of time, moving between ordinary intervals and a scale beyond human measurement.",
+      "quotationStatus": "Checked against the published excerpt linked here."
     },
     "notes": [
       {
@@ -24212,7 +25128,16 @@
           "url": "https://drb.ie/article/measure-taking/"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "Time compared to\nthe wild fantastic silence\nof the stars.",
+      "attribution": "Anne Carson, passage beginning “TIME PASSES TIME,” in Red Doc>",
+      "source": {
+        "label": "Penguin Random House, Vintage excerpt",
+        "url": "https://prhinternationalsales.com/book/?isbn=9780307950673"
+      },
+      "status": "verified"
+    }
   },
   "Short Talks (Anne Carson)": {
     "synopsis": "A series of brief talks takes up subjects from everyday objects to artists and myths. A single odd association can set a whole piece in motion.",
@@ -24272,7 +25197,18 @@
           "label": "Swedish Academy, Anne Carson bibliography",
           "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
         }
-      ]
+      ],
+      "quotationContext": "Carson moves from fathers skeptical of storytelling to the question of what it means to save or waste words.",
+      "quotationStatus": "Checked against the published excerpt linked here."
+    },
+    "quote": {
+      "text": "Perhaps poets are ones who waste what their fathers would save.",
+      "attribution": "Anne Carson, prologue, “False Sail,” p. 3",
+      "source": {
+        "label": "Princeton University Press, publisher excerpt hosted by Beck",
+        "url": "https://beckassets.blob.core.windows.net/product/readingsample/544686/9780691091754_excerpt_001.pdf#page=2"
+      },
+      "status": "verified"
     }
   },
   "Antigonick (Anne Carson)": {
@@ -24322,7 +25258,9 @@
           ]
         }
       ],
-      "connections": "Read alongside Antigone (2015)."
+      "connections": "Read alongside Antigone (2015).",
+      "quotationContext": "Antigone challenges the legitimacy of Kreon’s command rather than simply disputing that she broke it.",
+      "quotationStatus": "Lowercase wording checked in Harvard Review’s reproduction of the dialogue from the 2012 work; not conflated with Carson’s 2015 Antigone."
     },
     "notes": [
       {
@@ -24332,16 +25270,17 @@
           "label": "University of Waterloo, unlost collection",
           "url": "https://unlost.uwaterloo.ca/i-a-2012-001/"
         }
-      },
-      {
-        "label": "The pictures lie over the words",
-        "text": "The illustrated edition places Bianca Stone’s drawings on translucent pages over text hand-lettered by Carson and Robert Currie. Moving a page changes what can be seen through it, giving the act of reading a visual rhythm alongside the dialogue.",
-        "source": {
-          "label": "University of Waterloo, Carson bibliography",
-          "url": "https://unlost.uwaterloo.ca/i-a-2012-001/"
-        }
       }
-    ]
+    ],
+    "quote": {
+      "text": "well if you call that law",
+      "attribution": "Sophokles (Sophocles), Antigonick, Antigone answering Kreon; translated and adapted by Anne Carson",
+      "source": {
+        "label": "Harvard Review, reproduced dialogue",
+        "url": "https://www.harvardreview.org/content/revisiting-anne-carsons-antigonick/"
+      },
+      "status": "verified"
+    }
   },
   "Float (Anne Carson)": {
     "synopsis": "Separate pamphlets gather lectures, readings, poems and performance texts. Each can be read on its own or placed next to another in the box.",
@@ -24366,7 +25305,9 @@
           "label": "Swedish Academy, Anne Carson bibliography",
           "url": "https://www.svenskaakademien.se/nobelpriset/2026/anne-carson-biobibliografi"
         }
-      ]
+      ],
+      "quotationContext": "A deliberately anachronistic chorus applies the language of mathematics to the limits of human understanding.",
+      "quotationStatus": "Wording checked in Jennifer Michael Hecht’s published review reproducing the close of “Pinplay”; not presented as a literal quotation from Euripides."
     },
     "notes": [
       {
@@ -24376,16 +25317,17 @@
           "label": "Quill & Quire, production feature",
           "url": "https://quillandquire.com/bookselling-2/2016/10/03/book-making-anne-carsons-new-collection-waves-off-conventional-book-packaging/"
         }
-      },
-      {
-        "label": "You can change the order of the book",
-        "text": "Float consists of twenty-two separate chapbooks in a case. Carson described reading it on shuffle. The reader can change the sequence of poems, essays and performance pieces by rearranging the book’s physical parts.",
-        "source": {
-          "label": "Bucknell University, West Branch review",
-          "url": "https://west-branch-wired.bucknell.edu/past-issues-of-wired/spring/summer-2017/christopher-j-adamson.html"
-        }
       }
-    ]
+    ],
+    "quote": {
+      "text": "Human wisdom (as usual)\nshowed itself liable to exponential decay.",
+      "attribution": "Anne Carson, “Pinplay,” closing chorus, in Float",
+      "source": {
+        "label": "Academy of American Poets, American Poets review quoting the closing chorus",
+        "url": "https://poets.org/book/float"
+      },
+      "status": "verified"
+    }
   },
   "Wrong Norma (Anne Carson)": {
     "synopsis": "Short pieces and drawings move through disparate subjects, including swimming, philosophy and troubled encounters. Their connections emerge through tone, rhythm and surprising turns of attention.",
@@ -24414,7 +25356,9 @@
           "label": "New Directions, Wrong Norma",
           "url": "https://www.ndbooks.com/book/wrong-norma/"
         }
-      ]
+      ],
+      "quotationContext": "A writer’s pre-dawn kitchen becomes an experiment in attention while she imagines a different kind of novel.",
+      "quotationStatus": "Checked against the published excerpt linked here."
     },
     "notes": [
       {
@@ -24425,7 +25369,16 @@
           "url": "https://www.ndbooks.com/book/wrong-norma/"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "The loudness of the silence of a kitchen at night.",
+      "attribution": "Anne Carson, “Flaubert Again,” kitchen passage, in Wrong Norma",
+      "source": {
+        "label": "Georgetown University, Lannan Center, published excerpt",
+        "url": "https://lannan.georgetown.edu/anne-carson/"
+      },
+      "status": "verified"
+    }
   },
   "Electra (Anne Carson)": {
     "synopsis": "Electra grieves her murdered father and waits for her brother Orestes to return. Her insistence on remembering puts her at odds with the household around her.",
@@ -24473,7 +25426,18 @@
             }
           ]
         }
-      ]
+      ],
+      "quotationContext": "Carson’s critical foreword contrasts Electra’s absorption in the dead with the chorus’s advice about continuing to live. This is Carson’s prose, not Sophocles’ dialogue.",
+      "quotationStatus": "Text checked in the reproduced foreword, p. 48. The 2001 Oxford foreword and its pp. 41–48 are independently identified in scholarly bibliography."
+    },
+    "quote": {
+      "text": "It is death that absorbs Electra’s whole imagination",
+      "attribution": "Anne Carson, “Translator’s Foreword: Screaming in Translation,” p. 48, in Sophocles’ Electra (Oxford, 2001)",
+      "source": {
+        "label": "Oxford translation, foreword and play excerpt",
+        "url": "https://static1.squarespace.com/static/57b4b606b3db2bc95c65bfe5/t/600880ba4e1a55641df7f7e9/1611169979305/Electra%2Bby%2BSophocles%252C%2BAnne%2BCarson.pdf#page=1"
+      },
+      "status": "verified"
     }
   },
   "Grief Lessons: Four Plays by Euripides (Anne Carson)": {
@@ -24518,7 +25482,9 @@
             }
           ]
         }
-      ]
+      ],
+      "quotationContext": "While Herakles is absent and the family waits in danger, Amphitryon argues for buying time rather than abandoning hope.",
+      "quotationStatus": "Checked against the published excerpt linked here."
     },
     "notes": [
       {
@@ -24529,7 +25495,16 @@
           "url": "https://www.nyrb.com/products/grief-lessons"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "To delay evils is a kind of cure.",
+      "attribution": "Euripides, Herakles, Amphitryon in the opening exchange with Megara (between lines 90 and 100); translated by Anne Carson",
+      "source": {
+        "label": "KCRW, authorized New York Review Books excerpt",
+        "url": "https://www.kcrw.com/pages/excerpt-from-grief-lessons"
+      },
+      "status": "verified"
+    }
   },
   "An Oresteia (Anne Carson)": {
     "synopsis": "Three plays trace connected crises in the house of Atreus through Aeschylus’s Agamemnon, Sophocles’s Elektra and Euripides’s Orestes.",
@@ -24573,7 +25548,9 @@
             }
           ]
         }
-      ]
+      ],
+      "quotationContext": "The watchman knows more about the household than he is willing to say. The line is from the first play in Carson’s three-play arrangement.",
+      "quotationStatus": "Checked against the published excerpt linked here."
     },
     "notes": [
       {
@@ -24584,7 +25561,16 @@
           "url": "https://us.macmillan.com/books/9781429922920/anoresteia/"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "This house if it could talk would tell a tale.",
+      "attribution": "Aiskhylos (Aeschylus), Agamemnon, Watchman’s opening speech; translated by Anne Carson",
+      "source": {
+        "label": "Farrar, Straus and Giroux, publisher excerpt",
+        "url": "https://academic.macmillan.com/academictrade/9780865479166/anoresteia/"
+      },
+      "status": "verified"
+    }
   },
   "Iphigenia among the Taurians (Anne Carson)": {
     "synopsis": "Iphigenia serves Artemis among the Taurians. The arrival of two strangers from Greece brings her obligations in Tauris into conflict with a past she thought she had lost.",
@@ -24628,7 +25614,18 @@
             }
           ]
         }
-      ]
+      ],
+      "quotationContext": "Iphigenia introduces herself through the family whose decisions have shaped her life.",
+      "quotationStatus": "Checked in Chicago’s 2013 excerpt of Carson’s translation for Greek Tragedies 2, preceding the separate volume; no standalone-edition page number is claimed."
+    },
+    "quote": {
+      "text": "Agamemnon begot me.\nI am Iphigenia, daughter of the daughter of Tyndareus.",
+      "attribution": "Euripides, Iphigenia among the Taurians, opening speech: Iphigenia; translated by Anne Carson",
+      "source": {
+        "label": "University of Chicago Press, translation excerpt",
+        "url": "https://pressblog.uchicago.edu/2013/04/19/euripides-iphigenia-among-the-taurians-translated-by-anne-carson.html"
+      },
+      "status": "verified"
     }
   },
   "Antigone (Anne Carson)": {
@@ -24678,7 +25675,18 @@
           ]
         }
       ],
-      "connections": "Read alongside Antigonick (2012)."
+      "connections": "Read alongside Antigonick (2012).",
+      "quotationContext": "Antigone answers Kreon’s claim that she alone in Thebes disagrees with him. This is the 2015 stage translation, distinct from Antigonick.",
+      "quotationStatus": "Exact dialogue checked in a contemporaneous performance review reproducing Carson’s wording; no edition page is claimed."
+    },
+    "quote": {
+      "text": "no actually they all do\nbut you’ve nailed their tongues to the floor",
+      "attribution": "Sophokles (Sophocles), Antigone, Antigone confronting Kreon; translated by Anne Carson (2015 stage version)",
+      "source": {
+        "label": "Felix, review quoting the 2015 Barbican production",
+        "url": "https://felixonline.co.uk/articles/2015-3-8-antigone-an-atonal-atypical-astonishment/"
+      },
+      "status": "verified"
     }
   },
   "Bakkhai (Anne Carson)": {
@@ -24723,7 +25731,18 @@
             }
           ]
         }
-      ]
+      ],
+      "quotationContext": "The god introduces himself with abrupt conversational simplicity at the start of the play.",
+      "quotationStatus": "Opening wording checked in the review’s explicit quotation; no edition-specific page is supplied."
+    },
+    "quote": {
+      "text": "Here I am.\nDionysos.",
+      "attribution": "Euripides, Bakkhai, opening: Dionysos speaking; translated by Anne Carson",
+      "source": {
+        "label": "Publishers Weekly, review quoting the opening",
+        "url": "https://www2.publishersweekly.com/978-0-8112-2710-0"
+      },
+      "status": "verified"
     }
   },
   "Norma Jeane Baker of Troy (Anne Carson)": {
@@ -24772,7 +25791,9 @@
             }
           ]
         }
-      ]
+      ],
+      "quotationContext": "The language lessons interrupt the performance to question what words conceal or expose in stories of war.",
+      "quotationStatus": "Wording and section heading checked in the review’s quotation. This is Carson’s text, not an attributed line of Euripides."
     },
     "notes": [
       {
@@ -24783,7 +25804,16 @@
           "url": "https://www.ndbooks.com/book/norma-jeane-baker-of-troy/"
         }
       }
-    ]
+    ],
+    "quote": {
+      "text": "Sometimes I think language should cover its own eyes when it speaks",
+      "attribution": "Anne Carson, “History of War: Lesson 3,” in Norma Jeane Baker of Troy",
+      "source": {
+        "label": "Publishers Weekly, reproduced passage with section title",
+        "url": "https://www.publishersweekly.com/978-0-81122-936-4"
+      },
+      "status": "verified"
+    }
   },
   "H of H Playbook (Anne Carson)": {
     "synopsis": "Carson reimagines Euripides’s Herakles through fragments of writing and drawings, following the strain of bringing a celebrated warrior home.",
@@ -24831,7 +25861,18 @@
             }
           ]
         }
-      ]
+      ],
+      "quotationContext": "The hero’s image of an empty mirror turns the problem of heroic identity inward. Carson’s adaptation of Euripides’ Herakles is credited as her own reworking.",
+      "quotationStatus": "Wording and speaker checked in the published review; no pagination is invented for the mixed-media text."
+    },
+    "quote": {
+      "text": "I look in the mirror and the mirror is uninhabited.",
+      "attribution": "Anne Carson, H of H speaking in H of H Playbook",
+      "source": {
+        "label": "Publishers Weekly, reproduced passage",
+        "url": "https://www.publishersweekly.com/9780811231237"
+      },
+      "status": "verified"
     }
   },
   "The Fire-Dwellers (Margaret Laurence)": {
@@ -24999,17 +26040,23 @@
           "url": "https://dokumen.pub/recognition-and-revelation-short-nonfiction-writings-9780228004752.html"
         }
       ],
-      "connections": "Part 5 of the five-book Manawaka cycle in publication order. Each volume can be read on its own."
+      "connections": "Part 5 of the five-book Manawaka cycle in publication order. Each volume can be read on its own.",
+      "quotationStatus": "Exact sentence and section title checked in Nancy Bailey’s Studies in Canadian Literature article.",
+      "quotationContext": "The opening river image introduces a narrative that moves through Morag’s present and remembered past rather than treating time as a single current."
     },
     "quote": {
       "text": "The river flowed both ways.",
-      "attribution": "Margaret Laurence, The Diviners",
-      "note": "Opening line of “The River of Now and Then.”",
+      "attribution": "Margaret Laurence, “The River of Now and Then,” opening sentence",
       "source": {
         "label": "Studies in Canadian Literature, opening of The Diviners",
         "url": "https://journals.lib.unb.ca/index.php/SCL/article/download/7874/8931?inline=1"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Exact sentence and section title checked in Nancy Bailey’s Studies in Canadian Literature article."
+      }
     }
   },
   "This Side Jordan (Margaret Laurence)": {
@@ -25054,17 +26101,23 @@
           "label": "Statistics Canada, literary awards record",
           "url": "https://publications.gc.ca/collections/collection_2016/statcan/81-407/CS81-407-1973.pdf#page=88"
         }
-      ]
+      ],
+      "quotationStatus": "Wording, speaker, and edition-dependent page checked in Nora Foster Stovel’s Divining Margaret Laurence, “The Face of Africa.”",
+      "quotationContext": "Nathaniel gives his divided sense of belonging a temporal shape: the remembered world of his father and the demands of urban life do not easily join."
     },
     "quote": {
       "text": "I belong between yesterday and today",
-      "attribution": "Nathaniel Amegbe",
-      "note": "Quoted in Divining Margaret Laurence, which cites p. 106 of the novel.",
+      "attribution": "Margaret Laurence, Nathaniel Amegbe speaking, p. 106 in the edition cited by Stovel",
       "source": {
         "label": "Nora Foster Stovel, “The Face of Africa”",
         "url": "https://dokumen.pub/divining-margaret-laurence-a-study-of-her-complete-writings-9780773575035.html"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording, speaker, and edition-dependent page checked in Nora Foster Stovel’s Divining Margaret Laurence, “The Face of Africa.”"
+      }
     }
   },
   "The Tomorrow-Tamer and Other Stories (Margaret Laurence)": {
@@ -25242,17 +26295,23 @@
             }
           ]
         }
-      ]
+      ],
+      "quotationStatus": "Opening line checked in Donez Xiques, “Margaret Laurence’s Somali Translations,” Canadian Literature, p. 33. The Somali lyric is credited as the source; Laurence is the translator.",
+      "quotationContext": "A Somali love lyric makes longing for another person feel like a sailor’s search for land. Laurence’s English rendering preserves that maritime image."
     },
     "quote": {
-      "text": "I long for you, as one\nWhose dhow in summer winds\nIs blown adrift and lost,",
-      "attribution": "Somali love lyric, translated into English by Margaret Laurence",
-      "note": "Opening three lines of the lyric quoted by Donez Xiques in Canadian Literature.",
+      "text": "I long for you, as one",
+      "attribution": "Somali love lyric, opening line, translated into English by Margaret Laurence",
       "source": {
         "label": "Donez Xiques, Canadian Literature, Laurence’s Somali translations",
         "url": "https://ojs.library.ubc.ca/index.php/canlit/article/download/193548/189861/225237"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Opening line checked in Donez Xiques, “Margaret Laurence’s Somali Translations,” Canadian Literature, p. 33. The Somali lyric is credited as the source; Laurence is the translator."
+      }
     }
   },
   "Long Drums and Cannons: Nigerian Dramatists and Novelists 1952–1966 (Margaret Laurence)": {
@@ -25297,17 +26356,23 @@
           "label": "Nora Foster Stovel, Divining Margaret Laurence",
           "url": "https://www.jstor.org/stable/j.ctt80qxg"
         }
-      ]
+      ],
+      "quotationStatus": "Wording checked in David Staines’s introduction to Margaret Laurence: Critical Reflections, p. 1, explicitly quoting Long Drums and Cannons; this is the closing clause of the sentence, not a new sentence.",
+      "quotationContext": "The passage follows Laurence’s insistence that writers create convincing individual people and catch the tones of human speech."
     },
     "quote": {
-      "text": "Nigerian writers have already built up a body of work which is of interest and value not only in Africa",
-      "attribution": "Margaret Laurence, Long Drums and Cannons",
-      "note": "From the conclusion, p. 181 as cited by Nora Foster Stovel.",
+      "text": "his writing may sometimes reach out beyond any national boundary.",
+      "attribution": "Margaret Laurence, discussion of a writer’s ability to reach readers across national boundaries",
       "source": {
-        "label": "Nora Foster Stovel, “The Other Voices”",
-        "url": "https://dokumen.pub/divining-margaret-laurence-a-study-of-her-complete-writings-9780773575035.html"
+        "label": "David Staines, introduction to Margaret Laurence: Critical Reflections, p. 1",
+        "url": "https://www.academia.edu/47952721/Margaret_Laurence_Critical_Reflections"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording checked in David Staines’s introduction to Margaret Laurence: Critical Reflections, p. 1, explicitly quoting Long Drums and Cannons; this is the closing clause of the sentence, not a new sentence."
+      }
     }
   },
   "Heart of a Stranger (Margaret Laurence)": {
@@ -25352,17 +26417,23 @@
           "label": "McMaster University, Margaret Laurence fonds",
           "url": "https://library.mcmaster.ca/finding-aid/laurence"
         }
-      ]
+      ],
+      "quotationStatus": "Wording checked in Nora Foster Stovel’s Divining Margaret Laurence. The quoted clause continues in the book; no closing full stop is supplied.",
+      "quotationContext": "In her open letter to another mother, Laurence turns the abstract problem of knowing another person into a demand to attempt communication."
     },
     "quote": {
       "text": "if we are really to know the reality of another, we must communicate",
-      "attribution": "Margaret Laurence, Heart of a Stranger",
-      "note": "Quoted in Divining Margaret Laurence, which cites p. 159 of the collection.",
+      "attribution": "Margaret Laurence, “Open Letter to the Mother of Joe Bass,” p. 159 in the edition cited by Stovel",
       "source": {
         "label": "Nora Foster Stovel, Heart of a Stranger chapter",
         "url": "https://dokumen.pub/divining-margaret-laurence-a-study-of-her-complete-writings-9780773575035.html"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording checked in Nora Foster Stovel’s Divining Margaret Laurence. The quoted clause continues in the book; no closing full stop is supplied."
+      }
     }
   },
   "Jason’s Quest (Margaret Laurence)": {
@@ -25407,17 +26478,23 @@
           "label": "Margaret Laurence: Critical Reflections",
           "url": "https://www.academia.edu/47952721/Margaret_Laurence_Critical_Reflections"
         }
-      ]
+      ],
+      "quotationStatus": "First line of the song checked in Janet Lunn’s chapter in Margaret Laurence: Critical Reflections. Only the first line is quoted; the source’s capitalization is retained.",
+      "quotationContext": "The travelling companions turn their unlikely alliance into a shared song; cooperation briefly becomes something they can perform together."
     },
     "quote": {
-      "text": "Four for One and One for Four,\nTogether til the journey’s o’er",
-      "attribution": "Jason and his travelling companions",
-      "note": "Song quoted by Janet Lunn in Margaret Laurence: Critical Reflections, citing p. 26 of Jason’s Quest.",
+      "text": "Four for One and One for Four,",
+      "attribution": "Margaret Laurence, travelling companions’ song, p. 26 in the edition cited by Janet Lunn",
       "source": {
         "label": "Janet Lunn, Laurence’s writing for children",
         "url": "https://www.academia.edu/47952721/Margaret_Laurence_Critical_Reflections"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "First line of the song checked in Janet Lunn’s chapter in Margaret Laurence: Critical Reflections. Only the first line is quoted; the source’s capitalization is retained."
+      }
     }
   },
   "Six Darn Cows (Margaret Laurence)": {
@@ -25516,17 +26593,23 @@
           "label": "Books in Canada, contemporary review of Laurence’s children’s books",
           "url": "https://www.booksincanada.com/pdfs/79/dec79.pdf#page=14"
         }
-      ]
+      ],
+      "quotationStatus": "Sentence and capitalization checked in Nora Foster Stovel’s Divining Margaret Laurence, discussion of Sal’s reflection before she tries on the coat. The illustrated book is unpaginated in the cited discussion.",
+      "quotationContext": "Family photographs make Sal wonder whether her own ordinary clothes will look strange to a future child, opening a connection with her grandmother’s girlhood."
     },
     "quote": {
       "text": "What a strange thing Time was.",
-      "attribution": "Sal, The Olden Days Coat",
-      "note": "From Sal’s reflection on growing older, quoted in the linked study.",
+      "attribution": "Margaret Laurence, Sal reflecting on the family photographs",
       "source": {
-        "label": "Durham University thesis, Laurence’s children’s fiction",
-        "url": "https://etheses.dur.ac.uk/7109/1/7109_4291.PDF#page=30"
+        "label": "Nora Foster Stovel, Divining Margaret Laurence, children’s fiction chapter",
+        "url": "https://dokumen.pub/divining-margaret-laurence-a-study-of-her-complete-writings-9780773575035.html"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Sentence and capitalization checked in Nora Foster Stovel’s Divining Margaret Laurence, discussion of Sal’s reflection before she tries on the coat. The illustrated book is unpaginated in the cited discussion."
+      }
     }
   },
   "The Christmas Birthday Story (Margaret Laurence)": {
@@ -25571,17 +26654,23 @@
           "label": "York University, Helen Lucas fonds",
           "url": "https://atom.library.yorku.ca/uploads/r/york-university-archives-special-collections/b/9/7/b976984625b97f85bc137c53cd241a3c74babafbca637ee8c35eb9b2def3db5e/F100.pdf#page=12"
         }
-      ]
+      ],
+      "quotationStatus": "Exact sentence checked in Kirkus’s 1 October 1980 review, which explicitly identifies it as the third sentence.",
+      "quotationContext": "The third sentence presents the Nativity through the anticipation of a child’s birth within a family, before the journey and visitors enter the account."
     },
     "quote": {
       "text": "Joseph and Mary were happy because soon they were going to have a baby.",
-      "attribution": "Margaret Laurence, The Christmas Birthday Story",
-      "note": "Opening scene of the 1980 Knopf edition, quoted in the contemporary review.",
+      "attribution": "Margaret Laurence, third sentence, opening scene",
       "source": {
         "label": "Kirkus Reviews, 1980 review",
         "url": "https://www.kirkusreviews.com/book-reviews/a/margaret-laurence-3/the-christmas-birthday-story/"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Exact sentence checked in Kirkus’s 1 October 1980 review, which explicitly identifies it as the third sentence."
+      }
     }
   },
   "Dance on the Earth: A Memoir (Margaret Laurence)": {
@@ -25628,17 +26717,23 @@
           "label": "McMaster University, Margaret Laurence fonds",
           "url": "https://library.mcmaster.ca/finding-aid/laurence"
         }
-      ]
+      ],
+      "quotationStatus": "Wording checked in Kristina Ann Lundberg’s University of Alberta thesis, PDF p. 61, and corroborated in Stovel’s discussion. It concerns Laurence’s attempts to write another novel, not her ability to write the memoir.",
+      "quotationContext": "In the memoir’s forewords, Laurence distinguishes her wish to write another novel from the painful experience of finding that no novel would take shape."
     },
     "quote": {
       "text": "I have tried over the past years to write another novel.",
-      "attribution": "Margaret Laurence, Dance on the Earth",
-      "note": "From Laurence’s forewords, quoted by Nora Foster Stovel.",
+      "attribution": "Margaret Laurence, “Forewords,” pp. 6–7 in the edition cited by Lundberg",
       "source": {
-        "label": "Nora Foster Stovel, Laurence’s unfinished novel",
-        "url": "https://www.jstor.org/stable/j.ctt80qxg.19"
+        "label": "Kristina Ann Lundberg, Portraits of the Artist as Mother, p. 56",
+        "url": "https://www.collectionscanada.gc.ca/obj/s4/f2/dsk3/ftp04/mq22539.pdf#page=61"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording checked in Kristina Ann Lundberg’s University of Alberta thesis, PDF p. 61, and corroborated in Stovel’s discussion. It concerns Laurence’s attempts to write another novel, not her ability to write the memoir."
+      }
     }
   },
   "The Edible Woman (Margaret Atwood)": {
@@ -25658,13 +26753,17 @@
     ],
     "quote": {
       "text": "I know I was all right on Friday when I got up; if anything I was feeling more stolid than usual.",
-      "attribution": "Marian McAlpin",
-      "note": "Chapter 1, opening. Virago Press, 2009, p. 3, as cited by the study.",
+      "attribution": "Margaret Atwood, chapter 1, opening sentence: Marian McAlpin",
       "source": {
         "label": "Ca’ Foscari University of Venice, edition quotation",
         "url": "https://unitesi.unive.it/retrieve/01faa1c2-7328-4e2c-866a-7f3e8e193c11/871873-1235908.pdf#page=29"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Opening wording checked in Elena Bornancin’s Ca’ Foscari study, PDF p. 29, which identifies Virago (2009), p. 3."
+      }
     },
     "dossier": {
       "publication": {
@@ -25695,7 +26794,9 @@
           "label": "Ca’ Foscari University of Venice, edition quotation",
           "url": "https://unitesi.unive.it/retrieve/01faa1c2-7328-4e2c-866a-7f3e8e193c11/871873-1235908.pdf#page=29"
         }
-      ]
+      ],
+      "quotationStatus": "Opening wording checked in Elena Bornancin’s Ca’ Foscari study, PDF p. 29, which identifies Virago (2009), p. 3.",
+      "quotationContext": "Marian’s opening attempt to establish that she was all right already invites a reader to question what she regards as ordinary or reassuring."
     }
   },
   "Surfacing (Margaret Atwood)": {
@@ -26448,13 +27549,17 @@
     ],
     "quote": {
       "text": "growed all through the tree",
-      "attribution": "A worker in the opening scene, The Orchard Keeper",
-      "note": "Opening scene, p. 3 as cited in the linked critical study.",
+      "attribution": "Cormac McCarthy, a worker speaking in the italicized prologue",
       "source": {
-        "label": "Cormac McCarthy: Philosophy and the Physics of the Damned",
-        "url": "https://dokumen.pub/cormac-mccarthy-philosophy-and-the-physics-of-the-damned-9781474497282.html"
+        "label": "Charles University, study reproducing the prologue, p. 26",
+        "url": "https://dodo.is.cuni.cz/bitstream/handle/20.500.11956/199955/140129126.pdf?isAllowed=y&sequence=1#page=26"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording checked in the Charles University study’s reproduction of the workers’ dialogue, citing the novel’s pp. 3–4; dialect retained."
+      }
     },
     "dossier": {
       "publication": {
@@ -26484,7 +27589,9 @@
           "label": "Cormac McCarthy: Philosophy and the Physics of the Damned",
           "url": "https://dokumen.pub/cormac-mccarthy-philosophy-and-the-physics-of-the-damned-9781474497282.html"
         }
-      ]
+      ],
+      "quotationStatus": "Wording checked in the Charles University study’s reproduction of the workers’ dialogue, citing the novel’s pp. 3–4; dialect retained.",
+      "quotationContext": "The worker describes metal embedded in a tree as though the fence itself had grown, tangling human construction with organic life in the prologue."
     }
   },
   "Outer Dark (Cormac McCarthy)": {
@@ -26504,13 +27611,17 @@
     ],
     "quote": {
       "text": "They crested out on the bluff in the late afternoon",
-      "attribution": "Cormac McCarthy, Outer Dark",
-      "note": "Opening clause of the novel, quoted in the linked translation study.",
+      "attribution": "Cormac McCarthy, italicized opening passage, first clause",
       "source": {
         "label": "Translation Review, English and Spanish opening",
         "url": "https://pages.charlotte.edu/wp-content/uploads/sites/264/2012/12/Doyle-A-Whole-New-Style-Seemed-to-Be-Seeking-Expression-Here-Cormac-McCarthys-Outer-Dark-in-Spanish.pdf#page=7"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "English wording checked in Michael Scott Doyle’s Translation Review study, which prints the opening alongside its Spanish translation. The quote retains McCarthy’s English."
+      }
     },
     "dossier": {
       "publication": {
@@ -26540,7 +27651,9 @@
           "label": "Translation Review, English and Spanish opening",
           "url": "https://pages.charlotte.edu/wp-content/uploads/sites/264/2012/12/Doyle-A-Whole-New-Style-Seemed-to-Be-Seeking-Expression-Here-Cormac-McCarthys-Outer-Dark-in-Spanish.pdf#page=7"
         }
-      ]
+      ],
+      "quotationStatus": "English wording checked in Michael Scott Doyle’s Translation Review study, which prints the opening alongside its Spanish translation. The quote retains McCarthy’s English.",
+      "quotationContext": "The opening presents the riders first as a slowly moving formation in the landscape, before providing a reader with ordinary explanations of who they are."
     }
   },
   "Child of God (Cormac McCarthy)": {
@@ -26560,13 +27673,17 @@
     ],
     "quote": {
       "text": "They came like a caravan of carnival folk up through the swales of broomstraw",
-      "attribution": "Cormac McCarthy, Child of God",
-      "note": "Opening of the auction scene, quoted in the linked study.",
+      "attribution": "Cormac McCarthy, opening auction scene, first sentence",
       "source": {
         "label": "Middle Tennessee State University, Gothic Modernism in Child of God",
         "url": "https://libjournals.mtsu.edu/index.php/scientia/article/download/2589/1538/6471#page=6"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Opening clause checked in Harley Mercadal’s study, Scientia et Humanitas (2025), p. 69; this is a fragment of the longer opening sentence, not a complete sentence."
+      }
     },
     "dossier": {
       "publication": {
@@ -26596,7 +27713,9 @@
           "label": "Middle Tennessee State University, Gothic Modernism in Child of God",
           "url": "https://libjournals.mtsu.edu/index.php/scientia/article/download/2589/1538/6471#page=6"
         }
-      ]
+      ],
+      "quotationStatus": "Opening clause checked in Harley Mercadal’s study, Scientia et Humanitas (2025), p. 69; this is a fragment of the longer opening sentence, not a complete sentence.",
+      "quotationContext": "The auction crowd enters through a comparison with carnival performers, making a public gathering feel both festive and unsettling before Lester Ballard takes focus."
     }
   },
   "Suttree (Cormac McCarthy)": {
@@ -26616,13 +27735,17 @@
     ],
     "quote": {
       "text": "Dear friend now in the dusty clockless hours of the town",
-      "attribution": "Cormac McCarthy, Suttree",
-      "note": "Opening address, quoted in the linked study of the novel’s treatment of Knoxville.",
+      "attribution": "Cormac McCarthy, italicized opening address",
       "source": {
         "label": "University of Virginia, Andrew Dykstal on Suttree",
         "url": "https://libra2.lib.virginia.edu/downloads/pr76f350t?filename=1_Dykstal_Andrew_2017_MA.pdf#page=22"
       },
-      "status": "attributed"
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Wording checked in Andrew Dykstal’s UVA study, PDF p. 22, reproducing the opening address; no terminal punctuation is added to the clause."
+      }
     },
     "dossier": {
       "publication": {
@@ -26652,7 +27775,9 @@
           "label": "University of Virginia, Andrew Dykstal on Suttree",
           "url": "https://libra2.lib.virginia.edu/downloads/pr76f350t?filename=1_Dykstal_Andrew_2017_MA.pdf#page=22"
         }
-      ]
+      ],
+      "quotationStatus": "Wording checked in Andrew Dykstal’s UVA study, PDF p. 22, reproducing the opening address; no terminal punctuation is added to the clause.",
+      "quotationContext": "The italicized opening addresses a companion-reader directly and ushers that reader into Knoxville’s nocturnal streets before the main narrative begins."
     }
   },
   "The Crossing (Cormac McCarthy)": {

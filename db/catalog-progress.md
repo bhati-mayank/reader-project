@@ -10,11 +10,11 @@ Updated 13 December 2026 from a fresh in-memory seed of the current source files
 | --- | ---: | ---: |
 | Specific seed descriptions | 799 / 799 phase entries | 0 generic |
 | Book synopsis records | 812 / 812 seeded entries | 0 missing |
-| Sourced book quotations | 374 / 812 seeded entries | 438 missing |
+| Sourced book quotations | 395 / 812 seeded entries | 417 missing |
 | Supplemental author profiles | 443 / 443 seeded authors | 0 missing |
-| North American sourced quotations | 202 / 223 seeded entries | 21 missing |
+| North American sourced quotations | 223 / 223 seeded entries | 0 missing |
 
-The eight phase files contain 799 entries, 776 distinct titles, and 436 authors. A fresh seed contains 812 books, 789 distinct titles, and 443 authors. North America has 223 books by 38 authors. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations. Of the 202 North American entries counted as sourced, 31 retain `quote.status: "attributed"`; these need stronger textual or edition-level verification. Earlier batch counts below are historical snapshots.
+The eight phase files contain 799 entries, 776 distinct titles, and 436 authors. A fresh seed contains 812 books, 789 distinct titles, and 443 authors. North America has 223 books by 38 authors. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations. No North American entries remain marked `quote.status: "attributed"`. This batch checked the 21 source-link gaps and 31 previously attributed passages; it does not imply a fresh primary-edition collation of all 223 entries. Published critical reproductions are explicitly identified as such, with edition-dependent page caveats where needed. Earlier batch counts below are historical snapshots.
 
 ## Completed batches
 
@@ -896,6 +896,14 @@ The eight phase files contain 799 entries, 776 distinct titles, and 436 authors.
 - Schema, recommendation, and all six account/session tests passed with isolated databases. All sixteen book detail responses and both expanded author responses matched the source notes on an in-memory seeded server. No personal database was used for verification.
 - Continue the quotation pass before moving regions. Once North America’s remaining dossier work and verification are complete, Latin America is the next region: its existing catalog offers a useful continuation through fiction, poetry, translation, and contested political histories.
 
+### North American quotation completion — 13 December 2026
+
+- Closed the remaining 21 source-link gaps: Le Guin’s Earthsea epigraph, three Baldwin books, two Munro collections, and fifteen Carson books. Used publisher or authorized excerpts where available, and explicitly identified published reviews or scholarship reproducing passages elsewhere. Carson’s translations name the Greek author and her role; quotations from her forewords are attributed to Carson herself. Kept the 2012 Antigonick distinct from the 2015 stage translation of Antigone.
+- Reviewed all 31 North American passages previously marked attributed. Recorded the checked reproduction, speaker or section, and limits of pagination. Replaced weak passages on J R and The Sot-Weed Factor; replaced the editorially elided Babysitter quote with a contiguous passage. Removed the false terminal period from Frame-Tale and a truncated Gass clause, restored the comma in Wyatt’s Recognitions line, and avoided conflicting secondary transcriptions of the final word in Coover’s naming passage by selecting their exact shared clause.
+- Removed stale dossier instructions claiming live quotations were absent, and consolidated repeated notes about the physical construction of Float and Antigonick. Shortened the fictional song excerpt from Jason’s Quest to its first line and retained translator credit for Laurence’s Somali lyric.
+- A fresh in-memory server returned the exact source notes for all 52 refreshed book pages. Schema, recommendation, and all six account/session tests passed with isolated databases; coverage is now 223/223 source-linked North American quotations. No accounts, preferences, or reading history were used or changed.
+- Browser automation timed out during the attempted fresh visual check. The quote template and interaction code are unchanged, and API/template checks passed. Prior hover, keyboard, and tap checks remain recorded in the earlier batch; this batch does not claim a new browser interaction pass.
+
 ## Editorial rules
 
 - Keep summaries spoiler-free and specific to the work.
@@ -906,4 +914,4 @@ The eight phase files contain 799 entries, 776 distinct titles, and 436 authors.
 
 ## Next batch
 
-Continue the North American quality pass with the 22 missing source-linked excerpts and the 31 explicitly attributed excerpts that still need stronger verification. Use published text and locators, especially for Carson’s translations and multi-work volumes; do not infer a translator or original author from a catalog grouping. Then enrich remaining North American authors using the next user-supplied dossiers, researching worthwhile major works beyond them. Use temporary or in-memory databases for verification and commit only the relevant source files. The regional and niche Indian section remains deferred as requested.
+The identified North American source-link and attributed-passage queues are complete. Continue enriching the remaining North American authors from the next user-supplied dossiers, researching worthwhile major works beyond them. Maintain the distinction between checking a published reproduction and collating a primary edition, and revisit a passage if stronger evidence contradicts it. Once the remaining North American dossier work is complete, move to Latin America. Use temporary or in-memory databases for verification and commit only the relevant source files. The regional and niche Indian section remains deferred as requested.
