@@ -16,7 +16,9 @@
       h1 { font: 500 clamp(38px, 7vw, 62px)/1.1 Georgia, serif; margin: 40px 0 12px; }
       .intro { color: #536254; line-height: 1.6; max-width: 60ch; }
     </style>
+    <script src="/search.js" defer></script>
     <script src="/tbr.js" defer></script>
+    <script src="/session-nav.js" defer></script>
     <link rel="stylesheet" href="/layout.css" />
   </head>
   <body class="reader-site">
@@ -26,11 +28,14 @@
         <div class="nav-links">
           <a href="/">Home</a><a href="/books">Books</a><a href="/authors.html">Authors</a><a href="/regions.html">Regions</a><a href="/tbr" aria-current="page">TBR</a>
         </div>
+        <div class="nav-actions"><a href="/login">Log in</a><a href="/signup">Create account</a></div>
       </nav>
       <main>
         <h1>Your next read is in here.</h1>
         <p class="intro">A home for books you want to read. Keep your own shortlist, then let chance make the decision.</p>
-        <section class="tbr-panel" data-tbr-list aria-label="Your to-be-read list"></section>
+        <label for="tbr-search">Search your TBR</label>
+        <input id="tbr-search" type="search" aria-label="Search your TBR" placeholder="Find a saved title or author…" data-list-target="tbr-panel" data-list-search=".tbr-item" data-list-label="saved books">
+        <section id="tbr-panel" class="tbr-panel" data-tbr-list aria-label="Your to-be-read list"></section>
       </main>
     </div>
   </body>

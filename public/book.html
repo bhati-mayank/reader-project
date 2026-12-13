@@ -204,7 +204,7 @@
       const match = location.pathname.match(/^\/book\/(\d+)\/?$/);
       const bookId = Number(match?.[1] || params.get("id"));
       const filters = new URLSearchParams();
-      for (const key of ["genres", "moods", "q"]) {
+      for (const key of ["genres", "moods", "q", "region", "country", "author", "sort", "page"]) {
         const value = params.get(key);
         if (value) filters.set(key, value);
       }

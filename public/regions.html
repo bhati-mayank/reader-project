@@ -324,6 +324,11 @@
         countries, to the writers and books that shaped them.
       </p>
 
+      <label for="place-search">Search regions and countries</label>
+      <input id="place-search" type="search" aria-label="Search regions and countries" placeholder="Find a region or country…" autocomplete="off">
+      <p id="place-count" class="list-search-count" role="status"></p>
+      <div id="place-results" class="regions" hidden></div>
+      <div id="region-browser">
       <div id="regions" class="regions">
         <p class="empty">Loading regions...</p>
       </div>
@@ -341,6 +346,7 @@
       <section id="countries-section" class="country-section hidden">
         <h2 id="countries-title">Countries</h2>
 
+        <input type="search" aria-label="Search countries in this region" placeholder="Search countries…" data-list-target="countries" data-list-search=".country-card" data-list-label="countries">
         <div id="countries"></div>
       </section>
 
@@ -355,13 +361,16 @@
       <section id="authors-section" class="author-section hidden">
         <h2 id="authors-title">Authors</h2>
 
+        <input type="search" aria-label="Search authors in this country" placeholder="Search authors…" data-list-target="authors" data-list-search=".author-card" data-list-label="authors">
         <div id="authors"></div>
       </section>
+      </div>
     </main>
 
+    <script src="/search.js"></script>
     <script>
       const browseContext = new URLSearchParams();
-      for (const key of ["genres", "moods", "q"]) {
+      for (const key of ["genres", "moods", "q", "region", "country", "author", "sort", "page"]) {
         const value = new URLSearchParams(location.search).get(key);
         if (value) browseContext.set(key, value);
       }
@@ -408,6 +417,7 @@
       }
 
       async function loadData() {
+        readerLoading(regionsContainer);
         const [
           regionsResponse,
           countriesResponse,
@@ -420,7 +430,7 @@
 
           fetch("/api/authors"),
 
-          fetch("/api/books"),
+          fetch("/api/catalog-index"),
         ]);
 
         if (
@@ -438,10 +448,31 @@
 
         authors = await authorsResponse.json();
 
-        books = await booksResponse.json();
+        books = (await booksResponse.json()).map(book => ({...book, author: {id: book.authorId, country: {id: book.countryId}, region: {id: book.regionId}}}));
 
-        renderRegions();
+        renderRegions();regionsContainer.setAttribute('aria-busy','false');
       }
+
+      const placeInput=document.getElementById('place-search');
+      const placeResults=document.getElementById('place-results');
+      const placeSearch=readerSearch(placeInput, renderPlaceSearch);
+      function renderPlaceSearch() {
+        const q=normalizeReaderSearch(placeInput.value);
+        document.getElementById('region-browser').hidden=Boolean(q);
+        placeResults.hidden=!q;
+        const matchedRegions=regions.filter(item=>normalizeReaderSearch(item.name).includes(q));
+        const matchedCountries=countries.filter(item=>normalizeReaderSearch(item.name+' '+item.regionName).includes(q));
+        document.getElementById('place-count').textContent=q ? `${matchedRegions.length} ${matchedRegions.length===1?'region':'regions'} · ${matchedCountries.length} ${matchedCountries.length===1?'country':'countries'} found` : `${regions.length} regions · ${countries.length} countries`;
+        if(!q)return;
+        placeResults.innerHTML=matchedRegions.map(item=>`<article class="region-card"><h2>${escapeHtml(item.name)}</h2><p>Region</p><button type="button" class="secondary" data-place-region="${item.id}">Explore region</button></article>`).join('')+
+          matchedCountries.map(item=>`<article class="region-card"><h2>${escapeHtml(item.name)}</h2><p>${escapeHtml(item.regionName)}</p><button type="button" class="secondary" data-place-region="${item.regionId}" data-place-country="${item.id}">Explore country</button></article>`).join('');
+        if(!placeResults.children.length)placeResults.innerHTML='<p class="empty">No regions or countries match. Try another name or clear your search.</p>';
+      }
+      placeResults.addEventListener('click',event=>{
+        const button=event.target.closest('[data-place-region]');if(!button)return;
+        placeInput.value='';placeSearch.sync();renderPlaceSearch();
+        navigateRegion(Number(button.dataset.placeRegion),Number(button.dataset.placeCountry)||undefined);
+      });
 
       function renderRegions() {
         regionsContainer.innerHTML = regions
@@ -623,7 +654,7 @@
           };
         });
 
-        if (scroll) countriesSection.scrollIntoView({ behavior: "smooth" });
+        if (scroll) countriesSection.scrollIntoView({ behavior: readerScrollBehavior() });
       }
 
       function showAuthors(countryId) {
@@ -732,7 +763,7 @@
         document.getElementById("back-to-countries").classList.remove("hidden");
 
         authorsSection.scrollIntoView({
-          behavior: "smooth",
+          behavior: readerScrollBehavior(),
         });
       }
 
@@ -767,7 +798,7 @@
 
       loadData()
         .then(() => {
-          renderRegionLocation();
+          renderRegionLocation();renderPlaceSearch();
           window.addEventListener("popstate", () => renderRegionLocation({ isHistoryNavigation: true }));
         })
         .catch((error) => {
@@ -777,8 +808,10 @@
       <p class="empty">
         Could not load the literary regions.
         Please try again.
-      </p>
+      </p><button type="button" class="secondary" id="retry-regions">Try again</button>
     `;
+          regionsContainer.setAttribute('aria-busy','false');
+          document.getElementById('retry-regions').onclick=()=>location.reload();
         });
     </script>
   </body>

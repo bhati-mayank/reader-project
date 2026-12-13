@@ -328,9 +328,10 @@
       <div id="author-page">Loading author...</div>
     </main>
 
+    <script src="/search.js"></script>
     <script>
       const browseContext = new URLSearchParams();
-      for (const key of ["genres", "moods", "q"]) {
+      for (const key of ["genres", "moods", "q", "region", "country", "author", "sort", "page"]) {
         const value = new URLSearchParams(location.search).get(key);
         if (value) browseContext.set(key, value);
       }
@@ -354,6 +355,7 @@
       }
 
       async function loadAuthor() {
+        readerLoading(document.getElementById('author-page'));
         const authorPage = document.getElementById("author-page");
 
         const params = new URLSearchParams(window.location.search);
@@ -362,6 +364,7 @@
 
         if (!authorId) {
           authorPage.innerHTML = "<p>Author not found.</p>";
+          authorPage.setAttribute('aria-busy','false');
 
           return;
         }
@@ -668,7 +671,8 @@
         </p>
 
 
-        <div class="books">
+        ${books.length>6 ? '<input type="search" aria-label="Search books by this author" placeholder="Search these books…" data-list-target="author-books" data-list-search=".book" data-list-label="books">' : ''}
+        <div class="books" id="author-books">
 
           ${
             books.length
@@ -741,10 +745,12 @@
 
 
     `;
+          readerEnhanceLists(authorPage);authorPage.setAttribute('aria-busy','false');
         } catch (error) {
           console.error(error);
 
-          authorPage.innerHTML = "<p>Could not load this author.</p>";
+          authorPage.innerHTML = '<p class="empty">Could not load this author.</p><button type="button" id="retry-author" class="secondary">Try again</button>';
+          authorPage.setAttribute('aria-busy','false');document.getElementById('retry-author').onclick=loadAuthor;
         }
       }
 

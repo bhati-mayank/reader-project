@@ -2055,19 +2055,27 @@
             <label class="catalog-search-wrap" for="book-search">
               <input id="book-search" type="search" autocomplete="off" placeholder="Search titles, authors, places, or themes…" aria-label="Search books by title, author, place, or theme" />
             </label>
+            <label class="catalog-sort">Sort by<select id="book-sort"><option value="title-asc">Title A–Z</option><option value="title-desc">Title Z–A</option><option value="author">Author</option></select></label>
             <button id="surprise-book" type="button" class="surprise-button">✦ Surprise me</button>
           </div>
 
-          <details id="catalog-filters" class="catalog-filters" hidden>
-            <summary>Filters<span id="catalog-filter-count"></span></summary>
-          </details>
+          <div id="selected-filters" class="selected-filters" aria-label="Selected filters"></div>
+          <button id="open-filters" disabled class="secondary mobile-filters" type="button" aria-controls="catalog-filters" aria-expanded="false">Filters</button>
+          <div id="filter-backdrop" class="filter-backdrop" hidden></div>
+          <div class="catalog-layout">
+          <aside id="catalog-filters" class="catalog-filters" aria-labelledby="filter-heading">
+            <div class="filter-heading"><h3 id="filter-heading">Filter your library</h3><button id="close-filters" class="mobile-filters" type="button" aria-label="Close filters">×</button></div>
+            <div id="catalog-filter-host"></div>
+            <button id="apply-filters" type="button" class="primary mobile-filters">Apply filters</button>
+          </aside><div class="catalog-results">
 
           <p class="book-status" role="status" aria-live="polite">
             <span id="book-status-text">Loading books…</span>
             <button id="retry-books" type="button" class="hidden">Try again</button>
           </p>
           <div id="book-grid" class="book-grid" aria-busy="true"></div>
-          <div class="catalog-more-row"><button id="load-more-books" type="button" class="secondary hidden">Show more books</button></div>
+          <nav class="catalog-pagination hidden" aria-label="Book result pages"><button id="previous-books" type="button" class="secondary">Previous</button><span id="book-page" role="status"></span><button id="load-more-books" type="button" class="secondary hidden">Next</button></nav>
+          </div></div>
 
           <section id="book-details" class="book-details hidden"></section>
         </section>
@@ -2076,7 +2084,7 @@
        EXPLORE
   ========================= -->
 
-        <section class="section">
+        <section class="section" id="legacy-feeling-section">
           <div class="section-header">
             <div>
               <div class="eyebrow">Explore by feeling</div>
@@ -2388,6 +2396,7 @@
     </div>
 
     <script src="/search.js"></script>
+    <script src="/catalog-controls.js"></script>
     <script>
       const $ = (selector) => document.querySelector(selector);
 
@@ -2493,10 +2502,16 @@
       let activeFilters = {
         genres: parseFilterList(initialBrowseParams.get("genres")),
         moods: parseFilterList(initialBrowseParams.get("moods")),
+        region: parseFilterList(initialBrowseParams.get("region")),
+        country: parseFilterList(initialBrowseParams.get("country")),
+        author: parseFilterList(initialBrowseParams.get("author")),
       };
       let browseSearch = initialBrowseParams.get("q") || "";
       let publicBooks = [];
-      let visibleBooksLimit = 12;
+      let visibleBooksLimit = 24;
+      let catalogPage = Math.max(1, Number(initialBrowseParams.get('page')) || 1);
+      let catalogSort = initialBrowseParams.get('sort') || 'title-asc';
+      let catalogTotal = 0, catalogPages = 0, catalogControls;
       let publicBooksRequest = 0;
       let publicBooksLoaded = false;
 
@@ -2505,6 +2520,9 @@
         if (activeFilters.genres.length) params.set("genres", activeFilters.genres.join(","));
         if (activeFilters.moods.length) params.set("moods", activeFilters.moods.join(","));
         if (browseSearch.trim()) params.set("q", browseSearch.trim());
+        for(const key of ['region','country','author']) if(activeFilters[key].length) params.set(key,activeFilters[key].join(','));
+        if(catalogSort!=='title-asc')params.set('sort',catalogSort);
+        if(catalogPage>1)params.set('page',catalogPage);
         return params.toString();
       }
 
@@ -2523,36 +2541,19 @@
         $("#books-nav-link").href = browsePageUrl("/books");
         document.querySelectorAll('a[href^="/authors.html"], a[href^="/regions.html"]').forEach((link) => {
           const target = new URL(link.href, window.location.origin);
-          target.searchParams.delete("genres");
-          target.searchParams.delete("moods");
-          target.searchParams.delete("q");
-          if (activeFilters.genres.length) {
-            target.searchParams.set("genres", activeFilters.genres.join(","));
-          }
-          if (activeFilters.moods.length) {
-            target.searchParams.set("moods", activeFilters.moods.join(","));
-          }
-          if (browseSearch.trim()) target.searchParams.set("q", browseSearch.trim());
+          for(const key of ['genres','moods','q','region','country','author','sort','page'])target.searchParams.delete(key);
+          for(const [key,value] of new URLSearchParams(browseQueryString()))target.searchParams.set(key,value);
           link.href = `${target.pathname}${target.search}${target.hash}`;
           link.referrerPolicy = "same-origin";
           link.onclick = saveBrowsePosition;
         });
       }
 
-      function syncBrowseUrl() {
-        const url = new URL(window.location.href);
-        url.searchParams.delete("book");
-        url.searchParams.delete("genres");
-        url.searchParams.delete("moods");
-        url.searchParams.delete("q");
-        if (activeFilters.genres.length) {
-          url.searchParams.set("genres", activeFilters.genres.join(","));
-        }
-        if (activeFilters.moods.length) {
-          url.searchParams.set("moods", activeFilters.moods.join(","));
-        }
-        if (browseSearch.trim()) url.searchParams.set("q", browseSearch.trim());
-        history.replaceState(history.state, "", `${url.pathname}${url.search}${url.hash}`);
+      function syncBrowseUrl(push = true) {
+        const url = new URL(location.href);
+        for(const key of ['book','genres','moods','q','region','country','author','sort','page']) url.searchParams.delete(key);
+        for(const [key,value] of new URLSearchParams(browseQueryString())) url.searchParams.set(key,value);
+        if(url.href!==location.href) history[push?'pushState':'replaceState'](null,'',url);
         syncBrowseNavigation();
       }
 
@@ -2596,38 +2597,24 @@
         const requestId = ++publicBooksRequest;
         const grid = $("#book-grid");
         grid.setAttribute("aria-busy", "true");
-        grid.replaceChildren();
+        grid.innerHTML = Array.from({length:6},()=>'<div class="book-card loading-placeholder" aria-hidden="true"><div></div><p></p><p></p></div>').join('');
         publicBooksLoaded = false;
         $("#surprise-book").disabled = true;
+        $("#previous-books").disabled = true;
         $("#load-more-books").classList.add("hidden");
         $("#retry-books").classList.add("hidden");
         $("#book-status-text").textContent = "Loading books…";
 
         try {
-          let url = "/api/books";
-
-          const params = new URLSearchParams();
-
-          if (activeFilters.genres.length > 0) {
-            params.set("genres", activeFilters.genres.join(","));
-          }
-
-          if (activeFilters.moods.length > 0) {
-            params.set("moods", activeFilters.moods.join(","));
-          }
-
-          if (params.toString()) {
-            url += "?" + params.toString();
-          }
-
-          const books = await api(url);
+          const books = await api('/api/books?' + new URLSearchParams(browseQueryString()));
 
           if (requestId !== publicBooksRequest) return;
 
-          publicBooks = books;
+          publicBooks = books.books;
+          catalogTotal=books.total;catalogPages=books.pages;catalogPage=books.page;syncBrowseUrl(false);
           publicBooksLoaded = true;
           $("#surprise-book").disabled = false;
-          visibleBooksLimit = 12;
+          visibleBooksLimit = 24;
           renderPublicBooks();
         } catch (error) {
           if (requestId !== publicBooksRequest) return;
@@ -2640,27 +2627,17 @@
         }
       }
 
-      function filteredPublicBooks() {
-        const query = normalizeReaderSearch(browseSearch);
-        if (!query) return publicBooks;
-        return publicBooks.filter((book) => {
-          const searchable = normalizeReaderSearch([
-            book.title,
-            book.author?.name,
-            book.description,
-            book.author?.country?.name,
-            book.author?.region?.name,
-            ...(book.genres || []).map((item) => item.name),
-            ...(book.moods || []).map((item) => item.name),
-          ].filter(Boolean).join(" "));
-          return searchable.includes(query);
-        });
-      }
+      function filteredPublicBooks() { return publicBooks; }
 
       function renderPublicBooks() {
         const grid = $("#book-grid");
         const books = filteredPublicBooks();
 
+        document.querySelector('.catalog-pagination').classList.toggle('hidden',catalogPages<=1);
+        $('#previous-books').disabled = catalogPage <= 1;
+        $('#load-more-books').disabled = catalogPage >= catalogPages;
+        $('#load-more-books').classList.toggle('hidden', catalogPages <= 1);
+        $('#book-page').textContent = catalogTotal ? `Page ${catalogPage} of ${catalogPages}` : 'No results';
         if (!books.length) {
           grid.innerHTML = `<div class="catalog-empty"><strong>No matching pages yet.</strong>Try another title, author, place, or theme.</div>`;
           $("#book-status-text").textContent = "No books match your search and filters.";
@@ -2736,8 +2713,8 @@
         });
 
         const shown = Math.min(books.length, visibleBooksLimit);
-        $("#book-status-text").textContent = `Showing ${shown} of ${books.length} ${books.length === 1 ? "book" : "books"}${browseSearch.trim() ? ` for “${browseSearch.trim()}”` : ""}`;
-        $("#load-more-books").classList.toggle("hidden", shown >= books.length);
+        $("#book-status-text").textContent = `Showing ${(catalogPage-1)*24+1}–${(catalogPage-1)*24+shown} of ${catalogTotal} books${browseSearch.trim() ? ` for “${browseSearch.trim()}”` : ""}`;
+        $("#load-more-books").classList.toggle("hidden", catalogPage >= catalogPages);
       }
 
       /* =========================
@@ -3277,7 +3254,7 @@
             $("#book-grid").classList.remove("hidden");
 
             document.querySelector("#discover").scrollIntoView({
-              behavior: "smooth",
+              behavior: readerScrollBehavior(),
             });
           };
 
@@ -3357,7 +3334,7 @@
             $("#book-grid").classList.remove("hidden");
 
             document.querySelector("#discover").scrollIntoView({
-              behavior: "smooth",
+              behavior: readerScrollBehavior(),
             });
           };
 
@@ -3365,45 +3342,7 @@
 
           if (relatedContainer) {
             try {
-              const allBooks = await api("/api/books");
-
-              const relatedBooks = allBooks
-                .filter((otherBook) => otherBook.id !== book.id)
-                .map((otherBook) => {
-                  let score = 0;
-
-                  const currentGenres = (book.genres || []).map((g) => g.id);
-
-                  const currentMoods = (book.moods || []).map((m) => m.id);
-
-                  const otherGenres = (otherBook.genres || []).map((g) => g.id);
-
-                  const otherMoods = (otherBook.moods || []).map((m) => m.id);
-
-                  if (
-                    otherBook.author &&
-                    book.author &&
-                    otherBook.author.id === book.author.id
-                  ) {
-                    score += 5;
-                  }
-
-                  score +=
-                    otherGenres.filter((id) => currentGenres.includes(id))
-                      .length * 3;
-
-                  score +=
-                    otherMoods.filter((id) => currentMoods.includes(id))
-                      .length * 2;
-
-                  return {
-                    book: otherBook,
-                    score,
-                  };
-                })
-                .sort((a, b) => b.score - a.score)
-                .slice(0, 3)
-                .map((item) => item.book);
+              const relatedBooks = await api(`/api/book/${book.id}/related`);
 
               if (!relatedBooks.length) {
                 relatedContainer.innerHTML = `
@@ -3450,7 +3389,7 @@
           }
 
           details.scrollIntoView({
-            behavior: "smooth",
+            behavior: readerScrollBehavior(),
           });
         } catch (error) {
           toast(error.message);
@@ -3461,160 +3400,62 @@
        FILTER BUTTONS
     ========================= */
 
-      function renderFilters() {
-        const previousQuery = browseQueryString();
-        for (const key of ["genres", "moods"]) {
-          const names = new Map(options[key].map(({ name }) => [name.toLowerCase(), name]));
-          activeFilters[key] = [...new Set(activeFilters[key].map((name) => names.get(name.toLowerCase())).filter(Boolean))];
-        }
-        if (browseQueryString() !== previousQuery) syncBrowseUrl();
-        $("#mood-filters").innerHTML = options.moods
-          .map(
-            (mood) => `
-
-        <button
-          class="filter-button"
-          data-mood="${escapeHtml(mood.name)}"
-        >
-          ${escapeHtml(mood.name)}
-        </button>
-
-      `,
-          )
-          .join("");
-
-        $("#genre-filters").innerHTML = options.genres
-          .map(
-            (genre) => `
-
-        <button
-          class="filter-button"
-          data-genre="${escapeHtml(genre.name)}"
-        >
-          ${escapeHtml(genre.name)}
-        </button>
-
-      `,
-          )
-          .join("");
-
-        $$("#mood-filters .filter-button").forEach((button) => {
-          button.onclick = () => {
-            const mood = button.dataset.mood;
-
-            const index = activeFilters.moods.indexOf(mood);
-
-            if (index >= 0) {
-              activeFilters.moods.splice(index, 1);
-            } else {
-              activeFilters.moods.push(mood);
-            }
-
-            updateFilterButtons();
-            syncBrowseUrl();
-            loadPublicBooks();
-
-            document.querySelector("#discover").scrollIntoView({
-              behavior: "smooth",
-            });
-          };
+      function catalogChanged(next = {}) {
+        if(next.filters) activeFilters=next.filters;
+        if(next.sort) catalogSort=next.sort;
+        catalogPage=next.page || 1;
+        catalogControls?.render();syncBrowseUrl();
+        loadPublicBooks().then(()=>{
+          if(next.page){$('#discover').scrollIntoView({behavior:readerScrollBehavior()});$('#book-status-text').tabIndex=-1;$('#book-status-text').focus({preventScroll:true});}
         });
-
-        $$("#genre-filters .filter-button").forEach((button) => {
-          button.onclick = () => {
-            const genre = button.dataset.genre;
-
-            const index = activeFilters.genres.indexOf(genre);
-
-            if (index >= 0) {
-              activeFilters.genres.splice(index, 1);
-            } else {
-              activeFilters.genres.push(genre);
-            }
-
-            updateFilterButtons();
-            syncBrowseUrl();
-
-            loadPublicBooks();
-
-            document.querySelector("#discover").scrollIntoView({
-              behavior: "smooth",
-            });
-          };
-        });
-
-        function updateFilterButtons() {
-          $$("#mood-filters .filter-button").forEach((button) => {
-            const selected = activeFilters.moods.includes(button.dataset.mood);
-            button.classList.toggle("active", selected);
-            button.setAttribute("aria-pressed", String(selected));
-          });
-
-          $$("#genre-filters .filter-button").forEach((button) => {
-            const selected = activeFilters.genres.includes(button.dataset.genre);
-            button.classList.toggle("active", selected);
-            button.setAttribute("aria-pressed", String(selected));
-          });
-
-          const selectedCount = activeFilters.genres.length + activeFilters.moods.length;
-          $("#catalog-filter-count").textContent = selectedCount ? ` (${selectedCount})` : "";
-          const clearButton = $("#clear-filters");
-
-          if (clearButton) {
-            clearButton.classList.toggle(
-              "hidden",
-              activeFilters.genres.length === 0 &&
-                activeFilters.moods.length === 0,
-            );
-          }
-        }
-
-        $("#clear-filters").onclick = () => {
-          activeFilters.genres = [];
-          activeFilters.moods = [];
-
-          updateFilterButtons();
-          syncBrowseUrl();
-
-          loadPublicBooks();
-
-          document.querySelector("#discover").scrollIntoView({
-            behavior: "smooth",
-          });
-        };
-
-        updateFilterButtons();
       }
-
-      $("#retry-books").onclick = loadPublicBooks;
-
-      $("#book-search").value = browseSearch;
-      $("#book-search").addEventListener("input", (event) => {
-        browseSearch = event.target.value;
-        visibleBooksLimit = 12;
-        if (publicBooksLoaded) renderPublicBooks();
-        syncBrowseUrl();
+      function renderFilters() {
+        const host=$('#catalog-filter-host');host.append($('#browse-filter-options'));
+        $('#legacy-feeling-section').classList.add('hidden');
+        const filterOptions={...options,region:options.regions||[],country:options.countries||[],author:options.authors};
+        if(catalogControls){catalogControls.updateOptions(filterOptions);return;}
+        catalogControls=readerCatalogControls({options:filterOptions,read:()=>({filters:activeFilters,sort:catalogSort}),change:catalogChanged});
+      }
+      async function loadBrowseFilters() {
+        try {
+          const [data,regions,countries]=await Promise.all([api('/api/options'),api('/api/regions'),api('/api/countries')]);
+          options={genres:data.genres||[],moods:data.moods||[],authors:data.authors||[],regions,countries};
+          for(const key of ['genres','moods']) activeFilters[key]=[...new Set(activeFilters[key].map(value=>options[key].find(item=>normalizeReaderSearch(item.name)===normalizeReaderSearch(value))?.name || value))];
+          document.getElementById('filter-feedback')?.remove();renderFilters();
+        }catch(error){
+          renderFilters();
+          let notice=document.getElementById('filter-feedback');
+          if(!notice){notice=document.createElement('div');notice.id='filter-feedback';notice.setAttribute('role','status');$('#catalog-filter-host').prepend(notice);}
+          notice.innerHTML='<p>Filters could not load. You can still search or try again.</p><button type="button" class="secondary">Retry filters</button>';
+          notice.querySelector('button').onclick=loadBrowseFilters;
+        }
+      }
+      $('#retry-books').onclick=loadPublicBooks;
+      $('#book-search').value=browseSearch;
+      const bookSearchControl=readerSearch($('#book-search'), value=>{browseSearch=value;catalogChanged();});
+      $('#previous-books').onclick=()=>catalogChanged({page:catalogPage-1});
+      $('#load-more-books').onclick=()=>catalogChanged({page:catalogPage+1});
+      window.addEventListener('popstate',()=>{
+        if(!['/','/books'].includes(location.pathname))return;
+        bookSearchControl.cancel();
+        const params=new URLSearchParams(location.search);
+        for(const key of Object.keys(activeFilters))activeFilters[key]=parseFilterList(params.get(key));
+        browseSearch=params.get('q')||'';$('#book-search').value=browseSearch;bookSearchControl.sync();
+        catalogPage=Math.max(1,Number(params.get('page'))||1);catalogSort=params.get('sort')||'title-asc';
+        catalogControls?.close();catalogControls?.render();syncBrowseNavigation();loadPublicBooks();
       });
 
-      $("#load-more-books").onclick = (event) => {
-        const previousLimit = visibleBooksLimit;
-        visibleBooksLimit += 12;
-        renderPublicBooks();
-        if (event.detail === 0) $$("#book-grid .book-title-link")[previousLimit]?.focus();
-      };
-
-      $("#surprise-book").onclick = () => {
-        const books = filteredPublicBooks();
-        if (!books.length) {
-          toast("Try a different search to find a surprise.");
-          return;
-        }
-        const book = books[Math.floor(Math.random() * books.length)];
-        saveBrowsePosition();
-        const link = document.createElement("a");
-        link.href = bookUrl(book.id);
-        link.referrerPolicy = "same-origin";
-        link.click();
+      $('#surprise-book').onclick = async () => {
+        if (!catalogTotal || !publicBooksLoaded) {toast('Try a different search to find a surprise.');return;}
+        const button=$('#surprise-book');button.disabled=true;
+        try {
+          const index=Math.floor(Math.random()*catalogTotal);
+          const params=new URLSearchParams(browseQueryString());params.set('page',Math.floor(index/24)+1);
+          const result=await api('/api/books?'+params);
+          const book=result.books[index%24] || result.books[0];
+          if(!book)return;
+          saveBrowsePosition();location.assign(bookUrl(book.id));
+        }catch(error){toast(error.message);}finally{button.disabled=false;}
       };
 
       /* =========================
@@ -3623,7 +3464,7 @@
 
       function focusBookSearch() {
         $("#book-search").focus({ preventScroll: true });
-        $("#discover").scrollIntoView({ behavior: "smooth" });
+        $("#discover").scrollIntoView({ behavior: readerScrollBehavior() });
       }
 
       $("#feature-discover").onclick = focusBookSearch;
@@ -3711,7 +3552,7 @@
         $("#site-shell").classList.remove("auth-shell");
         $("#site-shell").classList.add("catalog-shell");
         const filters = $("#catalog-filters");
-        filters.append($("#browse-filter-options"));
+        $("#catalog-filter-host").append($("#browse-filter-options"));
         filters.hidden = false;
         $("#home").classList.remove("hidden");
         $("#auth").classList.add("hidden");
@@ -3729,6 +3570,12 @@
 
       function renderChoices(target, items, key) {
         const box = $(target);
+        if(items.length>8 && !document.getElementById('search-'+key)) {
+          const input=document.createElement('input');input.id='search-'+key;input.type='search';
+          input.placeholder='Search '+key.replace('Ids','')+'…';input.setAttribute('aria-label','Search preference '+key.replace('Ids',''));
+          input.dataset.listTarget=box.id;input.dataset.listSearch='.choice';input.dataset.listLabel='options';box.before(input);
+          readerEnhanceLists(box.parentElement);
+        }
 
         box.innerHTML = items
           .map(
@@ -3754,6 +3601,7 @@
         box.querySelectorAll(".choice").forEach((button) => {
           button.onclick = () => {
             button.classList.toggle("selected");
+            button.setAttribute("aria-pressed",String(button.classList.contains("selected")));
 
             const array = selections[key];
 
@@ -4357,7 +4205,7 @@
 
       $("#hero-explore").onclick = () => {
         $("#discover").scrollIntoView({
-          behavior: "smooth",
+          behavior: readerScrollBehavior(),
         });
       };
 
@@ -4502,17 +4350,7 @@
               showPublicHome();
             }
 
-            try {
-              const data = await api("/api/options");
-              options = {
-                genres: Array.isArray(data.genres) ? data.genres : [],
-                authors: Array.isArray(data.authors) ? data.authors : [],
-                moods: Array.isArray(data.moods) ? data.moods : [],
-              };
-              renderFilters();
-            } catch (error) {
-              console.error("Could not load filters:", error);
-            }
+            await loadBrowseFilters();
 
             await loadPublicBooks();
             if (routePath === "/books") {

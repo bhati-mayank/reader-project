@@ -30,14 +30,15 @@
     });
   }
   function item(book) {
-    return `<li class="tbr-item"><h3><a href="/book/${book.id}">${escape(book.title)}</a></h3><p>by ${escape(book.author)}</p><button type="button" data-tbr-book="${book.id}">Remove from TBR</button></li>`;
+    return `<li class="tbr-item" data-search-text="${escape(book.title+' '+book.author)}"><h3><a href="/book/${book.id}">${escape(book.title)}</a></h3><p>by ${escape(book.author)}</p><button type="button" data-tbr-book="${book.id}">Remove from TBR</button></li>`;
   }
   function render() {
     for (const panel of panels) {
+      panel.setAttribute('aria-busy',String(state==='loading'));
       const preview = panel.hasAttribute('data-tbr-preview');
       panel.innerHTML = `<div class="tbr-heading"><div><h2>${preview ? 'Your TBR' : 'To be read'}</h2><p>${state === 'ready' ? `${books.length} ${books.length === 1 ? 'book' : 'books'} saved for later.` : 'Your personal reading bucket list.'}</p></div><div class="tbr-actions">${preview ? '<a href="/tbr">Open your TBR →</a>' : '<a href="/books">Find books to add →</a>'}<button class="tbr-roll" type="button" ${state !== 'ready' || !books.length || rolling ? 'disabled' : ''}>${rolling ? 'Picking…' : 'Roll a book'}</button></div></div><p class="tbr-status ${lastError ? 'tbr-error' : ''}" role="status">${escape(lastError)}</p>`;
       if (state === 'stale') panel.insertAdjacentHTML('beforeend', '<button class="tbr-retry" type="button">Refresh your saved list</button>');
-      if (state === 'loading') panel.insertAdjacentHTML('beforeend', '<p>Loading your TBR…</p>');
+      if (state === 'loading') panel.insertAdjacentHTML('beforeend', '<p role="status">Loading your TBR…</p><div class="tbr-list" aria-hidden="true">'+Array.from({length:3},()=>'<div class="loading-placeholder"><div></div><p></p></div>').join('')+'</div>');
       else if (state === 'guest') panel.insertAdjacentHTML('beforeend', '<p><a href="/login">Log in</a> or <a href="/signup">create an account</a> to keep your TBR saved across visits.</p>');
       else if (state === 'error') panel.insertAdjacentHTML('beforeend', '<p>Your TBR could not be loaded.</p><button class="tbr-retry" type="button">Try again</button>');
       else {
@@ -55,11 +56,25 @@
     }
     render();
   }
-  function announce(message) {
+  function announce(message, undo) {
     let status = document.querySelector('#tbr-notice');
-    if (!status) { status = document.createElement('p'); status.id = 'tbr-notice'; status.setAttribute('role', 'status'); status.style.cssText = 'position:fixed;bottom:18px;left:5%;max-width:90%;padding:14px 18px;background:#253229;color:#fffdf8;border-radius:10px;z-index:100;box-sizing:border-box'; document.body.append(status); }
+    if (!status) { status = document.createElement('div'); status.id = 'tbr-notice'; status.setAttribute('role', 'status'); status.tabIndex=-1; document.body.append(status); }
     status.textContent = message;
-    clearTimeout(announce.timer); announce.timer = setTimeout(() => status.remove(), 5000);
+    const pause = () => clearTimeout(announce.timer);
+    const dismiss = () => { pause(); if(!status.contains(document.activeElement))announce.timer=setTimeout(()=>status.remove(),10000); };
+    status.onmouseenter=pause;status.onmouseleave=dismiss;status.onfocusin=pause;status.onfocusout=dismiss;
+    if(undo){
+      const button=document.createElement('button');button.type='button';button.textContent='Undo';
+      button.onclick=async()=>{
+        if(pending.size || rolling)return;
+        pause();button.disabled=true;
+        try{await undo();announce('Your TBR change was undone.');}
+        catch(error){announce(error.message);}
+        document.querySelector('#tbr-notice')?.focus({preventScroll:true});
+      };
+      status.append(button);
+    }
+    dismiss();
   }
   document.addEventListener('click', async event => {
     const button = event.target.closest('[data-tbr-book], .tbr-roll, .tbr-retry');
@@ -85,9 +100,13 @@
     const panel = button.closest('[data-tbr-list]');
     try {
       await request(`/api/tbr/${id}`, selected ? 'DELETE' : 'PUT');
-      await load(); announce(state !== 'ready' ? 'Your change was saved. Reload your TBR to see it.' : selected ? 'Removed from your TBR.' : 'Added to your TBR.');
+      await load(); announce(state !== 'ready' ? 'Your change was saved. Reload your TBR to see it.' : selected ? 'Removed from your TBR.' : 'Added to your TBR.', state === 'ready' ? async () => {
+        pending.add(id);updateButtons();
+        try { await request(`/api/tbr/${id}`, selected ? 'PUT' : 'DELETE'); await load(); }
+        finally {pending.delete(id);updateButtons();}
+      } : null);
     } catch (error) { if (error.status === 401) { state = 'guest'; books = []; chosen = null; render(); } announce(error.message); }
-    finally { pending.delete(id); updateButtons(); if (panel) (panel.querySelector('[data-tbr-book]') || panel.querySelector('a'))?.focus({ preventScroll: true }); }
+    finally { pending.delete(id); updateButtons(); if (panel) ([...panel.querySelectorAll('[data-tbr-book]')].find(control=>control.getClientRects().length) || document.getElementById('tbr-search') || panel.querySelector('a'))?.focus({ preventScroll: true }); }
   });
   new MutationObserver(updateButtons).observe(document.body, { childList: true, subtree: true });
   window.addEventListener('pageshow', event => { if (event.persisted) load(); });

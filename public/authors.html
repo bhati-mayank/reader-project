@@ -324,7 +324,7 @@
     <script src="/search.js"></script>
     <script>
       const browseContext = new URLSearchParams();
-      for (const key of ["genres", "moods", "q"]) {
+      for (const key of ["genres", "moods", "q", "region", "country", "author", "sort", "page"]) {
         const value = new URLSearchParams(location.search).get(key);
         if (value) browseContext.set(key, value);
       }
@@ -408,7 +408,7 @@
       }
 
       async function loadAuthors() {
-
+        readerLoading(authorContainer);authorCount.textContent='Loading authors…';
         try {
           const response = await fetch("/api/authors");
 
@@ -429,20 +429,12 @@
 
           authorCount.textContent = "Unable to load authors.";
 
-          authorContainer.innerHTML = `
-
-      <p class="empty">
-
-        Could not load the authors.
-        Please try again.
-
-      </p>
-
-    `;
-        }
+          authorContainer.innerHTML = '<p class="empty">Could not load the authors. Please try again.</p><button type="button" id="retry-authors" class="secondary">Try again</button>';
+          document.getElementById('retry-authors').onclick=loadAuthors;
+        } finally {authorContainer.setAttribute('aria-busy','false');}
       }
 
-      authorSearch.addEventListener("input", () => {
+      readerSearch(authorSearch, () => {
         currentAuthorPage = 0;
         renderAuthors();
       });

@@ -11,6 +11,7 @@ const { promisify } = require("util");
 const scrypt = promisify(crypto.scrypt);
 
 function loadLocalEnvironment() {
+  if (process.env.NODE_ENV === "test") return;
   const envPath = path.join(__dirname, ".env");
   if (!fs.existsSync(envPath)) return;
 
@@ -32,6 +33,9 @@ function loadLocalEnvironment() {
 loadLocalEnvironment();
 
 const db = require("./db/index.js");
+db.function('reader_normalize', { deterministic: true }, require('./db/catalog').normalize);
+db.function('reader_catalog_description', { deterministic: true }, (title, author, description) =>
+  selectBookDescription(bookEditorial(title, author)?.synopsis, description));
 const SqliteSessionStore = require("./db/session-store.js");
 const recordFeedback = require("./db/feedback.js");
 const getRecommendation = require("./db/recommend.js");
@@ -1453,64 +1457,22 @@ app.get("/api/recommendation", requireAuth, (req, res) => {
 // BOOK LIST
 // =========================
 
+// Compact index for regional counts and book links; excludes book descriptions/profiles.
+app.get('/api/catalog-index', (req, res) => {
+  res.json(db.prepare('SELECT b.id, b.title, a.id AS authorId, c.id AS countryId, c.region_id AS regionId FROM books b JOIN authors a ON a.id=b.author_id LEFT JOIN countries c ON c.id=a.country_id ORDER BY b.title, b.id').all());
+});
+
+app.get('/api/book/:id/related', (req, res) => {
+  const id = Number(req.params.id);
+  if (!Number.isSafeInteger(id) || id < 1) return res.status(400).json({error:'Invalid book.'});
+  res.json(db.prepare(`SELECT b.id, b.title FROM books b JOIN books current ON current.id=? WHERE b.id<>current.id ORDER BY (CASE WHEN b.author_id=current.author_id THEN 5 ELSE 0 END + 3*(SELECT count(*) FROM book_genres x JOIN book_genres y ON x.genre_id=y.genre_id WHERE x.book_id=b.id AND y.book_id=current.id) + 2*(SELECT count(*) FROM book_moods x JOIN book_moods y ON x.mood_id=y.mood_id WHERE x.book_id=b.id AND y.book_id=current.id)) DESC, b.id LIMIT 3`).all(id));
+});
+
 app.get("/api/books", (req, res) => {
   try {
-    const genres = req.query.genres
-      ? String(req.query.genres)
-          .split(",")
-          .map((value) => value.trim())
-          .filter(Boolean)
-      : [];
-
-    const moods = req.query.moods
-      ? String(req.query.moods)
-          .split(",")
-          .map((value) => value.trim())
-          .filter(Boolean)
-      : [];
-
-    // Validate genres if provided
-
-    for (const genre of genres) {
-      const validGenre = db
-        .prepare(
-          `
-      SELECT id
-      FROM genres
-      WHERE name = ?
-    `,
-        )
-        .get(genre);
-
-      if (!validGenre) {
-        return res.status(400).json({
-          error: `Invalid genre: ${genre}.`,
-        });
-      }
-    }
-
-    // Validate moods if provided
-
-    for (const mood of moods) {
-      const validMood = db
-        .prepare(
-          `
-      SELECT id
-      FROM moods
-      WHERE name = ?
-    `,
-        )
-        .get(mood);
-
-      if (!validMood) {
-        return res.status(400).json({
-          error: `Invalid mood: ${mood}.`,
-        });
-      }
-    }
-
-    let query = `
-        SELECT
+    const catalog = require('./db/catalog');
+    const selection = `
+SELECT
         b.id,
         b.title,
         b.description,
@@ -1530,75 +1492,9 @@ app.get("/api/books", (req, res) => {
         c.id AS countryId,
         c.name AS countryName,
         r.id AS regionId,
-        r.name AS regionName
-
-        FROM books b
-
-      JOIN authors a
-        ON b.author_id = a.id
-
-      LEFT JOIN book_content bc
-        ON bc.book_id = b.id
-
-      LEFT JOIN countries c
-        ON a.country_id = c.id
-
-      LEFT JOIN regions r
-        ON c.region_id = r.id
-      `;
-
-    const conditions = [];
-    const params = [];
-
-    // Filter by genres
-
-    if (genres.length > 0) {
-      const placeholders = genres.map(() => "?").join(",");
-
-      conditions.push(`
-    EXISTS (
-      SELECT 1
-      FROM book_genres bg
-      JOIN genres g
-        ON g.id = bg.genre_id
-      WHERE bg.book_id = b.id
-      AND g.name IN (${placeholders})
-    )
-  `);
-
-      params.push(...genres);
-    }
-
-    // Filter by moods
-
-    if (moods.length > 0) {
-      const placeholders = moods.map(() => "?").join(",");
-
-      conditions.push(`
-    EXISTS (
-      SELECT 1
-      FROM book_moods bm
-      JOIN moods m
-        ON m.id = bm.mood_id
-      WHERE bm.book_id = b.id
-      AND m.name IN (${placeholders})
-    )
-  `);
-
-      params.push(...moods);
-    }
-
-    if (conditions.length > 0) {
-      query += `
-          WHERE ${conditions.join(" AND ")}
-        `;
-    }
-
-    query += `
-        ORDER BY b.title
-      `;
-
-    const books = db.prepare(query).all(...params);
+        r.name AS regionName`;
+    const pageResult = catalog(db, req.query, selection);
+    const books = pageResult.books;
 
     const getGenres = db.prepare(`
   SELECT
@@ -1679,12 +1575,12 @@ app.get("/api/books", (req, res) => {
     };
     });
 
-    res.json(result);
+    res.json({ ...pageResult, books: result });
   } catch (error) {
-    console.error(error);
+    if (!error.status) console.error(error);
 
-    res.status(500).json({
-      error: "Could not load books.",
+    res.status(error.status || 500).json({
+      error: error.status === 400 ? error.message : "Could not load books.",
     });
   }
 });
