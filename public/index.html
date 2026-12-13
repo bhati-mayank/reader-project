@@ -1499,6 +1499,8 @@
 
       .app-header {
         display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
 
         justify-content: space-between;
         align-items: flex-end;
@@ -1506,7 +1508,7 @@
         padding: 45px 0 25px;
       }
 
-      .app-header h1 {
+      .app-header h2 {
         font-family: Georgia, serif;
 
         font-size: 48px;
@@ -1581,7 +1583,7 @@
       .recommendation {
         display: grid;
 
-        grid-template-columns: 190px 1fr;
+        grid-template-columns: 190px minmax(0, 1fr);
 
         gap: 30px;
 
@@ -1614,6 +1616,8 @@
       }
 
       .rec-body {
+        min-width: 0;
+        overflow-wrap: anywhere;
         padding: 8px 0;
       }
 
@@ -1655,6 +1659,7 @@
 
       .feedback-row {
         display: flex;
+        flex-wrap: wrap;
         gap: 10px;
       }
 
@@ -1813,7 +1818,7 @@
           align-items: flex-start;
         }
 
-        .app-header h1 {
+        .app-header h2 {
           font-size: 36px;
         }
 
@@ -2304,7 +2309,7 @@
           <div>
             <div class="eyebrow">Your reading profile</div>
 
-            <h1 id="page-title">Let's get to know you.</h1>
+            <h2 id="page-title">Let's get to know you.</h2>
           </div>
 
           <div class="progress" id="progress"></div>
@@ -3673,7 +3678,9 @@
 
       function showLoggedInApp() {
         $("#site-shell").classList.remove("catalog-shell");
-        $("#home").classList.add("hidden");
+        $("#site-shell").classList.remove("auth-shell");
+        $("#home").classList.remove("hidden");
+        $("#auth").classList.add("hidden");
 
         $("#app").classList.remove("hidden");
 
@@ -3686,15 +3693,15 @@
         $("#nav-start").classList.add("hidden");
       }
 
-      function showPublicHome() {
+      function showPublicHome(isLoggedIn = false) {
         $("#site-shell").classList.remove("auth-shell");
         $("#site-shell").classList.remove("catalog-shell");
         $("#home").classList.remove("hidden");
         $("#auth").classList.add("hidden");
         $("#app").classList.add("hidden");
-        $("#logout").classList.add("hidden");
-        $("#nav-login").classList.remove("hidden");
-        $("#nav-signup").classList.remove("hidden");
+        $("#logout").classList.toggle("hidden", !isLoggedIn);
+        $("#nav-login").classList.toggle("hidden", isLoggedIn);
+        $("#nav-signup").classList.toggle("hidden", isLoggedIn);
         $("#nav-start").classList.add("hidden");
         syncBrowseNavigation();
       }
@@ -4302,6 +4309,14 @@
 
       $("#nav-start").onclick = showAuth;
 
+      $("#home-nav-link").addEventListener("click", (event) => {
+        if (location.pathname === "/" && !location.search && !location.hash
+          && event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+          event.preventDefault();
+          window.scrollTo({ top: 0, behavior: "auto" });
+        }
+      });
+
       $("#nav-signup").onclick = () => {
         window.location.href = "/signup";
       };
@@ -4410,11 +4425,18 @@
     ========================= */
 
       (async () => {
+        let isLoggedIn = false;
         try {
           const me = await api("/api/me");
+          isLoggedIn = me.loggedIn;
           const routePath = window.location.pathname.replace(/\/+$/, "") || "/";
           const legacyBookId = Number(initialBrowseParams.get("book"));
           const authQuery = new URLSearchParams(window.location.search);
+
+          if (me.loggedIn && ["/login", "/signup", "/forgot-password"].includes(routePath) && !authQuery.has("authError")) {
+            window.location.replace("/");
+            return;
+          }
 
           if (routePath === "/" && Number.isInteger(legacyBookId) && legacyBookId > 0) {
             window.location.replace(bookUrl(legacyBookId));
@@ -4438,6 +4460,8 @@
           }
 
           if (me.loggedIn && routePath !== "/books" && !authQuery.has("authError")) {
+            showPublicHome(true);
+            await loadPublicBooks();
             await loadOptions();
 
             showOnboarding();
@@ -4493,7 +4517,7 @@
         } catch (error) {
           console.error(error);
 
-          showPublicHome();
+          showPublicHome(isLoggedIn);
         }
       })();
     </script>
