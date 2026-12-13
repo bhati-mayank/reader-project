@@ -277,23 +277,26 @@
       }
     </style>
     <script src="/session-nav.js" defer></script>
+    <link rel="stylesheet" href="/layout.css" />
   </head>
 
-  <body>
+  <body class="reader-site">
     <main>
       <nav class="site-nav" aria-label="Main navigation">
         <a class="site-brand" href="/" aria-label="Reader home">reader<span>.</span></a>
-        <div class="site-nav-actions">
-          <button type="button" onclick="goBack()">← Back</button>
+        <div class="nav-links">
           <a href="/">Home</a>
           <a href="/books#discover">Books</a>
           <a href="/authors.html" aria-current="page">Authors</a>
           <a href="/regions.html">Regions</a>
           <a href="/tbr">TBR</a>
+        </div>
+        <div class="nav-actions">
           <a href="/login">Log in</a>
           <a href="/signup">Create account</a>
         </div>
       </nav>
+      <button class="back-link" type="button" onclick="goBack()">← Back</button>
 
       <div class="label">The writers behind the books</div>
 

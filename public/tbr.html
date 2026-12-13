@@ -17,10 +17,16 @@
       .intro { color: #536254; line-height: 1.6; max-width: 60ch; }
     </style>
     <script src="/tbr.js" defer></script>
+    <link rel="stylesheet" href="/layout.css" />
   </head>
-  <body>
+  <body class="reader-site">
     <div class="shell">
-      <nav aria-label="Main navigation"><a class="brand" href="/">reader.</a><a href="/">Home</a><a href="/books">Books</a><a href="/authors.html">Authors</a><a href="/tbr" aria-current="page">TBR</a></nav>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="/" aria-label="Reader home">reader<span>.</span></a>
+        <div class="nav-links">
+          <a href="/">Home</a><a href="/books">Books</a><a href="/authors.html">Authors</a><a href="/regions.html">Regions</a><a href="/tbr" aria-current="page">TBR</a>
+        </div>
+      </nav>
       <main>
         <h1>Your next read is in here.</h1>
         <p class="intro">A home for books you want to read. Keep your own shortlist, then let chance make the decision.</p>

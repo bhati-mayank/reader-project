@@ -304,23 +304,26 @@
       @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
     </style>
     <script src="/session-nav.js" defer></script>
+    <link rel="stylesheet" href="/layout.css" />
   </head>
 
-  <body>
+  <body class="reader-site">
     <main>
-      <div class="author-nav">
+      <nav class="site-nav author-nav" aria-label="Main navigation">
         <a class="site-brand" href="/" aria-label="Reader home">reader<span>.</span></a>
-        <div class="site-nav-actions">
-          <button type="button" onclick="goBack()">← Back</button>
+        <div class="nav-links">
           <a href="/">Home</a>
           <a href="/books#discover">Books</a>
           <a href="/authors.html" aria-current="page">Authors</a>
           <a href="/regions.html">Regions</a>
           <a href="/tbr">TBR</a>
+        </div>
+        <div class="nav-actions">
           <a href="/login">Log in</a>
           <a href="/signup">Create account</a>
         </div>
-      </div>
+      </nav>
+      <button class="back-link" type="button" onclick="goBack()">← Back</button>
 
       <div id="author-page">Loading author...</div>
     </main>

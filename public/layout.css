@@ -1,0 +1,272 @@
+/* Shared layout rhythm. Colours continue to come from Reader's existing palette. */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --page-width: 1180px;
+  --page-gutter: var(--space-4);
+  --radius-control: 12px;
+  --radius-card: 16px;
+}
+
+.reader-site, .reader-site *, .reader-site *::before, .reader-site *::after { box-sizing: border-box; }
+.reader-site { line-height: 1.65; }
+.reader-site a { text-underline-offset: var(--space-1); }
+a { color: #355e40; }
+.reader-site :is(button, input, select, textarea) { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+.reader-site :is(input, select, textarea) { max-width: 100%; font-size: 16px; }
+.reader-site :is(h1, h2, h3, h4, p, a, strong, th, td) { overflow-wrap: anywhere; }
+.reader-site :is(h1, h2, h3, h4) { text-wrap: pretty; }
+.reader-site :is(img, svg) { max-width: 100%; }
+.reader-site .shell, .reader-site > main {
+  width: min(var(--page-width), calc(100% - 2 * var(--page-gutter)));
+  max-width: var(--page-width);
+  margin-inline: auto;
+}
+.reader-site > main { padding: 0 0 var(--space-12); }
+.reader-site .shell > main { padding: var(--space-8) 0 var(--space-12); }
+
+/* The same three navigation groups are used on every page. */
+.reader-site .site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  justify-content: normal;
+  gap: var(--space-4) var(--space-6);
+  height: auto;
+  min-height: 80px;
+  margin: 0 0 var(--space-8);
+  padding: var(--space-4) 0;
+  font: 14px/1.4 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  border-bottom: 1px solid #d8dacf;
+  background: rgba(244, 242, 233, .96);
+  backdrop-filter: blur(12px);
+}
+.reader-site .shell > .site-nav { margin-bottom: 0; }
+.reader-site .site-nav :is(.brand, .site-brand) {
+  display: inline-block;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #253229;
+  font: 30px/1.2 Georgia, serif;
+  letter-spacing: -1px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.reader-site .site-nav :is(.brand, .site-brand):hover { background: transparent; }
+.reader-site .site-nav .nav-links,
+.reader-site.auth-shell .site-nav .nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  width: auto;
+  min-width: 0;
+  padding: 0;
+  overflow: visible;
+  order: initial;
+}
+.reader-site .site-nav .nav-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  min-width: 0;
+  margin: 0;
+}
+.reader-site .site-nav .nav-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: #536254;
+  font: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.reader-site .site-nav .nav-links a:is([aria-current="page"], [aria-current="location"]) {
+  color: #355e40;
+  background: #e5eddf;
+  font-weight: 700;
+}
+.reader-site .site-nav .nav-links a:hover { background: #edf3e9; color: #253229; }
+.reader-site .site-nav .nav-actions :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid #cfd5c9;
+  border-radius: var(--radius-control);
+  font: 600 14px/1.4 Inter, ui-sans-serif, system-ui, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.reader-site .site-nav .nav-actions a { background: #fffdf8; color: #34483a; }
+.reader-site .site-nav .nav-actions a[href="/signup"] { background: #355e40; border-color: #355e40; color: #fffdf8; }
+.reader-site .site-nav :is(a, button):hover { transform: none; }
+.reader-site .back-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0 0 var(--space-4);
+  padding: var(--space-2) 0;
+  border: 0;
+  background: transparent;
+  color: #355e40;
+  font: 600 14px/1.5 Inter, ui-sans-serif, system-ui, sans-serif;
+  text-decoration: none;
+}
+
+/* Heading, section, and card spacing share a small set of values. */
+.reader-site h1 { margin: 0 0 var(--space-4); font: 600 clamp(36px, 5vw, 64px)/1.1 Georgia, serif; letter-spacing: -.025em; }
+.reader-site h2 { line-height: 1.2; }
+.reader-site :is(.label, .eyebrow) { margin: 0 0 var(--space-3); line-height: 1.5; }
+.reader-site :is(.intro, .editorial-intro) { margin: 0 0 var(--space-6); }
+.reader-site :is(.section, .reader-features) { padding: var(--space-12) 0; }
+.reader-site .home { padding-bottom: 0; }
+.reader-site .hero { min-height: 0; padding: var(--space-12) 0; gap: var(--space-8); }
+.reader-site .hero h1 { margin: var(--space-4) 0 var(--space-6); font-size: clamp(40px, 6vw, 72px); line-height: 1.06; letter-spacing: -.035em; }
+.reader-site .hero p { margin: 0 0 var(--space-6); }
+.reader-site .hero-note { margin-top: var(--space-4); }
+.reader-site :is(.hero-content, .hero-art, .section-header > *, .book-hero > *) { min-width: 0; }
+.reader-site .hero-art { max-width: 100%; }
+.reader-site :is(.section-header, .reader-features-heading) { gap: var(--space-6); margin: 0 0 var(--space-6); }
+.reader-site .section-header h2 { margin: var(--space-2) 0 0; font-size: clamp(32px, 4vw, 40px); line-height: 1.15; }
+.reader-site .section-header p { max-width: 38ch; }
+.reader-site .reader-features { max-width: none; margin: 0; }
+.reader-site .reader-features-heading h2 { margin: var(--space-2) 0 var(--space-4); }
+.reader-site :is(.hero-actions, .catalog-tools, .tbr-actions) { gap: var(--space-3); }
+.reader-site .catalog-tools { margin: var(--space-6) 0; }
+.reader-site :is(.book-grid, .authors, .books, .profile-grid, .dossier-grid, .life-grid, .note-grid, .detail-grid, .book-dossier, .reader-feature-grid, .tbr-list) { gap: var(--space-4); }
+.reader-site .authors { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.reader-site :is(.books, .profile-grid, .dossier-grid, .note-grid) { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.reader-site :is(.book-card, .author-card, .book, .profile-card, .dossier-card, .detail-card, .note-card, .life-note, .fun-fact, .reader-feature-card, .tbr-item) {
+  min-width: 0;
+  padding: var(--space-6);
+  border-radius: var(--radius-card);
+}
+.reader-site .author-card { display: flex; flex-direction: column; align-items: flex-start; }
+.reader-site .author-link { margin-top: auto; padding-top: var(--space-6); }
+.reader-site .author-location { margin-bottom: var(--space-4); }
+.reader-site .author-card h2 { font-size: 28px; margin-bottom: var(--space-3); }
+.reader-site :is(.author-count, .author-search) { margin-bottom: var(--space-4); }
+.reader-site .author-pages { flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
+.reader-site .book-card { padding: var(--space-4); }
+.reader-site .book-card .tbr-toggle { align-self: flex-start; margin-top: var(--space-4); }
+.reader-site .book-cover { padding: var(--space-4); margin-bottom: var(--space-4); overflow-wrap: anywhere; }
+.reader-site .chips { gap: var(--space-2); }
+.reader-site .chip { padding: var(--space-1) var(--space-3); max-width: 100%; overflow-wrap: anywhere; }
+.reader-site :is(button:not(.cover-preview), .auth-link-button) { border-radius: var(--radius-control); }
+.reader-site :is(.primary, .secondary, .green, .tbr-toggle, .tbr-roll, .tbr-retry, .author-pages button) { min-height: 44px; padding: var(--space-3) var(--space-4); }
+.reader-site .reader-feature-link { padding: 0; }
+.reader-site .footer { width: min(var(--page-width), calc(100% - 2 * var(--page-gutter))); margin: var(--space-8) auto 0; padding: var(--space-6) 0; line-height: 1.6; }
+
+/* Detail pages keep titles, evidence, and reading cards inside their columns. */
+.reader-site .book-hero { align-items: start; gap: var(--space-12); margin: var(--space-4) 0 var(--space-8); }
+.reader-site .book-hero h1 { font-size: clamp(32px, 4.5vw, 56px); }
+.reader-site .cover-title { overflow-wrap: anywhere; }
+.reader-site .cover-wrap { max-width: 100%; }
+.reader-site .cover { padding: var(--space-6); font-size: clamp(24px, 2.5vw, 34px); }
+.reader-site .profile-sections { gap: var(--space-8); }
+.reader-site .profile-sections > section { scroll-margin-top: 160px; }
+.reader-site .book-quote { padding: var(--space-6) 0; }
+.reader-site .book-dossier { margin-top: var(--space-6); }
+.reader-site .facts { gap: var(--space-3); }
+.reader-site .edition-grid { gap: var(--space-3); margin-top: var(--space-6); grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
+.reader-site :is(.fact, .edition-item) { min-width: 0; padding: var(--space-4); }
+.reader-site #author-page > section { padding: var(--space-8) 0; }
+.reader-site #author-page h2 { margin: 0 0 var(--space-6); }
+.reader-site :is(.origin-line, .crumbs) { margin-bottom: var(--space-6); }
+.reader-site .profile-grid { margin-top: var(--space-6); }
+.reader-site .region-path { margin-top: var(--space-8); }
+.reader-site .region-back { margin: var(--space-4) 0 var(--space-6); }
+.reader-site .region-card { display: flex; flex-direction: column; min-width: 0; padding: var(--space-6); border-radius: var(--radius-card); }
+.reader-site .region-card h2 { margin-bottom: var(--space-4); }
+.reader-site .region-card p { margin-bottom: var(--space-6); }
+.reader-site .region-stats { margin-top: auto; padding-top: var(--space-4); gap: var(--space-4); }
+.reader-site .region-stats span { gap: var(--space-1); }
+.reader-site .region-card .explore { margin-top: var(--space-6); }
+
+/* Forms and state messages use the same readable, bounded column. */
+.reader-site .auth-section { min-height: 0; justify-content: flex-start; padding: var(--space-12) 0; }
+.reader-site .auth-section .section-header { display: block; width: min(440px, 100%); margin: 0 auto var(--space-6); text-align: left; }
+.reader-site .auth-section .section-header h1 { margin: 0; font: 600 clamp(32px, 4vw, 40px)/1.15 Georgia, serif; }
+.reader-site .auth-section h1[tabindex="-1"]:focus { outline: none; }
+.reader-site .auth-grid { display: block; }
+.reader-site .auth-card { padding: var(--space-6); border-radius: var(--radius-card); }
+.reader-site .auth-card .card-description { margin: 0 0 var(--space-6); }
+.reader-site .auth-card form { margin: 0; }
+.reader-site .auth-card label { margin: var(--space-4) 0 var(--space-2); }
+.reader-site .auth-card form > label:first-child { margin-top: 0; }
+.reader-site .auth-card input { width: 100%; min-height: 48px; margin: 0; padding: var(--space-3) var(--space-4); border-radius: var(--radius-control); }
+.reader-site .auth-card form > button { width: 100%; margin-top: var(--space-6); }
+.reader-site .auth-shell .nav-links a[aria-current] { background: transparent; color: #536254; font-weight: 400; }
+.reader-site .auth-card .auth-switch { margin-top: var(--space-6); }
+.reader-site .auth-link-button { margin: var(--space-3) 0 0; }
+.reader-site #auth-message { max-width: 440px; margin: var(--space-4) auto 0; overflow-wrap: anywhere; }
+.reader-site :is(.loading, .error, .empty, .catalog-empty) {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin: var(--space-4) 0;
+  padding: var(--space-6);
+  border: 1px solid #d8dacf;
+  border-radius: var(--radius-card);
+  line-height: 1.65;
+}
+.reader-site .book-status { min-height: 24px; margin-bottom: var(--space-4); line-height: 1.6; }
+.reader-site .book-grid[aria-busy="true"]:empty { min-height: 96px; }
+.reader-site .tbr-panel { margin: var(--space-8) 0; padding: var(--space-6); border-radius: var(--radius-card); }
+.reader-site .tbr-heading { align-items: start; gap: var(--space-4); }
+.reader-site .tbr-heading p { margin: 0; }
+.reader-site .tbr-list { margin-top: var(--space-6); }
+.reader-site .tbr-item { display: flex; flex-direction: column; align-items: flex-start; }
+.reader-site .tbr-item .tbr-toggle { margin-top: auto; }
+.reader-site .tbr-item p { margin: var(--space-3) 0 var(--space-4); }
+.reader-site .tbr-item h3 { font-size: 24px; }
+.reader-site .tbr-item h3 a { text-decoration: none; }
+.reader-site .tbr-item h3 a:hover { text-decoration: underline; }
+.reader-site .tbr-result { margin-top: var(--space-6); padding: var(--space-6); border-radius: var(--radius-card); }
+
+@media (max-width: 850px) {
+  .reader-site .site-nav { grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2); }
+  .reader-site .site-nav .nav-links { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; width: 100%; }
+  .reader-site .site-nav .nav-actions { grid-column: 2; grid-row: 1; }
+  .reader-site .book-hero { gap: var(--space-6); }
+}
+@media (max-width: 600px) {
+  .reader-site .site-nav .nav-links a { padding: var(--space-2); font-size: 14px; }
+  .reader-site .site-nav .nav-actions :is(a, button) { padding: var(--space-2) var(--space-3); }
+  .reader-site :is(.section, .reader-features, .hero) { padding-block: var(--space-8); }
+  .reader-site .hero { gap: var(--space-6); }
+  .reader-site .hero h1 { font-size: 44px; }
+  .reader-site .hero p { font-size: 17px; }
+  .reader-site .hero-art { min-height: 240px; }
+  .reader-site .section-header { flex-direction: column; align-items: flex-start; gap: var(--space-3); }
+  .reader-site .section-header p { max-width: 100%; }
+  .reader-site :is(.book-dossier, .detail-grid) { grid-template-columns: minmax(0, 1fr); }
+  .reader-site .book-hero { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+  .reader-site .book-hero h1 { font-size: 36px; }
+  .reader-site :is(.detail-card, .profile-card, .dossier-card, .note-card, .author-card, .book, .region-card, .tbr-panel, .tbr-item, .auth-card) { padding: var(--space-4); }
+  .reader-site .auth-section { padding-block: var(--space-8); }
+  .reader-site .tbr-actions { width: 100%; justify-content: space-between; }
+  .reader-site .facts { grid-template-columns: minmax(0, 1fr); }
+}
