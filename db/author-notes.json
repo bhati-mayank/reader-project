@@ -1796,35 +1796,208 @@
     "influenceNote": "Ngũgĩ’s work made language choice central to debates about education, power, and decolonization."
   },
   "Toni Morrison": {
-    "born": "Born 18 February 1931 in Lorain, Ohio, United States · died 5 August 2019.",
-    "lifeNote": "Morrison was a novelist, editor, and teacher. Her fiction explored Black American life, memory, history, family, and the lasting effects of slavery and racism.",
+    "born": "Born 18 February 1931 in Lorain, Ohio · died 5 August 2019 in New York City.",
+    "biography": "Toni Morrison made the American novel answer to lives it had too often placed at the edge. Her people gossip, joke, desire, misremember, and hurt one another; they are never merely examples in a lesson about racism. A house can hold a history that its inhabitants cannot tell, and a community can preserve people while also policing them. The beauty of the language works alongside an exacting inquiry into who gets to speak and who bears the cost of another person’s freedom.",
+    "lifeNote": "Born Chloe Ardelia Wofford, Morrison grew up in an Ohio family rich in stories and music, studied at Howard and Cornell, taught, raised two sons, and built an influential career in publishing. Editing Black writers at Random House was part of her intellectual work, not a preliminary chapter she simply outgrew. Her first novel appeared in 1970; the eleven novels of her career joined criticism, public speeches, and writing for younger readers. She received the Nobel Prize in Literature in 1993.",
+    "period": "Late twentieth- and early twenty-first-century American literature; Black feminist and historical fiction.",
+    "style": "Lyrical compression, vernacular wit, choral narration, unstable testimony, and chronology shaped by memory. Her supernatural presences often expose what a supposedly ordinary historical account cannot contain.",
+    "influences": "African American oral storytelling, spirituals and blues, communal memory, historical archives, and sustained attention to the craft of American fiction.",
+    "signatureThemes": [
+      "Love and ownership",
+      "Black girlhood and self-image",
+      "Memory and historical violence",
+      "Community and exclusion",
+      "The ethics of telling"
+    ],
+    "historicalContext": "The fiction connects slavery and its afterlives with migration, segregation, colourism, class, and the intimate life of the United States. Her criticism also asks how canonical white writing constructed its freedom through imagined Black presences.",
+    "literarySignificance": "Morrison enlarged both the subjects and the formal resources of the American novel. The 1993 Nobel recognised an existing body of work, not a prize awarded to a single novel; she was the first Black woman to receive the literature award.",
+    "whereToStart": "Sula for friendship and the force of a town’s judgment; Song of Solomon for a generous family quest; Beloved when ready for recursive testimony and the history it demands. Recitatif is brief but deliberately difficult to settle. Playing in the Dark opens the critical work.",
     "funFacts": [
       {
-        "kind": "An editor who opened doors",
-        "text": "At Random House, Morrison became one of the first Black women to hold a senior editorial role and helped publish Black writers and cultural voices.",
+        "kind": "A childhood fire, recalled with defiance",
+        "text": "Morrison recalled a landlord setting fire to the family’s home when they could not pay the rent. Her account stresses her father’s laughter at the act’s grotesque absurdity: a refusal to accept the landlord’s estimate of their worth. This is her remembered family story, rather than an independently reconstructed arson case.",
         "source": {
-          "label": "Princeton University memorial resolution",
-          "url": "https://humanities.princeton.edu/wp-content/uploads/2020/12/Toni-Morrison-Memorial-Resolution-November-24-2020.pdf"
+          "label": "Hilton Als, “Ghosts in the House,” The New Yorker",
+          "url": "https://www.newyorker.com/magazine/2003/10/27/ghosts-in-the-house"
         }
       },
       {
-        "kind": "Beloved began with a historical case",
-        "text": "The novel was inspired in part by Margaret Garner, an enslaved woman who escaped and resisted recapture under the Fugitive Slave Law.",
+        "kind": "A visiting ancestor and the lesson of colour",
+        "text": "In The Origin of Others, Morrison recalls a formidable great-grandmother looking at the light-skinned children and declaring them “tampered with.” Her mother objected. Morrison uses the memory to examine how racial hierarchy can be learned inside a family, including from someone she initially admired.",
         "source": {
-          "label": "National Women’s History Museum",
-          "url": "https://www.womenshistory.org/stories/biographies/toni-morrison"
+          "label": "Harvard University Press, The Origin of Others excerpt",
+          "url": "https://www.academia.edu/143339183/Morrison_T_The_Origin_of_Others_Excerpt_2017"
         }
       },
       {
-        "kind": "A Nobel and a Pulitzer",
-        "text": "Morrison received the 1993 Nobel Prize in Literature; Beloved won the 1988 Pulitzer Prize for Fiction.",
+        "kind": "Dawn became a chosen working hour",
+        "text": "Writing before her children woke began as a practical necessity. In her Paris Review interview Morrison describes coming to prefer it: coffee in darkness, watching the light arrive, and entering the work before the day’s demands took possession of her attention. A constraint had become a creative ritual.",
         "source": {
-          "label": "Library of Congress",
-          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
+          "label": "The Paris Review, The Art of Fiction No. 134",
+          "url": "https://www.theparisreview.org/interviews/1888/the-art-of-fiction-no-134-toni-morrison"
+        }
+      },
+      {
+        "kind": "Editing Angela Davis meant refusing a false division",
+        "text": "Correspondence studied by literary scholars shows Morrison resisting demands to make Angela Davis’s autobiography more “human” by separating the woman from her politics. She wanted personal experience to carry political force. The argument concerned how a Black woman could address readers without being remade for their comfort.",
+        "source": {
+          "label": "Journal of American Studies, Morrison’s editing of Angela Davis",
+          "url": "https://www.cambridge.org/core/journals/journal-of-american-studies/article/feel-something-visceral-toni-morrison-and-the-emotional-editing-of-angela-daviss-autobiography/F405711B830AB58B5BBDA1047E577647"
+        }
+      },
+      {
+        "kind": "A different question after marriages fail",
+        "text": "Asked about relationships, Morrison described asking divorced or remarried friends what they had learned, rather than simply collecting accounts of a partner’s failures. In the same interview she questioned the isolation of the nuclear family. Her interest was in what experience could teach and what larger networks might sustain people.",
+        "source": {
+          "label": "Salon, 1998 interview with Toni Morrison",
+          "url": "https://www.salon.com/1998/02/02/cov_si_02int/"
+        }
+      },
+      {
+        "kind": "A burned manuscript met an obsolete computer format",
+        "text": "A 1993 house fire damaged Morrison’s papers. Princeton’s archivists later faced another kind of fragility in her digital files: old disks and WordPerfect documents. Recovering those files made it possible to read material whose paper witnesses could be badly charred. Literary survival involved technical preservation as well as careful handling of pages.",
+        "source": {
+          "label": "Princeton University Archives, Morrison’s born-digital material",
+          "url": "https://universityarchives.princeton.edu/2015/08/toni-morrisons-born-digital-material/"
+        }
+      },
+      {
+        "kind": "The public bench that became a memorial project",
+        "text": "Morrison’s observation that the enslaved lacked even a bench by the road where people could remember them helped inspire the Toni Morrison Society’s memorial project. Its first public placement was on Sullivan’s Island in 2008, a major site of entry in the transatlantic slave trade. An ordinary place to sit became an invitation to historical attention.",
+        "source": {
+          "label": "Toni Morrison Society, Bench by the Road histories",
+          "url": "https://tonimorrisonsociety.org/bench_histories.html"
         }
       }
     ],
-    "influenceNote": "Morrison changed American fiction through formally daring novels that center Black interior life and confront how history lives in the present."
+    "factSources": [
+      {
+        "label": "Princeton, Who Was Toni Morrison?",
+        "url": "https://dpul.princeton.edu/tonimorrison/feature/who-was-toni-morrison"
+      },
+      {
+        "label": "The Paris Review, The Art of Fiction No. 134",
+        "url": "https://www.theparisreview.org/interviews/1888/the-art-of-fiction-no-134-toni-morrison"
+      },
+      {
+        "label": "Nobel Prize, Toni Morrison facts",
+        "url": "https://www.nobelprize.org/prizes/literature/1993/morrison/facts/"
+      },
+      {
+        "label": "Cambridge Introduction to Toni Morrison, biographical excerpt",
+        "url": "https://assets.cambridge.org/97811070/03910/excerpt/9781107003910_excerpt.pdf"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Chloe Ardelia Wofford (Toni Morrison)",
+        "nationality": "American",
+        "nationalIdentity": "United States",
+        "language": "English",
+        "region": "North America",
+        "country": "United States",
+        "education": "Howard University; Cornell University",
+        "knownFor": "Love and ownership; Black girlhood and self-image; Memory and historical violence; Community and exclusion; The ethics of telling"
+      },
+      "workHighlights": "Morrison repeatedly asks when love becomes a claim of ownership, how a community chooses the people it will protect, and what language can recover from a history organised to silence its witnesses. Each book changes the scale: a girl’s wish for different eyes, two women’s friendship, a haunted household, a supposedly safe town. The forms of telling matter because no single witness possesses the whole story.",
+      "crossBookView": {
+        "summary": "Follow changes of voice and the limits of another person’s knowledge, not a single formula of trauma and recovery.",
+        "works": [
+          {
+            "title": "Beloved",
+            "focus": "Memory and testimony; Motherhood under slavery; Community and repair"
+          },
+          {
+            "title": "Song of Solomon",
+            "focus": "Names and inheritance; Flight and abandonment; Oral history"
+          },
+          {
+            "title": "The Bluest Eye",
+            "focus": "Beauty and racial hierarchy; Childhood and complicity; The ideal family"
+          },
+          {
+            "title": "Sula",
+            "focus": "Female friendship; Sexual respectability; Community and scapegoating"
+          },
+          {
+            "title": "Tar Baby",
+            "focus": "Class and service; Desire and belonging; Competing forms of freedom"
+          },
+          {
+            "title": "Jazz",
+            "focus": "Migration and reinvention; Jealousy and narration; The limits of knowing"
+          },
+          {
+            "title": "Paradise",
+            "focus": "Exclusion within refuge; Gender and authority; Competing histories"
+          },
+          {
+            "title": "Love",
+            "focus": "Possession and affection; Resort culture and segregation; Memory as a claim"
+          },
+          {
+            "title": "A Mercy",
+            "focus": "Ownership and dependency; Mother and daughter; The limits of testimony"
+          },
+          {
+            "title": "Home",
+            "focus": "War and homecoming; Medical exploitation; Care and self-reckoning"
+          },
+          {
+            "title": "God Help the Child",
+            "focus": "Colourism; Childhood and adult identity; Blame and self-invention"
+          },
+          {
+            "title": "Recitatif",
+            "focus": "Racial inference; Unreliable memory; Childhood and responsibility"
+          },
+          {
+            "title": "Playing in the Dark",
+            "focus": "Whiteness and literary freedom; Silence and representation; Reading as craft"
+          },
+          {
+            "title": "The Origin of Others",
+            "focus": "The making of outsiders; Language and domination; Ethics of representation"
+          },
+          {
+            "title": "The Source of Self-Regard",
+            "focus": "Language and public power; The writer’s work; Human dignity"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "A reading route",
+          "text": "Sula for friendship and the force of a town’s judgment; Song of Solomon for a generous family quest; Beloved when ready for recursive testimony and the history it demands. Recitatif is brief but deliberately difficult to settle. Playing in the Dark opens the critical work."
+        },
+        {
+          "heading": "How the writing works",
+          "text": "Lyrical compression, vernacular wit, choral narration, unstable testimony, and chronology shaped by memory. Her supernatural presences often expose what a supposedly ordinary historical account cannot contain."
+        },
+        {
+          "heading": "Beyond the novels",
+          "text": "The fifteen detailed selections here combine all eleven novels with Recitatif and three works of criticism and public thought. Morrison’s wider practice also includes editing, writing for children with Slade Morrison, and other essay collections. A bibliography should not reduce that work to the Nobel and a single celebrated novel."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Princeton, Who Was Toni Morrison?",
+          "url": "https://dpul.princeton.edu/tonimorrison/feature/who-was-toni-morrison"
+        },
+        {
+          "label": "The Paris Review, The Art of Fiction No. 134",
+          "url": "https://www.theparisreview.org/interviews/1888/the-art-of-fiction-no-134-toni-morrison"
+        },
+        {
+          "label": "Nobel Prize, Toni Morrison facts",
+          "url": "https://www.nobelprize.org/prizes/literature/1993/morrison/facts/"
+        },
+        {
+          "label": "Cambridge Introduction to Toni Morrison, biographical excerpt",
+          "url": "https://assets.cambridge.org/97811070/03910/excerpt/9781107003910_excerpt.pdf"
+        }
+      ]
+    }
   },
   "Saadat Hasan Manto": {
     "born": "Born 11 May 1912 in Samrala, British India · died 18 January 1955 in Lahore, Pakistan.",
@@ -2857,43 +3030,188 @@
     }
   },
   "Thomas Pynchon": {
-    "born": "Born 8 May 1937 in Glen Cove, New York, United States.",
-    "lifeNote": "Pynchon studied engineering physics at Cornell before becoming a novelist. He is famously private, while his books are famously expansive, dense, and playful.",
+    "born": "Born 8 May 1937 in Glen Cove, Long Island, New York.",
+    "biography": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+    "lifeNote": "Pynchon entered Cornell intending to study engineering, served in the Navy, returned to complete an English degree in 1959, and worked in technical writing at Boeing before his fiction career became established. V. appeared in 1963. By Shadow Ticket in 2025 his bibliography comprised nine novels as well as the early-story collection Slow Learner. He has maintained substantial personal privacy; the public record of work and archives is more useful than treating that privacy as proof of a fictional secret identity.",
+    "period": "Postwar and contemporary American literature; a central figure in literary postmodernism.",
+    "style": "Encyclopedic digression, historical pastiche, technical vocabularies, songs, slapstick, paranoia, and sudden emotional plainness. Genres collide without allowing any one of them to explain the whole world.",
+    "influences": "Modernist fiction, adventure and detective genres, popular music and film, mathematics, engineering, military systems, and the political histories embedded in technologies.",
+    "signatureThemes": [
+      "Power and hidden ownership",
+      "Paranoia and interpretation",
+      "Technology and desire",
+      "Lost possibilities",
+      "Friendship inside systems"
+    ],
+    "historicalContext": "From colonial surveying to the dot-com era, his novels investigate how apparently impersonal arrangements are made: who profits, who supplies the labour, and whose experience disappears into the official account.",
+    "literarySignificance": "Pynchon helped make the large, unruly novel a way to think about institutions and interconnected histories. His comedy can expose the impersonality of a system while making room for people who cannot command it.",
+    "whereToStart": "Inherent Vice for a comic, melancholy detective story; The Crying of Lot 49 for a shorter but tightly ambiguous introduction. Vineland foregrounds family and countercultural memory. Choose Mason & Dixon for historical language and friendship, or Gravity’s Rainbow for the most demanding immersion in war and systems.",
     "funFacts": [
       {
-        "kind": "Engineering in the fiction",
-        "text": "Pynchon studied engineering physics, and his novels repeatedly draw on mathematics, systems, and technological language.",
+        "kind": "The unfinished college musical",
+        "text": "In spring 1958 Pynchon and fellow Cornell student John Kirkpatrick Sale worked on a musical, Minstrel Island. The Ransom Center preserves outlines, fragments, and Pynchon’s handwritten notes. It is evidence of collaborative theatrical experiment, not a completed lost novel that should be slipped into his published bibliography.",
         "source": {
-          "label": "MacArthur Foundation",
-          "url": "https://www.macfound.org/fellows/class-of-1988/thomas-pynchon"
+          "label": "Harry Ransom Center, Thomas Pynchon collection finding aid",
+          "url": "https://research.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00442"
         }
       },
       {
-        "kind": "A major early novel",
-        "text": "The Crying of Lot 49 is much shorter than Gravity’s Rainbow and is often used as a compact entrance to Pynchon’s puzzles and comic paranoia.",
+        "kind": "The missile prose needs an attribution label",
+        "text": "Scholar Adrian Wisnicki traced unsigned Boeing maintenance articles to Pynchon, identifying a body of roughly twenty-five to thirty pieces. Their technical assurances offer a striking counterpoint to the later fiction’s unstable systems. The authorship is a scholarly attribution: the original articles do not carry his printed byline.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/thomas-pynchon/"
+          "label": "Adrian Wisnicki, research on Pynchon’s Boeing writing",
+          "url": "https://digitalcommons.unl.edu/englishfacpubs/247/"
         }
       },
       {
-        "kind": "A MacArthur fellow",
-        "text": "Pynchon received a MacArthur Fellowship in 1988, an unusual public recognition for a writer who keeps a low profile.",
+        "kind": "An acceptance speech by someone spectacularly wrong",
+        "text": "For the 1974 National Book Awards, comedian “Professor” Irwin Corey appeared in Pynchon’s place. His rambling performance bewildered listeners, some of whom thought they were seeing the novelist. Accounts also record a streaker crossing the event. Gravity’s Rainbow shared the fiction prize with Isaac Bashevis Singer’s collection.",
         "source": {
-          "label": "MacArthur Foundation",
-          "url": "https://www.macfound.org/fellows/class-of-1988/thomas-pynchon"
+          "label": "The Forward, Pynchon and the 1974 awards ceremony",
+          "url": "https://forward.com/culture/371414/on-thomas-pynchons-80th-birthday-celebrate-his-greatest-jewish-moments/"
         }
       },
       {
-        "kind": "He voiced his own paper bag",
-        "text": "Pynchon supplied his own voice for a 2004 Simpsons appearance. His animated likeness hid under a paper bag while a sign identified him by name. The novelist made his reputation for avoiding cameras into the joke.",
+        "kind": "Pulitzer readers overruled",
+        "text": "The 1974 fiction jury recommended Gravity’s Rainbow; the advisory board rejected it, and no fiction prize was awarded.",
         "source": {
-          "label": "Cornell University, 2005 commencement address",
-          "url": "https://president.cornell.edu/the-presidency/archives/lehman/20050529-commencement-address/"
+          "label": "Los Angeles Times, Pynchon and the Pulitzer decision",
+          "url": "https://www.latimes.com/books/la-xpm-2011-may-27-la-et-thomas-pynchon-20110527-story.html"
+        }
+      },
+      {
+        "kind": "A medal refused through a joke",
+        "text": "When offered the William Dean Howells Medal, Pynchon wrote to Richard Wilbur with a joke about gold as a hedge against inflation before arriving at an unambiguous refusal. The letter is characteristic public performance: funny and evasive in its route, quite clear about the answer.",
+        "source": {
+          "label": "Cambridge, Pynchon’s letters and juvenilia",
+          "url": "https://www.cambridge.org/core/books/abs/thomas-pynchon-in-context/letters-and-juvenilia/C275E8B20D6CB7A45058D0773C976BE6"
+        }
+      },
+      {
+        "kind": "Homer Simpson had a defender",
+        "text": "A script made public by Simpsons producer Matt Selman shows Pynchon objecting to a proposed insult aimed at Homer. His handwritten explanation was affectionate: “Homer is my role model and I can’t speak ill of him.” The note complicates the image of an austere author above popular entertainment.",
+        "source": {
+          "label": "Open Culture, Pynchon’s handwritten Simpsons edits",
+          "url": "https://www.openculture.com/2014/09/thomas-pynchon-edits-his-lines-on-the-simpsons.html"
+        }
+      },
+      {
+        "kind": "An alias denied by his agent",
+        "text": "Melanie Jackson, his wife and agent, denied that the Wanda Tinasky letters were written by Pynchon.",
+        "source": {
+          "label": "The Washington Post, the Tinasky attribution dispute",
+          "url": "https://www.washingtonpost.com/archive/lifestyle/1996/10/21/the-latest-line-on-thomas-pynchon/a0d0f00c-013f-44da-9cb3-fdd3051328ff/"
+        }
+      },
+      {
+        "kind": "An archive among maps and aerospace collections",
+        "text": "The Huntington announced the acquisition of Pynchon’s archive in 2022: about seventy linear feet of drafts and research spanning decades. His son Jackson explained the family’s interest in the institution’s maps, science, and aerospace holdings. The choice puts the literary papers beside fields of knowledge that recur throughout the fiction.",
+        "source": {
+          "label": "The Huntington, acquisition of the Pynchon archive",
+          "url": "https://www.huntington.org/watch-read-listen/news/news-release-huntington-acquires-thomas-pynchon-archive"
         }
       }
     ],
-    "influenceNote": "Pynchon expanded postmodern fiction through intricate structures that connect popular culture, science, history, and political power."
+    "factSources": [
+      {
+        "label": "Harry Ransom Center, Thomas Pynchon collection finding aid",
+        "url": "https://research.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00442"
+      },
+      {
+        "label": "The Huntington, acquisition of the Pynchon archive",
+        "url": "https://www.huntington.org/watch-read-listen/news/news-release-huntington-acquires-thomas-pynchon-archive"
+      },
+      {
+        "label": "Penguin Random House, Shadow Ticket",
+        "url": "https://www.penguinrandomhouse.com/books/316427/shadow-ticket-by-thomas-pynchon/9781594206108/"
+      }
+    ],
+    "dossier": {
+      "identity": {
+        "fullName": "Thomas Ruggles Pynchon Jr.",
+        "nationality": "American",
+        "nationalIdentity": "United States",
+        "language": "English",
+        "region": "North America",
+        "country": "United States",
+        "education": "Cornell University, English, 1959; interrupted by Navy service",
+        "knownFor": "Power and hidden ownership; Paranoia and interpretation; Technology and desire; Lost possibilities; Friendship inside systems"
+      },
+      "workHighlights": "A Pynchon investigation asks who built the system, who benefits from it, and what happens to people whose experience will not fit its explanations. Rockets, boundary surveys, property deals, television, and computer networks offer different arrangements of power. His comedy and digressions keep reopening the possibility that a world organised for control still contains friendship, chance, and unrealised alternatives.",
+      "crossBookView": {
+        "summary": "Follow the encounter between an ordinary working life and a system whose scale exceeds it; each book finds a different genre for that encounter.",
+        "works": [
+          {
+            "title": "Gravity’s Rainbow",
+            "focus": "Technology and control; Conditioning and desire; Paranoia and causation"
+          },
+          {
+            "title": "The Crying of Lot 49",
+            "focus": "Evidence and interpretation; Communication and isolation; Property and hidden networks"
+          },
+          {
+            "title": "V.",
+            "focus": "Animate and inanimate; Empire and objectification; Drift and obsession"
+          },
+          {
+            "title": "Vineland",
+            "focus": "Counterculture and repression; Parents and inherited history; Television and memory"
+          },
+          {
+            "title": "Mason & Dixon",
+            "focus": "Mapping and power; Friendship and grief; Science and colonialism"
+          },
+          {
+            "title": "Against the Day",
+            "focus": "Labour and capital; Alternative possibilities; Violence and modernity"
+          },
+          {
+            "title": "Inherent Vice",
+            "focus": "Property and disappearance; Memory and desire; The end of a counterculture"
+          },
+          {
+            "title": "Bleeding Edge",
+            "focus": "Finance and hidden ownership; Digital refuge and surveillance; Parenting and urban memory"
+          },
+          {
+            "title": "Shadow Ticket",
+            "focus": "Work and political violence; Borders and espionage; Noir and historical crisis"
+          },
+          {
+            "title": "Slow Learner",
+            "focus": "Apprenticeship and revision; Ideas and living characters; Retrospective self-judgment"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "A reading route",
+          "text": "Inherent Vice for a comic, melancholy detective story; The Crying of Lot 49 for a shorter but tightly ambiguous introduction. Vineland foregrounds family and countercultural memory. Choose Mason & Dixon for historical language and friendship, or Gravity’s Rainbow for the most demanding immersion in war and systems."
+        },
+        {
+          "heading": "How the writing works",
+          "text": "Encyclopedic digression, historical pastiche, technical vocabularies, songs, slapstick, paranoia, and sudden emotional plainness. Genres collide without allowing any one of them to explain the whole world."
+        },
+        {
+          "heading": "Reading the private author’s public record",
+          "text": "The ten selections include all nine novels through Shadow Ticket and the five-story collection Slow Learner. Unsigned technical writing, early fragments, and disputed pseudonymous letters require different evidentiary labels; they are not interchangeable additions to the published fiction."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Harry Ransom Center, Thomas Pynchon collection finding aid",
+          "url": "https://research.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00442"
+        },
+        {
+          "label": "The Huntington, acquisition of the Pynchon archive",
+          "url": "https://www.huntington.org/watch-read-listen/news/news-release-huntington-acquires-thomas-pynchon-archive"
+        },
+        {
+          "label": "Penguin Random House, Shadow Ticket",
+          "url": "https://www.penguinrandomhouse.com/books/316427/shadow-ticket-by-thomas-pynchon/9781594206108/"
+        }
+      ]
+    }
   },
   "Don DeLillo": {
     "born": "Born 20 November 1936 in the Bronx, New York, United States.",

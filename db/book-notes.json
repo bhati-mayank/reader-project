@@ -1730,124 +1730,190 @@
     ]
   },
   "Beloved": {
-    "synopsis": "A formerly enslaved mother tries to build a life after emancipation, but the past remains present in her home and memory.",
-    "titleNote": {
-      "text": "The one-word title comes from a gravestone inscription. It places love and remembrance beside the unthinkable cost of trying to memorialize a life taken by slavery.",
-      "source": {
-        "label": "Library of Congress Toni Morrison collection",
-        "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
-      }
-    },
+    "synopsis": "Sethe has escaped slavery, but freedom has not made her house a place of rest. Her daughter Denver grows up within its troubled boundaries; the arrival of an old acquaintance opens the family’s precarious present to memories they have struggled to keep apart. Morrison makes remembering an encounter between people, rather than a private store of facts.",
     "quote": {
-      "text": "124 was spiteful. Full of a baby's venom.",
-      "attribution": "Opening lines",
+      "text": "124 WAS SPITEFUL. Full of a baby's venom.",
+      "attribution": "Toni Morrison, Part One, opening",
       "source": {
-        "label": "Library of Congress Toni Morrison collection",
-        "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
+        "label": "Penguin Random House, Beloved excerpt",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9781400033416"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
       }
     },
     "notes": [
       {
-        "label": "The history behind the haunting",
-        "text": "Morrison drew inspiration from Margaret Garner, an enslaved woman who escaped and was pursued under the Fugitive Slave Law. The novel transforms the historical record into a story about memory and motherhood.",
+        "label": "Behind the work",
+        "text": "While working on The Black Book, Morrison encountered the historical case of Margaret Garner, who escaped slavery with her family and faced recapture. That archival encounter prompted the novel; Sethe is a fictional creation, not a transcript of Garner’s life.",
         "source": {
-          "label": "Library of Congress Toni Morrison collection",
-          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
+          "label": "National Endowment for the Arts, Beloved",
+          "url": "https://www.arts.gov/initiatives/nea-big-read/beloved"
         }
-      },
-      {
-        "label": "A Pulitzer and a Nobel",
-        "text": "Beloved won the 1988 Pulitzer Prize for Fiction. Morrison received the Nobel Prize in Literature in 1993.",
-        "source": {
-          "label": "Library of Congress Toni Morrison collection",
-          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
-        }
-      },
-      {
-        "label": "The haunting is historical",
-        "text": "The novel’s supernatural presence is not an escape from history; it makes slavery’s afterlife impossible to keep at a safe distance."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1987,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Historical novel",
+        "language": "English"
+      },
+      "setting": "Cincinnati after emancipation, with returns to enslavement in Kentucky",
+      "distinctiveForm": "Haunted domestic intimacy; recursive, demanding, medium-length fiction.",
+      "themes": [
+        "Memory and testimony",
+        "Motherhood under slavery",
+        "Community and repair"
+      ],
+      "readingNote": "Notice which memories Sethe can tell another person and which arrive through a change of tense or voice. The repetitions gradually change who can bear witness; they do more than supply missing information.",
+      "quotationKind": "passage",
+      "quotationContext": "The house receives a number and an emotion before the reader receives a family history. Haunting enters as a condition of domestic life, rather than a puzzle awaiting a supernatural explanation.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Historical novel",
+        "Memory and testimony",
+        "Motherhood under slavery",
+        "Community and repair"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, Beloved excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9781400033416"
+        },
+        {
+          "label": "National Endowment for the Arts, Beloved",
+          "url": "https://www.arts.gov/initiatives/nea-big-read/beloved"
+        }
+      ]
+    }
   },
   "Song of Solomon": {
-    "synopsis": "A young man from a prosperous family begins a search that takes him into family history, community memory, and the stories that shaped his name.",
-    "titleNote": {
-      "text": "The title recalls the biblical Song of Songs, also called the Song of Solomon. Morrison’s novel folds questions of love and desire into a larger search for the stories a family carries.",
-      "source": {
-        "label": "Library of Congress Toni Morrison collection",
-        "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
-      }
-    },
+    "synopsis": "Milkman Dead grows up amid his father’s property ambitions and his family’s fiercely guarded stories. His search for an inheritance draws him beyond the people he thinks he understands, toward names, songs, and histories that cannot be owned in the way he first imagines. The quest has comedy, danger, and a widening sense of obligation.",
     "quote": {
-      "text": "The fathers may soar",
-      "attribution": "Opening line",
+      "text": "The North Carolina Mutual Life Insurance agent promised to fly from Mercy to the other side of Lake Superior at three o'clock.",
+      "attribution": "Toni Morrison, Part One, chapter 1, opening",
       "source": {
-        "label": "Library of Congress Toni Morrison collection",
-        "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
+        "label": "Penguin Random House, published excerpt and book information",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780147520296"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
       }
     },
     "notes": [
       {
-        "label": "Names are clues",
-        "text": "The novel treats names as compressed family histories. A character’s name can preserve memory, hide a story, or send the next generation searching.",
+        "label": "Behind the work",
+        "text": "The novel won the National Book Critics Circle fiction award for 1977. Its movement from a prosperous household into a wider world of inherited stories helped establish Morrison’s national readership before the later recognition of Beloved and the Nobel Prize.",
         "source": {
-          "label": "Princeton memorial resolution for Morrison",
-          "url": "https://humanities.princeton.edu/wp-content/uploads/2020/12/Toni-Morrison-Memorial-Resolution-November-24-2020.pdf"
+          "label": "National Book Critics Circle, 1977 awards",
+          "url": "https://www.bookcritics.org/past-awards/1977/"
         }
-      },
-      {
-        "label": "A National Book Critics Circle winner",
-        "text": "The novel received the National Book Critics Circle Award in 1977, helping establish Morrison as a major American novelist.",
-        "source": {
-          "label": "Library of Congress Toni Morrison collection",
-          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
-        }
-      },
-      {
-        "label": "Folklore is part of the architecture",
-        "text": "Morrison draws on African American folklore and oral traditions as working parts of the plot, not as decorative references."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1977,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Family and quest novel",
+        "language": "English"
+      },
+      "setting": "Michigan and the American South across several generations",
+      "distinctiveForm": "Expansive, funny, searching; a family mystery opens into a quest.",
+      "themes": [
+        "Names and inheritance",
+        "Flight and abandonment",
+        "Oral history"
+      ],
+      "readingNote": "Keep a list of names and who bestowed them. Listen for the difference between a name used to exercise power and a song that preserves something its singers may not consciously know.",
+      "quotationKind": "passage",
+      "quotationContext": "A public promise of flight introduces a novel in which escape can mean liberation, abandonment, or a story passed between generations.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Family and quest novel",
+        "Names and inheritance",
+        "Flight and abandonment",
+        "Oral history"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780147520296"
+        },
+        {
+          "label": "National Book Critics Circle, 1977 awards",
+          "url": "https://www.bookcritics.org/past-awards/1977/"
+        }
+      ]
+    }
   },
   "The Bluest Eye": {
-    "synopsis": "A Black girl in an Ohio town longs for the beauty ideal that surrounds her, while the adults and children around her struggle with their own wounds.",
-    "titleNote": {
-      "text": "The title names Pecola’s wish for blue eyes, a wish shaped by a culture that treats whiteness as the standard of beauty. It points to the social pressure that becomes an intimate wound.",
-      "source": {
-        "label": "Library of Congress Toni Morrison collection",
-        "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
-      }
-    },
+    "synopsis": "Pecola Breedlove wants blue eyes: a wish that seems to promise the affection and safety denied her. Claudia MacTeer watches the adults, advertisements, and small humiliations that teach children what beauty is supposed to look like. Morrison moves between households and generations to ask how an entire community helps make a child vulnerable.",
     "quote": {
-      "text": "Quiet as it's kept, there were no marigolds",
-      "attribution": "Opening line",
+      "text": "Quiet as it’s kept, there were no marigolds in the fall of 1941.",
+      "attribution": "Toni Morrison, Claudia’s opening narration, following the primer passages",
       "source": {
-        "label": "Library of Congress Toni Morrison collection",
-        "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
+        "label": "Random House, Morrison reads the opening",
+        "url": "https://www.youtube.com/watch?v=NNECSFoXRDo"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
       }
     },
     "notes": [
       {
-        "label": "Morrison’s first novel",
-        "text": "The Bluest Eye was published in 1970 and introduced the themes of race, memory, and beauty that Morrison would develop across her career.",
+        "label": "Behind the work",
+        "text": "The ideal family in the schoolbook primer is made into a formal device: repetition and the loss of ordinary spacing expose the distance between a prescribed domestic picture and the lives around Pecola.",
         "source": {
-          "label": "Library of Congress Toni Morrison collection",
-          "url": "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/?st=brief"
+          "label": "Penguin Random House, The Bluest Eye excerpt",
+          "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780375411557"
         }
-      },
-      {
-        "label": "A question that stayed with Morrison",
-        "text": "Morrison later recalled a childhood conversation with a Black schoolmate who wished for blue eyes. The novel grew around the pain and social meaning contained in that wish.",
-        "source": {
-          "label": "National Women’s History Museum biography",
-          "url": "https://www.womenshistory.org/stories/biographies/toni-morrison"
-        }
-      },
-      {
-        "label": "The beauty ideal is not harmless",
-        "text": "The novel traces how a narrow racial standard moves through advertising, family life, and childhood, teaching people to see themselves through someone else’s approval."
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1970,
+        "firstPublisher": "Holt, Rinehart and Winston",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Lorain, Ohio, in 1940–41",
+      "distinctiveForm": "Tender and unsparing; short, with layered voices and disrupted chronology.",
+      "themes": [
+        "Beauty and racial hierarchy",
+        "Childhood and complicity",
+        "The ideal family"
+      ],
+      "readingNote": "Compare the repeated Dick-and-Jane primer with the MacTeer and Breedlove households. Watch punctuation and spacing as well as events. The novel depicts incest and sexual violence against a child; its shifts of perspective investigate the conditions of harm without excusing it.",
+      "quotationKind": "passage",
+      "quotationContext": "Claudia starts with a failed growing season and a shared secret. Her retrospective voice must struggle with explanations that childhood could not supply.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "Beauty and racial hierarchy",
+        "Childhood and complicity",
+        "The ideal family"
+      ],
+      "sources": [
+        {
+          "label": "Random House, Morrison reads the opening",
+          "url": "https://www.youtube.com/watch?v=NNECSFoXRDo"
+        },
+        {
+          "label": "Penguin Random House, The Bluest Eye excerpt",
+          "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780375411557"
+        }
+      ]
+    }
   },
   "Selected Stories": {
     "synopsis": "A selection of Urdu stories follows people living through Partition, urban poverty, gendered violence, and the hypocrisies respectable society prefers to hide.",
@@ -2850,76 +2916,128 @@
     }
   },
   "Gravity’s Rainbow": {
-    "synopsis": "In the final months of World War II, a soldier and a sprawling cast follow the possible patterns around a rocket and its targets.",
-    "titleNote": {
-      "text": "The title combines the arc of a rocket with the rainbow image, turning a weapon’s trajectory into a vast organizing metaphor.",
-      "source": {
-        "label": "National Book Foundation",
-        "url": "https://www.nationalbook.org/people/thomas-pynchon/"
-      }
-    },
+    "synopsis": "A pattern apparently links Tyrone Slothrop’s sexual encounters to the places where rockets strike London. Investigators, military organisations, corporations, and a growing cast pursue explanations with incompatible motives. As the war’s borders give way, the search expands into the systems that manufacture weapons, desires, and the stories people tell about cause and effect.",
     "quote": {
-      "text": "A screaming comes across the sky",
-      "attribution": "Opening sentence",
+      "text": "A screaming comes across the sky.",
+      "attribution": "Thomas Pynchon, Part One, “Beyond the Zero,” opening",
       "source": {
-        "label": "National Book Foundation",
-        "url": "https://www.nationalbook.org/people/thomas-pynchon/"
+        "label": "Penguin Random House, published excerpt and book information",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143039945"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
       }
     },
     "notes": [
       {
-        "label": "A National Book Award finalist",
-        "text": "The novel was a finalist for the National Book Award in 1973.",
+        "label": "Behind the work",
+        "text": "Gravity’s Rainbow shared the 1974 National Book Award for fiction with Isaac Bashevis Singer’s A Crown of Feathers and Other Stories. The award brought an exceptionally difficult, sexually explicit, formally unruly novel into the centre of American literary recognition.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/thomas-pynchon/"
-        }
-      },
-      {
-        "label": "A deliberately sprawling design",
-        "text": "Pynchon mixes songs, parody, science, and historical material, making form itself part of the novel’s puzzle.",
-        "source": {
-          "label": "MacArthur Foundation",
-          "url": "https://www.macfound.org/fellows/class-of-1988/thomas-pynchon"
+          "label": "National Book Foundation, Gravity’s Rainbow",
+          "url": "https://www.nationalbook.org/books/gravitys-rainbow/"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1973,
+        "firstPublisher": "Viking",
+        "genreForm": "Historical and experimental novel",
+        "language": "English"
+      },
+      "setting": "Wartime and postwar Europe, with global digressions",
+      "distinctiveForm": "Enormous, obscene, comic, and demanding; rapidly shifting episodes resist a single explanatory key.",
+      "themes": [
+        "Technology and control",
+        "Conditioning and desire",
+        "Paranoia and causation"
+      ],
+      "readingNote": "Follow recurring materials and institutions as carefully as characters: plastics, rockets, statistics, corporations. Songs and obscene comedy change the register of power rather than suspend it. Sexual coercion, racist violence, and abuse involving children are part of the book’s difficult material.",
+      "quotationKind": "passage",
+      "quotationContext": "The first sequence belongs to Pirate Prentice’s dream of an evacuation. Its alarm should not be mistaken for a straightforward report of a rocket striking the opening scene.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Historical and experimental novel",
+        "Technology and control",
+        "Conditioning and desire",
+        "Paranoia and causation"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143039945"
+        },
+        {
+          "label": "National Book Foundation, Gravity’s Rainbow",
+          "url": "https://www.nationalbook.org/books/gravitys-rainbow/"
+        }
+      ]
+    }
   },
   "The Crying of Lot 49": {
-    "synopsis": "A California woman handling an estate discovers possible clues to a hidden postal network, then struggles to tell pattern from coincidence.",
-    "titleNote": {
-      "text": "The title names lot 49 in an auction of the estate’s stamps; a possible clue is left unresolved at the novel’s end.",
-      "source": {
-        "label": "National Book Foundation",
-        "url": "https://www.nationalbook.org/people/thomas-pynchon/"
-      }
-    },
+    "synopsis": "Oedipa Maas is named executor of a former lover’s estate. What looks like an administrative chore draws her through property holdings, stamp collecting, theatrical history, and signs of a possible underground communications system. Her problem is not a shortage of clues but uncertainty about what would make them count as evidence.",
     "quote": {
-      "text": "One summer afternoon Mrs Oedipa Maas came home",
-      "attribution": "Opening words",
+      "text": "One summer afternoon Mrs Oedipa Maas came home from a Tupperware party",
+      "attribution": "Thomas Pynchon, Chapter 1, opening clause",
       "source": {
-        "label": "National Book Foundation",
-        "url": "https://www.nationalbook.org/people/thomas-pynchon/"
+        "label": "AbeBooks, publisher-provided excerpt",
+        "url": "https://www.abebooks.com/9780060913076/Crying-Lot-49-Paperback-Thomas-006091307X/plp"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
       }
     },
     "notes": [
       {
-        "label": "A short route into Pynchon",
-        "text": "At far less length than Gravity’s Rainbow, it offers many of Pynchon’s recurring concerns: codes, institutions, and uncertainty.",
+        "label": "Behind the work",
+        "text": "Estate administration supplies the novel’s investigative machinery: documents and objects that should settle ownership instead produce new questions about circulation, secrecy, and exclusion. The title uses the auction sense of “crying,” announcing a lot for sale.",
         "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/thomas-pynchon/"
-        }
-      },
-      {
-        "label": "The mystery stays open",
-        "text": "The ending stops just before the auction lot is revealed, leaving readers unsure whether the conspiracy is real.",
-        "source": {
-          "label": "National Book Foundation",
-          "url": "https://www.nationalbook.org/people/thomas-pynchon/"
+          "label": "AbeBooks, The Crying of Lot 49 excerpt and book description",
+          "url": "https://www.abebooks.com/9780060913076/Crying-Lot-49-Paperback-Thomas-006091307X/plp"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1966,
+        "firstPublisher": "J. B. Lippincott",
+        "genreForm": "Short novel",
+        "language": "English"
+      },
+      "setting": "Southern California in the 1960s",
+      "distinctiveForm": "Short, brisk, disorienting; each apparent clue changes the scale of the inquiry.",
+      "themes": [
+        "Evidence and interpretation",
+        "Communication and isolation",
+        "Property and hidden networks"
+      ],
+      "readingNote": "Keep competing explanations alive instead of choosing a master conspiracy early. Notice which apparently disposable media carry information—postage, songs, signs—and whose loneliness an alternative postal network might answer.",
+      "quotationKind": "passage",
+      "quotationContext": "A suburban sales party begins the route into an estate’s tangled affairs. Ordinary commerce and extraordinary interpretation are connected from the first sentence.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Short novel",
+        "Evidence and interpretation",
+        "Communication and isolation",
+        "Property and hidden networks"
+      ],
+      "sources": [
+        {
+          "label": "AbeBooks, publisher-provided excerpt",
+          "url": "https://www.abebooks.com/9780060913076/Crying-Lot-49-Paperback-Thomas-006091307X/plp"
+        },
+        {
+          "label": "AbeBooks, The Crying of Lot 49 excerpt and book description",
+          "url": "https://www.abebooks.com/9780060913076/Crying-Lot-49-Paperback-Thomas-006091307X/plp"
+        }
+      ]
+    }
   },
   "White Noise": {
     "synopsis": "Jack Gladney has made a career teaching Hitler studies at a small American college. Even a conversation with his son about whether it is raining can turn into a dispute about evidence. When a chemical spill forces Jack, his wife Babette and their children to evacuate, deciding whose account to trust becomes urgent.",
@@ -20347,29 +20465,66 @@
     "synopsis": "A widely read work by Nadifa Mohamed, bringing characters into contact with the history, social pressures, and imagination of Somalia."
   },
   "Paradise": {
-    "synopsis": "Pledged by his father to a merchant, Yusuf grows up amid the trading networks and shifting allegiances of late nineteenth-century East Africa as colonial rule advances.",
+    "synopsis": "Ruby’s founders sought a Black community protected from the exclusions of the outside world. Beyond the town, women with very different histories have gathered in a former convent. The novel opens with an attack, then moves among generations and households to examine how a promise of refuge can become a demand for obedience.",
+    "quote": {
+      "text": "They shoot the white girl first. With the rest they can take their time.",
+      "attribution": "Toni Morrison, Opening, section headed Ruby",
+      "source": {
+        "label": "Penguin Random House, Paradise reading guide reproducing the opening",
+        "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780804169882"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
     "notes": [
       {
-        "label": "Description context and source",
-        "text": "First published in English in 1994, *Paradise* was shortlisted for the Booker Prize that year. The Nobel biobibliography describes it as Gurnah’s breakthrough, shaped by a research trip to East Africa, and discusses its Joseph narrative echoes and colonial setting. Gurnah wrote the novel in English; no translation is involved in the original text.",
+        "label": "Behind the work",
+        "text": "Morrison’s seventh novel was released in the United States in January 1998. Some records carry a 1997 date; the publication context here follows the contemporary release and the university bibliography.",
         "source": {
-          "label": "The Booker Prizes, Paradise",
-          "url": "https://thebookerprizes.com/the-booker-library/books/paradise"
-        }
-      },
-      {
-        "label": "Quotation status",
-        "text": "Quotation pending: the catalog does not specify an edition. The novels were written in English, but a text or publication source should still be identified before presenting an exact quotation."
-      },
-      {
-        "label": "A detail behind the work",
-        "text": "The Nobel biobibliography notes that the novel grew out of Gurnah’s research trip to East Africa around 1990 and became his breakthrough work.",
-        "source": {
-          "label": "Nobel Prize, Abdulrazak Gurnah biobibliography",
-          "url": "https://www.nobelprize.org/uploads/2021/10/bio-bibliography-literatureprize2021-2.pdf"
+          "label": "University of Virginia, Paradise publication history",
+          "url": "https://bestsellers.lib.virginia.edu/submissions/319.html"
         }
       }
-    ]
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1998,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Ruby, Oklahoma, and a nearby former convent",
+      "distinctiveForm": "Choral and demanding; the opening event is approached through overlapping histories.",
+      "themes": [
+        "Exclusion within refuge",
+        "Gender and authority",
+        "Competing histories"
+      ],
+      "readingNote": "Sketch Ruby’s generations separately from the women’s arrival stories. Ask who is allowed to describe the town’s history as sacred, and what kinds of difference its founding story cannot accommodate.",
+      "quotationKind": "passage",
+      "quotationContext": "The opening supplies an act of violence and a racial designation without a reassuring explanation of either. The reader’s urge to assign identities is part of the book’s challenge.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "Exclusion within refuge",
+        "Gender and authority",
+        "Competing histories"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, Paradise reading guide reproducing the opening",
+          "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780804169882"
+        },
+        {
+          "label": "University of Virginia, Paradise publication history",
+          "url": "https://bestsellers.lib.virginia.edu/submissions/319.html"
+        }
+      ]
+    }
   },
   "By the Sea": {
     "synopsis": "A Zanzibari asylum seeker and a man connected to his past tell intersecting stories in England, where silence and memory complicate each account of home and exile.",
@@ -30930,6 +31085,1184 @@
         {
           "label": "Penguin Modern Classics, publisher’s edition sample",
           "url": "https://cdn.penguin.co.uk/dam-assets/books/9780141188850/9780141188850-sample.pdf"
+        }
+      ]
+    }
+  },
+  "Sula (Toni Morrison)": {
+    "synopsis": "Nel Wright and Sula Peace find in each other a freedom their households cannot provide. As they grow into different lives, their friendship becomes entangled with a town’s ideas about loyalty, sex, respectability, and evil. The neighborhood has its own memory, and its judgments are rarely as simple as its gossip suggests.",
+    "quote": {
+      "text": "It is called the suburbs now, but when black people lived there it was called the Bottom.",
+      "attribution": "Toni Morrison, Undated opening, before the section headed 1919",
+      "source": {
+        "label": "Penguin Random House, Sula excerpt",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9781400033430"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The opening explains the hilltop neighborhood’s name through a racist trick in a land bargain. Morrison makes an apparently quaint place-name carry a history of dispossession; the later suburban landscape supplies a second kind of erasure.",
+        "source": {
+          "label": "Penguin Random House, Sula opening",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9781400033430"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1973,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "The Bottom, a Black neighborhood above Medallion, Ohio",
+      "distinctiveForm": "Compact, earthy, unsettling; large changes occur between dated sections.",
+      "themes": [
+        "Female friendship",
+        "Sexual respectability",
+        "Community and scapegoating"
+      ],
+      "readingNote": "Track who calls a woman good or dangerous, and what the judgment lets that speaker avoid examining. The dated sections leave gaps: ask how Nel and Sula understand the same shared past differently.",
+      "quotationKind": "passage",
+      "quotationContext": "The neighborhood is introduced through its later disappearance. Geography and the power to rename a place precede the women’s story.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "Female friendship",
+        "Sexual respectability",
+        "Community and scapegoating"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, Sula excerpt",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9781400033430"
+        },
+        {
+          "label": "Penguin Random House, Sula opening",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9781400033430"
+        }
+      ]
+    }
+  },
+  "Tar Baby (Toni Morrison)": {
+    "synopsis": "Jadine, an internationally educated Black model, is visiting the island home where her aunt and uncle work for a wealthy white couple. The appearance of Son, a fugitive stranger, disturbs the household’s arrangements and her own confidence about independence. Their attraction opens questions about class, desire, cultural belonging, and the price of being someone else’s success story.",
+    "quote": {
+      "text": "He believed he was safe.",
+      "attribution": "Toni Morrison, Opening sentence",
+      "source": {
+        "label": "Toni Morrison, Tanner Lectures, discussion of Tar Baby’s opening",
+        "url": "https://tannerlectures.org/documents/morrison90/"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "In her Tanner Lectures Morrison discusses the work that went into this deceptively plain first sentence. Its uncertainty is crafted: the character’s feeling of safety and the narrator’s knowledge need not coincide.",
+        "source": {
+          "label": "Toni Morrison, “Unspeakable Things Unspoken”",
+          "url": "https://tannerlectures.org/documents/morrison90/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1981,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "A wealthy household on a Caribbean island, New York, and a Florida community",
+      "distinctiveForm": "Sensuous and confrontational; alternating social observation and intimate conflict.",
+      "themes": [
+        "Class and service",
+        "Desire and belonging",
+        "Competing forms of freedom"
+      ],
+      "readingNote": "Follow who serves whom at the dinner table, then compare those arrangements with the lovers’ claims about freedom. Neither Jadine nor Son should be treated as a simple spokesperson for the novelist.",
+      "quotationKind": "passage",
+      "quotationContext": "The word “believed” makes safety a perception the narration can question, rather than a guarantee it offers the reader.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "Class and service",
+        "Desire and belonging",
+        "Competing forms of freedom"
+      ],
+      "sources": [
+        {
+          "label": "Toni Morrison, Tanner Lectures, discussion of Tar Baby’s opening",
+          "url": "https://tannerlectures.org/documents/morrison90/"
+        },
+        {
+          "label": "Toni Morrison, “Unspeakable Things Unspoken”",
+          "url": "https://tannerlectures.org/documents/morrison90/"
+        }
+      ]
+    }
+  },
+  "Jazz (Toni Morrison)": {
+    "synopsis": "A shooting and an extraordinary disturbance at a funeral make Joe and Violet Trace the subject of a neighborhood’s speculation. The voice telling their story keeps changing its mind as it follows marriages, migrations, and desires across time. Morrison turns a love triangle into an inquiry about how a city—and a storyteller—claims to know people.",
+    "quote": {
+      "text": "Sth, I know that woman.",
+      "attribution": "Toni Morrison, Opening sentence, the unnamed narrator",
+      "source": {
+        "label": "The Atlantic, discussion reproducing Jazz’s first line",
+        "url": "https://www.theatlantic.com/newsletters/2026/10/six-of-the-best-first-lines-in-modern-literature/688958/"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Morrison described finding the opening voice after frustration with a more conventional beginning: a teeth-sucking sound gave her a way into the narrator’s intimacy and presumption.",
+        "source": {
+          "label": "The Atlantic, Morrison’s account of finding the opening",
+          "url": "https://www.theatlantic.com/newsletters/2026/10/six-of-the-best-first-lines-in-modern-literature/688958/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1992,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Harlem in the 1920s, with returns to the rural South",
+      "distinctiveForm": "Musical, intimate, self-questioning; a circling structure rewards rereading.",
+      "themes": [
+        "Migration and reinvention",
+        "Jealousy and narration",
+        "The limits of knowing"
+      ],
+      "readingNote": "Mark the moments when the narrator revises a confident account. Read repetition as a change in emphasis, like a musician returning to a phrase, rather than as a request to solve a fixed chronology.",
+      "quotationKind": "passage",
+      "quotationContext": "The narrator begins with a sound and a claim of familiarity. The assurance of knowing another person will itself become something to examine.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "Migration and reinvention",
+        "Jealousy and narration",
+        "The limits of knowing"
+      ],
+      "sources": [
+        {
+          "label": "The Atlantic, discussion reproducing Jazz’s first line",
+          "url": "https://www.theatlantic.com/newsletters/2026/10/six-of-the-best-first-lines-in-modern-literature/688958/"
+        },
+        {
+          "label": "The Atlantic, Morrison’s account of finding the opening",
+          "url": "https://www.theatlantic.com/newsletters/2026/10/six-of-the-best-first-lines-in-modern-literature/688958/"
+        }
+      ]
+    }
+  },
+  "Love (Toni Morrison)": {
+    "synopsis": "Bill Cosey’s hotel once offered Black vacationers a glamorous refuge from segregation. After his death, the women connected to him live with rival claims on his property, his affection, and the story of his life. The arrival of Junior, a stranger answering an advertisement, disturbs a household in which old intimacy and resentment have become difficult to separate.",
+    "quote": {
+      "text": "the thrown-together houses on Monarch Street whined like puppies.",
+      "attribution": "Toni Morrison, Junior’s arrival in Silk, passage beginning “The day she walked the streets”",
+      "source": {
+        "label": "Penguin Random House, published excerpt and book information",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781400078479"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The publisher’s excerpt places Junior’s arrival in a freezing, economically diminished Silk. That physical arrival is a useful counterweight to memories of Cosey’s resort: nostalgia and the lived town are not interchangeable.",
+        "source": {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781400078479"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2003,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Silk, a coastal community shaped by a once-prominent Black resort",
+      "distinctiveForm": "Compressed and bitterly intimate; relationships become legible by degrees.",
+      "themes": [
+        "Possession and affection",
+        "Resort culture and segregation",
+        "Memory as a claim"
+      ],
+      "readingNote": "Keep track of which woman is remembering Cosey and what she needs that memory to establish. The book’s relationship terms—friend, benefactor, husband—are claims that the surrounding voices can complicate.",
+      "quotationKind": "passage",
+      "quotationContext": "Cold weather is made audible through the houses. The remembered resort’s glamour has a material setting of unequal shelter and exposure.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "Possession and affection",
+        "Resort culture and segregation",
+        "Memory as a claim"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781400078479"
+        },
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781400078479"
+        }
+      ]
+    }
+  },
+  "A Mercy (Toni Morrison)": {
+    "synopsis": "Florens, an enslaved girl, enters Jacob Vaark’s household, where women with different histories of displacement and servitude share an uncertain shelter. Her urgent address to an absent listener intersects with other accounts of how they arrived there. Before racial slavery has assumed all its later legal forms, ownership already governs the terms of intimacy.",
+    "quote": {
+      "text": "You can think what I tell you a confession, if you like",
+      "attribution": "Toni Morrison, Florens’s opening address; a clause within a longer sentence",
+      "source": {
+        "label": "John Updike, The New Yorker, reproduction of the opening",
+        "url": "https://www.newyorker.com/magazine/2008/11/03/dreamy-wilderness"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The novel places enslavement alongside other colonial forms of dependence. Its household is a meeting point of unequal histories, not a timeless plantation portrait; the late-seventeenth-century setting matters to how its characters imagine their possible futures.",
+        "source": {
+          "label": "Penguin Random House, A Mercy book information",
+          "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780307276766"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2008,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Historical novel",
+        "language": "English"
+      },
+      "setting": "The North American colonies in the late seventeenth century",
+      "distinctiveForm": "Brief, urgent, polyphonic; voices with unequal knowledge interrupt one another.",
+      "themes": [
+        "Ownership and dependency",
+        "Mother and daughter",
+        "The limits of testimony"
+      ],
+      "readingNote": "Distinguish each woman’s legal position from her practical vulnerability. When the voice changes, ask which earlier action looks different from inside another person’s knowledge; do not assume that being sheltered means being free.",
+      "quotationKind": "passage",
+      "quotationContext": "Florens offers a possible name for her account while reserving the right to exceed it. The address is directed toward a listener whose understanding cannot be guaranteed.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Historical novel",
+        "Ownership and dependency",
+        "Mother and daughter",
+        "The limits of testimony"
+      ],
+      "sources": [
+        {
+          "label": "John Updike, The New Yorker, reproduction of the opening",
+          "url": "https://www.newyorker.com/magazine/2008/11/03/dreamy-wilderness"
+        },
+        {
+          "label": "Penguin Random House, A Mercy book information",
+          "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780307276766"
+        }
+      ]
+    }
+  },
+  "Home (Toni Morrison)": {
+    "synopsis": "Frank Money returns from the Korean War carrying memories he cannot easily narrate. A warning about his younger sister Cee sends him across a country whose everyday rules are themselves threatening. His journey toward their Georgia hometown becomes a confrontation with what he remembers, what he has concealed, and what care might require of him.",
+    "quote": {
+      "text": "They rose up like men. We saw them. Like men they stood.",
+      "attribution": "Toni Morrison, Section One, Frank’s childhood recollection of horses",
+      "source": {
+        "label": "Penguin Random House, Home excerpt",
+        "url": "https://prhcomics.com/book/?isbn=9780307740915"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Morrison was writing Home when her son and children’s-book collaborator Slade died in 2010. She described being unable to continue for a time, then returning to the work rather than allowing his death to end her writing.",
+        "source": {
+          "label": "Time, Morrison obituary and account of Slade’s death",
+          "url": "https://time.com/5630489/toni-morrison-dies/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2012,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "The United States in the 1950s, especially Georgia",
+      "distinctiveForm": "Spare and painful; a short journey interrupted by disputed memories.",
+      "themes": [
+        "War and homecoming",
+        "Medical exploitation",
+        "Care and self-reckoning"
+      ],
+      "readingNote": "Separate Frank’s direct corrections from the narration he corrects. The book also connects military trauma with racial and medical power at home; Cee’s story asks what recovery looks like outside the returning soldier’s viewpoint.",
+      "quotationKind": "passage",
+      "quotationContext": "Children watch horses rearing. The image joins beauty, power, and an effort to remember the scene in language the adult speaker can bear.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "War and homecoming",
+        "Medical exploitation",
+        "Care and self-reckoning"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, Home excerpt",
+          "url": "https://prhcomics.com/book/?isbn=9780307740915"
+        },
+        {
+          "label": "Time, Morrison obituary and account of Slade’s death",
+          "url": "https://time.com/5630489/toni-morrison-dies/"
+        }
+      ]
+    }
+  },
+  "God Help the Child (Toni Morrison)": {
+    "synopsis": "As an adult, Bride has made her dark skin central to a striking public image. As a child named Lula Ann, she learned that her mother regarded the same skin as a liability. A rupture in Bride’s relationship and an attempt to revisit the past unsettle the distance she has put between those identities.",
+    "quote": {
+      "text": "It’s not my fault. So you can’t blame me.",
+      "attribution": "Toni Morrison, Opening section, Sweetness",
+      "source": {
+        "label": "Penguin Random House, published excerpt and book information",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307740922"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The publisher’s opening places colourism inside a mother’s explanation of her conduct. Sweetness’s language should be read as a character’s rationalisation, not as the book’s endorsement of the hierarchy she describes.",
+        "source": {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307740922"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2015,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Contemporary California and its wider social world",
+      "distinctiveForm": "Sharp and unsettling; alternating voices surround a contemporary relationship story.",
+      "themes": [
+        "Colourism",
+        "Childhood and adult identity",
+        "Blame and self-invention"
+      ],
+      "readingNote": "Compare the names Lula Ann and Bride, and the uses made of white clothing and dark skin. Listen to each first-person defence as an interested account; the novel asks how adult self-invention carries childhood wounds forward.",
+      "quotationKind": "passage",
+      "quotationContext": "Bride’s mother starts by defending herself. Her address recruits the reader as a potential judge before it supplies the history to be judged.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "Colourism",
+        "Childhood and adult identity",
+        "Blame and self-invention"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307740922"
+        },
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307740922"
+        }
+      ]
+    }
+  },
+  "Recitatif (Toni Morrison)": {
+    "synopsis": "Twyla and Roberta meet as children placed at St. Bonny’s, then encounter each other at different points in adult life. Their accounts of an older woman who worked at the shelter become a pressure point between them. Morrison withholds the racial identification readers may expect, making the act of supplying it part of the story’s moral difficulty.",
+    "quote": {
+      "text": "My mother danced all night and Roberta’s was sick.",
+      "attribution": "Toni Morrison, Twyla’s narration, opening",
+      "source": {
+        "label": "Penguin Random House, Recitatif excerpt",
+        "url": "https://penguinrandomhousebacklistvault.com/book/?isbn=9780593556641"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "First published in the 1983 anthology Confirmation, the story appeared as a standalone book in 2022 with an introduction by Zadie Smith. The introduction belongs to Smith; the quoted narrative opening belongs to Morrison.",
+        "source": {
+          "label": "Penguin Random House, Recitatif edition information",
+          "url": "https://penguinrandomhousebacklistvault.com/book/?isbn=9780593556641"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1983,
+        "firstPublisher": "Confirmation anthology; standalone Knopf edition, 2022",
+        "genreForm": "Short story",
+        "language": "English"
+      },
+      "setting": "A children’s shelter and later encounters in New York State",
+      "distinctiveForm": "Very short, conversational, disquieting; successive meetings alter earlier memories.",
+      "themes": [
+        "Racial inference",
+        "Unreliable memory",
+        "Childhood and responsibility"
+      ],
+      "readingNote": "List the details you use to infer race, then distinguish those inferences from what the story states. Pay equal attention to how the women revise their memories of Maggie; the experiment is about responsibility as well as identification.",
+      "quotationKind": "passage",
+      "quotationContext": "The girls arrive with different explanations of maternal absence. Twyla’s compact comparison makes apparent knowledge of another child’s life seem easy.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Short story",
+        "Racial inference",
+        "Unreliable memory",
+        "Childhood and responsibility"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, Recitatif excerpt",
+          "url": "https://penguinrandomhousebacklistvault.com/book/?isbn=9780593556641"
+        },
+        {
+          "label": "Penguin Random House, Recitatif edition information",
+          "url": "https://penguinrandomhousebacklistvault.com/book/?isbn=9780593556641"
+        }
+      ]
+    }
+  },
+  "Playing in the Dark (Toni Morrison)": {
+    "synopsis": "Morrison reads major works of American literature for the Black presences that criticism has often treated as incidental or invisible. Her subject includes the construction of white freedom, innocence, and authority through imagined Blackness. These essays turn close reading toward what a national literary tradition has needed to avoid acknowledging.",
+    "quote": {
+      "text": "Writing and reading are not all that distinct for a writer.",
+      "attribution": "Toni Morrison, Preface",
+      "source": {
+        "label": "University of Tours thesis reproducing the preface with attribution",
+        "url": "https://www.applis.univ-tours.fr/theses/2009/emmanuelle.andres_2577.pdf"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The book’s three essays make an Africanist presence a question of literary form as well as representation. Its method is to return to the language and architecture of particular texts rather than leave race outside the definition of literary craft.",
+        "source": {
+          "label": "Penguin Random House, Playing in the Dark",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780679745426"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1992,
+        "firstPublisher": "Harvard University Press",
+        "genreForm": "Literary criticism",
+        "language": "English"
+      },
+      "setting": "American literary texts and the cultural imagination",
+      "distinctiveForm": "Short but concentrated; close readings make abstract claims testable.",
+      "themes": [
+        "Whiteness and literary freedom",
+        "Silence and representation",
+        "Reading as craft"
+      ],
+      "readingNote": "For each example, identify the particular narrative device Morrison discusses: metaphor, silence, viewpoint, or the distribution of agency. Her argument is more precise than a count of prejudiced characters or a verdict about whether an author was personally virtuous.",
+      "quotationKind": "passage",
+      "quotationContext": "The preface places criticism beside imaginative composition. Morrison approaches canonical writing as a fellow maker interested in the choices that bring a fictional world into being.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Literary criticism",
+        "Whiteness and literary freedom",
+        "Silence and representation",
+        "Reading as craft"
+      ],
+      "sources": [
+        {
+          "label": "University of Tours thesis reproducing the preface with attribution",
+          "url": "https://www.applis.univ-tours.fr/theses/2009/emmanuelle.andres_2577.pdf"
+        },
+        {
+          "label": "Penguin Random House, Playing in the Dark",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780679745426"
+        }
+      ]
+    }
+  },
+  "The Origin of Others (Toni Morrison)": {
+    "synopsis": "Morrison asks how human differences become grounds for excluding people from a shared moral world. Moving between family memory, slavery’s records, fiction, and contemporary displacement, she examines the making of an “Other” rather than accepting that division as natural. The compact lectures keep returning to the language that makes domination appear ordinary.",
+    "quote": {
+      "text": "one learns Othering not by lecture or instruction but by example.",
+      "attribution": "Toni Morrison, Chapter 1, “Romancing Slavery”",
+      "source": {
+        "label": "Harvard University Press excerpt, reproduced at Academia",
+        "url": "https://www.academia.edu/143339183/Morrison_T_The_Origin_of_Others_Excerpt_2017"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "In the first lecture Morrison examines Thomas Thistlewood’s plantation diary, where records of sexual assaults sit alongside routine business. The disturbing juxtaposition serves an argument about the normalisation of violence, not an invitation to treat the victims as spectacle.",
+        "source": {
+          "label": "Harvard University Press, first-chapter excerpt",
+          "url": "https://www.academia.edu/143339183/Morrison_T_The_Origin_of_Others_Excerpt_2017"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2017,
+        "firstPublisher": "Harvard University Press",
+        "genreForm": "Lectures and cultural criticism",
+        "language": "English"
+      },
+      "setting": "Historical documents, literature, and memories of racial formation",
+      "distinctiveForm": "Brief, direct lectures; historical examples carry demanding ethical arguments.",
+      "themes": [
+        "The making of outsiders",
+        "Language and domination",
+        "Ethics of representation"
+      ],
+      "readingNote": "Compare the work performed by a literary description with the work performed by an administrative or personal record. Ask when apparent tenderness conceals ownership, and when the vocabulary of difference makes violence easier to accept.",
+      "quotationKind": "passage",
+      "quotationContext": "The observation follows a family recollection. Learning prejudice is located in behaviour within a household, rather than confined to explicit public doctrine.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Lectures and cultural criticism",
+        "The making of outsiders",
+        "Language and domination",
+        "Ethics of representation"
+      ],
+      "sources": [
+        {
+          "label": "Harvard University Press excerpt, reproduced at Academia",
+          "url": "https://www.academia.edu/143339183/Morrison_T_The_Origin_of_Others_Excerpt_2017"
+        },
+        {
+          "label": "Harvard University Press, first-chapter excerpt",
+          "url": "https://www.academia.edu/143339183/Morrison_T_The_Origin_of_Others_Excerpt_2017"
+        }
+      ]
+    }
+  },
+  "The Source of Self-Regard (Toni Morrison)": {
+    "synopsis": "Morrison’s public addresses and essays move between the work of making fiction and the pressures exerted on language by political power. Literary criticism shares space with reflections on violence, belonging, the artist’s responsibility, and the terms of collective life. The occasions differ; the insistence that words have consequences holds them together.",
+    "quote": {
+      "text": "Sentient life is original and very hard.",
+      "attribution": "Toni Morrison, “The War on Error”",
+      "source": {
+        "label": "Spirituality & Practice, published book excerpt",
+        "url": "https://www.spiritualityandpractice.com/book-reviews/excerpts/view/28440/the-source-of-self-regard"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The collection appeared in February 2019, before Morrison’s death that August. It gathers decades of public thought: literary lectures sit beside political and commemorative addresses, allowing readers to hear how she adapted her voice to different occasions.",
+        "source": {
+          "label": "Kirkus Reviews, publication record",
+          "url": "https://www.kirkusreviews.com/book-reviews/toni-morrison/the-source-of-self-regard/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2019,
+        "firstPublisher": "Alfred A. Knopf",
+        "genreForm": "Essays, speeches, and meditations",
+        "language": "English"
+      },
+      "setting": "Literary practice and public life across several decades",
+      "distinctiveForm": "A substantial collection suited to reading by occasion rather than as a continuous argument.",
+      "themes": [
+        "Language and public power",
+        "The writer’s work",
+        "Human dignity"
+      ],
+      "readingNote": "Check the occasion and audience of each piece before treating it as a general manifesto. Compare how Morrison argues when addressing literary technique with how she speaks to a public institution; urgency changes the form of the sentence.",
+      "quotationKind": "passage",
+      "quotationContext": "In an address concerned with human rights and the uses of language, the sentence insists on the difficulty and irreducibility of another living person.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Essays, speeches, and meditations",
+        "Language and public power",
+        "The writer’s work",
+        "Human dignity"
+      ],
+      "sources": [
+        {
+          "label": "Spirituality & Practice, published book excerpt",
+          "url": "https://www.spiritualityandpractice.com/book-reviews/excerpts/view/28440/the-source-of-self-regard"
+        },
+        {
+          "label": "Kirkus Reviews, publication record",
+          "url": "https://www.kirkusreviews.com/book-reviews/toni-morrison/the-source-of-self-regard/"
+        }
+      ]
+    }
+  },
+  "V. (Thomas Pynchon)": {
+    "synopsis": "Benny Profane drifts through jobs, parties, and friendships with a practiced resistance to purpose. Herbert Stencil, by contrast, is consumed by the search for a mysterious V. Their different relations to meaning connect an unruly present with episodes of colonial and European history, where a clue may also be someone’s invention.",
+    "quote": {
+      "text": "Christmas Eve, 1955, Benny Profane, wearing black Levi’s, suede jacket, sneakers and big cowboy hat, happened to pass through Norfolk, Virginia.",
+      "attribution": "Thomas Pynchon, Chapter 1, opening",
+      "source": {
+        "label": "Everand, public ebook preview of V.",
+        "url": "https://www.everand.com/book/768013324/V"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The debut already sets two reading habits against each other: drifting through experience and forcing it into a pattern. Its colonial episodes give the problem political stakes, since turning people into objects is also an operation of empire.",
+        "source": {
+          "label": "Everand, V. preview and edition information",
+          "url": "https://www.everand.com/book/768013324/V"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1963,
+        "firstPublisher": "J. B. Lippincott",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "1950s Norfolk and New York, intercut with earlier imperial histories",
+      "distinctiveForm": "Expansive and uneven by design; comic present-day scenes alternate with historical reconstructions.",
+      "themes": [
+        "Animate and inanimate",
+        "Empire and objectification",
+        "Drift and obsession"
+      ],
+      "readingNote": "Distinguish scenes centred on Profane from Stencil’s reconstructions. Ask how a historical episode becomes evidence, and whether the person reconstructing it has made living people into parts of a design.",
+      "quotationKind": "passage",
+      "quotationContext": "A precise date and an extravagant inventory of clothes introduce a character by accidental movement. Profane’s drift will contrast with Stencil’s determination to organise history.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "Animate and inanimate",
+        "Empire and objectification",
+        "Drift and obsession"
+      ],
+      "sources": [
+        {
+          "label": "Everand, public ebook preview of V.",
+          "url": "https://www.everand.com/book/768013324/V"
+        },
+        {
+          "label": "Everand, V. preview and edition information",
+          "url": "https://www.everand.com/book/768013324/V"
+        }
+      ]
+    }
+  },
+  "Vineland (Thomas Pynchon)": {
+    "synopsis": "Zoyd Wheeler and his daughter Prairie live with the consequences of Frenesi’s absence and the state’s continuing interest in their family. Prairie’s effort to understand her mother opens onto radical filmmaking, compromised loyalties, and the survival of countercultural communities. Television, policing, and family memory compete to explain what the past has become.",
+    "quote": {
+      "text": "a squadron of blue jays stomping around on the roof.",
+      "attribution": "Thomas Pynchon, Chapter 1, opening sentence; phrase describing Zoyd’s awakening",
+      "source": {
+        "label": "Everand, public preview of Vineland",
+        "url": "https://www.everand.com/book/769196257/Vineland-The-inspiration-for-One-Battle-After-Another"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The novel’s 1984 present places the counterculture under the pressure of the Reagan era. Its mixture of family history, television, policing, and absurd adventure prevents a simple opposition between heroic rebellion and a monolithic state.",
+        "source": {
+          "label": "Penguin Random House, Vineland",
+          "url": "https://www.penguinrandomhouse.com/books/322576/vineland-the-inspiration-for-one-battle-after-another-by-thomas-pynchon/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1990,
+        "firstPublisher": "Little, Brown",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "Northern California in 1984, looking back to the 1960s",
+      "distinctiveForm": "Warm, antic, politically bruised; family investigation connects elaborate digressions.",
+      "themes": [
+        "Counterculture and repression",
+        "Parents and inherited history",
+        "Television and memory"
+      ],
+      "readingNote": "Track who records images and who controls their later circulation. Compare Prairie’s inherited picture of the sixties with the compromises described by the adults who were there; nostalgia is itself something the novel investigates.",
+      "quotationKind": "passage",
+      "quotationContext": "Birds receive military organisation before the morning has properly begun. The joke makes private awakening faintly resemble an operation conducted overhead.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "Counterculture and repression",
+        "Parents and inherited history",
+        "Television and memory"
+      ],
+      "sources": [
+        {
+          "label": "Everand, public preview of Vineland",
+          "url": "https://www.everand.com/book/769196257/Vineland-The-inspiration-for-One-Battle-After-Another"
+        },
+        {
+          "label": "Penguin Random House, Vineland",
+          "url": "https://www.penguinrandomhouse.com/books/322576/vineland-the-inspiration-for-one-battle-after-another-by-thomas-pynchon/"
+        }
+      ]
+    }
+  },
+  "Mason & Dixon (Thomas Pynchon)": {
+    "synopsis": "Charles Mason and Jeremiah Dixon travel to observe the heavens and measure the earth, eventually taking on the boundary survey that will bear their names. A clergyman’s telling lets scientific labour mingle with gossip, grief, marvels, and colonial violence. Their working friendship becomes a way to examine the human consequences of drawing a line.",
+    "quote": {
+      "text": "Snow-Balls have flown their Arcs, starr’d the Sides of Outbuildings, as of Cousins",
+      "attribution": "Thomas Pynchon, Opening sentence, the Philadelphia frame narrative",
+      "source": {
+        "label": "Everand, public preview of Mason & Dixon",
+        "url": "https://www.everand.com/book/769153173/Mason-Dixon"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Pynchon pairs documented surveyors with an exuberantly invented telling. The Macmillan reading guide situates their work within scientific observation and colonial expansion; the novel’s marvels should not be used as biographical evidence about the historical men.",
+        "source": {
+          "label": "Macmillan, Mason & Dixon reading guide",
+          "url": "https://images.macmillan.com/folio-assets/rgg-guides/9780312423209RGG.pdf"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1997,
+        "firstPublisher": "Henry Holt",
+        "genreForm": "Historical novel",
+        "language": "English"
+      },
+      "setting": "Eighteenth-century surveying journeys, framed by a family gathering in Philadelphia",
+      "distinctiveForm": "Long, tender, digressive, linguistically demanding; tales nest inside a family performance.",
+      "themes": [
+        "Mapping and power",
+        "Friendship and grief",
+        "Science and colonialism"
+      ],
+      "readingNote": "Keep the family’s storytelling frame in view when a journey seems most fantastical. Ask what surveying makes visible and what a map leaves outside its account: labour, enslavement, Indigenous presence, and grief.",
+      "quotationKind": "passage",
+      "quotationContext": "The winter family scene begins with trajectories and marked surfaces. The capitalisation and period vocabulary make the telling itself an encounter with the eighteenth century.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Historical novel",
+        "Mapping and power",
+        "Friendship and grief",
+        "Science and colonialism"
+      ],
+      "sources": [
+        {
+          "label": "Everand, public preview of Mason & Dixon",
+          "url": "https://www.everand.com/book/769153173/Mason-Dixon"
+        },
+        {
+          "label": "Macmillan, Mason & Dixon reading guide",
+          "url": "https://images.macmillan.com/folio-assets/rgg-guides/9780312423209RGG.pdf"
+        }
+      ]
+    }
+  },
+  "Against the Day (Thomas Pynchon)": {
+    "synopsis": "The Chums of Chance travel aboard their airship while the Traverse family is drawn into labour conflict, vengeance, and the movements of industrial capital. Other routes lead through mathematics, espionage, and disputed realities. Adventure genres offer ways into a world whose possible futures are narrowing under gathering political violence.",
+    "quote": {
+      "text": "Now single up all lines!",
+      "attribution": "Thomas Pynchon, Opening command aboard the airship Inconvenience",
+      "source": {
+        "label": "Martin Paul Eve, study of Pynchon’s openings",
+        "url": "https://eve.gd/2024/06/05/begin-at-the-beginning-the-king-said-very-gravely-serious-openings-and-subversive-epigraphs-in-the-novels-of-thomas-pynchon/"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The publisher locates the novel between the Chicago World’s Fair and the catastrophe of the First World War. Mathematics and optical doubling are part of its storytelling equipment, not decorative proof that every mystery has a single technical solution.",
+        "source": {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143112563"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2006,
+        "firstPublisher": "Penguin Press",
+        "genreForm": "Historical and speculative novel",
+        "language": "English"
+      },
+      "setting": "From the 1893 Chicago World’s Fair toward the First World War, across several continents",
+      "distinctiveForm": "Very long and exuberant; intersecting adventures change genres and scales.",
+      "themes": [
+        "Labour and capital",
+        "Alternative possibilities",
+        "Violence and modernity"
+      ],
+      "readingNote": "Use the principal groups as bearings rather than trying to memorise everyone at once. Notice when a genre changes—boys’ adventure, western, espionage, mathematical romance—and which possibilities for freedom that change permits.",
+      "quotationKind": "passage",
+      "quotationContext": "A practical command to prepare for departure launches the adventure before a stable account of its world has been supplied.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Historical and speculative novel",
+        "Labour and capital",
+        "Alternative possibilities",
+        "Violence and modernity"
+      ],
+      "sources": [
+        {
+          "label": "Martin Paul Eve, study of Pynchon’s openings",
+          "url": "https://eve.gd/2024/06/05/begin-at-the-beginning-the-king-said-very-gravely-serious-openings-and-subversive-epigraphs-in-the-novels-of-thomas-pynchon/"
+        },
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143112563"
+        }
+      ]
+    }
+  },
+  "Inherent Vice (Thomas Pynchon)": {
+    "synopsis": "Private investigator Doc Sportello’s former girlfriend Shasta turns up with a story about a wealthy developer and a possible plot against him. Doc’s investigation wanders through beachfront life, real-estate interests, police attention, and the uncertain boundaries of a mysterious organisation. His professional curiosity is inseparable from his difficulty letting the past go.",
+    "quote": {
+      "text": "She came along the alley and up the back steps the way she always used to.",
+      "attribution": "Thomas Pynchon, Chapter One, opening",
+      "source": {
+        "label": "Penguin Random House, published excerpt and book information",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143117568"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The opening adapts the detective’s unexpected-client scene into an encounter with an ex-lover. Doc’s attachment is part of the investigative method—and a source of error—rather than background romance separate from the case.",
+        "source": {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143117568"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2009,
+        "firstPublisher": "Penguin Press",
+        "genreForm": "Detective novel",
+        "language": "English"
+      },
+      "setting": "Los Angeles and the California coast around 1970",
+      "distinctiveForm": "Hazy, funny, melancholy; an accessible entry if the reader tolerates tangled cases.",
+      "themes": [
+        "Property and disappearance",
+        "Memory and desire",
+        "The end of a counterculture"
+      ],
+      "readingNote": "Distinguish what Doc observes, what another character tells him, and what he fills in while stoned or longing for Shasta. The noir plot’s property dealings matter as much as its drugs and comic names.",
+      "quotationKind": "passage",
+      "quotationContext": "Shasta enters by a familiar private route. The case begins with remembered intimacy before it can become professional business.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Detective novel",
+        "Property and disappearance",
+        "Memory and desire",
+        "The end of a counterculture"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143117568"
+        },
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143117568"
+        }
+      ]
+    }
+  },
+  "Bleeding Edge (Thomas Pynchon)": {
+    "synopsis": "Fraud investigator Maxine Tarnow follows suspicious finances into the orbit of a powerful technology entrepreneur. Her work intersects with an online space whose promise of freedom may conceal other uses. Parenting, neighbourhood life, money trails, and digital possibility share a city moving toward an event its inhabitants cannot yet place in their stories.",
+    "quote": {
+      "text": "Cops are in coffee shops dealing with bagel deficiencies.",
+      "attribution": "Thomas Pynchon, Chapter 1, the opening walk to school",
+      "source": {
+        "label": "Penguin Random House, published excerpt and book information",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143125754"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The novel returns to the early internet’s promises from the specific moment of 2001. The dot-com crash, financial opacity, and the city before and after September 11 belong to its historical architecture, rather than a generic contemporary “cyberspace.”",
+        "source": {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143125754"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2013,
+        "firstPublisher": "Penguin Press",
+        "genreForm": "Novel",
+        "language": "English"
+      },
+      "setting": "New York City in 2001, around the dot-com collapse and September 11",
+      "distinctiveForm": "Busy, funny, uneasy; domestic scenes keep interrupting the conspiracy’s scale.",
+      "themes": [
+        "Finance and hidden ownership",
+        "Digital refuge and surveillance",
+        "Parenting and urban memory"
+      ],
+      "readingNote": "Keep Maxine’s financial questions distinct from the seductive idea that all networks hide the same conspiracy. Compare the daily work of parenting with the fantasy of escaping embodiment inside a digital environment.",
+      "quotationKind": "passage",
+      "quotationContext": "A mock-bureaucratic description of breakfast belongs to the ordinary city Maxine navigates with her children, before financial and technological intrigue takes over the foreground.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Novel",
+        "Finance and hidden ownership",
+        "Digital refuge and surveillance",
+        "Parenting and urban memory"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143125754"
+        },
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143125754"
+        }
+      ]
+    }
+  },
+  "Shadow Ticket (Thomas Pynchon)": {
+    "synopsis": "Private eye Hicks McTaggart takes on a missing-person assignment involving a Wisconsin cheese heiress. The job draws the former strikebreaker away from familiar Milwaukee territory toward a Europe thick with rival political operations. Dance, commerce, espionage, and the fading world of Prohibition refuse to remain separate kinds of business.",
+    "quote": {
+      "text": "When trouble comes to town, it usually takes the North Shore Line.",
+      "attribution": "Thomas Pynchon, Chapter 1, opening",
+      "source": {
+        "label": "Penguin Random House, published excerpt and book information",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781594206108"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "publisher-excerpt",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "Published on 7 October 2025, Pynchon’s ninth novel returns to the private-eye form in a different historical crisis. Its 1932 setting brings Prohibition-era Wisconsin into contact with a Europe where fascism and rival intelligence operations are reshaping the possibilities of ordinary work.",
+        "source": {
+          "label": "Penguin Random House, Shadow Ticket publication record",
+          "url": "https://www.penguinrandomhouse.com/books/316427/shadow-ticket-by-thomas-pynchon/9781594206108/"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 2025,
+        "firstPublisher": "Penguin Press",
+        "genreForm": "Historical detective novel",
+        "language": "English"
+      },
+      "setting": "Milwaukee and Europe in 1932",
+      "distinctiveForm": "A historically crowded comic investigation; the local case opens onto European danger.",
+      "themes": [
+        "Work and political violence",
+        "Borders and espionage",
+        "Noir and historical crisis"
+      ],
+      "readingNote": "Notice Hicks’s former work as a strikebreaker when he presents himself as an ordinary hired investigator. Track how the missing-person job changes as it crosses borders, and how employers decide which kinds of violence count as legitimate work.",
+      "quotationKind": "passage",
+      "quotationContext": "A transport route supplies the noir entrance. Trouble is local enough to have a regular service, before the case widens its geography.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Historical detective novel",
+        "Work and political violence",
+        "Borders and espionage",
+        "Noir and historical crisis"
+      ],
+      "sources": [
+        {
+          "label": "Penguin Random House, published excerpt and book information",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781594206108"
+        },
+        {
+          "label": "Penguin Random House, Shadow Ticket publication record",
+          "url": "https://www.penguinrandomhouse.com/books/316427/shadow-ticket-by-thomas-pynchon/9781594206108/"
+        }
+      ]
+    }
+  },
+  "Slow Learner (Thomas Pynchon)": {
+    "synopsis": "Five early stories are framed by Pynchon’s unsparing retrospective introduction. Military routine, parties, scientific metaphors, and young people’s encounters with social power show a writer testing the devices that his novels will enlarge. His later commentary is an additional voice in the collection, sometimes more severe than a reader need be.",
+    "quote": {
+      "text": "get too conceptual, too cute and remote, and your characters die on the page",
+      "attribution": "Thomas Pynchon, Introduction, discussion of “Entropy”; quoted clause",
+      "source": {
+        "label": "Vrij Nederland, 1984 review reproducing Pynchon’s introduction, DBNL archive",
+        "url": "https://www.dbnl.org/tekst/_vri013boek04_01/_vri013boek04_01_0193.php"
+      },
+      "status": "verified",
+      "verification": {
+        "basis": "published-reproduction",
+        "checked": "2026-12-13",
+        "detail": "Checked the identified passage in the linked excerpt or published reproduction; edition-specific pagination is not inferred."
+      }
+    },
+    "notes": [
+      {
+        "label": "Behind the work",
+        "text": "The collection contains “The Small Rain,” “Low-lands,” “Entropy,” “Under the Rose,” and “The Secret Integration.” It is not a complete early-fiction archive: “Mortality and Mercy in Vienna” is not included, and the stories’ dates straddle the publication of V.",
+        "source": {
+          "label": "Penguin Random House, Slow Learner",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780141182580"
+        }
+      }
+    ],
+    "dossier": {
+      "publication": {
+        "firstPublication": 1984,
+        "firstPublisher": "Little, Brown",
+        "genreForm": "Short stories with an autobiographical introduction",
+        "language": "English"
+      },
+      "setting": "Military, suburban, and countercultural settings in early stories from 1959–64",
+      "distinctiveForm": "Short stories plus a candid introduction; useful for studying technique in smaller units.",
+      "themes": [
+        "Apprenticeship and revision",
+        "Ideas and living characters",
+        "Retrospective self-judgment"
+      ],
+      "readingNote": "Read each story before rereading the corresponding self-criticism. Test his judgment against the actual handling of a character or scene; do not assume the mature author’s embarrassment is the only possible assessment.",
+      "quotationKind": "passage",
+      "quotationContext": "This is Pynchon’s nonfiction advice about his own earlier writing, not a line spoken by a fictional character. The warning turns a clever organising concept into a possible threat to human presence.",
+      "quotationStatus": "Verified against the linked published excerpt or reproduction; textual location supplied without inferred pagination.",
+      "suggestedTags": [
+        "Short stories with an autobiographical introduction",
+        "Apprenticeship and revision",
+        "Ideas and living characters",
+        "Retrospective self-judgment"
+      ],
+      "sources": [
+        {
+          "label": "Vrij Nederland, 1984 review reproducing Pynchon’s introduction, DBNL archive",
+          "url": "https://www.dbnl.org/tekst/_vri013boek04_01/_vri013boek04_01_0193.php"
+        },
+        {
+          "label": "Penguin Random House, Slow Learner",
+          "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780141182580"
         }
       ]
     }

@@ -493,10 +493,378 @@
       {"title":"Slaughterhouse-Five","description":"Veteran and optometrist Billy Pilgrim finds that the events of his life arrive out of order. His capture and imprisonment in Germany keep returning among episodes of family life and an apparent encounter with beings who have a different idea of time.","genres":["Literary Fiction","Science Fiction"],"moods":["Dark","Mind-Bending"],"content":{"about":"Veteran and optometrist Billy Pilgrim finds that the events of his life arrive out of order. His capture and imprisonment in Germany keep returning among episodes of family life and an apparent encounter with beings who have a different idea of time.","story_behind":"In Drake, North Dakota, school authorities ordered copies burned in a furnace. Vonnegut wrote to the board chairman in 1973. In a later published exchange he corrected another writer who had treated the incident as though it were an urban legend.","historical_context":"Dresden during the Second World War, postwar America and Tralfamadore","author_bio":"Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable.","atmosphere":"Wry, fragmented, mournful, and strange.","pacing":"Nonlinear, deliberately returning to memories and phrases.","difficulty":"Accessible sentence style; structure and subject matter are complex.","length":"Medium."},"themes":[{"theme":"Trauma and memory","description":"The broken chronology reflects how painful events return unpredictably."},{"theme":"War and fatalism","description":"The novel tests whether fatalistic language helps people bear suffering or excuses it."}]},
       {"title":"Cat’s Cradle","description":"A writer calling himself Jonah sets out to learn what people involved in the atomic bomb were doing when Hiroshima was bombed. His interviews take him toward an improbable island religion, a family that barely understands its father’s legacy and a dangerous invention nobody knows how to take responsibility for.","genres":["Literary Fiction","Science Fiction"],"moods":["Mind-Bending","Dark"],"content":{"about":"A writer calling himself Jonah sets out to learn what people involved in the atomic bomb were doing when Hiroshima was bombed. His interviews take him toward an improbable island religion, a family that barely understands its father’s legacy and a dangerous invention nobody knows how to take responsibility for.","story_behind":"The University of Chicago rejected his original anthropology thesis. It later accepted Cat’s Cradle in fulfillment of the thesis requirement and awarded him a master’s degree in 1971, eight years after the novel appeared.","historical_context":"The United States and the fictional Caribbean island of San Lorenzo","author_bio":"Vonnegut wrote for the Cornell Daily Sun, survived the destruction of Dresden as an American prisoner of war, studied anthropology and worked in public relations at General Electric. He brought the language of factories, advertising and bureaucracies into fiction that refuses to treat the people inside those systems as interchangeable.","atmosphere":"Playful, ironic, and increasingly apocalyptic.","pacing":"Fast, with brief chapters and escalating consequences.","difficulty":"Approachable; its satire carries philosophical questions.","length":"Short to medium."},"themes":[{"theme":"Science and responsibility","description":"The novel asks whether discovery is ethical without regard for its consequences."},{"theme":"Belief and comfort","description":"People invent systems of meaning in response to fear and uncertainty."}]}
     ]},
-    {"author":{"name":"Thomas Pynchon","country":"United States","region":"North America","biography":"Thomas Pynchon is an American novelist whose encyclopedic fiction mixes history, science, paranoia, and comedy.","literary_period":"Postmodern literature","literary_style":"Dense allusion, multiple voices, comic digression, and intricate plots.","influences":"Modernist fiction, popular culture, science, history, and American technological life.","major_themes":"Power, systems, paranoia, technology, history, and the search for meaning.","historical_context":"Pynchon’s novels examine the institutions and technologies that shaped 20th-century American life.","why_they_matter":"His formally ambitious novels expanded the possibilities of postmodern fiction and its treatment of systems and history.","where_to_start":"The Crying of Lot 49 for a shorter introduction; Gravity’s Rainbow for his most expansive work."},"books":[
-      {"title":"Gravity’s Rainbow","description":"In the final months of World War II, a sprawling cast follows rumors and patterns surrounding a rocket and its possible targets.","genres":["Literary Fiction","Historical Fiction"],"moods":["Mind-Bending","Dark"],"content":{"about":"An intricate novel about technology, war, bureaucracy, desire, and the human need to find patterns.","story_behind":"Pynchon structures the novel through recurring images and fragments, asking readers to decide how much coherence the world permits.","historical_context":"Set largely in wartime Europe, it connects the V-2 rocket to the military-industrial systems that shaped the postwar world.","author_bio":"Thomas Pynchon is an American novelist known for complex, historically layered fiction.","atmosphere":"Paranoid, comic, surreal, and densely allusive.","pacing":"Highly episodic, with songs, digressions, and shifting perspectives.","difficulty":"Very challenging; readers often benefit from a guide and permission not to catch every reference.","length":"Very long."},"themes":[{"theme":"Systems and control","description":"The novel questions whether individuals can act freely inside vast bureaucracies and technologies."},{"theme":"Pattern and paranoia","description":"The search for connections can reveal hidden structures or manufacture them."}]},
-      {"title":"The Crying of Lot 49","description":"A California woman is named executor of an estate and begins to suspect that a hidden communications network is everywhere around her.","genres":["Literary Fiction","Mystery"],"moods":["Mind-Bending","Fast-Paced"],"content":{"about":"A compact postmodern mystery about interpretation, communication, and the uncertainty of evidence.","story_behind":"Pynchon turns the idea of an ordinary estate settlement into a puzzle whose clues may be meaningful, coincidental, or both.","historical_context":"Published in 1966, the novel reflects postwar American suburbs, counterculture, and rapidly changing communications systems.","author_bio":"Thomas Pynchon is an American novelist whose work blends satire, history, and complex systems.","atmosphere":"Wry, suspenseful, eccentric, and unsettled.","pacing":"Brisk, following a trail of clues and possible connections.","difficulty":"Moderate to challenging; ambiguity is central to the reading experience.","length":"Short."},"themes":[{"theme":"Interpretation","description":"The book asks how readers distinguish evidence from coincidence."},{"theme":"Communication and isolation","description":"Messages can connect people while deepening uncertainty about who is speaking."}]}
-    ]},
+    {
+      "author": {
+        "name": "Thomas Pynchon",
+        "country": "United States",
+        "region": "North America",
+        "biography": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+        "literary_period": "Postwar and contemporary American literature; a central figure in literary postmodernism.",
+        "literary_style": "Encyclopedic digression, historical pastiche, technical vocabularies, songs, slapstick, paranoia, and sudden emotional plainness. Genres collide without allowing any one of them to explain the whole world.",
+        "influences": "Modernist fiction, adventure and detective genres, popular music and film, mathematics, engineering, military systems, and the political histories embedded in technologies.",
+        "major_themes": "Power and hidden ownership; Paranoia and interpretation; Technology and desire; Lost possibilities; Friendship inside systems",
+        "historical_context": "From colonial surveying to the dot-com era, his novels investigate how apparently impersonal arrangements are made: who profits, who supplies the labour, and whose experience disappears into the official account.",
+        "why_they_matter": "Pynchon helped make the large, unruly novel a way to think about institutions and interconnected histories. His comedy can expose the impersonality of a system while making room for people who cannot command it.",
+        "where_to_start": "Inherent Vice for a comic, melancholy detective story; The Crying of Lot 49 for a shorter but tightly ambiguous introduction. Vineland foregrounds family and countercultural memory. Choose Mason & Dixon for historical language and friendship, or Gravity’s Rainbow for the most demanding immersion in war and systems."
+      },
+      "books": [
+        {
+          "title": "Gravity’s Rainbow",
+          "description": "A pattern apparently links Tyrone Slothrop’s sexual encounters to the places where rockets strike London. Investigators, military organisations, corporations, and a growing cast pursue explanations with incompatible motives. As the war’s borders give way, the search expands into the systems that manufacture weapons, desires, and the stories people tell about cause and effect.",
+          "genres": [
+            "Literary Fiction",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "A pattern apparently links Tyrone Slothrop’s sexual encounters to the places where rockets strike London. Investigators, military organisations, corporations, and a growing cast pursue explanations with incompatible motives. As the war’s borders give way, the search expands into the systems that manufacture weapons, desires, and the stories people tell about cause and effect.",
+            "story_behind": "Gravity’s Rainbow shared the 1974 National Book Award for fiction with Isaac Bashevis Singer’s A Crown of Feathers and Other Stories. The award brought an exceptionally difficult, sexually explicit, formally unruly novel into the centre of American literary recognition.",
+            "historical_context": "Wartime and postwar Europe, with global digressions",
+            "author_bio": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+            "atmosphere": "Enormous, obscene, comic, and demanding.",
+            "pacing": "rapidly shifting episodes resist a single explanatory key.",
+            "difficulty": "Challenging: dense allusion, multiple strands, and changes of register.",
+            "length": "Long; edition length varies."
+          },
+          "themes": [
+            {
+              "theme": "Technology and control",
+              "description": "Rocket programmes connect scientific work with military and corporate ambitions."
+            },
+            {
+              "theme": "Conditioning and desire",
+              "description": "Attempts to explain desire as conditioning threaten the idea of a private self."
+            },
+            {
+              "theme": "Paranoia and causation",
+              "description": "Finding connections can expose a system or reproduce its demand for total explanation."
+            }
+          ]
+        },
+        {
+          "title": "The Crying of Lot 49",
+          "description": "Oedipa Maas is named executor of a former lover’s estate. What looks like an administrative chore draws her through property holdings, stamp collecting, theatrical history, and signs of a possible underground communications system. Her problem is not a shortage of clues but uncertainty about what would make them count as evidence.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "Oedipa Maas is named executor of a former lover’s estate. What looks like an administrative chore draws her through property holdings, stamp collecting, theatrical history, and signs of a possible underground communications system. Her problem is not a shortage of clues but uncertainty about what would make them count as evidence.",
+            "story_behind": "Estate administration supplies the novel’s investigative machinery: documents and objects that should settle ownership instead produce new questions about circulation, secrecy, and exclusion. The title uses the auction sense of “crying,” announcing a lot for sale.",
+            "historical_context": "Southern California in the 1960s",
+            "author_bio": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+            "atmosphere": "Short, brisk, disorienting.",
+            "pacing": "each apparent clue changes the scale of the inquiry.",
+            "difficulty": "Moderate to challenging: the prose is approachable, but evidence and explanations remain unstable.",
+            "length": "Short; edition length varies."
+          },
+          "themes": [
+            {
+              "theme": "Evidence and interpretation",
+              "description": "Oedipa must decide what would distinguish a pattern from a story she has supplied."
+            },
+            {
+              "theme": "Communication and isolation",
+              "description": "Alternative channels suggest both fellowship and the depth of social isolation."
+            },
+            {
+              "theme": "Property and hidden networks",
+              "description": "An estate’s objects and holdings become traces of possible relationships outside official systems."
+            }
+          ]
+        },
+        {
+          "title": "V.",
+          "description": "Benny Profane drifts through jobs, parties, and friendships with a practiced resistance to purpose. Herbert Stencil, by contrast, is consumed by the search for a mysterious V. Their different relations to meaning connect an unruly present with episodes of colonial and European history, where a clue may also be someone’s invention.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "Benny Profane drifts through jobs, parties, and friendships with a practiced resistance to purpose. Herbert Stencil, by contrast, is consumed by the search for a mysterious V. Their different relations to meaning connect an unruly present with episodes of colonial and European history, where a clue may also be someone’s invention.",
+            "story_behind": "The debut already sets two reading habits against each other: drifting through experience and forcing it into a pattern. Its colonial episodes give the problem political stakes, since turning people into objects is also an operation of empire.",
+            "historical_context": "1950s Norfolk and New York, intercut with earlier imperial histories",
+            "author_bio": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+            "atmosphere": "Expansive and uneven by design.",
+            "pacing": "comic present-day scenes alternate with historical reconstructions.",
+            "difficulty": "Challenging: dense allusion, multiple strands, and changes of register.",
+            "length": "Long; edition length varies."
+          },
+          "themes": [
+            {
+              "theme": "Animate and inanimate",
+              "description": "The boundary between person and object is repeatedly made unstable."
+            },
+            {
+              "theme": "Empire and objectification",
+              "description": "Colonial episodes connect the appetite for control with the reduction of people to instruments."
+            },
+            {
+              "theme": "Drift and obsession",
+              "description": "Profane’s drifting and Stencil’s searching offer rival ways of inhabiting uncertainty."
+            }
+          ]
+        },
+        {
+          "title": "Vineland",
+          "description": "Zoyd Wheeler and his daughter Prairie live with the consequences of Frenesi’s absence and the state’s continuing interest in their family. Prairie’s effort to understand her mother opens onto radical filmmaking, compromised loyalties, and the survival of countercultural communities. Television, policing, and family memory compete to explain what the past has become.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "Zoyd Wheeler and his daughter Prairie live with the consequences of Frenesi’s absence and the state’s continuing interest in their family. Prairie’s effort to understand her mother opens onto radical filmmaking, compromised loyalties, and the survival of countercultural communities. Television, policing, and family memory compete to explain what the past has become.",
+            "story_behind": "The novel’s 1984 present places the counterculture under the pressure of the Reagan era. Its mixture of family history, television, policing, and absurd adventure prevents a simple opposition between heroic rebellion and a monolithic state.",
+            "historical_context": "Northern California in 1984, looking back to the 1960s",
+            "author_bio": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+            "atmosphere": "Warm, antic, politically bruised.",
+            "pacing": "family investigation connects elaborate digressions.",
+            "difficulty": "Moderate to challenging: the prose is approachable, but evidence and explanations remain unstable.",
+            "length": "Long; edition length varies."
+          },
+          "themes": [
+            {
+              "theme": "Counterculture and repression",
+              "description": "State power outlasts the movements and alliances it helped disrupt."
+            },
+            {
+              "theme": "Parents and inherited history",
+              "description": "Prairie receives versions of a past she did not experience herself."
+            },
+            {
+              "theme": "Television and memory",
+              "description": "Images offer evidence, entertainment, and opportunities to remake memory."
+            }
+          ]
+        },
+        {
+          "title": "Mason & Dixon",
+          "description": "Charles Mason and Jeremiah Dixon travel to observe the heavens and measure the earth, eventually taking on the boundary survey that will bear their names. A clergyman’s telling lets scientific labour mingle with gossip, grief, marvels, and colonial violence. Their working friendship becomes a way to examine the human consequences of drawing a line.",
+          "genres": [
+            "Literary Fiction",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "Charles Mason and Jeremiah Dixon travel to observe the heavens and measure the earth, eventually taking on the boundary survey that will bear their names. A clergyman’s telling lets scientific labour mingle with gossip, grief, marvels, and colonial violence. Their working friendship becomes a way to examine the human consequences of drawing a line.",
+            "story_behind": "Pynchon pairs documented surveyors with an exuberantly invented telling. The Macmillan reading guide situates their work within scientific observation and colonial expansion; the novel’s marvels should not be used as biographical evidence about the historical men.",
+            "historical_context": "Eighteenth-century surveying journeys, framed by a family gathering in Philadelphia",
+            "author_bio": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+            "atmosphere": "Long, tender, digressive, linguistically demanding.",
+            "pacing": "tales nest inside a family performance.",
+            "difficulty": "Challenging: dense allusion, multiple strands, and changes of register.",
+            "length": "Long; edition length varies."
+          },
+          "themes": [
+            {
+              "theme": "Mapping and power",
+              "description": "A measured boundary is also a political intervention in inhabited land."
+            },
+            {
+              "theme": "Friendship and grief",
+              "description": "The surveyors’ working relationship accommodates losses that their measurements cannot resolve."
+            },
+            {
+              "theme": "Science and colonialism",
+              "description": "Scientific travel takes place inside unequal colonial arrangements."
+            }
+          ]
+        },
+        {
+          "title": "Against the Day",
+          "description": "The Chums of Chance travel aboard their airship while the Traverse family is drawn into labour conflict, vengeance, and the movements of industrial capital. Other routes lead through mathematics, espionage, and disputed realities. Adventure genres offer ways into a world whose possible futures are narrowing under gathering political violence.",
+          "genres": [
+            "Literary Fiction",
+            "Historical Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "The Chums of Chance travel aboard their airship while the Traverse family is drawn into labour conflict, vengeance, and the movements of industrial capital. Other routes lead through mathematics, espionage, and disputed realities. Adventure genres offer ways into a world whose possible futures are narrowing under gathering political violence.",
+            "story_behind": "The publisher locates the novel between the Chicago World’s Fair and the catastrophe of the First World War. Mathematics and optical doubling are part of its storytelling equipment, not decorative proof that every mystery has a single technical solution.",
+            "historical_context": "From the 1893 Chicago World’s Fair toward the First World War, across several continents",
+            "author_bio": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+            "atmosphere": "Very long and exuberant.",
+            "pacing": "intersecting adventures change genres and scales.",
+            "difficulty": "Challenging: dense allusion, multiple strands, and changes of register.",
+            "length": "Long; edition length varies."
+          },
+          "themes": [
+            {
+              "theme": "Labour and capital",
+              "description": "Industrial expansion depends on struggles over who controls work and its rewards."
+            },
+            {
+              "theme": "Alternative possibilities",
+              "description": "Doubling and speculative travel let the narrative imagine paths history did not take."
+            },
+            {
+              "theme": "Violence and modernity",
+              "description": "Adventure is shadowed by the approaching destruction of the First World War."
+            }
+          ]
+        },
+        {
+          "title": "Inherent Vice",
+          "description": "Private investigator Doc Sportello’s former girlfriend Shasta turns up with a story about a wealthy developer and a possible plot against him. Doc’s investigation wanders through beachfront life, real-estate interests, police attention, and the uncertain boundaries of a mysterious organisation. His professional curiosity is inseparable from his difficulty letting the past go.",
+          "genres": [
+            "Literary Fiction",
+            "Mystery"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "Private investigator Doc Sportello’s former girlfriend Shasta turns up with a story about a wealthy developer and a possible plot against him. Doc’s investigation wanders through beachfront life, real-estate interests, police attention, and the uncertain boundaries of a mysterious organisation. His professional curiosity is inseparable from his difficulty letting the past go.",
+            "story_behind": "The opening adapts the detective’s unexpected-client scene into an encounter with an ex-lover. Doc’s attachment is part of the investigative method—and a source of error—rather than background romance separate from the case.",
+            "historical_context": "Los Angeles and the California coast around 1970",
+            "author_bio": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+            "atmosphere": "Hazy, funny, melancholy.",
+            "pacing": "an accessible entry if the reader tolerates tangled cases.",
+            "difficulty": "Moderate to challenging: the prose is approachable, but evidence and explanations remain unstable.",
+            "length": "Medium; edition length varies."
+          },
+          "themes": [
+            {
+              "theme": "Property and disappearance",
+              "description": "Real estate and disappearance make the detective’s case a struggle over control of place."
+            },
+            {
+              "theme": "Memory and desire",
+              "description": "Shasta’s return makes evidence difficult to disentangle from Doc’s longing."
+            },
+            {
+              "theme": "The end of a counterculture",
+              "description": "The counterculture’s spaces are vulnerable to commercial and institutional absorption."
+            }
+          ]
+        },
+        {
+          "title": "Bleeding Edge",
+          "description": "Fraud investigator Maxine Tarnow follows suspicious finances into the orbit of a powerful technology entrepreneur. Her work intersects with an online space whose promise of freedom may conceal other uses. Parenting, neighbourhood life, money trails, and digital possibility share a city moving toward an event its inhabitants cannot yet place in their stories.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "Fraud investigator Maxine Tarnow follows suspicious finances into the orbit of a powerful technology entrepreneur. Her work intersects with an online space whose promise of freedom may conceal other uses. Parenting, neighbourhood life, money trails, and digital possibility share a city moving toward an event its inhabitants cannot yet place in their stories.",
+            "story_behind": "The novel returns to the early internet’s promises from the specific moment of 2001. The dot-com crash, financial opacity, and the city before and after September 11 belong to its historical architecture, rather than a generic contemporary “cyberspace.”",
+            "historical_context": "New York City in 2001, around the dot-com collapse and September 11",
+            "author_bio": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+            "atmosphere": "Busy, funny, uneasy.",
+            "pacing": "domestic scenes keep interrupting the conspiracy’s scale.",
+            "difficulty": "Moderate to challenging: the prose is approachable, but evidence and explanations remain unstable.",
+            "length": "Long; edition length varies."
+          },
+          "themes": [
+            {
+              "theme": "Finance and hidden ownership",
+              "description": "Financial trails ask who owns the apparent freedom of a technological enterprise."
+            },
+            {
+              "theme": "Digital refuge and surveillance",
+              "description": "A virtual retreat may reproduce the systems from which users hope to escape."
+            },
+            {
+              "theme": "Parenting and urban memory",
+              "description": "Maxine’s family routines preserve a lived city beside public catastrophe."
+            }
+          ]
+        },
+        {
+          "title": "Shadow Ticket",
+          "description": "Private eye Hicks McTaggart takes on a missing-person assignment involving a Wisconsin cheese heiress. The job draws the former strikebreaker away from familiar Milwaukee territory toward a Europe thick with rival political operations. Dance, commerce, espionage, and the fading world of Prohibition refuse to remain separate kinds of business.",
+          "genres": [
+            "Literary Fiction",
+            "Mystery"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "Private eye Hicks McTaggart takes on a missing-person assignment involving a Wisconsin cheese heiress. The job draws the former strikebreaker away from familiar Milwaukee territory toward a Europe thick with rival political operations. Dance, commerce, espionage, and the fading world of Prohibition refuse to remain separate kinds of business.",
+            "story_behind": "Published on 7 October 2025, Pynchon’s ninth novel returns to the private-eye form in a different historical crisis. Its 1932 setting brings Prohibition-era Wisconsin into contact with a Europe where fascism and rival intelligence operations are reshaping the possibilities of ordinary work.",
+            "historical_context": "Milwaukee and Europe in 1932",
+            "author_bio": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+            "atmosphere": "A historically crowded comic investigation.",
+            "pacing": "the local case opens onto European danger.",
+            "difficulty": "Moderate to challenging: the prose is approachable, but evidence and explanations remain unstable.",
+            "length": "Medium; edition length varies."
+          },
+          "themes": [
+            {
+              "theme": "Work and political violence",
+              "description": "Hicks’s work history complicates the claim that an investigator is a neutral hired hand."
+            },
+            {
+              "theme": "Borders and espionage",
+              "description": "Crossing borders brings private employment into contact with political operations."
+            },
+            {
+              "theme": "Noir and historical crisis",
+              "description": "Noir’s familiar job acquires the specific dangers of Europe in 1932."
+            }
+          ]
+        },
+        {
+          "title": "Slow Learner",
+          "description": "Five early stories are framed by Pynchon’s unsparing retrospective introduction. Military routine, parties, scientific metaphors, and young people’s encounters with social power show a writer testing the devices that his novels will enlarge. His later commentary is an additional voice in the collection, sometimes more severe than a reader need be.",
+          "genres": [
+            "Literary Fiction"
+          ],
+          "moods": [
+            "Mind-Bending",
+            "Dark"
+          ],
+          "content": {
+            "about": "Five early stories are framed by Pynchon’s unsparing retrospective introduction. Military routine, parties, scientific metaphors, and young people’s encounters with social power show a writer testing the devices that his novels will enlarge. His later commentary is an additional voice in the collection, sometimes more severe than a reader need be.",
+            "story_behind": "The collection contains “The Small Rain,” “Low-lands,” “Entropy,” “Under the Rose,” and “The Secret Integration.” It is not a complete early-fiction archive: “Mortality and Mercy in Vienna” is not included, and the stories’ dates straddle the publication of V.",
+            "historical_context": "Military, suburban, and countercultural settings in early stories from 1959–64",
+            "author_bio": "Thomas Pynchon makes the modern world look at once over-organised and desperately hard to understand. His characters encounter rocket programmes, real-estate empires, colonial surveys, financial networks, and the suspicion that someone else knows how everything connects. But the systems never quite consume the people: friendship, grief, bad jokes, ridiculous songs, and tenderness keep interrupting the machinery. The difficulty is often a demand to hold incompatible scales of experience in view.",
+            "atmosphere": "Short stories plus a candid introduction.",
+            "pacing": "useful for studying technique in smaller units.",
+            "difficulty": "Moderate to challenging: the prose is approachable, but evidence and explanations remain unstable.",
+            "length": "Short; edition length varies."
+          },
+          "themes": [
+            {
+              "theme": "Apprenticeship and revision",
+              "description": "The introduction puts early work in conversation with the author’s later standards."
+            },
+            {
+              "theme": "Ideas and living characters",
+              "description": "A powerful concept can overwhelm the people a story needs to animate."
+            },
+            {
+              "theme": "Retrospective self-judgment",
+              "description": "Self-criticism is evidence of a writer’s development, not a final instruction to the reader."
+            }
+          ]
+        }
+      ]
+    },
     {"author":{"name":"Don DeLillo","country":"United States","region":"North America","biography":"Don DeLillo grew up in the Bronx, studied at Fordham and worked as an advertising copywriter. Beginning with Americana in 1971, his novels have listened closely to how people speak after a lifetime of movies, advertising, radio and television.","literary_period":"Late 20th-century American literature","literary_style":"Deadpan dialogue, sudden changes in register, lists with a pronounced rhythm, and scenes that move between an individual observer and a crowd.","influences":"The speech of the Bronx, contemporary film and jazz, and the work of writers he encountered young, including Joyce and Faulkner.","major_themes":"Media, technology, death, memory, consumerism, and collective anxiety.","historical_context":"His fiction moves from the public broadcasts of the early Cold War through the spread of television, consumer advertising and privately recorded images.","why_they_matter":"He makes public events legible at the scale of a person listening. A child at the radio, a professor in the supermarket or a teenager at the ballpark can register details that never reach an official account.","where_to_start":"Start with White Noise for family dialogue and comic dread. Read Underworld for a longer encounter with the Bronx, the Cold War and the lives of things people keep or discard."},"books":[
       {"title":"White Noise","description":"Jack Gladney has made a career teaching Hitler studies at a small American college. Even a conversation with his son about whether it is raining can turn into a dispute about evidence. When a chemical spill forces Jack, his wife Babette and their children to evacuate, deciding whose account to trust becomes urgent.","genres":["Literary Fiction"],"moods":["Dark","Mind-Bending"],"content":{"about":"A comic novel about consumer culture, information, technology, and the fear of death.","story_behind":"The working title Panasonic survives in DeLillo’s papers. The published novel won the 1985 National Book Award for Fiction.","historical_context":"Published in 1985, the novel reflects the rise of television culture and growing public concern about environmental hazards.","author_bio":"Don DeLillo is an American novelist and playwright.","atmosphere":"Bright shelves and overlapping voices give ordinary rooms a bustle that can turn frighteningly impersonal.","pacing":"Brief domestic and campus scenes gather pace as an evacuation tests the family’s reliance on radio bulletins.","difficulty":"Moderate; its ideas are layered but the scenes are clear.","length":"Medium."},"themes":[{"theme":"Media and reality","description":"The novel examines how repeated images and phrases shape what people believe."},{"theme":"Fear of death","description":"Characters seek knowledge and comfort while trying to avoid confronting mortality."}]},
       {"title":"Underworld","description":"In 1951 a Bronx teenager slips into the Polo Grounds for a Giants–Dodgers playoff. A home-run ball leaves the field and acquires a history no official scorecard could record. Decades later, waste executive Nick Shay visits artist Klara Sax in the desert. Their shared past gradually brings a much larger Cold War America into view.","genres":["Literary Fiction","Historical Fiction"],"moods":["Mind-Bending","Emotional"],"content":{"about":"A panoramic novel about memory, waste, art, public history, and the private lives that move beneath official narratives.","story_behind":"A 1951 newspaper put the Giants’ pennant and a Soviet atomic test side by side. DeLillo found the pairing while researching the game, and the opening appeared in Harper’s in 1992.","historical_context":"The story spans the Cold War and late 20th century, linking public events to ordinary lives.","author_bio":"Don DeLillo is an American novelist whose work explores media and contemporary history.","atmosphere":"Exuberant in the crowded ballpark, expansive and uneasy in the desert, intimate on the streets of the Bronx.","pacing":"A long opening played almost minute by minute gives way to a jump across decades. Section dates and recurring objects help readers follow the returns to the past.","difficulty":"Moderate to challenging because of its length and historical layering.","length":"Very long."},"themes":[{"theme":"Public memory","description":"A famous event becomes a container for changing personal and national memories."},{"theme":"Waste and value","description":"Discarded objects and hidden histories challenge what society chooses to preserve."}]},

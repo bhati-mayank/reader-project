@@ -8,13 +8,13 @@ Updated 13 December 2026 from a fresh in-memory seed of the current source files
 
 | Area | Coverage | Remaining |
 | --- | ---: | ---: |
-| Specific seed descriptions | 799 / 799 phase entries | 0 generic |
-| Book synopsis records | 812 / 812 seeded entries | 0 missing |
-| Sourced book quotations | 395 / 812 seeded entries | 417 missing |
+| Specific seed descriptions | 819 / 819 phase entries | 0 generic |
+| Book synopsis records | 832 / 832 seeded entries | 0 missing |
+| Sourced book quotations | 415 / 832 seeded entries | 417 missing |
 | Supplemental author profiles | 443 / 443 seeded authors | 0 missing |
-| North American sourced quotations | 223 / 223 seeded entries | 0 missing |
+| North American sourced quotations | 243 / 243 seeded entries | 0 missing |
 
-The eight phase files contain 799 entries, 776 distinct titles, and 436 authors. A fresh seed contains 812 books, 789 distinct titles, and 443 authors. North America has 223 books by 38 authors. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations. No North American entries remain marked `quote.status: "attributed"`. This batch checked the 21 source-link gaps and 31 previously attributed passages; it does not imply a fresh primary-edition collation of all 223 entries. Published critical reproductions are explicitly identified as such, with edition-dependent page caveats where needed. Earlier batch counts below are historical snapshots.
+The eight phase files contain 819 entries, 795 distinct titles, and 436 authors. A fresh seed contains 832 books, 808 distinct titles, and 443 authors. North America has 243 books by 38 authors. Some titles occur under more than one author or in more than one phase; keep those works distinct when checking their notes and quotations. No North American entries remain marked `quote.status: "attributed"`. The prior batch checked 21 source-link gaps and 31 previously attributed passages; this batch supplies 25 checked Morrison and Pynchon passages, including all 20 new entries. This does not imply a fresh primary-edition collation of every regional entry. Published critical reproductions are explicitly identified as such, with edition-dependent page caveats where needed. Earlier batch counts below are historical snapshots.
 
 ## Completed batches
 
@@ -903,6 +903,14 @@ The eight phase files contain 799 entries, 776 distinct titles, and 436 authors.
 - Removed stale dossier instructions claiming live quotations were absent, and consolidated repeated notes about the physical construction of Float and Antigonick. Shortened the fictional song excerpt from Jason’s Quest to its first line and retained translator credit for Laurence’s Somali lyric.
 - A fresh in-memory server returned the exact source notes for all 52 refreshed book pages. Schema, recommendation, and all six account/session tests passed with isolated databases; coverage is now 223/223 source-linked North American quotations. No accounts, preferences, or reading history were used or changed.
 - Browser automation timed out during the attempted fresh visual check. The quote template and interaction code are unchanged, and API/template checks passed. Prior hover, keyboard, and tap checks remain recorded in the earlier batch; this batch does not claim a new browser interaction pass.
+
+### User-supplied dossiers — Toni Morrison and Thomas Pynchon, 13 December 2026
+
+- Expanded Morrison to fifteen detailed selections: all eleven novels, Recitatif, Playing in the Dark, The Origin of Others, and The Source of Self-Regard. Expanded Pynchon to all nine novels through the published 2025 Shadow Ticket, plus Slow Learner. Twenty books are new runtime entries; the original three Morrison and two Pynchon selections retain their leading positions.
+- Rebuilt both author profiles with literary analysis, reading routes, a cross-book view, and fifteen individually sourced anecdotes. Morrison’s stories include her remembered childhood fire, family colourism, dawn writing, editing Angela Davis, relationships, archival recovery, and the Bench by the Road project. Pynchon’s include the unfinished college musical, attributed Boeing articles, Irwin Corey’s awards appearance, the Pulitzer decision, a refused medal, his defence of Homer Simpson, the denied Tinasky attribution, and the Huntington archive.
+- Supplied twenty-five short source-checked passages, each with author, textual location, source, and context. Distinguished publisher excerpts from published reproductions and Pynchon’s nonfiction introduction from fictional dialogue. Used author-qualified keys where needed, including Love and Home, and verified through the actual editorial lookup helper.
+- Replaced thin or spoiler-revealing notes with book-specific synopses, reading notes, themes, and publication contexts. Corrected the dossier’s Sula/NBCC claim: Song of Solomon won the 1977 fiction award. Distinguished Recitatif’s 1983 story from the 2022 standalone edition; dated Paradise’s US release to January 1998; removed the false posthumous framing of The Source of Self-Regard. Gravity’s Rainbow shared the 1974 National Book Award, rather than merely being a 1973 finalist. Slow Learner contains five stories and does not include Mortality and Mercy in Vienna.
+- A fresh in-memory server returned the exact editorial notes for all twenty-five book pages and the complete author lists: fifteen Morrison books and ten Pynchon books. Verified source links on all fifteen anecdotes, quote lengths and sources, author-qualified lookup, and preservation of unrelated JSON records and catalog groups. Database, recommendation, and all six account/session tests passed using isolated databases. The quote interaction template is unchanged; this batch does not claim a new browser interaction pass. No personal accounts, preferences, or reading history were used.
 
 ## Editorial rules
 
