@@ -26,7 +26,7 @@ async function evaluate(expression) {
   return result.result?.value;
 }
 async function until(expression) {
-  for (let i = 0; i < 50; i++) { if (await evaluate(expression)) return; await sleep(100); }
+  for (let i = 0; i < 100; i++) { if (await evaluate(expression)) return; await sleep(100); }
   throw Error('Timed out waiting for ' + expression);
 }
 async function navigate(route) {
@@ -61,6 +61,8 @@ async function main() {
   const salt = 'browser-fixture-salt', password = 'browser fixture password';
   db.prepare("INSERT INTO users (email, password_hash, email_verified_at) VALUES (?, ?, datetime('now'))")
     .run('browser@example.com', `scrypt$${salt}$${scryptSync(password,salt,64).toString('hex')}`);
+  db.prepare("INSERT INTO users (email, password_hash, email_verified_at) VALUES (?, ?, datetime('now'))")
+    .run('browser-two@example.com', `scrypt$${salt}$${scryptSync(password,salt,64).toString('hex')}`);
   const bookId = db.prepare('SELECT id FROM books ORDER BY id LIMIT 1').get().id;
   db.close();
   chrome = spawn(chromePath, ['--headless=new','--disable-gpu','--no-sandbox','--no-first-run','--disable-extensions',
@@ -81,14 +83,49 @@ async function main() {
   await navigate('/reading');
   await until('document.querySelector("[data-checkpoint-list]")?.textContent.includes("Log in")');
   assert((await evaluate('document.querySelector("[data-checkpoint-list]").textContent')).includes('Log in'));
+  assert((await evaluate('document.querySelector("[data-checkpoint-list] a[href^=" + "\'/login?next=\'" + "]")?.getAttribute("href")')).includes('%2Freading'));
+  for (const width of [360,390,768,1280,1920]) await widthCheck(width);
   await navigate(`/book/${bookId}`);
   await until('document.querySelector("[data-checkpoint-book]")?.textContent.includes("Log in")');
   console.log('Signed-out state: sign-in invitation shown');
-  const login = await evaluate(`fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:'browser@example.com',password:${JSON.stringify(password)}})}).then(r=>r.status)`);
-  assert.equal(login, 200);
+  await navigate('/');
+  await until('document.querySelector(".reader-feature-grid")?.textContent.includes("Reading checkpoints")');
+  assert((await evaluate('document.querySelector(".reader-feature-grid").textContent')).includes('Recommendations for you'));
+  assert.equal(await evaluate('document.querySelector("#feature-recommend-login").getAttribute("href")'), '/login?next=%2F%23app');
+  assert.equal(await evaluate('!!document.querySelector(".rec-picks")'), false, 'private recommendation choices should not appear to visitors');
+  for (const width of [360,390,768,1280,1920]) await widthCheck(width);
+  await navigate('/tbr');
+  await until('document.querySelector("[data-tbr-list]")?.textContent.includes("Log in")');
+  assert((await evaluate('document.querySelector("[data-tbr-list] a[href^=" + "\'/login?next=\'" + "]")?.getAttribute("href")')).includes('%2Ftbr'));
+  await navigate('/reading');
+  await until("document.querySelector('[data-checkpoint-list] a')?.href.includes('/login?next=')");
+  await evaluate("document.querySelector('[data-checkpoint-list] a').focus()");
+  await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',text:'\r',windowsVirtualKeyCode:13});
+  await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden');
+  await evaluate(`(() => {document.querySelector('#login-email').value='browser@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login button').focus();})()`);
+  await evaluate("document.querySelector('#login').requestSubmit()");
+  await until('location.pathname === "/reading" && document.querySelector("[data-checkpoint-list]")?.textContent.includes("No current books")');
+  console.log('Sign-in return: Reading invitation → login → Reading');
+  await navigate('/');
+  await until('document.querySelector("#feature-recommend-login")?.textContent.includes("See your picks")');
+  assert(await evaluate('document.querySelector("#feature-recommend-signup").hidden'));
   await navigate(`/book/${bookId}`);
   await until('document.querySelector("[data-checkpoint-book] form")');
   assert((await evaluate('document.querySelector("[data-checkpoint-book]").textContent')).includes('Start this book'));
+  await until('document.querySelector("[data-tbr-book]")?.textContent.includes("Add to TBR")');
+  await evaluate('document.querySelector("[data-tbr-book]").click()');
+  await until('document.querySelector("[data-tbr-book]")?.textContent.includes("Remove from TBR")');
+  await navigate('/tbr');
+  await until('document.querySelector(".tbr-item")');
+  await evaluate('document.querySelector(".tbr-roll").click()');
+  await until('document.querySelector(".tbr-result")');
+  assert((await evaluate('document.querySelector(".tbr-result").textContent')).includes('It stays on your TBR'));
+  await evaluate('document.querySelector(".tbr-item [data-tbr-book]").click()');
+  await until('document.querySelector("[data-tbr-list]")?.textContent.includes("No books saved yet")');
+  await navigate(`/book/${bookId}`);
+  await until('document.querySelector("[data-checkpoint-book] form")');
+  console.log('TBR journey: save → Roll → remove passed');
   await widthCheck(390); await widthCheck(1280);
   await evaluate('document.querySelector("#reading-checkpoint").scrollIntoView({behavior:"instant"})');
   await capture('book-1280');
@@ -169,7 +206,7 @@ async function main() {
   await capture('recommendation-390');
   const beforeSkip = await evaluate('document.querySelector(".rec-picks button[aria-pressed=true]").dataset.pick');
   await evaluate('document.querySelector("#skip").click()');
-  await until(`document.querySelector(".rec-picks button[aria-pressed=true]")?.dataset.pick !== ${JSON.stringify(beforeSkip)}`);
+  await until(`document.querySelector(".rec-picks button[aria-pressed=true]") && document.querySelector(".rec-picks button[aria-pressed=true]").dataset.pick !== ${JSON.stringify(beforeSkip)}`);
   const beforeDeferral = await evaluate('document.querySelector(".rec-picks button[aria-pressed=true]").dataset.pick');
   await evaluate('document.querySelector("#not-now").click()');
   await until('document.querySelector("#undo-not-now")');
@@ -194,6 +231,53 @@ async function main() {
   await until('document.querySelector(".rec-picks button")');
   assert.equal(await evaluate('document.querySelector("#rec-mood").value'),'','today\'s mood resets after refresh');
   assert(await evaluate('!!document.querySelector("#genres .choice.selected")'),'saved interests reappear after refresh');
+  assert.equal(await evaluate('fetch("/api/logout",{method:"POST"}).then(response=>response.status)'),200);
+  await evaluate('loadRecommendation()');
+  await until('location.pathname === "/login" && document.querySelector("#auth-message")?.textContent.includes("session ended")');
+  assert(await evaluate('document.querySelector("#logout").classList.contains("hidden")'));
+  assert(await evaluate('!document.querySelector("#login-view").hidden'));
+  await evaluate(`(() => {document.querySelector('#login-email').value='browser@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login').requestSubmit();})()`);
+  await until('location.pathname === "/" && document.querySelector(".rec-picks button")');
+  assert.equal(await evaluate('location.hash'), '#app');
+  await navigate(`/book/${bookId}`);
+  await until('document.querySelector("[data-checkpoint-book] form")');
+  await evaluate(`(() => {const f=document.querySelector('[data-checkpoint-book] form');f.elements.positionType.value='chapter';f.elements.positionType.dispatchEvent(new Event('change'));f.elements.positionValue.value='Chapter 7';f.elements.edition.value='My copy';})()`);
+  assert.equal(await evaluate('fetch("/api/logout",{method:"POST"}).then(response=>response.status)'),200);
+  await evaluate('document.querySelector("[data-checkpoint-book] form").requestSubmit()');
+  await until('document.querySelector("[data-checkpoint-book]")?.textContent.includes("review and save your draft") && document.querySelector(".site-nav .nav-actions a")?.textContent === "Log in"');
+  assert.equal(await evaluate('!!document.querySelector("[data-checkpoint-book] form")'), false);
+  assert.equal(await evaluate('document.querySelector("[data-checkpoint-book]").textContent.includes("Chapter 7")'),false);
+  assert((await evaluate('document.querySelector("[data-checkpoint-book] a").getAttribute("href")')).includes(encodeURIComponent(`/book/${bookId}`)));
+  await evaluate('document.querySelector("[data-checkpoint-book] a").click()');
+  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden');
+  await evaluate(`(() => {document.querySelector('#login-email').value='browser@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login').requestSubmit();})()`);
+  await until('location.pathname.startsWith("/book/") && document.querySelector(".checkpoint-status")?.textContent.includes("unsaved place was restored")');
+  assert.equal(await evaluate('document.querySelector("[data-checkpoint-book] form").elements.positionValue.value'),'Chapter 7');
+  assert.equal(await evaluate('document.querySelector("[data-checkpoint-book] form").elements.edition.value'),'My copy');
+  assert.equal(await evaluate(`fetch('/api/reading/${bookId}').then(r=>r.json()).then(data=>data.checkpoint)`),null,'restored draft must not be saved automatically');
+  await evaluate('(() => {const input=document.querySelector("[data-checkpoint-book] form").elements.positionValue; input.value="Chapter 7 revised"; input.dispatchEvent(new Event("input",{bubbles:true}));})()');
+  await navigate('/reading');
+  await navigate(`/book/${bookId}`);
+  await until('document.querySelector(".checkpoint-status")?.textContent.includes("unsaved place was restored")');
+  assert.equal(await evaluate('document.querySelector("[data-checkpoint-book] form").elements.positionValue.value'),'Chapter 7 revised');
+  await evaluate('document.querySelector("[data-checkpoint-book] form").requestSubmit()');
+  await until('document.querySelector(".checkpoint-status")?.textContent.includes("Checkpoint saved")');
+  assert.equal(await evaluate(`fetch('/api/reading/${bookId}').then(r=>r.json()).then(data=>data.checkpoint.positionValue)`),'Chapter 7 revised');
+  assert.equal(await evaluate(`sessionStorage.getItem('reader_checkpoint_draft_${bookId}')`),null);
+  await evaluate('document.querySelector("[data-checkpoint-book] form").elements.positionValue.value="Chapter 8"');
+  assert.equal(await evaluate('fetch("/api/logout",{method:"POST"}).then(response=>response.status)'),200);
+  await evaluate('document.querySelector("[data-checkpoint-book] form").requestSubmit()');
+  await until('document.querySelector("[data-checkpoint-book]")?.textContent.includes("review and save your draft")');
+  await evaluate('document.querySelector("[data-checkpoint-book] a").click()');
+  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden');
+  await evaluate(`(() => {document.querySelector('#login-email').value='browser-two@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login').requestSubmit();})()`);
+  try { await until('location.pathname.startsWith("/book/") && document.querySelector("[data-checkpoint-book] form")'); }
+  catch (error) { throw Error(error.message + ': ' + JSON.stringify(await evaluate('({path:location.pathname, auth:document.querySelector("#auth-message")?.textContent, checkpoint:document.querySelector("[data-checkpoint-book]")?.textContent, next:sessionStorage.getItem("reader_return_to")})'))); }
+  assert.equal(await evaluate('document.querySelector("[data-checkpoint-book] form").elements.positionValue.value'),'');
+  assert.equal(await evaluate('document.querySelector("[data-checkpoint-book] form").elements.edition.value'),'');
+  assert.equal(await evaluate('document.querySelector(".checkpoint-status")?.textContent.includes("unsaved place")'),false);
+  assert.equal(await evaluate(`fetch('/api/reading/${bookId}').then(r=>r.json()).then(data=>data.checkpoint)`),null);
+  console.log('Expired checkpoint draft: same-account restore, review and save; other-account isolation passed');
   console.log('Recommendation journey: cold start → interests → today filters → skip → not now/undo → dislike passed');
 }
 main().catch(error => { console.error(error); process.exitCode = 1; }).finally(async () => {

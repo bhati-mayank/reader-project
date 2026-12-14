@@ -40,7 +40,19 @@ npm run test:recommend
 6. Open its details.
 7. Give it 👍 or 👎 and optionally explain why.
 8. Get another recommendation and see the ranking adapt.
-9. Use Skip to move past a book without changing preference scores.
+9. Use **Another book** to move past a book without changing preference scores.
+
+## Reader journeys
+
+Visitors can browse the public catalog and see explanations of personal recommendations, reading checkpoints, and TBR without seeing an account's data. Feature links carry the intended destination through login. Creating an email/password account requires email verification before the first login; after verification, sign in to return to the feature. Google and phone sign-in are available only when configured.
+
+Saved interests and recommendation feedback belong to the account. Today's mood and reading effort are temporary filters. **Another book** skips a title for the current session; **Not now** hides it for 30 days and can be undone or restored from the hidden-books list. Once every available title has been rated or deferred, Reader cannot produce another pick until a deferral is restored or expires. The public catalog remains available.
+
+Reading checkpoints are separate from TBR. From a book page, start reading without a position or edition, or save a chapter, page, or named section. The Reading page links back to each book to resume, edit, or clear the checkpoint. Reader records the place but does not provide book text or an edition-specific reading link.
+
+Run `node --test test/reading.test.js test/recommendation-api.test.js` for account-isolation and persistence checks. If local Chrome is installed, `node test/reading-browser.cjs` exercises the signed-out and signed-in journeys, keyboard actions, failed requests, and 360, 390, 768, 1280, and 1920 px layouts.
+
+The browser check passed in local headless Chrome and Edge with simulated accounts. It does not cover a non-Chromium browser engine, physical devices, or real email, Google, and phone delivery. If a session ends during a checkpoint save, Reader keeps the unsaved place in that browser tab for up to 30 minutes. Signing back into the same account and book restores the draft for review; it is never saved automatically. A different account cannot see it. If browser session storage is unavailable, Reader asks the reader to re-enter the place.
 
 ## To-be-read list and Roll
 
@@ -72,7 +84,7 @@ Set `DEV_AUTH_LINKS=true` and leave SMTP credentials blank. Use `APP_URL=http://
 
 Email/password accounts require email verification before their first sign-in. Older accounts keep their passwords and reading data. They can sign in with their existing password to request verification or use **Resend verification email**. Verification links expire after 24 hours. Reset links for verified accounts expire after one hour. Both are single-use. A successful password reset ends existing signed-in sessions.
 
-A fixed `SESSION_SECRET` lets sessions survive an app restart. Reader generates a temporary secret when this value is blank in development.
+A fixed `SESSION_SECRET` lets sessions survive an app restart. When this value is blank in local development, Reader stores a generated secret in its SQLite database so sessions still survive a restart. If the database is replaced, existing sessions end and readers must log in again.
 
 ### Gmail email delivery
 

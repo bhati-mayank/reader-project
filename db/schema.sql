@@ -50,6 +50,11 @@ CREATE TABLE IF NOT EXISTS sessions (
 CREATE INDEX IF NOT EXISTS idx_sessions_expiry
   ON sessions(expires_at);
 
+CREATE TABLE IF NOT EXISTS local_app_settings (
+  name TEXT PRIMARY KEY,
+  value TEXT NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS genres (
 
   id INTEGER PRIMARY KEY AUTOINCREMENT,

@@ -112,8 +112,15 @@ if (IS_PRODUCTION && new URL(process.env.APP_URL).protocol !== "https:") {
   throw new Error("APP_URL must use HTTPS in production.");
 }
 
-const SESSION_SECRET =
-  process.env.SESSION_SECRET || crypto.randomBytes(32).toString("hex");
+function localSessionSecret() {
+  const existing = db.prepare("SELECT value FROM local_app_settings WHERE name = 'session_secret'").get();
+  if (existing) return existing.value;
+  db.prepare("INSERT INTO local_app_settings (name, value) VALUES ('session_secret', ?) ON CONFLICT DO NOTHING")
+    .run(crypto.randomBytes(32).toString('hex'));
+  return db.prepare("SELECT value FROM local_app_settings WHERE name = 'session_secret'").get().value;
+}
+
+const SESSION_SECRET = process.env.SESSION_SECRET || localSessionSecret();
 
 const trustProxy = process.env.TRUST_PROXY;
 if (trustProxy === "true" || (trustProxy && /^\d+$/.test(trustProxy))) {

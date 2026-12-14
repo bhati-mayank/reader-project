@@ -6,12 +6,13 @@
   if (home) home.hidden = location.pathname !== '/';
   const panels = [...document.querySelectorAll('[data-tbr-list]')];
   let lastError = '';
+  const returnPath = () => encodeURIComponent(location.pathname + location.search + location.hash);
   async function request(path, method = 'GET') {
     let response;
     try { response = await fetch(path, { method, credentials: 'same-origin', cache: 'no-store', signal: AbortSignal.timeout(10000) }); }
     catch { throw new Error('Could not reach Reader. Check your connection and try again.'); }
     const data = response.status === 204 ? {} : await response.json().catch(() => ({ error: 'Reader could not complete the request. Please try again.' }));
-    if (!response.ok) { const error = new Error(data.error || 'Please try again.'); error.status = response.status; throw error; }
+    if (!response.ok) { if (response.status === 401) window.dispatchEvent(new Event('reader:session-ended')); const error = new Error(data.error || 'Please try again.'); error.status = response.status; throw error; }
     return data;
   }
   function updateButtons() {
@@ -39,7 +40,7 @@
       panel.innerHTML = `<div class="tbr-heading"><div><h2>${preview ? 'Your TBR' : 'To be read'}</h2><p>${state === 'ready' ? `${books.length} ${books.length === 1 ? 'book' : 'books'} saved for later.` : 'Your personal reading bucket list.'}</p></div><div class="tbr-actions">${preview ? '<a href="/tbr">Open your TBR →</a>' : '<a href="/books">Find books to add →</a>'}<button class="tbr-roll" type="button" ${state !== 'ready' || !books.length || rolling ? 'disabled' : ''}>${rolling ? 'Picking…' : 'Roll a book'}</button></div></div><p class="tbr-status ${lastError ? 'tbr-error' : ''}" role="status">${escape(lastError)}</p>`;
       if (state === 'stale') panel.insertAdjacentHTML('beforeend', '<button class="tbr-retry" type="button">Refresh your saved list</button>');
       if (state === 'loading') panel.insertAdjacentHTML('beforeend', '<p role="status">Loading your TBR…</p><div class="tbr-list" aria-hidden="true">'+Array.from({length:3},()=>'<div class="loading-placeholder"><div></div><p></p></div>').join('')+'</div>');
-      else if (state === 'guest') panel.insertAdjacentHTML('beforeend', '<p><a href="/login">Log in</a> or <a href="/signup">create an account</a> to keep your TBR saved across visits.</p>');
+      else if (state === 'guest') panel.insertAdjacentHTML('beforeend', `<p>Save books you want to read, then Roll to choose one at random. <a href="/login?next=${returnPath()}">Log in</a> or <a href="/signup?next=${returnPath()}">create an account</a> to keep your own list.</p>`);
       else if (state === 'error') panel.insertAdjacentHTML('beforeend', '<p>Your TBR could not be loaded.</p><button class="tbr-retry" type="button">Try again</button>');
       else {
         if (chosen) panel.insertAdjacentHTML('beforeend', `<div class="tbr-result" role="status"><span>Your roll picked</span><h3><a href="/book/${chosen.id}">${escape(chosen.title)}</a></h3><p>by ${escape(chosen.author)}</p><a href="/book/${chosen.id}">Explore this book →</a><p>It stays on your TBR until you remove it. Every saved book has an equal chance; another roll may pick the same one.</p></div>`);
@@ -92,7 +93,7 @@
     event.preventDefault(); event.stopPropagation();
     const id = Number(button.dataset.tbrBook);
     if (pending.size || rolling || state === 'loading') return;
-    if (state === 'guest') { location.assign('/login'); return; }
+    if (state === 'guest') { location.assign('/login?next=' + returnPath()); return; }
     // Keep the action the visible button promised, even if refreshing changes membership.
     const selected = books.some(b => b.id === id);
     if (state === 'error' || state === 'stale') { await load(); if (state !== 'ready') { announce('Your TBR could not be loaded. Please try again.'); return; } }
@@ -109,6 +110,8 @@
     finally { pending.delete(id); updateButtons(); if (panel) ([...panel.querySelectorAll('[data-tbr-book]')].find(control=>control.getClientRects().length) || document.getElementById('tbr-search') || panel.querySelector('a'))?.focus({ preventScroll: true }); }
   });
   new MutationObserver(updateButtons).observe(document.body, { childList: true, subtree: true });
+  window.addEventListener('reader:session-ended', () => { state = 'guest'; books = []; chosen = null; lastError = ''; render(); });
   window.addEventListener('pageshow', event => { if (event.persisted) load(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !pending.size && !rolling) load(); });
   render(); load();
 })();

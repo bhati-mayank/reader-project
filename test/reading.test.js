@@ -22,7 +22,7 @@ test('reading checkpoints are private, editable, separate from TBR and survive r
   async function start() {
     child = spawn(process.execPath, ['server.js'], { cwd: path.join(__dirname, '..'), env: {
       PATH: process.env.PATH, NODE_ENV: 'test', HOST: '127.0.0.1', PORT: String(port), APP_URL: origin,
-      READER_DB_PATH: dbPath, SESSION_SECRET: 'isolated checkpoint test secret, never use in production',
+      READER_DB_PATH: dbPath,
       SMTP_USER: '', SMTP_PASS: '', GOOGLE_CLIENT_ID: '', GOOGLE_CLIENT_SECRET: '', TRUST_PROXY: '',
       TWILIO_ACCOUNT_SID: '', TWILIO_AUTH_TOKEN: '', TWILIO_VERIFY_SERVICE_SID: '' } });
     await new Promise((resolve, reject) => {

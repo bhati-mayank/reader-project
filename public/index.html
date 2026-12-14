@@ -1974,8 +1974,7 @@
 
             <p>
               Discover books you'll want to read, understand the stories you're
-              already reading, explore the lives behind them, and ask Reader
-              anything when you get stuck.
+              already reading, and explore the lives behind their authors.
             </p>
 
             <div class="hero-actions">
@@ -1985,7 +1984,7 @@
             </div>
 
             <div class="hero-note">
-              Discover books. Explore stories. Ask anything.
+              Discover books. Save your place. Come back to your list.
             </div>
           </div>
           <aside class="hero-art" aria-label="A small stack of books, with a note about discovering stories">
@@ -2014,6 +2013,25 @@
           </div>
 
           <div class="reader-feature-grid">
+            <div class="reader-feature-card">
+              <div class="reader-feature-icon" aria-hidden="true">✦</div>
+              <h3>Recommendations for you</h3>
+              <p>Save favorite genres, authors, and moods. Choose a mood and reading effort for today, then react to picks to refine future choices. Your interests and recommendations stay in your account.</p>
+              <a class="reader-feature-link" id="feature-recommend-login" href="/login?next=%2F%23app">Log in for your picks →</a>
+              <a class="reader-feature-link" id="feature-recommend-signup" href="/signup?next=%2F%23app">Create an account →</a>
+            </div>
+            <div class="reader-feature-card">
+              <div class="reader-feature-icon" aria-hidden="true">◈</div>
+              <h3>Reading checkpoints</h3>
+              <p>Mark a book as currently reading, save a page, chapter, or section, and record your edition if you know it. Return to edit or clear your place. Reader saves the position, not the book text.</p>
+              <a class="reader-feature-link" href="/reading">See how checkpoints work →</a>
+            </div>
+            <div class="reader-feature-card">
+              <div class="reader-feature-icon" aria-hidden="true">▣</div>
+              <h3>Saved books and Roll</h3>
+              <p>Keep a private to-be-read list, then Roll to pick one of your saved books at random. Saving a book here does not start a reading checkpoint.</p>
+              <a class="reader-feature-link" href="/tbr">Explore your TBR →</a>
+            </div>
             <div class="reader-feature-card">
               <div class="reader-feature-icon">📚</div>
 
@@ -2435,19 +2453,49 @@
       let presentMoodId = null;
       let readingEffort = "any";
       let lastDeferredId = null;
+      let sessionEnded = false;
+      function safeReturnPath(value) {
+        return typeof value === 'string' && value.startsWith('/') && !value.startsWith('//') && !value.includes('\\') && !/[\r\n]/.test(value) ? value : '/';
+      }
+      function requestedReturnPath() {
+        return safeReturnPath(new URLSearchParams(location.search).get('next') || sessionStorage.getItem('reader_return_to'));
+      }
+      function rememberReturnPath() {
+        const next = new URLSearchParams(location.search).get('next');
+        if (next) sessionStorage.setItem('reader_return_to', safeReturnPath(next));
+      }
 
       /* =========================
        API
     ========================= */
 
       async function api(url, opts = {}) {
-        const response = await fetch(url, {
+        const request = {
+          credentials: "same-origin",
+          cache: "no-store",
           headers: {
             "Content-Type": "application/json",
             ...(opts.headers || {}),
           },
           ...opts,
-        });
+        };
+        let response = await fetch(url, request);
+
+        if (response.status === 401 && /^\/api\/(?:recommendation|not-now|preferences|profile|skip|feedback|tbr|reading)(?:[/?]|$)/.test(url)) {
+          let sessionActive = false;
+          try {
+            const status = await fetch("/api/me", { credentials: "same-origin", cache: "no-store" });
+            sessionActive = status.ok && (await status.json()).loggedIn === true;
+          } catch {}
+          if (sessionActive) response = await fetch(url, request);
+          if (response.status === 401) {
+            const error = new Error("Your Reader session has ended. Log in again to continue.");
+            error.status = 401;
+            error.authExpired = true;
+            showSessionEnded();
+            throw error;
+          }
+        }
 
         let data = {};
 
@@ -2457,6 +2505,7 @@
 
         if (!response.ok) {
           const error = new Error(data.error || "Something went wrong.");
+          error.status = response.status;
           error.data = data;
           throw error;
         }
@@ -3512,6 +3561,7 @@
         $("#verify-note").hidden = !canVerify;
         $("#site-shell").classList.add("auth-shell");
         $("#home").classList.add("hidden");
+        $("#app").classList.add("hidden");
         $("#auth").classList.remove("hidden");
         $("#signup-view").hidden = !signup;
         $("#login-view").hidden = signup || forgot || reset || verify;
@@ -3528,6 +3578,21 @@
         $("#auth-heading").focus();
       }
 
+      function showSessionEnded() {
+        if (sessionEnded) return;
+        sessionEnded = true;
+        const returnPath = location.pathname === '/' && !$('#app').classList.contains('hidden') ? '/#app' : location.pathname + location.search + location.hash;
+        sessionStorage.setItem('reader_return_to', safeReturnPath(returnPath));
+        recommendationRequest++;
+        recommendationSet = null;
+        $("#logout").classList.add("hidden");
+        $("#nav-login").classList.remove("hidden");
+        $("#nav-signup").classList.remove("hidden");
+        history.replaceState(history.state, "", "/login?sessionExpired=1&next=" + encodeURIComponent(returnPath));
+        showAuthPage();
+        message("Your Reader session ended. Log in again to continue.", true);
+      }
+
       function hidePublicHome() {
         $("#home").classList.add("hidden");
 
@@ -3538,6 +3603,13 @@
         $("#nav-signup").classList.add("hidden");
 
         $("#nav-start").classList.add("hidden");
+      }
+
+      function syncRecommendationFeature(isLoggedIn) {
+        const link = $("#feature-recommend-login");
+        link.href = isLoggedIn ? "#app" : "/login?next=%2F%23app";
+        link.textContent = isLoggedIn ? "See your picks →" : "Log in for your picks →";
+        $("#feature-recommend-signup").hidden = isLoggedIn;
       }
 
       function showLoggedInApp() {
@@ -3555,6 +3627,7 @@
         $("#nav-signup").classList.add("hidden");
 
         $("#nav-start").classList.add("hidden");
+        syncRecommendationFeature(true);
       }
 
       function showPublicHome(isLoggedIn = false) {
@@ -3567,6 +3640,7 @@
         $("#nav-login").classList.toggle("hidden", isLoggedIn);
         $("#nav-signup").classList.toggle("hidden", isLoggedIn);
         $("#nav-start").classList.add("hidden");
+        syncRecommendationFeature(isLoggedIn);
         syncBrowseNavigation();
       }
 
@@ -3583,6 +3657,7 @@
         $("#nav-login").classList.toggle("hidden", isLoggedIn);
         $("#nav-signup").classList.toggle("hidden", isLoggedIn);
         $("#nav-start").classList.add("hidden");
+        syncRecommendationFeature(isLoggedIn);
         syncBrowseNavigation();
       }
 
@@ -3986,8 +4061,9 @@
           await renderBook(recommendationSet.choices[0]);
         } catch (error) {
           if (requestId !== recommendationRequest) return;
+          if (error.authExpired) return;
           $("#progress").textContent = "Choices unavailable";
-          $("#recommendation").innerHTML = `<p role="alert">${escapeHtml(error.message)}</p><div class="rec-tools"><button type="button" class="secondary" id="retry-recommendation">Try again</button><button type="button" class="secondary" id="reset-recommendation">Start a fresh set</button><button type="button" class="secondary" id="edit-interests">Edit saved interests</button></div><div id="not-now-list"></div>`;
+          $("#recommendation").innerHTML = `<p role="alert">${escapeHtml(error.message)}</p><div class="rec-tools"><button type="button" class="secondary" id="retry-recommendation">Try again</button><button type="button" class="secondary" id="reset-recommendation">Start a fresh set</button><button type="button" class="secondary" id="edit-interests">Edit saved interests</button><a href="/books">Browse all books →</a></div><div id="not-now-list"></div>`;
           $("#retry-recommendation").onclick = loadRecommendation;
           $("#reset-recommendation").onclick = async () => { try { await api('/api/skip/reset', {method:'POST'}); await loadRecommendation(); } catch (cause) { toast(cause.message); } };
           $("#edit-interests").onclick = () => { showOnboarding(); syncPreferenceButtons(); };
@@ -4007,7 +4083,8 @@
             try { await api(`/api/not-now/${button.dataset.restoreBook}`,{method:'DELETE'}); lastDeferredId = null; await loadRecommendation(); toast('Book restored to future recommendations.'); }
             catch (error) { button.disabled = false; toast(error.message); }
           }; });
-        } catch {
+        } catch (error) {
+          if (error.authExpired) return;
           if (host.isConnected) host.innerHTML = '<p role="status">Could not load temporarily hidden books.</p>';
         }
       }
@@ -4060,7 +4137,9 @@
       };
 
       function continueAfterAuthentication() {
-        window.location.assign("/");
+        const next = requestedReturnPath();
+        sessionStorage.removeItem('reader_return_to');
+        window.location.assign(next);
       }
 
       $("#forgot-password").onsubmit = async (event) => {
@@ -4322,11 +4401,11 @@
     ========================= */
 
       $("#logout").onclick = async () => {
-        await api("/api/logout", {
-          method: "POST",
-        });
-
-        location.reload();
+        try {
+          await api("/api/logout", { method: "POST" });
+          sessionStorage.removeItem('reader_return_to');
+          window.location.assign('/');
+        } catch (error) { toast(error.message); }
       };
 
       /* =========================
@@ -4341,9 +4420,15 @@
           const routePath = window.location.pathname.replace(/\/+$/, "") || "/";
           const legacyBookId = Number(initialBrowseParams.get("book"));
           const authQuery = new URLSearchParams(window.location.search);
+          if (["/login", "/signup"].includes(routePath)) rememberReturnPath();
+          if (me.loggedIn && routePath === '/' && sessionStorage.getItem('reader_return_to')) {
+            const next = requestedReturnPath();
+            sessionStorage.removeItem('reader_return_to');
+            if (next !== '/') { window.location.replace(next); return; }
+          }
 
           if (me.loggedIn && ["/login", "/signup", "/forgot-password"].includes(routePath) && !authQuery.has("authError")) {
-            window.location.replace("/");
+            continueAfterAuthentication();
             return;
           }
 
@@ -4392,7 +4477,9 @@
             }
           } else if (["/login", "/signup", "/forgot-password"].includes(routePath)) {
             showAuthPage();
-            if (authQuery.get("authError") === "google_unavailable") {
+            if (authQuery.has("sessionExpired")) {
+              message("Your Reader session ended. Log in again to continue.", true);
+            } else if (authQuery.get("authError") === "google_unavailable") {
               message("Google sign-in is currently unavailable.", true);
             } else if (authQuery.get("authError") === "google_link_required") {
               message("For an existing account, log in to Reader first and choose Link Google sign-in. Use the Google account with your Reader email address.", true);
@@ -4417,10 +4504,34 @@
           }
         } catch (error) {
           console.error(error);
-
-          showPublicHome(isLoggedIn);
+          if (error.authExpired) return;
+          if (isLoggedIn && location.pathname !== '/books') {
+            showLoggedInApp();
+            $("#onboarding").classList.add("hidden");
+            $("#recommendation").classList.remove("hidden");
+            $("#progress").textContent = "Recommendations unavailable";
+            $("#recommendation").innerHTML = '<p role="alert">Could not load your recommendations. Check your connection and try again.</p><button type="button" class="secondary" id="retry-app">Try again</button>';
+            $("#retry-app").onclick = () => location.reload();
+          } else if (location.pathname === '/books') showBooksPage(isLoggedIn);
+          else showPublicHome(false);
         }
       })();
+
+      async function refreshAccountOnReturn(reloadSignedIn = false) {
+        if (document.hidden) return;
+        try {
+          const me = await api('/api/me');
+          if (!me.loggedIn && !$('#app').classList.contains('hidden')) showSessionEnded();
+          else if (!me.loggedIn && location.pathname === '/books') showBooksPage(false);
+          else if (!me.loggedIn && location.pathname === '/') showPublicHome(false);
+          else if (me.loggedIn && reloadSignedIn && !$('#app').classList.contains('hidden')) location.reload();
+          else if (me.loggedIn && ['/', '/books'].includes(location.pathname) && $('#logout').classList.contains('hidden')) location.reload();
+        } catch { /* Keep the current page if account status cannot be checked. */ }
+      }
+      window.addEventListener('pageshow', event => { if (event.persisted) refreshAccountOnReturn(true); });
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) refreshAccountOnReturn();
+      });
     </script>
   </body>
 </html>

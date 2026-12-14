@@ -10,20 +10,29 @@
   const login = nav?.querySelector('a[href="/login"]');
   const signup = nav?.querySelector('a[href="/signup"]');
   if (!login || !signup) return;
+  function showGuest() {
+    signup.style.display = '';
+    login.textContent = 'Log in';
+    login.href = '/login?next=' + encodeURIComponent(location.pathname + location.search + location.hash);
+    signup.href = '/signup?next=' + encodeURIComponent(location.pathname + location.search + location.hash);
+    login.onclick = null;
+    login.removeAttribute('aria-disabled');
+  }
   async function refresh() {
     try {
-      const response = await fetch('/api/me', { cache: 'no-store', signal: AbortSignal.timeout(10000) });
+      const response = await fetch('/api/me', { credentials: 'same-origin', cache: 'no-store', signal: AbortSignal.timeout(10000) });
       if (!response.ok) return;
       const { loggedIn } = await response.json();
+      if (!loggedIn) showGuest();
       signup.style.display = loggedIn ? 'none' : '';
       login.textContent = loggedIn ? 'Log out' : 'Log in';
-      login.href = loggedIn ? '/' : '/login';
+      login.href = loggedIn ? '/' : login.href;
       login.onclick = loggedIn ? async event => {
         event.preventDefault();
         if (login.getAttribute('aria-disabled') === 'true') return;
         login.setAttribute('aria-disabled', 'true');
         try {
-          const result = await fetch('/api/logout', { method: 'POST' });
+          const result = await fetch('/api/logout', { method: 'POST', credentials: 'same-origin' });
           if (!result.ok) throw new Error('Logout failed');
           location.assign('/');
         } catch {
@@ -35,5 +44,7 @@
     } catch { /* Preserve navigation when account status cannot be checked. */ }
   }
   window.addEventListener('pageshow', event => { if (event.persisted) refresh(); });
+  window.addEventListener('reader:session-ended', showGuest);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
   refresh();
 })();
