@@ -372,6 +372,7 @@
                 <p class="author-line">by <a href="${escapeHtml(withBrowseContext(`/author.html?id=${Number(book.author.id)}`))}">${escapeHtml(book.author.name)}</a></p>
                 <div class="tbr-actions"><button type="button" data-tbr-book="${Number(book.id)}">Add to TBR</button><a href="/tbr">Your TBR →</a></div>
                 <section id="reading-checkpoint" class="checkpoint-card" data-checkpoint-book="${Number(book.id)}" aria-label="Reading checkpoint"></section>
+                <p><a class="back-link" href="/companion?book=${Number(book.id)}">Ask the Reader guide about this book →</a></p>
                 ${authorPlace ? `<p class="author-line">${escapeHtml(authorPlace)}</p>` : ""}
                 <p class="synopsis-label">Spoiler-free synopsis</p>
                 ${textBlock(book.description || "A fuller spoiler-free introduction is being researched for this title.")}

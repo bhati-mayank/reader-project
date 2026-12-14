@@ -13,6 +13,12 @@
     const reading = links.querySelector('a[href="/reading"]');
     if (reading) reading.before(link); else links.append(link);
   }
+  if (links && !links.querySelector('a[href="/companion"]')) {
+    const link = document.createElement('a');
+    link.href = '/companion'; link.textContent = 'Companion';
+    const reading = links.querySelector('a[href="/reading"]');
+    if (reading) reading.before(link); else links.append(link);
+  }
   const login = nav?.querySelector('a[href="/login"]');
   const signup = nav?.querySelector('a[href="/signup"]');
   if (!login || !signup) return;

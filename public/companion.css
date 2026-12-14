@@ -1,0 +1,33 @@
+.companion-site { background: #f4f2e9; color: #253229; }
+.companion-shell { width: min(1180px, calc(100% - 32px)); margin-inline: auto; }
+.companion-shell main { padding: 32px 0 80px; }
+.companion-intro { max-width: 760px; padding: 44px 0 48px; }
+.companion-intro .eyebrow { color: #355e40; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; font-size: 12px; }
+.companion-intro h1 { margin: 8px 0 24px; font: 500 clamp(38px, 6vw, 68px)/1.08 Georgia, serif; }
+.companion-intro h1 em { color: #355e40; font-weight: 400; }
+.companion-intro > p { max-width: 66ch; }
+.companion-limit { border-left: 2px solid #aab9a8; padding-left: 18px; color: #536254; }
+.companion-workspace { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(230px, .8fr); gap: clamp(30px, 5vw, 72px); border-top: 1px solid #d8dacf; padding-top: 36px; }
+.companion-workspace h2 { margin: 0 0 24px; font: 500 clamp(26px, 3vw, 36px)/1.2 Georgia, serif; }
+#companion-form label { display: block; margin-bottom: 8px; font-weight: 700; }
+.companion-input-row { display: flex; gap: 12px; }
+.companion-input-row input { flex: 1; min-width: 0; min-height: 52px; padding: 12px 16px; border: 1px solid #aab9a8; border-radius: 10px; background: #fffdf8; color: #253229; }
+.companion-input-row button { min-height: 52px; padding: 10px 22px; border: 0; border-radius: 10px; background: #355e40; color: #fffdf8; font-weight: 700; }
+#companion-help { margin: 8px 0 0; color: #536254; font-size: 14px; }
+#companion-context { margin: 20px 0 0; color: #536254; }
+#companion-status { min-height: 28px; margin-top: 24px; color: #536254; }
+#companion-answer { margin-top: 8px; padding: 24px 0; border-top: 1px solid #d8dacf; }
+#companion-answer h2 { margin: 0 0 12px; }
+#companion-answer p { max-width: 68ch; }
+.companion-links { display: flex; flex-wrap: wrap; gap: 10px 20px; padding: 0; margin: 20px 0 0; list-style: none; }
+.companion-links a { display: inline-flex; align-items: center; min-height: 44px; color: #355e40; font-weight: 700; }
+.companion-steps { padding-left: 24px; }
+.companion-steps li { padding: 12px 0; border-top: 1px solid #d8dacf; }
+.companion-steps a { font-weight: 700; }
+.companion-steps p { margin: 4px 0 0; }
+.companion-examples { padding-top: 4px; }
+.companion-examples h2 { font-size: 25px; }
+.example-list { display: grid; gap: 0; }
+.example-list button { width: 100%; padding: 14px 0; border: 0; border-top: 1px solid #d8dacf; background: transparent; color: #355e40; text-align: left; line-height: 1.5; }
+.example-list button:hover { text-decoration: underline; }
+@media (max-width: 760px) { .companion-workspace { grid-template-columns: 1fr; } .companion-intro { padding: 28px 0 32px; } .companion-input-row { flex-wrap: wrap; } .companion-input-row button { width: 100%; } }

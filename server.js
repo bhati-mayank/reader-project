@@ -40,6 +40,7 @@ const SqliteSessionStore = require("./db/session-store.js");
 const recordFeedback = require("./db/feedback.js");
 const getRecommendation = require("./db/recommend.js");
 const trails = require("./db/trails.js");
+const createCompanion = require("./db/companion.js");
 
 const GENERIC_BOOK_COPY = /^(?:a widely read work by\b|a defining play by\b|a landmark poetry collection by\b|a major work by\b|a classic work by\b)/i;
 const GENERIC_AUTHOR_COPY = /(?:writer represented in this canon through selected works from|^a distinctive voice shaped by language, place, and history\.?$|^these works offer a route into the literary history and cultural life of|literary voice represented here by works spanning|belongs in a global reading map because these works show how literature from .+ has shaped its language, memory, and public imagination\.?$)/i;
@@ -97,6 +98,7 @@ function authorProfileFor(name, fields = {}, { biographyFallbackToLifeNote = fal
 const app = express();
 
 require("./db/seed.js");
+const companion = createCompanion(db, trails);
 
 const PORT = Number(process.env.PORT || 3000);
 const IS_PRODUCTION = process.env.NODE_ENV === "production";
@@ -222,6 +224,25 @@ app.get("/reading", (req, res) => {
 
 app.get(["/trails", "/trails/:slug"], (req, res) => {
   res.sendFile(path.join(__dirname, "public", "trails.html"));
+});
+
+app.get('/companion', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'companion.html'));
+});
+
+app.post('/api/companion/ask', writeLimiter, requireSameOrigin, (req, res) => {
+  res.set('Cache-Control', 'no-store');
+  try {
+    const { question, bookId } = req.body || {};
+    if (bookId !== undefined && (typeof bookId !== 'number' || !Number.isSafeInteger(bookId))) {
+      return res.status(400).json({ error: 'Invalid book context.' });
+    }
+    res.json(companion.answer({ question, bookId: bookId ?? null, userId: req.session.userId || null }));
+  } catch (error) {
+    if (error.status === 400) return res.status(400).json({ error: error.message });
+    console.error(error);
+    res.status(500).json({ error: 'Could not answer right now. Please try again.' });
+  }
 });
 
 const trailBook = db.prepare(`SELECT b.id, b.title, a.name AS author FROM books b

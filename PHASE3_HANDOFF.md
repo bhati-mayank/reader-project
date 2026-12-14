@@ -22,4 +22,4 @@ These are possible later projects, not defects in the agreed Phase 1–3 scope. 
 | 6 | Recommendations | Decide whether **Another book** should remain a session skip or become a persistent dismissal. Keep it distinct from 30-day **Not now** and a dislike, with clear recovery when the available set is exhausted. |
 | 7 | Reading checkpoints | Consider edition-specific resume links or percentage progress only after reliable edition and length data exists. The current chapter/page/section checkpoint must not imply a precise percentage or open book text that Reader does not provide. |
 
-Phase 4, **Before you begin**, can use the current checkpoint and trail behavior. None of these expansions is a technical prerequisite for its edited preparation guides.
+The no-cost Phase 4 Reader guide now uses the current checkpoint and trail behavior. None of these expansions is a prerequisite for catalogue and app guidance. Source-grounded chapter discussion and saved custom reading projects remain separate follow-up work.

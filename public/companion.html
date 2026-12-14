@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2e9"><title>Reader companion — Reader</title>
+  <link rel="stylesheet" href="/layout.css"><link rel="stylesheet" href="/reading-room.css"><link rel="stylesheet" href="/companion.css">
+  <script src="/session-nav.js" defer></script><script src="/companion.js" defer></script>
+</head>
+<body class="reader-site companion-site">
+  <div class="companion-shell">
+    <nav class="site-nav" aria-label="Main navigation"><a class="brand" href="/" aria-label="Reader home">reader<span>.</span></a>
+      <div class="nav-links"><a href="/">Home</a><a href="/books">Books</a><a href="/authors.html">Authors</a><a href="/regions.html">Regions</a><a href="/trails">Trails</a><a href="/companion" aria-current="page">Companion</a><a href="/reading">Reading</a><a href="/tbr">TBR</a></div>
+      <div class="nav-actions"><a href="/login">Log in</a><a href="/signup">Create account</a></div>
+    </nav>
+    <main>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Companion</span></nav>
+      <header class="companion-intro">
+        <p class="eyebrow">A guide to Reader</p>
+        <h1>Find your way <em>through a book.</em></h1>
+        <p>Ask what is in the library, where to start with an author or theme, and how Reader’s trails, saved books, and checkpoints work. Your own lists appear only when you are signed in.</p>
+        <p class="companion-limit">This first companion uses Reader’s catalogue and app data. It cannot yet explain a specific chapter, scene, or character without risking an inaccurate or unwanted spoiler.</p>
+      </header>
+      <section class="companion-workspace" aria-labelledby="ask-heading">
+        <div>
+          <h2 id="ask-heading">What would you like to find?</h2>
+          <form id="companion-form">
+            <label for="companion-question">Ask Reader</label>
+            <div class="companion-input-row"><input id="companion-question" name="question" type="search" maxlength="240" required autocomplete="off" placeholder="Is Toni Morrison in the library?" aria-describedby="companion-help"><button type="submit">Find out</button></div>
+            <p id="companion-help">Try a book or author name, a genre, or a question about your reading space.</p>
+          </form>
+          <p id="companion-context" hidden></p>
+          <div id="companion-status" role="status" aria-live="polite"></div>
+          <section id="companion-answer" aria-live="polite" aria-atomic="true" hidden></section>
+        </div>
+        <aside class="companion-examples" aria-labelledby="examples-heading">
+          <h2 id="examples-heading">Try asking</h2>
+          <div class="example-list">
+            <button type="button" data-question="Is Toni Morrison in Reader?">Is Toni Morrison in Reader?</button>
+            <button type="button" data-question="How should I approach Toni Morrison?">How should I approach Toni Morrison?</button>
+            <button type="button" data-question="Do you have mystery books?">Do you have mystery books?</button>
+            <button type="button" data-question="Where are my saved books?">Where are my saved books?</button>
+            <button type="button" data-question="How do I resume reading?">How do I resume reading?</button>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

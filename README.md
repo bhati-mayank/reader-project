@@ -70,6 +70,14 @@ Signed-in readers see which trail books have **reading checkpoints**. This is a 
 
 `node --test test/trails.test.js` checks all four routes against a fresh catalog, public/account data separation, checkpoint ownership and restart persistence. The optional local browser check also covers trail navigation, keyboard access and responsive layouts.
 
+## Reader companion (no model service)
+
+`/companion` is a dedicated guide page, linked from the main navigation, home, and book pages. It answers catalogue questions using live book, author, genre, mood, and trail records, with links to the exact Reader pages. For an author with an edited trail, it points to that trail. For an author with an edited cross-book dossier, it can show that existing route; otherwise it gives the available where-to-start guidance without inventing a reading order. It also explains search, TBR/Roll, checkpoints, and account actions.
+
+Questions about *your* TBR or checkpoints use only the signed-in account. Visitors receive sign-in and sign-up links back to the companion. Submitted questions are not saved to Reader's database. The guide is deterministic and makes no external model calls or per-question charges. It does not provide free-form plot discussion, chapter explanations, custom saved projects, or guaranteed spoiler-safe answers. Reader does not hold full book text; those capabilities need reviewed source material and a separately evaluated model or editorial workflow.
+
+`node --test test/companion.test.js` checks catalogue accuracy, missing entries, input validation, account isolation, and restart persistence on a disposable database. The browser journey also checks companion navigation, public and private answers, keyboard and responsive behavior.
+
 ## Storage
 
 The app still uses SQLite and keeps the schema in `db/schema.sql`. The database file is generated as `db/reader.db` on first run.
