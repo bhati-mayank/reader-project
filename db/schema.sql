@@ -247,3 +247,37 @@ CREATE TABLE IF NOT EXISTS user_tbr (
   created_at TEXT NOT NULL DEFAULT (datetime('now')),
   PRIMARY KEY (user_id, book_id)
 );
+
+CREATE TABLE IF NOT EXISTS reading_checkpoints (
+  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  book_id INTEGER NOT NULL REFERENCES books(id) ON DELETE CASCADE,
+  position_type TEXT CHECK (position_type IN ('chapter', 'page', 'section')),
+  position_value TEXT,
+  edition TEXT,
+  updated_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (user_id, book_id),
+  CHECK ((position_type IS NULL AND position_value IS NULL) OR
+         (position_type IS NOT NULL AND position_value IS NOT NULL))
+);
+
+CREATE INDEX IF NOT EXISTS idx_reading_checkpoints_user_updated
+  ON reading_checkpoints(user_id, updated_at DESC);
+
+CREATE TABLE IF NOT EXISTS recommendation_deferrals (
+  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  book_id INTEGER NOT NULL REFERENCES books(id) ON DELETE CASCADE,
+  deferred_until TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (user_id, book_id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_recommendation_deferrals_user_until
+  ON recommendation_deferrals(user_id, deferred_until);
+
+CREATE TABLE IF NOT EXISTS user_saved_preferences (
+  user_id INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+  genre_ids TEXT NOT NULL,
+  author_ids TEXT NOT NULL,
+  mood_ids TEXT NOT NULL,
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);

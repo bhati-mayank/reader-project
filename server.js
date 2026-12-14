@@ -208,6 +208,10 @@ app.get("/tbr", (req, res) => {
   res.sendFile(path.join(__dirname, "public", "tbr.html"));
 });
 
+app.get("/reading", (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "reading.html"));
+});
+
 app.get(["/login", "/signup", "/forgot-password", "/books"], (req, res) => {
   res.sendFile(path.join(__dirname, "public", "index.html"));
 });
@@ -296,6 +300,76 @@ app.put("/api/tbr/:bookId", writeLimiter, requireSameOrigin, validateTbrBook, (r
 app.delete("/api/tbr/:bookId", writeLimiter, requireSameOrigin, validateTbrBook, (req, res) => {
   db.prepare("DELETE FROM user_tbr WHERE user_id = ? AND book_id = ?")
     .run(req.session.userId, req.tbrBookId);
+  res.sendStatus(204);
+});
+
+// Reading checkpoints are independent of the to-be-read list.
+app.use("/api/reading", (req, res, next) => {
+  res.set("Cache-Control", "no-store");
+  requireAuth(req, res, next);
+});
+
+const checkpointSelect = `SELECT b.id AS bookId, b.title, a.name AS author,
+  c.position_type AS positionType, c.position_value AS positionValue,
+  c.edition, c.updated_at AS updatedAt
+  FROM reading_checkpoints c JOIN books b ON b.id = c.book_id
+  JOIN authors a ON a.id = b.author_id WHERE c.user_id = ?`;
+
+function validateCheckpointBook(req, res, next) {
+  const id = Number(req.params.bookId);
+  if (!/^[1-9]\d*$/.test(req.params.bookId) || !Number.isSafeInteger(id)) {
+    return res.status(400).json({ error: "Invalid book." });
+  }
+  req.checkpointBookId = id;
+  next();
+}
+
+app.get("/api/reading", (req, res) => {
+  const books = db.prepare(checkpointSelect + " ORDER BY c.updated_at DESC, b.id DESC")
+    .all(req.session.userId);
+  res.json({ books });
+});
+
+app.get("/api/reading/:bookId", validateCheckpointBook, (req, res) => {
+  const checkpoint = db.prepare(checkpointSelect + " AND b.id = ?")
+    .get(req.session.userId, req.checkpointBookId);
+  res.json({ checkpoint: checkpoint || null });
+});
+
+app.put("/api/reading/:bookId", writeLimiter, requireSameOrigin, validateCheckpointBook, (req, res) => {
+  if (!db.prepare("SELECT id FROM books WHERE id = ?").get(req.checkpointBookId)) {
+    return res.status(404).json({ error: "Book not found." });
+  }
+  const { positionType, positionValue, edition } = req.body || {};
+  if (positionType !== null && !["chapter", "page", "section"].includes(positionType)) {
+    return res.status(400).json({ error: "Choose a chapter, page, section, or no position yet." });
+  }
+  if (typeof positionValue !== "string" || typeof edition !== "string") {
+    return res.status(400).json({ error: "Position and edition must be text." });
+  }
+  const value = positionValue.trim();
+  const editionValue = edition.trim();
+  if (value.length > 120 || editionValue.length > 160 ||
+      (positionType === null && value) || (positionType !== null && !value) ||
+      (positionType === "page" && (!/^[1-9]\d*$/.test(value) || !Number.isSafeInteger(Number(value))))) {
+    return res.status(400).json({ error: "Enter a valid position and edition within the field limits." });
+  }
+  const existing = db.prepare("SELECT 1 FROM reading_checkpoints WHERE user_id = ? AND book_id = ?")
+    .get(req.session.userId, req.checkpointBookId);
+  db.prepare(`INSERT INTO reading_checkpoints (user_id, book_id, position_type, position_value, edition)
+    VALUES (?, ?, ?, ?, ?)
+    ON CONFLICT(user_id, book_id) DO UPDATE SET
+      position_type = excluded.position_type, position_value = excluded.position_value,
+      edition = excluded.edition, updated_at = datetime('now')`)
+    .run(req.session.userId, req.checkpointBookId, positionType, value || null, editionValue || null);
+  const checkpoint = db.prepare(checkpointSelect + " AND b.id = ?")
+    .get(req.session.userId, req.checkpointBookId);
+  res.status(existing ? 200 : 201).json({ checkpoint });
+});
+
+app.delete("/api/reading/:bookId", writeLimiter, requireSameOrigin, validateCheckpointBook, (req, res) => {
+  db.prepare("DELETE FROM reading_checkpoints WHERE user_id = ? AND book_id = ?")
+    .run(req.session.userId, req.checkpointBookId);
   res.sendStatus(204);
 });
 
@@ -1185,46 +1259,16 @@ app.get("/api/options", (req, res) => {
 // GET PREFERENCES
 // =========================
 
+function savedPreferenceIds(userId) {
+  const saved = db.prepare('SELECT genre_ids, author_ids, mood_ids FROM user_saved_preferences WHERE user_id=?').get(userId);
+  if (saved) return {genreIds:JSON.parse(saved.genre_ids),authorIds:JSON.parse(saved.author_ids),moodIds:JSON.parse(saved.mood_ids)};
+  // Legacy accounts mixed selected interests with reactions; retain their existing visible selections.
+  const read = (table,column) => db.prepare(`SELECT ${column} AS id FROM ${table} WHERE user_id=? AND score>0`).all(userId).map(row => row.id);
+  return {genreIds:read('user_genre_interest','genre_id'),authorIds:read('user_author_interest','author_id'),moodIds:read('user_mood_interest','mood_id')};
+}
+
 app.get("/api/preferences", requireAuth, (req, res) => {
-  const userId = req.session.userId;
-
-  res.json({
-    genreIds: db
-      .prepare(
-        `
-        SELECT genre_id AS id
-        FROM user_genre_interest
-        WHERE user_id = ?
-        AND score > 0
-      `,
-      )
-      .all(userId)
-      .map((x) => x.id),
-
-    authorIds: db
-      .prepare(
-        `
-        SELECT author_id AS id
-        FROM user_author_interest
-        WHERE user_id = ?
-        AND score > 0
-      `,
-      )
-      .all(userId)
-      .map((x) => x.id),
-
-    moodIds: db
-      .prepare(
-        `
-        SELECT mood_id AS id
-        FROM user_mood_interest
-        WHERE user_id = ?
-        AND score > 0
-      `,
-      )
-      .all(userId)
-      .map((x) => x.id),
-  });
+  res.json(savedPreferenceIds(req.session.userId));
 });
 
 // NEW PROFILE ENDPOINT
@@ -1372,45 +1416,22 @@ app.post(
         });
       }
 
-      // IMPORTANT:
-      // db.transaction() already executes the callback.
-      // Do NOT write "const save = ..." followed by "save()".
+      const before = savedPreferenceIds(userId);
       db.transaction(() => {
-        db.prepare("DELETE FROM user_genre_interest WHERE user_id = ?").run(
-          userId,
-        );
-
-        db.prepare("DELETE FROM user_author_interest WHERE user_id = ?").run(
-          userId,
-        );
-
-        db.prepare("DELETE FROM user_mood_interest WHERE user_id = ?").run(
-          userId,
-        );
-
-        const ig = db.prepare(`
-          INSERT INTO user_genre_interest
-          (user_id, genre_id, score)
-          VALUES (?, ?, 1.0)
-        `);
-
-        const ia = db.prepare(`
-          INSERT INTO user_author_interest
-          (user_id, author_id, score)
-          VALUES (?, ?, 1.0)
-        `);
-
-        const im = db.prepare(`
-          INSERT INTO user_mood_interest
-          (user_id, mood_id, score)
-          VALUES (?, ?, 1.0)
-        `);
-
-        genreIds.forEach((id) => ig.run(userId, id));
-
-        authorIds.forEach((id) => ia.run(userId, id));
-
-        moodIds.forEach((id) => im.run(userId, id));
+        const adjust = (table,column,oldIds,newIds) => {
+          const oldSet = new Set(oldIds), newSet = new Set(newIds);
+          const statement = db.prepare(`INSERT INTO ${table} (user_id,${column},score) VALUES (?,?,?)
+            ON CONFLICT(user_id,${column}) DO UPDATE SET score=score+excluded.score`);
+          for (const id of oldSet) if (!newSet.has(id)) statement.run(userId,id,-1);
+          for (const id of newSet) if (!oldSet.has(id)) statement.run(userId,id,1);
+        };
+        adjust('user_genre_interest','genre_id',before.genreIds,genreIds);
+        adjust('user_author_interest','author_id',before.authorIds,authorIds);
+        adjust('user_mood_interest','mood_id',before.moodIds,moodIds);
+        db.prepare(`INSERT INTO user_saved_preferences (user_id,genre_ids,author_ids,mood_ids)
+          VALUES (?,?,?,?) ON CONFLICT(user_id) DO UPDATE SET genre_ids=excluded.genre_ids,
+          author_ids=excluded.author_ids,mood_ids=excluded.mood_ids,updated_at=datetime('now')`)
+          .run(userId,JSON.stringify(genreIds),JSON.stringify(authorIds),JSON.stringify(moodIds));
       });
 
       res.json({
@@ -1430,20 +1451,25 @@ app.post(
 // RECOMMENDATION
 // =========================
 
+app.use(['/api/recommendation','/api/not-now'], (req,res,next) => { res.set('Cache-Control','no-store'); next(); });
+
 app.get("/api/recommendation", requireAuth, (req, res) => {
   try {
-    const book = getRecommendation(
-      req.session.userId,
-      req.session.skippedBooks || [],
-    );
+    const moodId = req.query.moodId === undefined || req.query.moodId === '' ? null : Number(req.query.moodId);
+    const effort = req.query.effort || 'any';
+    if ((moodId !== null && (!Number.isSafeInteger(moodId) || moodId <= 0 || !db.prepare('SELECT 1 FROM moods WHERE id=?').get(moodId))) ||
+        !['any','lighter','challenging'].includes(effort)) {
+      return res.status(400).json({error:'Choose a valid mood and reading effort.'});
+    }
+    const result = getRecommendation.choices(req.session.userId, req.session.skippedBooks || [], {moodId, effort});
 
-    if (!book) {
+    if (!result.choices.length) {
       return res.status(404).json({
-        error: "No recommendation available yet.",
+        error: "No books remain in this set. Try again after your session, or revisit books marked Not now later.",
       });
     }
 
-    res.json(book);
+    res.json(result);
   } catch (error) {
     console.error(error);
 
@@ -1451,6 +1477,28 @@ app.get("/api/recommendation", requireAuth, (req, res) => {
       error: "Could not generate recommendation.",
     });
   }
+});
+
+app.get('/api/not-now', requireAuth, (req,res) => {
+  const books = db.prepare(`SELECT b.id, b.title, a.name AS author, d.deferred_until AS deferredUntil
+    FROM recommendation_deferrals d JOIN books b ON b.id=d.book_id
+    JOIN authors a ON a.id=b.author_id
+    WHERE d.user_id=? AND d.deferred_until>datetime('now') ORDER BY d.deferred_until,b.id`)
+    .all(req.session.userId);
+  res.json({books});
+});
+
+app.put('/api/not-now/:bookId', requireAuth, writeLimiter, requireSameOrigin, validateCheckpointBook, (req,res) => {
+  if (!db.prepare('SELECT 1 FROM books WHERE id=?').get(req.checkpointBookId)) return res.status(404).json({error:'Book not found.'});
+  db.prepare(`INSERT INTO recommendation_deferrals (user_id, book_id, deferred_until) VALUES (?, ?, datetime('now', '+30 days'))
+    ON CONFLICT(user_id,book_id) DO UPDATE SET deferred_until=datetime('now', '+30 days'), created_at=datetime('now')`)
+    .run(req.session.userId,req.checkpointBookId);
+  res.json({message:'This book is hidden from recommendations for 30 days.'});
+});
+
+app.delete('/api/not-now/:bookId', requireAuth, writeLimiter, requireSameOrigin, validateCheckpointBook, (req,res) => {
+  db.prepare('DELETE FROM recommendation_deferrals WHERE user_id=? AND book_id=?').run(req.session.userId,req.checkpointBookId);
+  res.sendStatus(204);
 });
 
 // =========================
@@ -1903,6 +1951,11 @@ app.get("/api/author/:id", (req, res) => {
 // =========================
 // SKIP
 // =========================
+
+app.post('/api/skip/reset', requireAuth, writeLimiter, requireSameOrigin, (req,res) => {
+  req.session.skippedBooks = [];
+  req.session.save(error => error ? res.status(500).json({error:'Could not reset this set.'}) : res.json({message:'Fresh set ready.'}));
+});
 
 app.post(
   "/api/skip",

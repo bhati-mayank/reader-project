@@ -6,7 +6,9 @@
     <meta name="theme-color" content="#f4f2e9" />
     <title>Book — Reader</title>
     <link rel="stylesheet" href="/tbr.css" />
+    <link rel="stylesheet" href="/checkpoint.css" />
     <script src="/tbr.js" defer></script>
+    <script src="/checkpoint.js" defer></script>
     <script src="/session-nav.js" defer></script>
     <style>
       @view-transition { navigation: auto; }
@@ -366,6 +368,7 @@
                 <h1>${escapeHtml(book.title)}</h1>
                 <p class="author-line">by <a href="${escapeHtml(withBrowseContext(`/author.html?id=${Number(book.author.id)}`))}">${escapeHtml(book.author.name)}</a></p>
                 <div class="tbr-actions"><button type="button" data-tbr-book="${Number(book.id)}">Add to TBR</button><a href="/tbr">Your TBR →</a></div>
+                <section id="reading-checkpoint" class="checkpoint-card" data-checkpoint-book="${Number(book.id)}" aria-label="Reading checkpoint"></section>
                 ${authorPlace ? `<p class="author-line">${escapeHtml(authorPlace)}</p>` : ""}
                 <p class="synopsis-label">Spoiler-free synopsis</p>
                 ${textBlock(book.description || "A fuller spoiler-free introduction is being researched for this title.")}
@@ -434,6 +437,9 @@
           loading.hidden = true;
           content.hidden = false;
           readerArticleGuide(content);
+          if (location.hash === "#reading-checkpoint") {
+            requestAnimationFrame(() => content.querySelector("#reading-checkpoint")?.scrollIntoView({ behavior: "instant" }));
+          }
         } catch (error) {
           document.querySelector("#error-message").textContent = error.message;
           loading.hidden = true;

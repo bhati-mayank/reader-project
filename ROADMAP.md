@@ -107,4 +107,20 @@ This is a candidate for a small phase after the first quiz release or as part of
 
 Use four short entries each Sunday: product milestone demonstrated; catalogue batch completed; quality/evidence issues resolved; next week's work within the current phase. Measure successful reader journeys and trustworthy coverage alongside the amount of content added.
 
-Status: planned; no roadmap feature implementation has started as part of creating this plan.
+## Phase 1 progress — 14 December 2026
+
+The reading-checkpoint implementation is complete and ready for owner review. A signed-in reader can start a book with no place yet, save a chapter, positive page number or named section, record an edition when known, return through **Reading** in the main navigation, edit the position, and clear the current book. Checkpoints live in an account-owned table separate from TBR, recommendation feedback and preferences. TBR saves and Roll were not changed. Book IDs remain stable.
+
+The UI states that page numbers belong to the reader's edition, labels unknown editions as not recorded, and does not show a progress percentage. Reader stores a location reference; it does not have full book text to open at that location. Failed saves keep the unsaved form values for retry. Empty, signed-out and load-failure states have explicit messages.
+
+Verification: the isolated API test covers ownership, validation, empty and edited checkpoints, TBR separation, and persistence across a server restart. A local Chrome browser check exercised start → save → leave → return → resume → edit → clear, keyboard Enter, signed-out views, a blocked save and preserved edits. The book page and current-books list had no horizontal overflow at 360, 390, 768, 1280 and 1920 px; 390 and 1280 px screenshots were visually reviewed. All 53 Node regression tests passed.
+
+The owner directed work to Phase 2 after this review. A hands-on owner trial of checkpoints was not observed in this session; it remains the formal acceptance step. No known checkpoint defects remain.
+
+## Phase 2 progress — 14 December 2026
+
+Phase 2 was started early at the owner's direction. The implementation now offers a closest or comfortable match, an evidence-backed stretch and a genre-divergent surprise where catalogue records support them. Today’s mood and effort controls are temporary; unsupported combinations show a fallback notice. Ranking explanations come from the same matched metadata and interest signals used to select each book. Cold-start readers can request starter picks without entering preferences.
+
+Another book remains a session skip, Not now is a separate account-owned 30-day deferral with immediate undo and a persistent restore list, and dislike remains stored feedback. Explicit interest selections are now stored separately so editing them does not erase later feedback. TBR, Roll and reading checkpoints remain separate. The fixed scenarios, ranking rules and limitations are in `RECOMMENDATION_REVIEW.md`.
+
+Release review: all 56 Node tests, the legacy recommendation check and the local Chrome journey pass. The browser check covers cold start → saved interests → today's filters → skip → Not now/undo and restore → dislike, including keyboard choice selection, a failed request with retry, Back and refresh. The recommendation view had no horizontal overflow at 360, 390, 768, 1280 and 1920 px; 390 and 1280 px screenshots were reviewed. Phase 2 implementation and engineering release checks are complete. The owner requested completion; a separate hands-on owner trial was not observed here.

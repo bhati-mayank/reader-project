@@ -1680,6 +1680,23 @@
         padding-top: 18px;
       }
 
+      .rec-context { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+      .rec-context label { display: grid; gap: 5px; font-weight: 700; }
+      .rec-context select { width: 100%; min-height: 44px; padding: 9px; border: 1px solid var(--line); border-radius: 9px; background: #fffdf8; color: var(--ink); font: inherit; }
+      .rec-context-note { margin: 0 0 18px; color: var(--muted); }
+      .rec-picks { display: flex; flex-wrap: wrap; gap: 9px; margin: 0 0 20px; }
+      .rec-picks button { padding: 10px 13px; border: 1px solid var(--line); border-radius: 9px; background: #fffdf8; color: var(--ink); text-align: left; cursor: pointer; }
+      .rec-picks button[aria-pressed="true"] { border-color: #355e40; background: #e8eee5; font-weight: 700; }
+      .rec-explanation { padding-left: 20px; margin: 9px 0 0; }
+      .rec-explanation li { margin: 4px 0; }
+      .rec-tools { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+      .rec-tools button { min-height: 44px; }
+      .rec-not-now { margin-top: 18px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 10px; }
+      .rec-not-now summary { cursor: pointer; font-weight: 700; }
+      .rec-not-now li { margin: 10px 0; }
+      .rec-not-now button { margin-left: 9px; min-height: 40px; }
+      @media (max-width: 600px) { .rec-context { grid-template-columns: 1fr; } }
+
       .reason-grid {
         display: flex;
 
@@ -1924,6 +1941,7 @@
           <a href="/authors.html"> Authors </a>
 
           <a href="/regions.html"> Regions </a>
+          <a href="/reading"> Reading </a>
           <a href="/tbr"> TBR </a>
         </div>
 
@@ -2337,7 +2355,7 @@
             <div id="genres" class="choice-grid"></div>
 
             <div class="actions">
-              <span></span>
+              <button id="start-without-prefs" class="secondary" type="button">Show starter picks</button>
 
               <button id="next1" class="primary">Next</button>
             </div>
@@ -2412,6 +2430,11 @@
       };
 
       let currentBook = null;
+      let recommendationSet = null;
+      let recommendationRequest = 0;
+      let presentMoodId = null;
+      let readingEffort = "any";
+      let lastDeferredId = null;
 
       /* =========================
        API
@@ -3638,6 +3661,14 @@
         step(1);
       }
 
+      function syncPreferenceButtons() {
+        $$('.choice[data-key]').forEach(button => {
+          const selected = selections[button.dataset.key]?.includes(Number(button.dataset.id)) || false;
+          button.classList.toggle('selected', selected);
+          button.setAttribute('aria-pressed', String(selected));
+        });
+      }
+
       /* =========================
        OPTIONS
     ========================= */
@@ -3670,29 +3701,21 @@
        RECOMMENDATION
     ========================= */
 
-      function bookReasons(book) {
-        const match = (array, ids) =>
-          array
-            .filter((item) => ids.includes(item.id))
-            .map((item) => item.name);
-
-        const genres = match(book.genres || [], selections.genreIds);
-
-        const moods = match(book.moods || [], selections.moodIds);
-
-        const author = selections.authorIds.includes(
-          book.author?.id,
-        );
-
-        return [...genres, ...moods, ...(author ? [book.author.name] : [])].slice(
-          0,
-          4,
-        );
-      }
-
       async function renderBook(book) {
         currentBook = book;
         const details = `
+
+    <div class="rec-context">
+      <label>Today's mood
+        <select id="rec-mood"><option value="">Any mood</option>${options.moods.map(mood => `<option value="${Number(mood.id)}" ${presentMoodId === mood.id ? 'selected' : ''}>${escapeHtml(mood.name)}</option>`).join('')}</select>
+      </label>
+      <label>Reading effort
+        <select id="rec-effort"><option value="any" ${readingEffort === 'any' ? 'selected' : ''}>Open to anything</option><option value="lighter" ${readingEffort === 'lighter' ? 'selected' : ''}>Lighter effort</option><option value="challenging" ${readingEffort === 'challenging' ? 'selected' : ''}>Ready for a challenge</option></select>
+      </label>
+    </div>
+    <p class="rec-context-note">These choices apply to this visit. Effort is used only when the book has a specific reading note.</p>
+    ${recommendationSet?.contextMessage ? `<p role="status" class="rec-context-note">${escapeHtml(recommendationSet.contextMessage)}</p>` : ''}
+    <div class="rec-picks" role="group" aria-label="Recommendation choices">${recommendationSet.choices.map(choice => `<button type="button" data-pick="${Number(choice.id)}" aria-pressed="${choice.id === book.id}">${escapeHtml(choice.label)}<br>${escapeHtml(choice.title)}</button>`).join('')}</div>
 
     <div class="recommendation">
 
@@ -3704,7 +3727,7 @@
       <div class="rec-body">
 
         <div class="eyebrow">
-          Your next read
+          ${escapeHtml(book.label)}
         </div>
 
         <h2>
@@ -3716,28 +3739,14 @@
         </div>
 
         <p class="description">
-          ${escapeHtml(book.description)}
+          ${escapeHtml(book.description || 'Explore the book page for more detail.')}
         </p>
 
         <a class="rec-explore" href="/book/${Number(book.id)}">Explore this book →</a>
 
-        <div
-          class="chips"
-          id="chips"
-        >
-        </div>
-
-
         <div class="why">
-
-          <strong>
-            Why this one?
-          </strong>
-
-          <br>
-
-          <span id="why-text"></span>
-
+          <strong>Why this one?</strong>
+          <ul class="rec-explanation">${book.reasons.map(reason => `<li>${escapeHtml(reason)}</li>`).join('')}</ul>
         </div>
 
 
@@ -3748,23 +3757,28 @@
           <button
             class="green"
             id="like"
+            type="button"
           >
-            👍
+            Like
           </button>
 
           <button
             class="danger"
             id="dislike"
+            type="button"
           >
-            👎
+            Dislike
           </button>
 
           <button
             class="secondary"
             id="skip"
+            type="button"
           >
             Another book
           </button>
+
+          <button class="secondary" id="not-now" type="button">Not now · 30 days</button>
 
         </div>
 
@@ -3779,37 +3793,35 @@
 
     </div>
 
+    <div class="rec-tools"><button type="button" class="secondary" id="edit-interests">Edit saved interests</button>${lastDeferredId ? '<button type="button" class="secondary" id="undo-not-now">Undo last Not now</button>' : ''}</div>
+    <div id="not-now-list"></div>
+
   `;
 
         $("#recommendation").innerHTML = details;
+        loadNotNow();
 
-        let reasons = [];
-        try {
-          const bookDetails = await api(`/api/book/${book.id}`);
-          reasons = bookReasons(bookDetails);
-        } catch {
-          // Keep the recommendation and fallback explanation if details are unavailable.
-        }
-
-        $("#chips").innerHTML = reasons
-          .map((reason) => `<span class="chip">${escapeHtml(reason)}</span>`)
-          .join("");
-
-        $("#why-text").textContent = reasons.length
-          ? `It matches ${reasons.join(", ")} in your reading profile.`
-          : "It is the strongest match available from your current profile.";
+        $("#rec-mood").onchange = event => { presentMoodId = event.target.value ? Number(event.target.value) : null; loadRecommendation(); };
+        $("#rec-effort").onchange = event => { readingEffort = event.target.value; loadRecommendation(); };
+        $$("[data-pick]").forEach(button => { button.onclick = () => renderBook(recommendationSet.choices.find(choice => choice.id === Number(button.dataset.pick))); });
+        $("#edit-interests").onclick = () => { showOnboarding(); syncPreferenceButtons(); };
+        if ($("#undo-not-now")) $("#undo-not-now").onclick = async () => {
+          try { await api(`/api/not-now/${lastDeferredId}`, {method:'DELETE'}); lastDeferredId = null; await loadRecommendation(); toast('Not now undone.'); }
+          catch (error) { toast(error.message); }
+        };
 
         $("#like").onclick = () => feedback(1);
 
         $("#dislike").onclick = () => feedback(-1);
 
         $("#skip").onclick = async () => {
+          const bookId = currentBook.id;
           try {
             await api("/api/skip", {
               method: "POST",
 
               body: JSON.stringify({
-                bookId: currentBook.id,
+                bookId,
               }),
             });
 
@@ -3818,9 +3830,19 @@
             toast(error.message);
           }
         };
+        $("#not-now").onclick = async () => {
+          const bookId = currentBook.id;
+          try {
+            await api(`/api/not-now/${bookId}`, {method:'PUT'});
+            lastDeferredId = bookId;
+            await loadRecommendation();
+            toast('Hidden for 30 days. You can undo this below the choices.');
+          } catch (error) { toast(error.message); }
+        };
       }
 
       async function feedback(rating) {
+        const ratedBook = currentBook;
         const panel = $("#feedback-panel");
 
         panel.classList.remove("hidden");
@@ -3830,18 +3852,19 @@
           moods: [],
           author: {
             id: null,
-            name: currentBook.author,
+            name: ratedBook.author,
           },
         };
 
         try {
-          detail = await api("/api/book/" + currentBook.id);
+          detail = await api("/api/book/" + ratedBook.id);
         } catch {}
+        if (!panel.isConnected) return;
 
         const genreReasons = detail.genres
           .map(
             (genre) =>
-              `<button class="reason" data-type="genre" data-id="${genre.id}">
+              `<button type="button" class="reason" data-type="genre" data-id="${genre.id}">
             Genre: ${escapeHtml(genre.name)}
           </button>`,
           )
@@ -3850,15 +3873,16 @@
         const moodReasons = detail.moods
           .map(
             (mood) =>
-              `<button class="reason" data-type="mood" data-id="${mood.id}">
+              `<button type="button" class="reason" data-type="mood" data-id="${mood.id}">
             Mood: ${escapeHtml(mood.name)}
           </button>`,
           )
           .join("");
 
-        const authorReason = `
+        const authorReason = detail.author?.id ? `
 
     <button
+      type="button"
       class="reason"
       data-type="author"
       data-id="${detail.author.id}"
@@ -3866,23 +3890,19 @@
       Author: ${escapeHtml(detail.author.name)}
     </button>
 
-  `;
+  ` : '';
 
         panel.innerHTML = `
 
     <strong>
       ${rating === 1 ? "What did you like?" : "What was not for you?"}
     </strong>
+    <p>Choose one reason. Overall changes your related genre, mood and author interests; a specific reason changes only that interest.</p>
 
 
     <div class="reason-grid">
 
-      <button
-        class="reason selected"
-        data-type="overall"
-      >
-        Overall
-      </button>
+        <button class="reason selected" type="button" data-type="overall">Overall impression</button>
 
       ${genreReasons}
 
@@ -3903,24 +3923,28 @@
   `;
 
         panel.querySelectorAll(".reason").forEach((button) => {
+          button.setAttribute('aria-pressed', String(button.classList.contains('selected')));
           button.onclick = () => {
             panel
               .querySelectorAll(".reason")
-              .forEach((element) => element.classList.remove("selected"));
+              .forEach((element) => { element.classList.remove("selected"); element.setAttribute('aria-pressed','false'); });
 
             button.classList.add("selected");
+            button.setAttribute('aria-pressed','true');
           };
         });
 
-        $("#send-feedback").onclick = async () => {
+        panel.querySelector("#send-feedback").onclick = async () => {
           const selected = panel.querySelector(".reason.selected");
+          const submit = panel.querySelector("#send-feedback");
+          submit.disabled = true;
 
           try {
             await api("/api/feedback", {
               method: "POST",
 
               body: JSON.stringify({
-                bookId: currentBook.id,
+                bookId: ratedBook.id,
 
                 rating,
 
@@ -3937,25 +3961,54 @@
             await loadRecommendation();
           } catch (error) {
             toast(error.message);
+          } finally {
+            submit.disabled = false;
           }
         };
       }
 
       async function loadRecommendation() {
+        const requestId = ++recommendationRequest;
+        $("#onboarding").classList.add("hidden");
+        $("#recommendation").classList.remove("hidden");
+        $("#recommendation").innerHTML = '<p role="status">Finding your choices…</p>';
+        $("#page-title").textContent = "Books picked for you.";
+        $("#progress").textContent = "Finding your choices…";
         try {
-          const book = await api("/api/recommendation");
+          const query = new URLSearchParams({effort:readingEffort});
+          if (presentMoodId) query.set('moodId', presentMoodId);
+          const result = await api(`/api/recommendation?${query}`);
+          if (requestId !== recommendationRequest) return;
+          recommendationSet = result;
 
-          $("#onboarding").classList.add("hidden");
+          $("#progress").textContent = result.choices.length === 1 ? "One available choice" : "Choose a fit, a stretch or a surprise";
 
-          $("#recommendation").classList.remove("hidden");
-
-          $("#page-title").textContent = "A book picked for you.";
-
-          $("#progress").textContent = "Personalized recommendation";
-
-          await renderBook(book);
+          await renderBook(recommendationSet.choices[0]);
         } catch (error) {
-          toast(error.message);
+          if (requestId !== recommendationRequest) return;
+          $("#progress").textContent = "Choices unavailable";
+          $("#recommendation").innerHTML = `<p role="alert">${escapeHtml(error.message)}</p><div class="rec-tools"><button type="button" class="secondary" id="retry-recommendation">Try again</button><button type="button" class="secondary" id="reset-recommendation">Start a fresh set</button><button type="button" class="secondary" id="edit-interests">Edit saved interests</button></div><div id="not-now-list"></div>`;
+          $("#retry-recommendation").onclick = loadRecommendation;
+          $("#reset-recommendation").onclick = async () => { try { await api('/api/skip/reset', {method:'POST'}); await loadRecommendation(); } catch (cause) { toast(cause.message); } };
+          $("#edit-interests").onclick = () => { showOnboarding(); syncPreferenceButtons(); };
+          loadNotNow();
+        }
+      }
+
+      async function loadNotNow() {
+        const host = $("#not-now-list");
+        if (!host) return;
+        try {
+          const {books} = await api('/api/not-now');
+          if (!host.isConnected) return;
+          host.innerHTML = books.length ? `<details class="rec-not-now"><summary>Temporarily hidden books (${books.length})</summary><p>Each book returns 30 days after you marked it Not now.</p><ul>${books.map(book => `<li>${escapeHtml(book.title)} by ${escapeHtml(book.author)} <button type="button" class="secondary" data-restore-book="${Number(book.id)}">Restore</button></li>`).join('')}</ul></details>` : '';
+          host.querySelectorAll('[data-restore-book]').forEach(button => { button.onclick = async () => {
+            button.disabled = true;
+            try { await api(`/api/not-now/${button.dataset.restoreBook}`,{method:'DELETE'}); lastDeferredId = null; await loadRecommendation(); toast('Book restored to future recommendations.'); }
+            catch (error) { button.disabled = false; toast(error.message); }
+          }; });
+        } catch {
+          if (host.isConnected) host.innerHTML = '<p role="status">Could not load temporarily hidden books.</p>';
         }
       }
 
@@ -4235,6 +4288,7 @@
     ========================= */
 
       $("#next1").onclick = () => step(2);
+      $("#start-without-prefs").onclick = loadRecommendation;
 
       $("#next2").onclick = () => step(3);
 
@@ -4331,6 +4385,8 @@
 
                 moodIds: preferences.moodIds,
               };
+
+              syncPreferenceButtons();
 
               await loadRecommendation();
             }

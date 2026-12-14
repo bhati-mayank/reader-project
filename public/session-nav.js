@@ -1,5 +1,12 @@
 (() => {
   const nav = document.querySelector('.site-nav, .author-nav');
+  const links = nav?.querySelector('.nav-links');
+  if (links && !links.querySelector('a[href="/reading"]')) {
+    const link = document.createElement('a');
+    link.href = '/reading'; link.textContent = 'Reading';
+    const tbr = links.querySelector('a[href="/tbr"]');
+    if (tbr) tbr.before(link); else links.append(link);
+  }
   const login = nav?.querySelector('a[href="/login"]');
   const signup = nav?.querySelector('a[href="/signup"]');
   if (!login || !signup) return;
