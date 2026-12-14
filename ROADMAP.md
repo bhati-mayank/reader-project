@@ -81,6 +81,22 @@ Track authors/works completed, unresolved evidence gaps and reusable metadata ad
 
 “Finished to a high standard” means a complete, reliable agreed scope. It does not mean adding every possible variant before shipping.
 
+## Candidate feature: literature quizzes
+
+The owner proposed a quiz section for playful literary discovery. Keep it as a candidate phase until its place in the schedule is agreed; the dated phases above stay unchanged for now. A good first release would offer short, replayable rounds drawn from the edited catalogue: authors and works, places and literary history, story-behind-the-story facts, and connections between books. Each answer should reveal a brief explanation and a link to the relevant book or author. Provide difficulty choices and a mix of question formats, such as multiple choice, ordering and matching, without depending on unreviewed generated facts.
+
+Use verified source records for every question and answer. Attribute quotations accurately; omit quote-based questions when the wording or edition cannot be confirmed. Label sensitive material, keep general discovery quizzes spoiler-free, and allow book-specific questions only within the reader's saved checkpoint. A daily round can rotate through the reviewed bank, while region and author rounds can grow alongside catalogue enrichment. A quiz result may lead to a book suggestion or TBR action. A first release needs enough reviewed questions to avoid obvious repetition, accessible keyboard play, clear explanations, and a useful result screen. Streaks, rankings and public competition can wait until there is evidence readers want them.
+
+The natural scheduling candidate is after Literary trails: checkpoints and curated catalogue paths would already exist, while the quizzes could make those paths more inviting. Adding a two-week phase there would shift every later target by about two weeks, so revise dates only when this priority is confirmed.
+
+## Candidate feature: Did you know?
+
+The owner proposed a small, interactive fact or story reveal. Start with a quiet “Did you know?” invitation on the home page and a contextual trigger on relevant book or author pages. Activating it opens one short, edited anecdote: a surprising fact, a story behind a work, a literary connection, or a useful historical detail. Include a clear source and a link to explore the related book or author. Offer “Another story” without immediately repeating the same item. Keep the reveal dismissible, keyboard accessible and comfortable on mobile; respect reduced-motion preferences.
+
+Draw from reviewed catalogue notes rather than generating claims at display time. Use a spoiler label and the saved reading checkpoint when a fact reveals plot; general home-page reveals stay spoiler-free. Sensitive stories should carry a brief content label. A first release should use a small bank of especially strong, verified items, with a quality review of each card. The feature can grow as Latin American and later catalogue batches are edited. It may share editorial material with quizzes, while the reader interaction stays distinct: one tap for a story rather than a scored round.
+
+This is a candidate for a small phase after the first quiz release or as part of the catalogue presentation phase. Keep existing dates unchanged until its priority and scope are agreed.
+
 ## Deferred decisions
 
 - TBR evolution: wait for the owner's ideas; preserve current saves and Roll meanwhile.

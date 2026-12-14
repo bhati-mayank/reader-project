@@ -2381,10 +2381,6 @@
         <div id="recommendation" class="card hidden"></div>
       </section>
 
-      <section data-tbr-home hidden aria-label="Your to-be-read list">
-        <div class="tbr-panel" data-tbr-list data-tbr-preview></div>
-      </section>
-
       <!-- TOAST -->
 
       <div id="toast" class="toast hidden"></div>
@@ -3723,6 +3719,7 @@
           ${escapeHtml(book.description)}
         </p>
 
+        <a class="rec-explore" href="/book/${Number(book.id)}">Explore this book →</a>
 
         <div
           class="chips"

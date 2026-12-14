@@ -2450,8 +2450,6 @@
       "readingNote": "Listen for the distance between David’s description of an encounter and the explanation he supplies afterward. His shame shapes the evidence he gives you, including his account of the people he desires.",
       "quotationKind": "passage",
       "quotationContext": "Short excerpt in publisher synopsis; no edition page locator supplied.",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "See quote attribution and locator below.",
       "suggestedTags": [
         "Novel",
         "Desire and shame",
@@ -2549,8 +2547,6 @@
       "readingNote": "Follow who can offer comfort and who expects to receive it. Changes of viewpoint expose differences that an intimate relationship alone cannot resolve.",
       "quotationKind": "passage",
       "quotationContext": "Chicago Public Library lists a short quotation, but does not supply an edition or page locator.",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
-      "quotationStatus": "See quote attribution and locator below.",
       "suggestedTags": [
         "Novel",
         "Intimacy and difference",
@@ -23799,7 +23795,6 @@
       "readingNote": "Read “Autobiographical Notes” before the title essay, then compare the private and public occasions for anger. Baldwin’s movement from an incident to an argument is part of the evidence, not a break from it.",
       "quotationKind": "passage",
       "quotationContext": "James Baldwin, ‘Autobiographical Notes’",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
       "quotationStatus": "Source-linked passage; attribution and textual location are recorded with the quotation. Pagination depends on the edition.",
       "suggestedTags": [
         "Essay collection",
@@ -24016,7 +24011,6 @@
       "readingNote": "Read the letter to Baldwin’s nephew before the longer essay. Notice how changing the addressee changes the force of “you,” and how religious language becomes both a resource and an object of criticism.",
       "quotationKind": "passage",
       "quotationContext": "James Baldwin, ‘My Dungeon Shook’",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
       "quotationStatus": "Source-linked passage; attribution and textual location are recorded with the quotation. Pagination depends on the edition.",
       "suggestedTags": [
         "Two linked essays",
@@ -24415,7 +24409,6 @@
       "readingNote": "Follow what Tish can witness and what the family must discover through other people. Her intimate narration keeps love and practical work in view while institutions try to reduce Fonny to a case.",
       "quotationKind": "passage",
       "quotationContext": "James Baldwin, ‘Troubled About My Soul’",
-      "quotationTarget": "Use an edition-matched passage and page locator; do not infer pagination from another edition.",
       "quotationStatus": "Source-linked passage; attribution and textual location are recorded with the quotation. Pagination depends on the edition.",
       "suggestedTags": [
         "Novel",
@@ -24762,8 +24755,7 @@
           "url": "https://www.theguardian.com/books/2011/nov/11/brief-survey-short-story-alice-munro"
         }
       ],
-      "quotationTarget": "“Epilogue: The Photographer,” Del’s description of lives in Jubilee. The Guardian identifies the passage without print pagination.",
-      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+      "quotationStatus": "The displayed passage is source-linked in its quote record. Its source-specific textual location is identified there; print pagination is not inferred across editions."
     },
     "quote": {
       "text": "We spent days along the Wawanash River, helping Uncle Benny fish.",
@@ -24895,8 +24887,7 @@
           "url": "https://assets.cambridge.org/97811070/93270/frontmatter/9781107093270_frontmatter.pdf"
         }
       ],
-      "quotationTarget": "“The Progress of Love,” the narrator’s account of her mother’s childhood recollection.",
-      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+      "quotationStatus": "The displayed passage is source-linked in its quote record. Its source-specific textual location is identified there; print pagination is not inferred across editions."
     },
     "quote": {
       "text": "I got a call at work, and it was my father.",
@@ -24906,7 +24897,16 @@
         "url": "https://prod-cat-files.macmillan.cloud/CMS/SampleChapters/a3391d3899f84a2ca3d881df5c3da5e6/Jago%202e_Ch5_HomeandFamily.pdf#page=112"
       }
     },
-    "notes": []
+    "notes": [
+      {
+        "label": "Two published openings",
+        "text": "The New Yorker’s 1985 version opens in third person, with Phemie’s father calling her at work. The later collection text reproduced in the linked anthology opens in Phemie’s first person. These are distinct published versions, so the opening in Reader’s quotation should not be silently substituted with the magazine wording.",
+        "source": {
+          "label": "The New Yorker, original magazine version",
+          "url": "https://www.newyorker.com/magazine/1985/10/07/the-progress-of-love"
+        }
+      }
+    ]
   },
   "Friend of My Youth": {
     "synopsis": "A daughter tries to piece together her mother’s earlier life and her connection to a strict religious community. Other stories revisit friendships, marriages, and rivalries that have outlasted their original circumstances.",
@@ -24940,8 +24940,7 @@
           "url": "https://assets.cambridge.org/97811070/93270/frontmatter/9781107093270_frontmatter.pdf"
         }
       ],
-      "quotationTarget": "“Friend of My Youth,” the opening dream and the approach to the mother’s story.",
-      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+      "quotationStatus": "The displayed passage is source-linked in its quote record. Its source-specific textual location is identified there; print pagination is not inferred across editions."
     },
     "quote": {
       "text": "I used to dream about my mother",
@@ -24985,8 +24984,7 @@
           "url": "https://www.penguinrandomhouse.com/books/118614/open-secrets-by-alice-munro/9780307814616/readers-guide/"
         }
       ],
-      "quotationTarget": "“Open Secrets,” the hiking group’s early account of the disappearance.",
-      "quotationStatus": "Reading locator. An edition-matched extract is not yet available."
+      "quotationStatus": "The displayed passage is source-linked in its quote record. Its source-specific textual location is identified there; print pagination is not inferred across editions."
     },
     "quote": {
       "text": "In the dining room of the Commercial Hotel, Louisa opened the letter",

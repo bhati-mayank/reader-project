@@ -21,7 +21,25 @@
 .reader-site .reader-feature-card:is(:hover,:focus-within) { transform: none; background: transparent; box-shadow: none; }
 .reader-site .steps { gap: var(--space-8); }
 .reader-site .step-card { border: 0; border-top: 1px solid #aab9a8; border-radius: 0; padding: var(--space-6) 0; background: transparent; box-shadow: none; }
-.reader-site .step-number { background: transparent; padding: 0; font: italic 32px Georgia, serif; color: #355e40; }
+.reader-site .step-number { background: transparent; padding: 0; font: italic 32px Georgia, serif; color: #355e40; text-shadow: none; box-shadow: none; }
+
+.reader-site #how { padding-bottom: var(--space-6); }
+
+/* The personal pick belongs to the same reading surface as the home sections. */
+.reader-site .app { width: min(var(--page-width), calc(100% - 2 * var(--page-gutter))); margin-inline: auto; padding-bottom: var(--space-12); }
+.reader-site .app-header { padding: var(--space-6) 0 var(--space-4); }
+.reader-site .app-header h2 { font-size: clamp(30px, 3.5vw, 42px); }
+.reader-site #recommendation { padding: var(--space-6) 0 0; border: 0; border-top: 1px solid #d8dacf; border-radius: 0; background: transparent; box-shadow: none; }
+.reader-site #recommendation .recommendation { grid-template-columns: 176px minmax(0,1fr); gap: var(--space-8); align-items: start; }
+.reader-site #recommendation .cover { min-height: 0; aspect-ratio: 4 / 5; padding: var(--space-4); border-radius: 3px 10px 10px 3px; font-size: 24px; line-height: 1.18; box-shadow: 5px 7px 14px rgba(37,50,41,.12); overflow-wrap: anywhere; }
+.reader-site #recommendation .rec-body { padding: 0; }
+.reader-site #recommendation .rec-body h2 { margin: var(--space-2) 0; font-size: clamp(30px, 3.5vw, 42px); line-height: 1.15; }
+.reader-site #recommendation .description { max-width: 70ch; margin: var(--space-4) 0; line-height: 1.6; }
+.reader-site #recommendation .rec-explore { display: inline-block; margin-bottom: var(--space-3); padding-bottom: var(--space-1); border-bottom: 1px solid #aab9a8; color: #355e40; font-weight: 600; text-decoration: none; }
+.reader-site #recommendation .rec-explore:hover { border-bottom-color: #355e40; }
+.reader-site #recommendation .why { margin: var(--space-4) 0; padding: var(--space-3) 0 var(--space-3) var(--space-4); border: 0; border-left: 2px solid #aab9a8; border-radius: 0; background: transparent; }
+.reader-site #recommendation .feedback-row { gap: var(--space-2); }
+.reader-site #recommendation .feedback-row button { font-size: 16px; }
 
 /* A bookshelf: the cover has weight; the surrounding information has air. */
 .reader-site .catalog-layout { grid-template-columns: 224px minmax(0,1fr); gap: var(--space-8); }
@@ -87,6 +105,9 @@
   .reader-site [data-reading-section] { scroll-margin-top: 215px; }
 }
 @media (max-width: 700px) {
+  .reader-site #recommendation .recommendation { grid-template-columns: minmax(0,1fr); gap: var(--space-4); }
+  .reader-site #recommendation .cover { width: 144px; }
+  .reader-site #recommendation .rec-body h2 { font-size: 30px; }
   .reader-site .catalog-layout { grid-template-columns: minmax(0,1fr); }
   .reader-site .catalog-filters.drawer-open { padding: var(--space-6) var(--space-4); border: 1px solid #d8dacf; border-radius: var(--radius-card) var(--radius-card) 0 0; background: #fffdf8; }
   .reader-site .catalog-results .book-grid { grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: var(--space-4); row-gap: var(--space-8); }
