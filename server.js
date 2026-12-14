@@ -39,6 +39,7 @@ db.function('reader_catalog_description', { deterministic: true }, (title, autho
 const SqliteSessionStore = require("./db/session-store.js");
 const recordFeedback = require("./db/feedback.js");
 const getRecommendation = require("./db/recommend.js");
+const trails = require("./db/trails.js");
 
 const GENERIC_BOOK_COPY = /^(?:a widely read work by\b|a defining play by\b|a landmark poetry collection by\b|a major work by\b|a classic work by\b)/i;
 const GENERIC_AUTHOR_COPY = /(?:writer represented in this canon through selected works from|^a distinctive voice shaped by language, place, and history\.?$|^these works offer a route into the literary history and cultural life of|literary voice represented here by works spanning|belongs in a global reading map because these works show how literature from .+ has shaped its language, memory, and public imagination\.?$)/i;
@@ -217,6 +218,33 @@ app.get("/tbr", (req, res) => {
 
 app.get("/reading", (req, res) => {
   res.sendFile(path.join(__dirname, "public", "reading.html"));
+});
+
+app.get(["/trails", "/trails/:slug"], (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "trails.html"));
+});
+
+const trailBook = db.prepare(`SELECT b.id, b.title, a.name AS author FROM books b
+  JOIN authors a ON a.id = b.author_id WHERE b.title = ? AND a.name = ?`);
+function hydrateTrail(trail) {
+  const expand = item => {
+    const { bookKey, ...content } = item;
+    const book = trailBook.get(...bookKey);
+    if (!book) throw new Error(`Trail ${trail.slug} references missing book ${bookKey.join(' by ')}`);
+    return { ...content, bookId: book.id, book };
+  };
+  return { ...trail, steps: trail.steps.map(expand), alternatives: trail.alternatives.map(expand) };
+}
+
+app.get("/api/trails", (req, res) => {
+  res.json({ trails: trails.map(({ slug, kind, title, audience, introduction, steps }) =>
+    ({ slug, kind, title, audience, introduction, stepCount: steps.length })) });
+});
+
+app.get("/api/trails/:slug", (req, res) => {
+  const trail = trails.find(item => item.slug === req.params.slug);
+  if (!trail) return res.status(404).json({ error: "Trail not found." });
+  res.json({ trail: hydrateTrail(trail) });
 });
 
 app.get(["/login", "/signup", "/forgot-password", "/books"], (req, res) => {
@@ -1471,8 +1499,20 @@ app.get("/api/recommendation", requireAuth, (req, res) => {
     const result = getRecommendation.choices(req.session.userId, req.session.skippedBooks || [], {moodId, effort});
 
     if (!result.choices.length) {
+      const availability = db.prepare(`SELECT COUNT(*) AS unrated,
+        SUM(CASE WHEN NOT EXISTS (SELECT 1 FROM recommendation_deferrals d
+          WHERE d.user_id=? AND d.book_id=b.id AND d.deferred_until>datetime('now'))
+          THEN 1 ELSE 0 END) AS notDeferred
+        FROM books b WHERE NOT EXISTS (SELECT 1 FROM feedback f WHERE f.user_id=? AND f.book_id=b.id)`)
+        .get(req.session.userId, req.session.userId);
+      const emptyReason = !availability.unrated ? 'rated' : !availability.notDeferred ? 'deferred' : 'skipped';
+      const messages = {
+        rated: 'You have rated every book currently in Reader. Browse the catalogue or return when new books are added.',
+        deferred: 'Every unrated book is marked Not now. Restore one below or wait for its 30-day pause to end.',
+        skipped: 'You have seen the available books in this session. Start a fresh set to see skipped books again.',
+      };
       return res.status(404).json({
-        error: "No books remain in this set. Try again after your session, or revisit books marked Not now later.",
+        error: messages[emptyReason], emptyReason,
       });
     }
 

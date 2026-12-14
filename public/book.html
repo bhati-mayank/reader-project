@@ -7,9 +7,11 @@
     <title>Book — Reader</title>
     <link rel="stylesheet" href="/tbr.css" />
     <link rel="stylesheet" href="/checkpoint.css" />
+    <link rel="stylesheet" href="/trails.css" />
     <script src="/tbr.js" defer></script>
     <script src="/checkpoint.js" defer></script>
     <script src="/session-nav.js" defer></script>
+    <script src="/trail-context.js" defer></script>
     <style>
       @view-transition { navigation: auto; }
       @keyframes route-fade-in { from { opacity: 0; } to { opacity: 1; } }
@@ -192,6 +194,7 @@
 
       <main>
         <a id="back-link" class="back-link" href="/books#discover">← Back to results</a>
+        <aside id="book-trail-context" class="book-trail-context" aria-label="Literary trail" hidden></aside>
         <p id="loading" class="loading" role="status">Loading book details…</p>
         <section id="book-content" hidden></section>
         <section id="error" class="error" role="alert" hidden>
@@ -227,7 +230,7 @@
       try {
         const referrer = new URL(document.referrer);
         const browsePaths = ["/", "/books", "/authors.html", "/author.html", "/regions.html"];
-        if (referrer.origin === location.origin && browsePaths.includes(referrer.pathname)) {
+        if (!params.has('trail') && referrer.origin === location.origin && browsePaths.includes(referrer.pathname)) {
           backLink.href = `${referrer.pathname}${referrer.search}${referrer.hash}`;
           if (referrer.pathname === "/author.html") backLink.textContent = "← Back to author";
           else if (referrer.pathname === "/regions.html") backLink.textContent = "← Back to regions";

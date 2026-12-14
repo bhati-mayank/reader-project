@@ -46,7 +46,7 @@ npm run test:recommend
 
 Visitors can browse the public catalog and see explanations of personal recommendations, reading checkpoints, and TBR without seeing an account's data. Feature links carry the intended destination through login. Creating an email/password account requires email verification before the first login; after verification, sign in to return to the feature. Google and phone sign-in are available only when configured.
 
-Saved interests and recommendation feedback belong to the account. Today's mood and reading effort are temporary filters. **Another book** skips a title for the current session; **Not now** hides it for 30 days and can be undone or restored from the hidden-books list. Once every available title has been rated or deferred, Reader cannot produce another pick until a deferral is restored or expires. The public catalog remains available.
+Saved interests and recommendation feedback belong to the account. Today's mood and reading effort are temporary filters. **Another book** skips a title for the current session; **Not now** hides it for 30 days and can be undone or restored from the hidden-books list. When choices run out, Reader distinguishes session skips, temporary deferrals, and a fully rated catalogue. Starting a fresh set helps only with session skips; deferred books can be restored, while rated books remain excluded. The public catalog remains available.
 
 Reading checkpoints are separate from TBR. From a book page, start reading without a position or edition, or save a chapter, page, or named section. The Reading page links back to each book to resume, edit, or clear the checkpoint. Reader records the place but does not provide book text or an edition-specific reading link.
 
@@ -61,6 +61,14 @@ Signed-in readers can add or remove books from the catalog, recommendation, or b
 **Roll a book** picks one saved book with equal probability. Repeated picks are possible, and rolling does not remove a book or change recommendations, preferences, or reading history. Each account has its own persistent list; an empty list cannot be rolled. Startup creates the `user_tbr` table for existing installations.
 
 Run `npm run test:tbr` to check saves, duplicate prevention, account isolation, random-pick membership, empty lists, and persistence using a disposable database. The existing schema, recommendation, and account tests remain available as `npm test`, `npm run test:recommend`, and `npm run test:auth`.
+
+## Literary trails
+
+`/trails` has four edited routes: Toni Morrison, worlds that change their travelers, a mystery entry point, and four Latin American voices. Each stop explains why that book belongs, how it leads to the next, and links to a source for the factual context. An alternative book offers another way into each route. The routes are public and do not reveal checkpoint or account data.
+
+Signed-in readers see which trail books have **reading checkpoints**. This is a count of books in progress, not a completion score. Open a book from a trail to keep a return link and adjacent trail-book links; a resume link goes straight to that book's checkpoint. If a session ends, the trail hides private progress and offers sign-in links back to the trail. The trail is an editorial suggestion, so readers may start or stop anywhere. Reader does not store a separate trail-completion record or change recommendations when a trail is followed.
+
+`node --test test/trails.test.js` checks all four routes against a fresh catalog, public/account data separation, checkpoint ownership and restart persistence. The optional local browser check also covers trail navigation, keyboard access and responsive layouts.
 
 ## Storage
 

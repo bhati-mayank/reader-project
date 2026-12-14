@@ -1941,6 +1941,7 @@
           <a href="/authors.html"> Authors </a>
 
           <a href="/regions.html"> Regions </a>
+          <a href="/trails"> Trails </a>
           <a href="/reading"> Reading </a>
           <a href="/tbr"> TBR </a>
         </div>
@@ -2031,6 +2032,12 @@
               <h3>Saved books and Roll</h3>
               <p>Keep a private to-be-read list, then Roll to pick one of your saved books at random. Saving a book here does not start a reading checkpoint.</p>
               <a class="reader-feature-link" href="/tbr">Explore your TBR →</a>
+            </div>
+            <div class="reader-feature-card">
+              <div class="reader-feature-icon" aria-hidden="true">↗</div>
+              <h3>Literary trails</h3>
+              <p>Follow four short, sourced routes through books. Explore an author, a theme, an entry point, or a region; keep your place with reading checkpoints.</p>
+              <a class="reader-feature-link" href="/trails">Explore literary trails →</a>
             </div>
             <div class="reader-feature-card">
               <div class="reader-feature-icon">📚</div>
@@ -4063,10 +4070,16 @@
           if (requestId !== recommendationRequest) return;
           if (error.authExpired) return;
           $("#progress").textContent = "Choices unavailable";
-          $("#recommendation").innerHTML = `<p role="alert">${escapeHtml(error.message)}</p><div class="rec-tools"><button type="button" class="secondary" id="retry-recommendation">Try again</button><button type="button" class="secondary" id="reset-recommendation">Start a fresh set</button><button type="button" class="secondary" id="edit-interests">Edit saved interests</button><a href="/books">Browse all books →</a></div><div id="not-now-list"></div>`;
-          $("#retry-recommendation").onclick = loadRecommendation;
-          $("#reset-recommendation").onclick = async () => { try { await api('/api/skip/reset', {method:'POST'}); await loadRecommendation(); } catch (cause) { toast(cause.message); } };
-          $("#edit-interests").onclick = () => { showOnboarding(); syncPreferenceButtons(); };
+          const emptyReason = error.status === 404 ? error.data?.emptyReason : null;
+          const actions = emptyReason === 'rated'
+            ? '<a href="/books">Browse all books →</a>'
+            : emptyReason === 'deferred'
+              ? '<a href="/books">Browse all books →</a>'
+              : `<button type="button" class="secondary" id="retry-recommendation">Try again</button>${emptyReason === 'skipped' ? '<button type="button" class="secondary" id="reset-recommendation">Start a fresh set</button>' : ''}<button type="button" class="secondary" id="edit-interests">Edit saved interests</button><a href="/books">Browse all books →</a>`;
+          $("#recommendation").innerHTML = `<p role="alert">${escapeHtml(error.message)}</p><div class="rec-tools">${actions}</div><div id="not-now-list"></div>`;
+          $("#retry-recommendation")?.addEventListener('click', loadRecommendation);
+          $("#reset-recommendation")?.addEventListener('click', async () => { try { await api('/api/skip/reset', {method:'POST'}); await loadRecommendation(); } catch (cause) { toast(cause.message); } });
+          $("#edit-interests")?.addEventListener('click', () => { showOnboarding(); syncPreferenceButtons(); });
           loadNotNow();
         }
       }

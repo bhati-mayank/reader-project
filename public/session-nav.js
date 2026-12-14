@@ -7,6 +7,12 @@
     const tbr = links.querySelector('a[href="/tbr"]');
     if (tbr) tbr.before(link); else links.append(link);
   }
+  if (links && !links.querySelector('a[href="/trails"]')) {
+    const link = document.createElement('a');
+    link.href = '/trails'; link.textContent = 'Trails';
+    const reading = links.querySelector('a[href="/reading"]');
+    if (reading) reading.before(link); else links.append(link);
+  }
   const login = nav?.querySelector('a[href="/login"]');
   const signup = nav?.querySelector('a[href="/signup"]');
   if (!login || !signup) return;

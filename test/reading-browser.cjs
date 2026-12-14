@@ -31,7 +31,7 @@ async function until(expression) {
 }
 async function navigate(route) {
   await command('Page.navigate', {url:origin + route});
-  await until(`location.pathname === ${JSON.stringify(route.split('#')[0])} && document.readyState === 'complete'`);
+  await until(`location.pathname === ${JSON.stringify(new URL(route, origin).pathname)} && document.readyState === 'complete'`);
 }
 async function widthCheck(width) {
   await command('Emulation.setDeviceMetricsOverride', {width,height:900,deviceScaleFactor:1,mobile:false});
@@ -64,6 +64,9 @@ async function main() {
   db.prepare("INSERT INTO users (email, password_hash, email_verified_at) VALUES (?, ?, datetime('now'))")
     .run('browser-two@example.com', `scrypt$${salt}$${scryptSync(password,salt,64).toString('hex')}`);
   const bookId = db.prepare('SELECT id FROM books ORDER BY id LIMIT 1').get().id;
+  const jemisinId = db.prepare("SELECT id FROM authors WHERE name = 'N.K. Jemisin'").get().id;
+  const fifthSeasonId = db.prepare("SELECT id FROM books WHERE title = 'The Fifth Season' AND author_id = ?").get(jemisinId).id;
+  const hundredKingdomsId = db.prepare("SELECT id FROM books WHERE title = 'The Hundred Thousand Kingdoms' AND author_id = ?").get(jemisinId).id;
   db.close();
   chrome = spawn(chromePath, ['--headless=new','--disable-gpu','--no-sandbox','--no-first-run','--disable-extensions',
     '--remote-debugging-port=0',`--user-data-dir=${path.join(dir,'chrome')}`,'about:blank'], {stdio:'ignore'});
@@ -94,6 +97,56 @@ async function main() {
   assert.equal(await evaluate('document.querySelector("#feature-recommend-login").getAttribute("href")'), '/login?next=%2F%23app');
   assert.equal(await evaluate('!!document.querySelector(".rec-picks")'), false, 'private recommendation choices should not appear to visitors');
   for (const width of [360,390,768,1280,1920]) await widthCheck(width);
+  await navigate(`/author.html?id=${jemisinId}`);
+  await until('document.querySelector("#author-page")?.textContent.includes("The Fifth Season")');
+  assert((await evaluate('document.querySelector("#author-page").textContent')).includes('Books made by hand'));
+  for (const width of [360,390,768,1280,1920]) await widthCheck(width);
+  const authorBookLink = await evaluate('document.querySelector("#author-books .book h3 a")?.getAttribute("href")');
+  assert(authorBookLink?.startsWith('/book/'));
+  await evaluate('document.querySelector("#author-books .book h3 a").focus()');
+  await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',text:'\r',windowsVirtualKeyCode:13});
+  await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+  await until('location.pathname.startsWith("/book/") && document.querySelector("#back-link")?.textContent.includes("Back to author")');
+  await evaluate('document.querySelector("#back-link").click()');
+  await until('location.pathname === "/author.html" && document.querySelector("#author-page")?.textContent.includes("The Fifth Season")');
+  await navigate(`/book/${fifthSeasonId}`);
+  await until('document.querySelector("#book-content") && !document.querySelector("#book-content").hidden');
+  assert((await evaluate('document.querySelector("#book-content").textContent')).includes('Research behind the moving earth'));
+  await navigate(`/book/${hundredKingdomsId}`);
+  await until('document.querySelector("#book-content") && !document.querySelector("#book-content").hidden');
+  assert((await evaluate('document.querySelector("#book-content").textContent')).includes('The title changed before publication'));
+  await navigate('/author.html?id=99999999');
+  await until('document.querySelector("#author-page")?.textContent.includes("Author not found")');
+  assert.equal(await evaluate('document.querySelector("#retry-author")'), null);
+  assert.equal(await evaluate('document.querySelector("#author-page a[href^=\'/authors.html\']")?.textContent'), 'Browse authors →');
+  await navigate('/author.html?id=invalid');
+  await until('document.querySelector("#author-page")?.textContent.includes("Author not found")');
+  console.log('Author journey: direct link, keyboard book opening, back, responsive layout and invalid links passed');
+  await navigate('/trails');
+  await until('document.querySelectorAll(".trail-card").length === 4');
+  assert.equal(await evaluate('document.querySelectorAll(".trail-card").length'),4);
+  for (const width of [360,390,768,1280,1920]) await widthCheck(width);
+  await command('Emulation.setDeviceMetricsOverride',{width:390,height:900,deviceScaleFactor:1,mobile:false});
+  await capture('trails-index-390');
+  await navigate('/trails/Bad');
+  await until('document.querySelector("#trail-main")?.textContent.includes("Trail not found")');
+  assert.equal(await evaluate('document.querySelectorAll(".trail-card").length'),0);
+  await navigate('/trails/start-with-mystery');
+  await until('document.querySelectorAll(".trail-step").length === 3 && document.querySelector("#trail-progress")?.textContent.includes("Log in")');
+  for (const width of [360,390,768,1280,1920]) await widthCheck(width);
+  await command('Emulation.setDeviceMetricsOverride',{width:390,height:900,deviceScaleFactor:1,mobile:false});
+  await capture('trail-detail-390');
+  await command('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
+  await capture('trail-detail-1280');
+  const firstTrailBook = await evaluate('document.querySelector(".trail-step [data-trail-open]").getAttribute("href")');
+  await command('Page.navigate',{url:origin+firstTrailBook});
+  await until('location.pathname.startsWith("/book/") && document.querySelector("#book-trail-context") && !document.querySelector("#book-trail-context").hidden');
+  assert((await evaluate('document.querySelector("#book-trail-context").textContent')).includes('Next:'));
+  await evaluate('document.querySelector("#book-trail-context nav a:last-child").click()');
+  await until('location.pathname.startsWith("/book/") && document.querySelector("#book-trail-context")?.textContent.includes("Stop 2 of 3")');
+  await evaluate('document.querySelector("#book-trail-context nav a").click()');
+  await until('location.pathname === "/trails/start-with-mystery" && document.querySelectorAll(".trail-step").length === 3');
+  console.log('Public trails: four routes, responsive layout, book-to-book and return context passed');
   await navigate('/tbr');
   await until('document.querySelector("[data-tbr-list]")?.textContent.includes("Log in")');
   assert((await evaluate('document.querySelector("[data-tbr-list] a[href^=" + "\'/login?next=\'" + "]")?.getAttribute("href")')).includes('%2Ftbr'));
@@ -140,6 +193,32 @@ async function main() {
   await navigate('/reading');
   await until('document.querySelector(".reading-list")');
   assert((await evaluate('document.querySelector(".reading-list").textContent')).includes('Page 42'));
+  await navigate('/trails/start-with-mystery');
+  await until('document.querySelector("#trail-progress")?.textContent.includes("1 of 3 trail books")');
+  assert((await evaluate('document.querySelector("[data-trail-status]")?.textContent')).includes('No checkpoint'));
+  assert((await evaluate('document.querySelector("#trail-progress").textContent')).includes('not books completed'));
+  await evaluate(`(() => {
+    window.__trailFetch = window.fetch;
+    window.fetch = (input, options) => String(input) === '/api/reading'
+      ? Promise.resolve(new Response(JSON.stringify({error:'You must be logged in.'}), {status:401,headers:{'Content-Type':'application/json'}}))
+      : window.__trailFetch(input, options);
+    document.dispatchEvent(new Event('visibilitychange'));
+  })()`);
+  await until('document.querySelector("#trail-progress a[href^=\'/login?next=\']")');
+  assert((await evaluate('document.querySelector("#trail-progress a[href^=\'/login?next=\']").getAttribute("href")')).includes('%2Ftrails%2Fstart-with-mystery'));
+  assert.equal(await evaluate('document.querySelector(".nav-actions a:first-child")?.textContent'), 'Log in');
+  await evaluate('window.fetch = window.__trailFetch; document.dispatchEvent(new Event("visibilitychange"))');
+  await until('document.querySelector("#trail-progress")?.textContent.includes("1 of 3 trail books")');
+  await command('Network.enable');
+  await command('Network.setBlockedURLs',{urls:[origin+'/api/reading']});
+  await evaluate('document.dispatchEvent(new Event("visibilitychange"))');
+  await until('document.querySelector("#trail-progress")?.textContent.includes("Could not check your reading progress")');
+  assert.equal(await evaluate('document.querySelectorAll(".trail-step").length'),3);
+  await command('Network.setBlockedURLs',{urls:[]});
+  await evaluate('document.querySelector("#trail-progress button").click()');
+  await until('document.querySelector("#trail-progress")?.textContent.includes("1 of 3 trail books")');
+  await navigate('/reading');
+  await until('document.querySelector(".reading-list")');
   await widthCheck(360); await widthCheck(390); await widthCheck(768); await widthCheck(1280); await widthCheck(1920);
   await command('Emulation.setDeviceMetricsOverride', {width:390,height:900,deviceScaleFactor:1,mobile:false});
   await capture('reading-390');
@@ -278,7 +357,37 @@ async function main() {
   assert.equal(await evaluate('document.querySelector(".checkpoint-status")?.textContent.includes("unsaved place")'),false);
   assert.equal(await evaluate(`fetch('/api/reading/${bookId}').then(r=>r.json()).then(data=>data.checkpoint)`),null);
   console.log('Expired checkpoint draft: same-account restore, review and save; other-account isolation passed');
+  assert.equal(await evaluate('fetch("/api/logout",{method:"POST"}).then(response=>response.status)'),200);
+  await navigate('/trails/start-with-mystery');
+  await until('document.querySelector("#trail-progress")?.textContent.includes("Log in")');
+  await evaluate('document.querySelector("#trail-progress a").click()');
+  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden');
+  await evaluate(`(() => {document.querySelector('#login-email').value='browser-two@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login').requestSubmit();})()`);
+  await until('location.pathname === "/trails/start-with-mystery" && document.querySelector("#trail-progress")?.textContent.includes("0 of 3 trail books")');
+  await evaluate('document.querySelector(".trail-step [data-trail-open]").click()');
+  await until('location.pathname.startsWith("/book/") && document.querySelector("#book-trail-context")?.textContent.includes("Stop 1 of 3") && document.querySelector("[data-checkpoint-book] form")');
+  await evaluate('document.querySelector("[data-checkpoint-book] form").requestSubmit()');
+  await until('document.querySelector(".checkpoint-status")?.textContent.includes("Checkpoint saved")');
+  await evaluate('document.querySelector("#book-trail-context nav a").click()');
+  await until('location.pathname === "/trails/start-with-mystery" && document.querySelector("#trail-progress")?.textContent.includes("1 of 3 trail books")');
+  assert((await evaluate('document.querySelector("[data-trail-status]").textContent')).includes('In progress'));
+  assert.equal(await evaluate('fetch("/api/logout",{method:"POST"}).then(response=>response.status)'),200);
+  await evaluate('document.dispatchEvent(new Event("visibilitychange"))');
+  await until('document.querySelector("#trail-progress")?.textContent.includes("Log in")');
+  assert.equal(await evaluate('document.querySelector(".trail-steps").textContent.includes("In progress")'),false);
+  console.log('Trail journey: discover → sign in → start book → return to checkpoint progress passed');
   console.log('Recommendation journey: cold start → interests → today filters → skip → not now/undo → dislike passed');
+  await navigate('/login');
+  await evaluate(`(() => {document.querySelector('#login-email').value='browser@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login').requestSubmit();})()`);
+  await until('location.pathname === "/" && document.querySelector(".rec-picks button")');
+  const exhaustedDb = new DatabaseSync(dbPath);
+  const exhaustedUserId = exhaustedDb.prepare('SELECT id FROM users WHERE email=?').get('browser@example.com').id;
+  exhaustedDb.prepare('INSERT OR IGNORE INTO feedback (user_id,book_id,rating) SELECT ?,id,1 FROM books').run(exhaustedUserId);
+  exhaustedDb.close();
+  await evaluate('loadRecommendation()');
+  await until('document.querySelector("#recommendation")?.textContent.includes("rated every book")');
+  assert.equal(await evaluate('!!document.querySelector("#reset-recommendation")'),false,'fresh set cannot help when all books are rated');
+  assert(await evaluate('!!document.querySelector("#recommendation a[href=\'/books\']")'));
 }
 main().catch(error => { console.error(error); process.exitCode = 1; }).finally(async () => {
   socket?.close(); chrome?.kill(); server?.kill(); await sleep(200);

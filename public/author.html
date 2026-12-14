@@ -364,8 +364,8 @@
 
         const authorId = params.get("id");
 
-        if (!authorId) {
-          authorPage.innerHTML = "<p>Author not found.</p>";
+        if (!/^\d+$/.test(authorId || "")) {
+          authorPage.innerHTML = `<p class="empty">Author not found.</p><p><a href="${escapeHtml(withBrowseContext('/authors.html'))}">Browse authors →</a></p>`;
           authorPage.setAttribute('aria-busy','false');
 
           return;
@@ -374,8 +374,13 @@
         try {
           const response = await fetch(`/api/author/${authorId}`);
 
+          if (response.status === 404) {
+            authorPage.innerHTML = `<p class="empty">Author not found.</p><p><a href="${escapeHtml(withBrowseContext('/authors.html'))}">Browse authors →</a></p>`;
+            authorPage.setAttribute('aria-busy','false');
+            return;
+          }
           if (!response.ok) {
-            throw new Error("Author not found.");
+            throw new Error("Could not load this author.");
           }
 
           const author = await response.json();

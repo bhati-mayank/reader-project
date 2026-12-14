@@ -75,4 +75,14 @@ test('recommendation API keeps today, skip, not now and dislike separate across 
   const scoreAfter=db.prepare('SELECT score FROM user_genre_interest WHERE user_id=(SELECT id FROM users WHERE email=?) AND genre_id=?').get('recommend-one@example.com',genreId).score;
   assert.equal(scoreAfter,scoreBefore-1,'editing explicit interests preserves feedback contribution');
   assert.deepEqual((await one('/api/preferences')).genreIds,[]);
+  const oneId=db.prepare('SELECT id FROM users WHERE email=?').get('recommend-one@example.com').id;
+  db.prepare('INSERT OR IGNORE INTO feedback (user_id,book_id,rating) SELECT ?,id,1 FROM books').run(oneId);
+  const ratedEmpty=await one('/api/recommendation','GET',undefined,404);
+  assert.equal(ratedEmpty.emptyReason,'rated');
+  assert.match(ratedEmpty.error,/rated every book/i);
+  assert((await two('/api/recommendation')).choices.length,'another account still has recommendations');
+  const twoId=db.prepare('SELECT id FROM users WHERE email=?').get('recommend-two@example.com').id;
+  db.prepare("INSERT OR IGNORE INTO recommendation_deferrals (user_id,book_id,deferred_until) SELECT ?,id,datetime('now', '+30 days') FROM books").run(twoId);
+  const deferredEmpty=await two('/api/recommendation','GET',undefined,404);
+  assert.equal(deferredEmpty.emptyReason,'deferred');
 });
