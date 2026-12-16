@@ -33,11 +33,24 @@
     }
     return url.pathname + url.search;
   }
-  trigger.addEventListener('click', () => {
-    frame.src = destination();
+  let returnFocus = trigger;
+  window.openReaderCompanion = (href, invoker = document.activeElement) => {
+    const url = href ? new URL(href, location.origin) : new URL(destination(), location.origin);
+    if (url.origin !== location.origin || url.pathname !== '/companion') return false;
+    url.searchParams.set('embedded', '1');
+    returnFocus = invoker instanceof HTMLElement ? invoker : trigger;
+    frame.src = url.pathname + url.search;
     dialog.showModal();
     document.body.classList.add('reader-mascot-open');
     close.focus();
+    return true;
+  };
+  trigger.addEventListener('click', () => window.openReaderCompanion());
+  document.addEventListener('click', event => {
+    const link = event.target.closest?.('a[href]');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target || link.hasAttribute('download')) return;
+    if (new URL(link.href).pathname !== '/companion') return;
+    if (window.openReaderCompanion(link.href, link)) event.preventDefault();
   });
   frame.addEventListener('load', () => {
     if (dialog.open) frame.contentDocument?.getElementById('companion-question')?.focus();
@@ -50,6 +63,6 @@
   dialog.addEventListener('close', () => {
     frame.src = 'about:blank';
     document.body.classList.remove('reader-mascot-open');
-    trigger.focus();
+    returnFocus.focus();
   });
 })();
