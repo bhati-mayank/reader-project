@@ -1,5 +1,7 @@
 # Reader Project V2
 
+The [16 December quality pass](QUALITY_PASS.md) records confirmed polish fixes, browser coverage, and remaining verification limits.
+
 A personalized book recommendation app built on Express and **Node's built-in SQLite (`node:sqlite`)**.
 
 This version removes native npm dependencies (`better-sqlite3` and `bcrypt`) so Windows users do not need Visual Studio C++ Build Tools just to install the project.

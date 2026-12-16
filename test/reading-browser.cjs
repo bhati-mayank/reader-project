@@ -87,7 +87,7 @@ async function main() {
   await until('document.querySelector("[data-checkpoint-list]")?.textContent.includes("Log in")');
   assert((await evaluate('document.querySelector("[data-checkpoint-list]").textContent')).includes('Log in'));
   assert((await evaluate('document.querySelector("[data-checkpoint-list] a[href^=" + "\'/login?next=\'" + "]")?.getAttribute("href")')).includes('%2Freading'));
-  for (const width of [360,390,768,1280,1920]) await widthCheck(width);
+  for (const width of [360,390,768,1280,1920]) { await widthCheck(width); await capture(`reading-guest-${width}`); }
   await navigate(`/book/${bookId}`);
   await until('document.querySelector("[data-checkpoint-book]")?.textContent.includes("Log in")');
   console.log('Signed-out state: sign-in invitation shown');
@@ -96,7 +96,7 @@ async function main() {
   assert((await evaluate('document.querySelector(".reader-feature-grid").textContent')).includes('Recommendations for you'));
   assert.equal(await evaluate('document.querySelector("#feature-recommend-login").getAttribute("href")'), '/login?next=%2F%23app');
   assert.equal(await evaluate('!!document.querySelector(".rec-picks")'), false, 'private recommendation choices should not appear to visitors');
-  for (const width of [360,390,768,1280,1920]) await widthCheck(width);
+  for (const width of [360,390,768,1280,1920]) { await widthCheck(width); await capture(`home-guest-${width}`); }
   await until('document.querySelector("#reader-mascot")');
   await command('Page.bringToFront');
   await evaluate('document.querySelector("#reader-mascot").focus()');
@@ -112,6 +112,7 @@ async function main() {
   await until('document.querySelector(".reader-mascot-frame")?.contentDocument?.querySelector("#companion-answer")?.textContent.includes("Reading Toni Morrison")');
   await command('Emulation.setDeviceMetricsOverride',{width:390,height:900,deviceScaleFactor:1,mobile:false});
   await capture('companion-mascot-390');
+  for (const width of [360,768,1920]) { await command('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false}); await capture(`companion-mascot-${width}`); }
   await command('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
   await capture('companion-mascot-1280');
   await evaluate('document.querySelector(".reader-mascot-frame").contentDocument.querySelector("#companion-question").focus()');
@@ -141,6 +142,30 @@ async function main() {
   await evaluate('document.querySelector("#companion-form").requestSubmit()');
   await until('document.querySelector("#companion-answer")?.textContent.includes("Reading Toni Morrison")');
   console.log('Public companion: catalogue, trail, private-data invitation and responsive layout passed');
+  await navigate('/books');
+  await until('document.querySelector("#book-grid")?.getAttribute("aria-busy") === "false"');
+  for (const width of [360,390,768,1280,1920]) { await widthCheck(width); await capture(`catalog-${width}`); }
+  await evaluate('(() => { const input=document.querySelector("#book-search"); input.value="The Fifth Season"; input.dispatchEvent(new Event("input",{bubbles:true})); input.dispatchEvent(new KeyboardEvent("keydown",{key:"Enter",bubbles:true})); })()');
+  await until('document.querySelector("#book-grid")?.textContent.includes("The Fifth Season") && document.querySelector("#book-grid")?.getAttribute("aria-busy") === "false"');
+  assert((await evaluate('document.querySelector("#book-grid").textContent')).includes('The Fifth Season'));
+  await evaluate('(() => { const input=document.querySelector("#book-search"); input.value=""; input.dispatchEvent(new Event("input",{bubbles:true})); input.dispatchEvent(new KeyboardEvent("keydown",{key:"Enter",bubbles:true})); })()');
+  await until('document.querySelector("#book-grid")?.getAttribute("aria-busy") === "false"');
+  await evaluate('(() => { for (const key of ["genres","region"]) { const option=document.querySelector(`#options-${key} input[data-filter]`); option.checked=true; option.dispatchEvent(new Event("change",{bubbles:true})); } })()');
+  await until('document.querySelector("#selected-count-genres")?.textContent.includes("1") && document.querySelector("#selected-count-region")?.textContent.includes("1") && document.querySelector("#book-grid")?.getAttribute("aria-busy") === "false"');
+  assert(await evaluate('!!document.querySelector("#book-grid .book-card, #book-grid .catalog-empty")'));
+  await evaluate('document.querySelector("#clear-filters").click()');
+  await until('!document.querySelector("#selected-count-genres")?.textContent && !document.querySelector("#selected-count-region")?.textContent');
+  await navigate('/regions.html');
+  await until('document.querySelector("#regions .region-card")');
+  for (const width of [360,390,768,1280,1920]) { await widthCheck(width); await capture(`regions-${width}`); }
+  await evaluate('(() => { const input=document.querySelector("#place-search"); input.value="North America"; input.dispatchEvent(new Event("input",{bubbles:true})); })()');
+  await until('document.querySelector("#place-results")?.textContent.includes("North America")');
+  await evaluate('document.querySelector("#place-results [data-place-region]").click()');
+  await until('location.search.includes("region=") && !document.querySelector("#countries-section").classList.contains("hidden")');
+  const regionUrl = await evaluate('location.pathname + location.search');
+  await navigate(regionUrl);
+  await until('!document.querySelector("#countries-section").classList.contains("hidden")');
+  console.log('Catalogue search and region search, selection, and direct URL passed');
   await navigate(`/author.html?id=${jemisinId}`);
   await until('document.querySelector("#author-page")?.textContent.includes("The Fifth Season")');
   await until('document.querySelector("#reader-mascot")');
@@ -185,6 +210,7 @@ async function main() {
   for (const width of [360,390,768,1280,1920]) await widthCheck(width);
   await command('Emulation.setDeviceMetricsOverride',{width:390,height:900,deviceScaleFactor:1,mobile:false});
   await capture('trail-detail-390');
+  for (const width of [360,768,1920]) { await command('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false}); await capture(`trail-detail-${width}`); }
   await command('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
   await capture('trail-detail-1280');
   const firstTrailBook = await evaluate('document.querySelector(".trail-step [data-trail-open]").getAttribute("href")');

@@ -21,6 +21,7 @@ a:focus-visible,button:focus-visible { outline:3px solid #416d4b; outline-offset
 .trail-card a { font-weight:700; }
 .trail-detail { max-width:860px; padding-bottom:75px; }
 .trail-detail .back-link { display:inline-block; margin-top:24px; }
+.trail-detail .trail-hero { padding-top:30px; padding-bottom:24px; }
 .trail-audience { font-weight:650; }
 .trail-progress { border-block:1px solid var(--line); padding:18px 0; margin:15px 0 32px; }
 .trail-progress p { margin:0 0 8px; }
