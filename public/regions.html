@@ -382,7 +382,7 @@
         return `${target.pathname}${target.search}${target.hash}`;
       }
 
-      document.querySelectorAll('a[href="/books#discover"], a[href="/authors.html"], a[href="/regions.html"]').forEach((link) => {
+      document.querySelectorAll('.site-nav a[href="/books#discover"], .site-nav a[href="/authors.html"], .site-nav a[href="/regions.html"]').forEach((link) => {
         link.href = withBrowseContext(link.getAttribute("href"));
       });
 

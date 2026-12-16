@@ -4368,7 +4368,8 @@
           $("#books-nav-link").removeAttribute("aria-current");
           return;
         }
-        const inBooks = $("#discover").getBoundingClientRect().top <= 150;
+        const inBooks = location.pathname === "/books"
+          || $("#discover").getBoundingClientRect().top <= 150;
         const homeLink = $("#home-nav-link");
         const booksLink = $("#books-nav-link");
         if (inBooks) {

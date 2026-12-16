@@ -39,6 +39,9 @@
     document.body.classList.add('reader-mascot-open');
     close.focus();
   });
+  frame.addEventListener('load', () => {
+    if (dialog.open) frame.contentDocument?.getElementById('companion-question')?.focus();
+  });
   close.addEventListener('click', () => dialog.close());
   window.addEventListener('message', event => {
     if (event.origin === location.origin && event.source === frame.contentWindow

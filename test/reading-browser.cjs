@@ -103,6 +103,8 @@ async function main() {
   assert.equal(await evaluate('getComputedStyle(document.querySelector(".reader-mascot-tip")).visibility'), 'visible');
   await evaluate('document.querySelector("#reader-mascot").click()');
   await until('document.querySelector(".reader-mascot-dialog")?.open && document.querySelector(".reader-mascot-frame")?.contentDocument?.querySelector("#companion-question")');
+  await until('document.querySelector(".reader-mascot-frame")?.contentDocument?.activeElement?.id === "companion-question"');
+  assert.equal(await evaluate('document.querySelector(".reader-mascot-frame").contentDocument.activeElement?.id'), 'companion-question', 'opening the owl should focus its question field');
   for (const width of [360,390,768,1280,1920]) {
     await command('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
     const modal = await evaluate('({page:document.documentElement.scrollWidth, panel:document.querySelector(".reader-mascot-dialog").getBoundingClientRect().width, inner:document.querySelector(".reader-mascot-frame").contentDocument.documentElement.scrollWidth, frame:document.querySelector(".reader-mascot-frame").contentWindow.innerWidth})');
@@ -144,7 +146,12 @@ async function main() {
   console.log('Public companion: catalogue, trail, private-data invitation and responsive layout passed');
   await navigate('/books');
   await until('document.querySelector("#book-grid")?.getAttribute("aria-busy") === "false"');
-  for (const width of [360,390,768,1280,1920]) { await widthCheck(width); await capture(`catalog-${width}`); }
+  for (const width of [360,390,768,1280,1920]) {
+    await widthCheck(width);
+    assert.equal(await evaluate('document.querySelector("#books-nav-link").getAttribute("aria-current")'), 'location', `${width}px Books route should mark Books as current`);
+    assert.equal(await evaluate('document.querySelector("#home-nav-link").getAttribute("aria-current")'), null, `${width}px Books route should not mark Home as current`);
+    await capture(`catalog-${width}`);
+  }
   await evaluate('(() => { const input=document.querySelector("#book-search"); input.value="The Fifth Season"; input.dispatchEvent(new Event("input",{bubbles:true})); input.dispatchEvent(new KeyboardEvent("keydown",{key:"Enter",bubbles:true})); })()');
   await until('document.querySelector("#book-grid")?.textContent.includes("The Fifth Season") && document.querySelector("#book-grid")?.getAttribute("aria-busy") === "false"');
   assert((await evaluate('document.querySelector("#book-grid").textContent')).includes('The Fifth Season'));
@@ -165,6 +172,14 @@ async function main() {
   const regionUrl = await evaluate('location.pathname + location.search');
   await navigate(regionUrl);
   await until('!document.querySelector("#countries-section").classList.contains("hidden")');
+  assert.equal(await evaluate('document.querySelector(".region-back").getAttribute("href")'), '/regions.html', 'All regions should clear the selected region on a direct URL');
+  await evaluate('document.querySelector("[data-country-id]").click()');
+  await until('location.search.includes("country=") && !document.querySelector("#authors-section").classList.contains("hidden")');
+  await evaluate('document.querySelector("#back-to-countries").click()');
+  await until('location.search.includes("region=") && !location.search.includes("country=") && document.readyState === "complete"');
+  assert.equal(await evaluate('document.querySelector(".region-back").getAttribute("href")'), '/regions.html', 'All regions should still clear the region after returning from a country');
+  await evaluate('document.querySelector(".region-back").click()');
+  await until('location.pathname === "/regions.html" && !location.search');
   console.log('Catalogue search and region search, selection, and direct URL passed');
   await navigate(`/author.html?id=${jemisinId}`);
   await until('document.querySelector("#author-page")?.textContent.includes("The Fifth Season")');
@@ -230,7 +245,7 @@ async function main() {
   await evaluate("document.querySelector('[data-checkpoint-list] a').focus()");
   await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',text:'\r',windowsVirtualKeyCode:13});
   await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
-  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden');
+  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden && typeof document.querySelector("#login").onsubmit === "function"');
   await evaluate(`(() => {document.querySelector('#login-email').value='browser@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login button').focus();})()`);
   await evaluate("document.querySelector('#login').requestSubmit()");
   await until('location.pathname === "/reading" && document.querySelector("[data-checkpoint-list]")?.textContent.includes("No current books")');
@@ -280,6 +295,27 @@ async function main() {
   await navigate('/reading');
   await until('document.querySelector(".reading-list")');
   assert((await evaluate('document.querySelector(".reading-list").textContent')).includes('Page 42'));
+  await navigate(`/book/${bookId}`);
+  await until('document.querySelector("[data-tbr-book]")?.textContent.includes("Add to TBR")');
+  await evaluate('document.querySelector("[data-tbr-book]").click()');
+  await until('document.querySelector("[data-tbr-book]")?.textContent.includes("Remove from TBR")');
+  server.kill();
+  await once(server, 'exit');
+  server = spawn(process.execPath, ['server.js'], {cwd:path.join(__dirname,'..'), env:{
+    PATH:process.env.PATH, NODE_ENV:'test', HOST:'127.0.0.1', PORT:'40973', APP_URL:origin,
+    READER_DB_PATH:dbPath, SESSION_SECRET:'isolated browser check secret, never use in production',
+    SMTP_USER:'',SMTP_PASS:'',GOOGLE_CLIENT_ID:'',GOOGLE_CLIENT_SECRET:'',TRUST_PROXY:'',
+    TWILIO_ACCOUNT_SID:'',TWILIO_AUTH_TOKEN:'',TWILIO_VERIFY_SERVICE_SID:''}});
+  let restartOutput = '';
+  server.stdout.on('data', chunk => { restartOutput += chunk; });
+  server.stderr.on('data', chunk => { restartOutput += chunk; });
+  for (let i = 0; i < 200 && !restartOutput.includes('Server running'); i++) await sleep(100);
+  assert(restartOutput.includes('Server running'), restartOutput);
+  await navigate('/tbr');
+  await until('document.querySelector(".tbr-item")');
+  await navigate('/reading');
+  await until('document.querySelector(".reading-list")?.textContent.includes("Page 42")');
+  console.log('Restart persistence: signed-in TBR and reading checkpoint passed');
   await navigate('/trails/start-with-mystery');
   await until('document.querySelector("#trail-progress")?.textContent.includes("1 of 3 trail books")');
   assert((await evaluate('document.querySelector("[data-trail-status]")?.textContent')).includes('No checkpoint'));
@@ -339,7 +375,7 @@ async function main() {
   await evaluate('document.querySelector("#edit-interests").click()');
   await until('document.querySelector(".step.active")?.dataset.step === "1"');
   await evaluate('document.querySelector("#genres .choice").click(); document.querySelector("#next1").click(); document.querySelector("#next2").click(); document.querySelector("#finish").click()');
-  await until('document.querySelector(".rec-picks button")');
+  await until('document.querySelector(".rec-picks button") && document.querySelector("#rec-mood") && document.querySelector("#rec-effort")');
   const moodValue = await evaluate('document.querySelector("#rec-mood")?.options[1]?.value');
   if (moodValue) {
     await evaluate(`(() => {const s=document.querySelector('#rec-mood');s.value=${JSON.stringify(moodValue)};s.dispatchEvent(new Event('change'));})()`);
@@ -415,7 +451,7 @@ async function main() {
   assert.equal(await evaluate('document.querySelector("[data-checkpoint-book]").textContent.includes("Chapter 7")'),false);
   assert((await evaluate('document.querySelector("[data-checkpoint-book] a").getAttribute("href")')).includes(encodeURIComponent(`/book/${bookId}`)));
   await evaluate('document.querySelector("[data-checkpoint-book] a").click()');
-  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden');
+  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden && typeof document.querySelector("#login").onsubmit === "function"');
   await evaluate(`(() => {document.querySelector('#login-email').value='browser@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login').requestSubmit();})()`);
   await until('location.pathname.startsWith("/book/") && document.querySelector(".checkpoint-status")?.textContent.includes("unsaved place was restored")');
   assert.equal(await evaluate('document.querySelector("[data-checkpoint-book] form").elements.positionValue.value'),'Chapter 7');
@@ -435,7 +471,7 @@ async function main() {
   await evaluate('document.querySelector("[data-checkpoint-book] form").requestSubmit()');
   await until('document.querySelector("[data-checkpoint-book]")?.textContent.includes("review and save your draft")');
   await evaluate('document.querySelector("[data-checkpoint-book] a").click()');
-  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden');
+  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden && typeof document.querySelector("#login").onsubmit === "function"');
   await evaluate(`(() => {document.querySelector('#login-email').value='browser-two@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login').requestSubmit();})()`);
   try { await until('location.pathname.startsWith("/book/") && document.querySelector("[data-checkpoint-book] form")'); }
   catch (error) { throw Error(error.message + ': ' + JSON.stringify(await evaluate('({path:location.pathname, auth:document.querySelector("#auth-message")?.textContent, checkpoint:document.querySelector("[data-checkpoint-book]")?.textContent, next:sessionStorage.getItem("reader_return_to")})'))); }
@@ -448,7 +484,7 @@ async function main() {
   await navigate('/trails/start-with-mystery');
   await until('document.querySelector("#trail-progress")?.textContent.includes("Log in")');
   await evaluate('document.querySelector("#trail-progress a").click()');
-  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden');
+  await until('location.pathname === "/login" && document.querySelector("#login-view") && !document.querySelector("#login-view").hidden && typeof document.querySelector("#login").onsubmit === "function"');
   await evaluate(`(() => {document.querySelector('#login-email').value='browser-two@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login').requestSubmit();})()`);
   await until('location.pathname === "/trails/start-with-mystery" && document.querySelector("#trail-progress")?.textContent.includes("0 of 3 trail books")');
   await evaluate('document.querySelector(".trail-step [data-trail-open]").click()');
