@@ -19,6 +19,9 @@
     const reading = links.querySelector('a[href="/reading"]');
     if (reading) reading.before(link); else links.append(link);
   }
+  const mascotScript = document.createElement('script');
+  mascotScript.src = '/companion-mascot.js';
+  document.head.append(mascotScript);
   const login = nav?.querySelector('a[href="/login"]');
   const signup = nav?.querySelector('a[href="/signup"]');
   if (!login || !signup) return;

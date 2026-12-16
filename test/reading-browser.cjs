@@ -97,6 +97,28 @@ async function main() {
   assert.equal(await evaluate('document.querySelector("#feature-recommend-login").getAttribute("href")'), '/login?next=%2F%23app');
   assert.equal(await evaluate('!!document.querySelector(".rec-picks")'), false, 'private recommendation choices should not appear to visitors');
   for (const width of [360,390,768,1280,1920]) await widthCheck(width);
+  await until('document.querySelector("#reader-mascot")');
+  await command('Page.bringToFront');
+  await evaluate('document.querySelector("#reader-mascot").focus()');
+  assert.equal(await evaluate('getComputedStyle(document.querySelector(".reader-mascot-tip")).visibility'), 'visible');
+  await evaluate('document.querySelector("#reader-mascot").click()');
+  await until('document.querySelector(".reader-mascot-dialog")?.open && document.querySelector(".reader-mascot-frame")?.contentDocument?.querySelector("#companion-question")');
+  for (const width of [360,390,768,1280,1920]) {
+    await command('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
+    const modal = await evaluate('({page:document.documentElement.scrollWidth, panel:document.querySelector(".reader-mascot-dialog").getBoundingClientRect().width, inner:document.querySelector(".reader-mascot-frame").contentDocument.documentElement.scrollWidth, frame:document.querySelector(".reader-mascot-frame").contentWindow.innerWidth})');
+    assert(modal.page <= width && modal.panel <= width && modal.inner <= modal.frame, `${width}px companion workspace overflow: ${JSON.stringify(modal)}`);
+  }
+  await evaluate(`(() => {const doc=document.querySelector('.reader-mascot-frame').contentDocument;doc.querySelector('#companion-question').value='Is Toni Morrison in Reader?';doc.querySelector('#companion-form').requestSubmit();})()`);
+  await until('document.querySelector(".reader-mascot-frame")?.contentDocument?.querySelector("#companion-answer")?.textContent.includes("Reading Toni Morrison")');
+  await command('Emulation.setDeviceMetricsOverride',{width:390,height:900,deviceScaleFactor:1,mobile:false});
+  await capture('companion-mascot-390');
+  await command('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
+  await capture('companion-mascot-1280');
+  await evaluate('document.querySelector(".reader-mascot-frame").contentDocument.querySelector("#companion-question").focus()');
+  await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
+  await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
+  await until('!document.querySelector(".reader-mascot-dialog")?.open && document.activeElement?.id === "reader-mascot"');
+  console.log('Mascot: focus tooltip, modal question, Escape return and responsive layout passed');
   await navigate('/companion');
   await until('document.querySelector("#companion-question")');
   for (const width of [360,390,768,1280,1920]) await widthCheck(width);
@@ -121,6 +143,10 @@ async function main() {
   console.log('Public companion: catalogue, trail, private-data invitation and responsive layout passed');
   await navigate(`/author.html?id=${jemisinId}`);
   await until('document.querySelector("#author-page")?.textContent.includes("The Fifth Season")');
+  await until('document.querySelector("#reader-mascot")');
+  await evaluate('document.querySelector("#reader-mascot").click()');
+  await until('document.querySelector(".reader-mascot-frame")?.contentDocument?.querySelector("#companion-question")?.value.includes("N.K. Jemisin")');
+  await evaluate('document.querySelector(".reader-mascot-close").click()');
   assert((await evaluate('document.querySelector("#author-page a[href^=" + "\'/companion?q=\'" + "]")?.getAttribute("href")')).includes('N.K.%20Jemisin'));
   assert((await evaluate('document.querySelector("#author-page").textContent')).includes('Books made by hand'));
   for (const width of [360,390,768,1280,1920]) await widthCheck(width);
@@ -188,6 +214,11 @@ async function main() {
   assert(await evaluate('document.querySelector("#feature-recommend-signup").hidden'));
   await navigate(`/book/${bookId}`);
   await until('document.querySelector("[data-checkpoint-book] form")');
+  await until('document.querySelector("#reader-mascot")');
+  await evaluate('document.querySelector("#reader-mascot").click()');
+  await until(`document.querySelector(".reader-mascot-frame")?.contentDocument?.querySelector("#companion-context")?.textContent.includes(${JSON.stringify(String(bookId))}) || document.querySelector(".reader-mascot-frame")?.getAttribute("src")?.includes("book=${bookId}")`);
+  assert((await evaluate('document.querySelector(".reader-mascot-frame").getAttribute("src")')).includes(`book=${bookId}`));
+  await evaluate('document.querySelector(".reader-mascot-close").click()');
   assert.equal(await evaluate('document.querySelector("a[href^=" + "\'/companion?book=\'" + "]")?.getAttribute("href")'), `/companion?book=${bookId}`);
   assert((await evaluate('document.querySelector("[data-checkpoint-book]").textContent')).includes('Start this book'));
   await until('document.querySelector("[data-tbr-book]")?.textContent.includes("Add to TBR")');
@@ -411,6 +442,7 @@ async function main() {
   await evaluate(`(() => {document.querySelector('#login-email').value='browser@example.com';document.querySelector('#login-password').value=${JSON.stringify(password)};document.querySelector('#login').requestSubmit();})()`);
   await until('location.pathname === "/" && document.querySelector(".rec-picks button")');
   const exhaustedDb = new DatabaseSync(dbPath);
+  exhaustedDb.exec('PRAGMA busy_timeout = 5000');
   const exhaustedUserId = exhaustedDb.prepare('SELECT id FROM users WHERE email=?').get('browser@example.com').id;
   exhaustedDb.prepare('INSERT OR IGNORE INTO feedback (user_id,book_id,rating) SELECT ?,id,1 FROM books').run(exhaustedUserId);
   exhaustedDb.close();

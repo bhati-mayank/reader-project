@@ -1,4 +1,9 @@
 (() => {
+  const embedded = new URLSearchParams(location.search).get('embedded') === '1';
+  if (embedded) document.body.classList.add('companion-embedded');
+  if (embedded) document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') window.parent.postMessage({ type: 'reader-companion-close' }, location.origin);
+  });
   const form = document.querySelector('#companion-form');
   const input = document.querySelector('#companion-question');
   const answer = document.querySelector('#companion-answer');
@@ -20,7 +25,7 @@
       for (const step of result.steps) {
         const li = document.createElement('li'); const a = document.createElement('a');
         if (typeof step.href !== 'string' || !step.href.startsWith('/') || step.href.startsWith('//')) continue;
-        a.href = step.href; a.textContent = step.title; li.append(a);
+        a.href = step.href; if (embedded) a.target = '_top'; a.textContent = step.title; li.append(a);
         const note = document.createElement('p'); note.textContent = step.text || ''; li.append(note); list.append(li);
       }
       answer.append(list);
@@ -30,7 +35,7 @@
       for (const item of result.links) {
         if (typeof item.href !== 'string' || !item.href.startsWith('/') || item.href.startsWith('//')) continue;
         const li = document.createElement('li'); const a = document.createElement('a');
-        a.href = item.href; a.textContent = item.label || item.href; li.append(a); list.append(li);
+        a.href = item.href; if (embedded) a.target = '_top'; a.textContent = item.label || item.href; li.append(a); list.append(li);
       }
       answer.append(list);
     }

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Reader owl</title>
+  <path d="M21 45 25 13l23 15a48 48 0 0 1 24 0l23-15 4 32c11 17 9 43-7 58-15 14-49 15-65 0C11 88 10 62 21 45Z" fill="#355e40" stroke="#253229" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M28 55c6-13 21-18 32-10 11-8 26-3 32 10 8 17-3 37-20 40H48C31 92 20 72 28 55Z" fill="#e5eddf"/>
+  <ellipse cx="43" cy="61" rx="14" ry="16" fill="#fffdf8"/><ellipse cx="77" cy="61" rx="14" ry="16" fill="#fffdf8"/>
+  <circle cx="46" cy="62" r="5" fill="#253229"/><circle cx="74" cy="62" r="5" fill="#253229"/>
+  <path d="m60 70-7 7 7 5 7-5-7-7Z" fill="#d79253" stroke="#7b543b" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M24 75c-7 2-11 8-10 15 2 7 9 12 18 12M96 75c7 2 11 8 10 15-2 7-9 12-18 12" fill="none" stroke="#253229" stroke-width="5" stroke-linecap="round"/>
+  <path d="M27 91c11-5 23-4 33 3 10-7 22-8 33-3v19c-12-5-23-4-33 3-10-7-21-8-33-3V91Z" fill="#fffdf8" stroke="#253229" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 94v19M37 97l14 3M83 97l-14 3" fill="none" stroke="#aab9a8" stroke-width="2" stroke-linecap="round"/>
+</svg>
