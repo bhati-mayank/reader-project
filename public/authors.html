@@ -279,6 +279,7 @@
     <script src="/session-nav.js" defer></script>
     <link rel="stylesheet" href="/layout.css" />
     <link rel="stylesheet" href="/reading-room.css" />
+    <link rel="stylesheet" href="/authors-panel.css" />
   </head>
 
   <body class="reader-site">
@@ -315,6 +316,7 @@
       <div id="authors" class="authors">
         <p class="empty">Loading authors...</p>
       </div>
+      <div class="author-show-more-row"><button id="author-show-more" type="button" hidden>Show more authors</button></div>
       <nav id="author-pages" class="author-pages" aria-label="Author result pages" hidden>
         <button id="author-previous" type="button">Previous</button>
         <span id="author-page-status" aria-live="polite"></span>
@@ -356,6 +358,8 @@
       const authorPageSize = 48;
       let allAuthors = [];
       let currentAuthorPage = 0;
+      let visibleAuthorLimit = matchMedia('(max-width: 899px)').matches ? 12 : authorPageSize;
+      let firstBookByAuthor = new Map();
 
       function renderAuthors() {
         const query = normalizeReaderSearch(authorSearch.value);
@@ -374,7 +378,8 @@
         const pageCount = Math.ceil(matches.length / authorPageSize);
         currentAuthorPage = Math.min(currentAuthorPage, Math.max(0, pageCount - 1));
         const start = currentAuthorPage * authorPageSize;
-        const visibleAuthors = matches.slice(start, start + authorPageSize);
+        const pageAuthors = matches.slice(start, start + authorPageSize);
+        const visibleAuthors = pageAuthors.slice(0, visibleAuthorLimit);
 
         authorCount.textContent = query
           ? `${matches.length} matching ${matches.length === 1 ? "author" : "authors"} of ${allAuthors.length}.`
@@ -383,35 +388,37 @@
         if (!matches.length) {
           authorContainer.innerHTML = `<p class="empty">No authors match “${escapeHtml(authorSearch.value.trim())}”. Try another name, place, or idea.</p>`;
           authorPages.hidden = true;
+          document.getElementById('author-show-more').hidden = true;
           return;
         }
 
         authorContainer.innerHTML = visibleAuthors
           .map((author) => {
-            const location = [author.country?.name, author.region?.name]
-              .filter(Boolean)
-              .join(" · ");
-            const biography = author.profile?.biography || "Author information will appear here.";
+            const location = author.country?.name || author.region?.name || 'Location unavailable';
+            const hook = author.profile?.whyTheyMatter || author.profile?.literaryStyle || author.profile?.biography || 'Explore this author’s books and profile.';
+            const initials = author.name.split(/\s+/).filter(Boolean).slice(0, 2).map(part => part[0]).join('').toLocaleUpperCase();
+            const book = firstBookByAuthor.get(author.id);
             return `
           <article class="author-card">
-            <h2><a href="${escapeHtml(withBrowseContext(`/author.html?id=${author.id}`))}">${escapeHtml(author.name)}</a></h2>
-            <div class="author-location">${location ? escapeHtml(location) : "Location information unavailable."}</div>
-            <p class="author-description">${escapeHtml(shortenText(biography, 180))}</p>
-            <a class="author-link" href="${escapeHtml(withBrowseContext(`/author.html?id=${author.id}`))}">Explore author →</a>
+            <div class="author-card-top"><span class="author-monogram" aria-hidden="true">${escapeHtml(initials)}</span><div><h2><a href="${escapeHtml(withBrowseContext(`/author.html?id=${author.id}`))}">${escapeHtml(author.name)}</a></h2><div class="author-location">${escapeHtml(location)}</div></div></div>
+            <p class="author-description">${escapeHtml(shortenText(hook, 230))}</p>
+            ${book ? `<p class="author-book">In the library: <a href="${escapeHtml(withBrowseContext(`/book/${Number(book.id)}`))}">${escapeHtml(book.title)}</a></p>` : ''}
           </article>`;
           })
           .join("");
 
         authorPages.hidden = pageCount <= 1;
+        document.getElementById('author-show-more').hidden = visibleAuthorLimit >= pageAuthors.length;
         authorPageStatus.textContent = `Showing ${start + 1}–${Math.min(start + authorPageSize, matches.length)} of ${matches.length}`;
         document.getElementById("author-previous").disabled = currentAuthorPage === 0;
         document.getElementById("author-next").disabled = currentAuthorPage >= pageCount - 1;
+        authorContainer.scrollTop = 0;
       }
 
       async function loadAuthors() {
         readerLoading(authorContainer);authorCount.textContent='Loading authors…';
         try {
-          const response = await fetch("/api/authors");
+          const [response, indexResponse] = await Promise.all([fetch('/api/authors'), fetch('/api/catalog-index').catch(() => null)]);
 
           if (!response.ok) {
             throw new Error("Could not load authors.");
@@ -424,6 +431,13 @@
           }
 
           allAuthors = authors.sort((a, b) => (a.name || "").localeCompare(b.name || ""));
+          if (indexResponse?.ok) {
+            try {
+              const books = await indexResponse.json();
+              firstBookByAuthor = new Map();
+              for (const book of books) if (!firstBookByAuthor.has(book.authorId)) firstBookByAuthor.set(book.authorId, book);
+            } catch { firstBookByAuthor = new Map(); }
+          }
           renderAuthors();
         } catch (error) {
           console.error(error);
@@ -437,14 +451,25 @@
 
       readerSearch(authorSearch, () => {
         currentAuthorPage = 0;
+        visibleAuthorLimit = matchMedia('(max-width: 899px)').matches ? 12 : authorPageSize;
         renderAuthors();
       });
       document.getElementById("author-previous").addEventListener("click", () => {
         currentAuthorPage = Math.max(0, currentAuthorPage - 1);
+        visibleAuthorLimit = matchMedia('(max-width: 899px)').matches ? 12 : authorPageSize;
         renderAuthors();
       });
       document.getElementById("author-next").addEventListener("click", () => {
         currentAuthorPage += 1;
+        visibleAuthorLimit = matchMedia('(max-width: 899px)').matches ? 12 : authorPageSize;
+        renderAuthors();
+      });
+      document.getElementById('author-show-more').addEventListener('click', () => {
+        visibleAuthorLimit = authorPageSize;
+        renderAuthors();
+      });
+      matchMedia('(max-width: 899px)').addEventListener('change', event => {
+        visibleAuthorLimit = event.matches ? 12 : authorPageSize;
         renderAuthors();
       });
 
