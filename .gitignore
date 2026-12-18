@@ -1,5 +1,6 @@
 # Dependencies
 node_modules/
+Reader-Project-V2/
 
 # Environment / secrets
 .env
