@@ -93,10 +93,26 @@ async function main() {
   console.log('Signed-out state: sign-in invitation shown');
   await navigate('/');
   await until('document.querySelector(".reader-feature-grid")?.textContent.includes("Reading checkpoints")');
-  assert((await evaluate('document.querySelector(".reader-feature-grid").textContent')).includes('Recommendations for you'));
+  assert((await evaluate('document.querySelector(".reader-feature-grid").textContent')).includes('Recommendations'));
   assert.equal(await evaluate('document.querySelector("#feature-recommend-login").getAttribute("href")'), '/login?next=%2F%23app');
   assert.equal(await evaluate('!!document.querySelector(".rec-picks")'), false, 'private recommendation choices should not appear to visitors');
   for (const width of [360,390,768,1280,1920]) { await widthCheck(width); await capture(`home-guest-${width}`); }
+  await command('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
+  await navigate('/books?page=3');
+  await until('document.querySelectorAll("#book-grid .book-card .book-title-link").length >= 4');
+  const catalogCards = await evaluate(`(() => {
+    const cards = [...document.querySelectorAll('#book-grid .book-card')];
+    const grid = document.querySelector('#book-grid');
+    const first = cards[0].getBoundingClientRect();
+    const cover = cards[0].querySelector('.book-cover').getBoundingClientRect();
+    const firstRowBottom = Math.max(...cards.filter(card => Math.abs(card.getBoundingClientRect().top - first.top) < 2).map(card => card.getBoundingClientRect().bottom));
+    const nextRow = cards.find(card => card.getBoundingClientRect().top > first.top + 2)?.getBoundingClientRect().top;
+    return { count: cards.length, coverHeight: cover.height, cardHeight: first.height, firstRowBottom, nextRow, gridScrollHeight: grid.scrollHeight, gridHeight: grid.clientHeight, title: cards[0].querySelector('.book-title-link').textContent.trim() };
+  })()`);
+  assert(catalogCards.coverHeight >= 180 && catalogCards.cardHeight > catalogCards.coverHeight, `Book cover collapsed: ${JSON.stringify(catalogCards)}`);
+  assert(catalogCards.nextRow >= catalogCards.firstRowBottom, `Catalog rows overlap: ${JSON.stringify(catalogCards)}`);
+  assert(catalogCards.gridScrollHeight > catalogCards.gridHeight && catalogCards.title, `Catalog should have readable, scrollable cards: ${JSON.stringify(catalogCards)}`);
+  await navigate('/');
   await until('document.querySelector("#reader-mascot")');
   await command('Page.bringToFront');
   await evaluate('document.querySelector("#reader-mascot").focus()');
@@ -105,6 +121,7 @@ async function main() {
   await until('document.querySelector(".reader-mascot-dialog")?.open && document.querySelector(".reader-mascot-frame")?.contentDocument?.querySelector("#companion-question")');
   await until('document.querySelector(".reader-mascot-frame")?.contentDocument?.activeElement?.id === "companion-question"');
   assert.equal(await evaluate('document.querySelector(".reader-mascot-frame").contentDocument.activeElement?.id'), 'companion-question', 'opening the owl should focus its question field');
+  assert(await evaluate(`(() => {const doc=document.querySelector('.reader-mascot-frame').contentDocument;return doc.body.classList.contains('companion-embedded') && getComputedStyle(doc.querySelector('.site-nav')).display === 'none' && doc.querySelector('base')?.target === '_top' && !doc.querySelector('#reader-mascot');})()`), 'Owl popup should show only the companion workspace');
   for (const width of [360,390,768,1280,1920]) {
     await command('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
     const modal = await evaluate('({page:document.documentElement.scrollWidth, panel:document.querySelector(".reader-mascot-dialog").getBoundingClientRect().width, inner:document.querySelector(".reader-mascot-frame").contentDocument.documentElement.scrollWidth, frame:document.querySelector(".reader-mascot-frame").contentWindow.innerWidth})');

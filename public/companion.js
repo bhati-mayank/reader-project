@@ -1,6 +1,11 @@
 (() => {
   const embedded = new URLSearchParams(location.search).get('embedded') === '1';
-  if (embedded) document.body.classList.add('companion-embedded');
+  if (embedded) {
+    document.body.classList.add('companion-embedded');
+    const base = document.createElement('base');
+    base.target = '_top';
+    document.head.append(base);
+  }
   if (embedded) document.addEventListener('keydown', event => {
     if (event.key === 'Escape') window.parent.postMessage({ type: 'reader-companion-close' }, location.origin);
   });

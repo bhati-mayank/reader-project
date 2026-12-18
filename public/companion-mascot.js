@@ -1,4 +1,5 @@
 (() => {
+  if (window !== window.top) return;
   if (/^\/(?:companion|login|signup|forgot-password|auth\/)/.test(location.pathname)) return;
   if (document.querySelector('#reader-mascot')) return;
   const stylesheet = document.createElement('link');

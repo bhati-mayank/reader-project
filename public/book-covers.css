@@ -7,7 +7,7 @@
   background: var(--cover-background);
   color: #fffdf4;
 }
-.reader-site .book-card .book-cover[class*="cover-design-"] { height: 190px; padding: 0; border-radius: 5px 13px 13px 5px; box-shadow: inset 8px 0 0 rgba(18,31,25,.19), 5px 8px 15px rgba(30,45,34,.14); }
+.reader-site .book-card .book-cover[class*="cover-design-"] { flex: 0 0 190px; height: 190px; padding: 0; border-radius: 5px 13px 13px 5px; box-shadow: inset 8px 0 0 rgba(18,31,25,.19), 5px 8px 15px rgba(30,45,34,.14); }
 .reader-site .book-card .book-cover::before,
 .reader-site .cover[class*="cover-design-"]::before { content: ""; position: absolute; inset: 0; width: auto; height: auto; border: 0; border-radius: 0; box-shadow: none; background: var(--cover-art); opacity: .75; z-index: 0; pointer-events: none; }
 .reader-site .book-card .book-cover::after,

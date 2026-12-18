@@ -32,12 +32,10 @@
 .example-list button { width: 100%; padding: 14px 0; border: 0; border-top: 1px solid #d8dacf; background: transparent; color: #355e40; text-align: left; line-height: 1.5; }
 .example-list button:hover { text-decoration: underline; }
 @media (max-width: 760px) { .companion-workspace { grid-template-columns: 1fr; } .companion-intro { padding: 28px 0 32px; } .companion-input-row { flex-wrap: wrap; } .companion-input-row button { width: 100%; } }
-.companion-embedded .site-nav, .companion-embedded .crumbs { display: none; }
+.reader-site.companion-embedded .site-nav, .reader-site.companion-embedded .crumbs { display: none; }
 .companion-embedded .companion-shell { width: min(100% - 36px, 760px); }
 .companion-embedded .companion-shell main { padding: 18px 0 40px; }
-.companion-embedded .companion-intro { padding: 0 0 18px; }
-.companion-embedded .companion-intro h1, .companion-embedded .companion-intro .eyebrow { display: none; }
-.companion-embedded .companion-intro > p { margin: 0 0 10px; }
-.companion-embedded .companion-workspace { grid-template-columns: 1fr; gap: 25px; padding-top: 20px; }
+.companion-embedded .companion-intro { display: none; }
+.companion-embedded .companion-workspace { grid-template-columns: 1fr; gap: 25px; border-top: 0; padding-top: 12px; }
 .companion-embedded .companion-workspace h2 { margin-bottom: 14px; font-size: 25px; }
 .companion-embedded .companion-input-row { flex-wrap: wrap; }
