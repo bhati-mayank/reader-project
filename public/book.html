@@ -169,6 +169,7 @@
     <link rel="stylesheet" href="/layout.css" />
     <link rel="stylesheet" href="/reading-room.css" />
     <link rel="stylesheet" href="/book-covers.css" />
+    <link rel="stylesheet" href="/detail-layout.css" />
   </head>
   <body class="reader-site">
     <div class="shell">
@@ -394,6 +395,31 @@
             </div>
             </div>
           `;
+          const hero = content.querySelector('.book-hero');
+          const sectionsHost = content.querySelector('.profile-sections');
+          const layout = document.createElement('div'); layout.className = 'book-detail-layout';
+          const side = document.createElement('aside'); side.className = 'book-detail-side'; side.setAttribute('aria-label', 'Book tools and author');
+          hero.before(layout); layout.append(hero, side, sectionsHost);
+          side.append(hero.querySelector('.cover-wrap'), hero.querySelector('.tbr-actions'));
+          const authorLine = hero.querySelector('.author-line a');
+          const authorCard = document.createElement('section'); authorCard.className = 'detail-side-author';
+          const authorHeading = document.createElement('h2'); authorHeading.textContent = 'About the author';
+          const authorLink = authorLine.cloneNode(true);
+          const authorBio = document.createElement('p'); authorBio.textContent = book.author?.profile?.biography || '';
+          authorCard.append(authorHeading, authorLink);
+          if (authorBio.textContent) authorCard.append(authorBio);
+          side.append(authorCard);
+          authorLine.closest('.author-line').remove();
+          const repeatedAuthor = [...sectionsHost.querySelectorAll('.detail-grid > section')].find(section => section.querySelector('h2')?.textContent.trim() === 'Explore the author');
+          repeatedAuthor?.remove();
+          const jump = document.createElement('nav'); jump.className = 'detail-side-jump'; jump.setAttribute('aria-label', 'Book sections');
+          const jumpHeading = document.createElement('h2'); jumpHeading.textContent = 'On this page'; jump.append(jumpHeading);
+          [...sectionsHost.querySelectorAll(':scope > section, .detail-grid > section')].slice(0, 7).forEach((section, index) => {
+            const heading = section.querySelector('h2'); if (!heading) return;
+            if (!section.id) section.id = `book-section-${index + 1}`;
+            const link = document.createElement('a'); link.href = `#${section.id}`; link.textContent = heading.textContent.trim(); jump.append(link);
+          });
+          if (jump.querySelector('a')) side.insertBefore(jump, authorCard);
           const coverPreview = content.querySelector(".cover-preview");
           if (coverPreview) {
             const hidePassage = () => {
@@ -419,7 +445,6 @@
           }
           loading.hidden = true;
           content.hidden = false;
-          readerArticleGuide(content);
           if (location.hash === "#reading-checkpoint") {
             requestAnimationFrame(() => content.querySelector("#reading-checkpoint")?.scrollIntoView({ behavior: "instant" }));
           }

@@ -306,6 +306,7 @@
     <script src="/session-nav.js" defer></script>
     <link rel="stylesheet" href="/layout.css" />
     <link rel="stylesheet" href="/reading-room.css" />
+    <link rel="stylesheet" href="/detail-layout.css" />
   </head>
 
   <body class="reader-site">
@@ -402,7 +403,7 @@
           const dossier = author.profile?.dossier || {};
           const identity = dossier.identity || {};
           const identityLabels = { fullName: "Full name", born: "Born", died: "Died", nationality: "Nationality / tradition", education: "Education", knownFor: "Known for" };
-          const identityRows = Object.entries(identityLabels).filter(([key]) => identity[key]).map(([key, label]) => `<dt>${escapeHtml(label)}</dt><dd>${escapeHtml(identity[key])}</dd>`).join("");
+          const identityRows = Object.entries(identityLabels).filter(([key]) => identity[key] && !['born', 'nationality'].includes(key)).map(([key, label]) => `<dt>${escapeHtml(label)}</dt><dd>${escapeHtml(identity[key])}</dd>`).join("");
           const concepts = (dossier.concepts || []).map((item) => `<article class="dossier-card"><h3>${escapeHtml(item.term || "")}</h3><p>${escapeHtml(item.text || "")}</p></article>`).join("");
           const lifeDetails = (dossier.lifeDetails || []).map((item) => `<article class="dossier-card"><h3>${escapeHtml(item.heading || "")}</h3><p>${escapeHtml(item.text || "")}</p>${item.source?.url ? `<p><a href="${escapeHtml(item.source.url)}" target="_blank" rel="noopener noreferrer">Source: ${escapeHtml(item.source.label || "Read more")} ↗</a></p>` : ""}</article>`).join("");
           const crossBook = dossier.crossBookView || {};
@@ -754,7 +755,40 @@
 
 
     `;
-          readerEnhanceLists(authorPage);authorPage.setAttribute('aria-busy','false');readerArticleGuide(authorPage);
+          const crumbs = authorPage.querySelector('.crumbs');
+          const layout = document.createElement('div'); layout.className = 'author-detail-layout';
+          const reading = document.createElement('div'); reading.className = 'author-detail-main';
+          const side = document.createElement('aside'); side.className = 'author-detail-side'; side.setAttribute('aria-label', 'Author facts and books');
+          const bookSection = authorPage.querySelector('#author-books')?.closest('section');
+          for (const child of [...authorPage.children]) {
+            if (child === crumbs) continue;
+            if (child === bookSection) side.append(child); else reading.append(child);
+          }
+          authorPage.append(layout); layout.append(reading, side);
+          const sideFacts = document.createElement('section'); sideFacts.className = 'detail-side-facts';
+          const factsHeading = document.createElement('h2'); factsHeading.textContent = 'Key facts'; sideFacts.append(factsHeading);
+          const facts = document.createElement('dl');
+          for (const [label, value] of [['Born', identity.born || author.profile?.born], ['Country', author.country?.name]]) {
+            if (!value) continue;
+            const term = document.createElement('dt'); term.textContent = label;
+            const description = document.createElement('dd'); description.textContent = value;
+            facts.append(term, description);
+          }
+          if (facts.children.length) { sideFacts.append(facts); side.prepend(sideFacts); }
+          reading.querySelector('.location')?.remove();
+          reading.querySelector('.origin-line')?.remove();
+          const intro = document.createElement('div'); intro.className = 'author-detail-intro';
+          while (reading.firstElementChild && reading.firstElementChild.tagName !== 'SECTION') intro.append(reading.firstElementChild);
+          layout.prepend(intro); layout.append(reading);
+          const jump = document.createElement('nav'); jump.className = 'detail-side-jump'; jump.setAttribute('aria-label', 'Author sections');
+          const jumpHeading = document.createElement('h2'); jumpHeading.textContent = 'On this page'; jump.append(jumpHeading);
+          [...reading.querySelectorAll(':scope > section')].slice(0, 8).forEach((section, index) => {
+            const heading = section.querySelector('h2'); if (!heading) return;
+            section.id = `author-section-${index + 1}`;
+            const link = document.createElement('a'); link.href = `#${section.id}`; link.textContent = heading.textContent.trim(); jump.append(link);
+          });
+          if (jump.querySelector('a')) side.insertBefore(jump, bookSection);
+          readerEnhanceLists(authorPage);authorPage.setAttribute('aria-busy','false');
         } catch (error) {
           console.error(error);
 
