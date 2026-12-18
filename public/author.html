@@ -156,49 +156,6 @@
         font-family: Arial, sans-serif;
       }
 
-      .author-nav {
-        position: sticky;
-        top: 0;
-        z-index: 10;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-        padding: 12px 0 16px;
-        margin-bottom: 28px;
-        border-bottom: 1px solid #d8dacf;
-        background: rgba(244, 242, 233, 0.96);
-        backdrop-filter: blur(12px);
-        font-family: Arial, sans-serif;
-        color: #536254;
-      }
-
-      .author-nav .site-brand {
-        color: #253229;
-        text-decoration: none;
-        font: 30px Georgia, serif;
-        letter-spacing: -1px;
-      }
-
-      .author-nav .site-brand span { color: #416d4b; }
-      .author-nav .site-nav-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-      .author-nav a,
-      .author-nav button {
-        color: #34483a;
-        background: #fffdf8;
-        border: 1px solid #cfd5c9;
-        border-radius: 999px;
-        min-height: 44px;
-        padding: 8px 13px;
-        font: 15px Arial, sans-serif;
-        text-decoration: none;
-        cursor: pointer;
-      }
-      .author-nav a:hover, .author-nav button:hover { border-color: #416d4b; background: #edf3e9; color: #253229; }
-      .author-nav a:focus-visible, .author-nav button:focus-visible { outline: 2px solid #416d4b; outline-offset: 3px; }
-      .author-nav [aria-current="page"] { background: #e5eddf; color: #2f5739; border-color: #a9bba7; }
-      .author-nav a[href="/signup"] { background: #355e40; color: #fff; border-color: #355e40; }
-
       .profile-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -307,6 +264,7 @@
     <link rel="stylesheet" href="/layout.css" />
     <link rel="stylesheet" href="/reading-room.css" />
     <link rel="stylesheet" href="/detail-layout.css" />
+    <link rel="stylesheet" href="/site-theme.css" />
   </head>
 
   <body class="reader-site">

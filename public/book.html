@@ -37,24 +37,6 @@
       }
       a:focus-visible, button:focus-visible { outline: 3px solid #416d4b; outline-offset: 3px; }
       .shell { width: min(1120px, 92%); margin: auto; }
-      .site-nav {
-        position: sticky; top: 0; z-index: 10;
-        display: flex; align-items: center; justify-content: space-between; gap: 20px;
-        min-height: 78px; padding: 12px 0;
-        border-bottom: 1px solid var(--line);
-        background: rgba(244, 242, 233, .96); backdrop-filter: blur(12px);
-      }
-      .brand { color: var(--ink); text-decoration: none; font: 30px Georgia, serif; letter-spacing: -1px; white-space: nowrap; }
-      .brand span { color: #416d4b; }
-      .nav-links, .nav-actions { display: flex; align-items: center; gap: 10px; }
-      .nav-links a, .nav-actions a, .nav-actions button {
-        display: inline-flex; align-items: center; justify-content: center;
-        min-height: 42px; padding: 8px 14px; border: 1px solid #cfd5c9; border-radius: 999px;
-        background: var(--card); color: #34483a; font: 15px Arial, sans-serif; text-decoration: none; cursor: pointer;
-      }
-      .nav-links a:hover, .nav-actions a:hover, .nav-actions button:hover { background: #edf3e9; border-color: #416d4b; }
-      .nav-links a[aria-current="page"] { background: #e5eddf; color: #2f5739; border-color: #a9bba7; }
-      .nav-actions a.signup { color: #fff; background: var(--green); border-color: var(--green); }
       main { padding: 38px 0 90px; }
       .back-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 700; text-decoration: none; }
       .back-link:hover { text-decoration: underline; }
@@ -170,6 +152,7 @@
     <link rel="stylesheet" href="/reading-room.css" />
     <link rel="stylesheet" href="/book-covers.css" />
     <link rel="stylesheet" href="/detail-layout.css" />
+    <link rel="stylesheet" href="/site-theme.css" />
   </head>
   <body class="reader-site">
     <div class="shell">
