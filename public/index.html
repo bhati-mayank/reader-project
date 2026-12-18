@@ -1923,6 +1923,7 @@
     <link rel="stylesheet" href="/layout.css" />
     <link rel="stylesheet" href="/reading-room.css" />
     <link rel="stylesheet" href="/feature-selector.css" />
+    <link rel="stylesheet" href="/catalog-panel.css" />
     <script src="/companion-mascot.js" defer></script>
     <script src="/feature-selector.js" defer></script>
   </head>
@@ -2080,6 +2081,7 @@
           <div id="selected-filters" class="selected-filters" aria-label="Selected filters"></div>
           <button id="open-filters" disabled class="secondary mobile-filters" type="button" aria-controls="catalog-filters" aria-expanded="false">Filters</button>
           <div id="filter-backdrop" class="filter-backdrop" hidden></div>
+          <a class="skip-library" href="#after-library">Skip past the library ↓</a>
           <div class="catalog-layout">
           <aside id="catalog-filters" class="catalog-filters" aria-labelledby="filter-heading">
             <div class="filter-heading"><h3 id="filter-heading">Filter your library</h3><button id="close-filters" class="mobile-filters" type="button" aria-label="Close filters">×</button></div>
@@ -2092,11 +2094,13 @@
             <button id="retry-books" type="button" class="hidden">Try again</button>
           </p>
           <div id="book-grid" class="book-grid" aria-busy="true"></div>
+          <div class="catalog-show-more-row"><button id="show-more-books" type="button" class="secondary" hidden>Show more books</button></div>
           <nav class="catalog-pagination hidden" aria-label="Book result pages"><button id="previous-books" type="button" class="secondary">Previous</button><span id="book-page" role="status"></span><button id="load-more-books" type="button" class="secondary hidden">Next</button></nav>
           </div></div>
 
           <section id="book-details" class="book-details hidden"></section>
         </section>
+        <div id="after-library" tabindex="-1"></div>
 
         <!-- =========================
        EXPLORE
@@ -2558,7 +2562,7 @@
       };
       let browseSearch = initialBrowseParams.get("q") || "";
       let publicBooks = [];
-      let visibleBooksLimit = 24;
+      let visibleBooksLimit = matchMedia('(max-width: 899px)').matches ? 8 : 24;
       let catalogPage = Math.max(1, Number(initialBrowseParams.get('page')) || 1);
       let catalogSort = initialBrowseParams.get('sort') || 'title-asc';
       let catalogTotal = 0, catalogPages = 0, catalogControls;
@@ -2646,12 +2650,14 @@
       async function loadPublicBooks() {
         const requestId = ++publicBooksRequest;
         const grid = $("#book-grid");
+        grid.scrollTop = 0;
         grid.setAttribute("aria-busy", "true");
         grid.innerHTML = Array.from({length:6},()=>'<div class="book-card loading-placeholder" aria-hidden="true"><div></div><p></p><p></p></div>').join('');
         publicBooksLoaded = false;
         $("#surprise-book").disabled = true;
         $("#previous-books").disabled = true;
         $("#load-more-books").classList.add("hidden");
+        $('#show-more-books').hidden = true;
         $("#retry-books").classList.add("hidden");
         $("#book-status-text").textContent = "Loading books…";
 
@@ -2664,7 +2670,8 @@
           catalogTotal=books.total;catalogPages=books.pages;catalogPage=books.page;syncBrowseUrl(false);
           publicBooksLoaded = true;
           $("#surprise-book").disabled = false;
-          visibleBooksLimit = 24;
+          visibleBooksLimit = matchMedia('(max-width: 899px)').matches ? 8 : 24;
+          grid.scrollTop = 0;
           renderPublicBooks();
         } catch (error) {
           if (requestId !== publicBooksRequest) return;
@@ -2695,6 +2702,7 @@
           grid.innerHTML = `<div class="catalog-empty"><strong>No matching pages yet.</strong>Try another title, author, place, or theme.</div>`;
           $("#book-status-text").textContent = "No books match your search and filters.";
           $("#load-more-books").classList.add("hidden");
+          $('#show-more-books').hidden = true;
 
           return;
         }
@@ -2768,6 +2776,7 @@
         const shown = Math.min(books.length, visibleBooksLimit);
         $("#book-status-text").textContent = `Showing ${(catalogPage-1)*24+1}–${(catalogPage-1)*24+shown} of ${catalogTotal} books${browseSearch.trim() ? ` for “${browseSearch.trim()}”` : ""}`;
         $("#load-more-books").classList.toggle("hidden", catalogPage >= catalogPages);
+        $('#show-more-books').hidden = visibleBooksLimit >= books.length;
       }
 
       /* =========================
@@ -3459,7 +3468,8 @@
         catalogPage=next.page || 1;
         catalogControls?.render();syncBrowseUrl();
         loadPublicBooks().then(()=>{
-          if(next.page){$('#discover').scrollIntoView({behavior:readerScrollBehavior()});$('#book-status-text').tabIndex=-1;$('#book-status-text').focus({preventScroll:true});}
+          if(next.page && matchMedia('(max-width: 899px)').matches) $('#book-grid').scrollIntoView({behavior:readerScrollBehavior()});
+          if(next.page){$('#book-status-text').tabIndex=-1;$('#book-status-text').focus({preventScroll:true});}
         });
       }
       function renderFilters() {
@@ -3487,6 +3497,11 @@
       const bookSearchControl=readerSearch($('#book-search'), value=>{browseSearch=value;catalogChanged();});
       $('#previous-books').onclick=()=>catalogChanged({page:catalogPage-1});
       $('#load-more-books').onclick=()=>catalogChanged({page:catalogPage+1});
+      $('#show-more-books').onclick=()=>{ visibleBooksLimit=24; renderPublicBooks(); };
+      matchMedia('(max-width: 899px)').addEventListener('change', event => {
+        visibleBooksLimit = event.matches ? 8 : 24;
+        if (publicBooksLoaded) renderPublicBooks();
+      });
       window.addEventListener('popstate',()=>{
         if(!['/','/books'].includes(location.pathname))return;
         bookSearchControl.cancel();
