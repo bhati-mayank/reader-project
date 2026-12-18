@@ -15,5 +15,5 @@
 body.reader-mascot-open { overflow: hidden; }
 .reader-mascot-trigger:focus-visible, .reader-mascot-close:focus-visible { outline: 3px solid #416d4b; outline-offset: 4px; }
 @media (max-width: 600px) { .reader-mascot-trigger { width: 62px; height: 62px; right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); } .reader-mascot-dialog { width: 100vw; height: 100dvh; border: 0; border-radius: 0; } .reader-mascot-tip { right: calc(100% + 7px); } }
-@media (hover: none) { .reader-mascot-tip { opacity: 1; visibility: visible; } }
+@media (hover: none) { .reader-mascot-tip { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { .reader-mascot-trigger img, .reader-mascot-tip { transition: none; } }

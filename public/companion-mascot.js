@@ -22,6 +22,45 @@
   header.append(headerOwl, heading, close); dialog.append(header, frame);
   document.body.append(trigger, dialog);
 
+  let positionQueued = false;
+  function placeTrigger() {
+    positionQueued = false;
+    if (innerWidth > 600) {
+      trigger.style.left = trigger.style.top = '';
+      trigger.style.right = trigger.style.bottom = '';
+      trigger.style.visibility = '';
+      return;
+    }
+    const width = trigger.offsetWidth, height = trigger.offsetHeight;
+    const edge = 12, middle = Math.max(80, (innerHeight - height) / 2);
+    const positions = [
+      [innerWidth - width - edge, innerHeight - height - edge],
+      [edge, innerHeight - height - edge],
+      [innerWidth - width - edge, middle], [edge, middle],
+      [innerWidth - width - edge, 80], [edge, 80],
+    ];
+    const controls = [...document.querySelectorAll('a, button, input, select, textarea, [role="button"], .catalog-pagination')]
+      .filter(element => element !== trigger && !trigger.contains(element) && !dialog.contains(element))
+      .map(element => element.getBoundingClientRect())
+      .filter(rect => rect.width && rect.height && rect.bottom > 0 && rect.top < innerHeight);
+    const free = positions.find(([left, top]) => controls.every(rect =>
+      left + width + 5 <= rect.left || left >= rect.right + 5 || top + height + 5 <= rect.top || top >= rect.bottom + 5));
+    if (!free) { trigger.style.visibility = 'hidden'; return; }
+    trigger.style.visibility = '';
+    trigger.style.left = `${free[0]}px`; trigger.style.top = `${free[1]}px`;
+    trigger.style.right = 'auto'; trigger.style.bottom = 'auto';
+  }
+  function schedulePosition() {
+    if (positionQueued) return;
+    positionQueued = true;
+    requestAnimationFrame(placeTrigger);
+  }
+  document.addEventListener('scroll', schedulePosition, true);
+  window.addEventListener('resize', schedulePosition);
+  window.addEventListener('pageshow', schedulePosition);
+  new MutationObserver(schedulePosition).observe(document.body, { childList: true, subtree: true });
+  schedulePosition();
+
   function destination() {
     const url = new URL('/companion', location.origin);
     url.searchParams.set('embedded', '1');
