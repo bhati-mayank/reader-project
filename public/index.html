@@ -1922,7 +1922,9 @@
     </style>
     <link rel="stylesheet" href="/layout.css" />
     <link rel="stylesheet" href="/reading-room.css" />
+    <link rel="stylesheet" href="/feature-selector.css" />
     <script src="/companion-mascot.js" defer></script>
+    <script src="/feature-selector.js" defer></script>
   </head>
 
   <body class="reader-site">
@@ -2014,75 +2016,40 @@
             </p>
           </div>
 
-          <div class="reader-feature-grid">
-            <div class="reader-feature-card">
-              <div class="reader-feature-icon" aria-hidden="true">✦</div>
-              <h3>Recommendations for you</h3>
-              <p>Save favorite genres, authors, and moods. Choose a mood and reading effort for today, then react to picks to refine future choices. Your interests and recommendations stay in your account.</p>
-              <a class="reader-feature-link" id="feature-recommend-login" href="/login?next=%2F%23app">Log in for your picks →</a>
-              <a class="reader-feature-link" id="feature-recommend-signup" href="/signup?next=%2F%23app">Create an account →</a>
+          <div class="reader-feature-grid" aria-label="Explore Reader features">
+            <div class="reader-feature-card is-active">
+              <button class="reader-feature-choice" type="button" aria-expanded="true" aria-controls="feature-preview-recommend"><span aria-hidden="true">✦</span> Recommendations <span aria-hidden="true">→</span></button>
+              <div class="reader-feature-preview" id="feature-preview-recommend">
+                <span class="feature-sample">From the Reader library · example book</span>
+                <h3>2666 <small>by Roberto Bolaño</small></h3>
+                <p>Five linked stories converge on Santa Teresa, where literary obsession meets violence that is too easily ignored. Explore a real book, then save your interests for personal picks.</p>
+                <a class="reader-feature-link" id="feature-recommend-login" href="/login?next=%2F%23app">Log in for your picks →</a>
+                <a id="feature-recommend-signup" href="/signup?next=%2F%23app" hidden>Create an account</a>
+              </div>
             </div>
             <div class="reader-feature-card">
-              <div class="reader-feature-icon" aria-hidden="true">◈</div>
-              <h3>Reading checkpoints</h3>
-              <p>Mark a book as currently reading, save a page, chapter, or section, and record your edition if you know it. Return to edit or clear your place. Reader saves the position, not the book text.</p>
-              <a class="reader-feature-link" href="/reading">See how checkpoints work →</a>
+              <button class="reader-feature-choice" type="button" aria-expanded="false" aria-controls="feature-preview-checkpoint"><span aria-hidden="true">◈</span> Reading checkpoints <span aria-hidden="true">→</span></button>
+              <div class="reader-feature-preview" id="feature-preview-checkpoint" hidden><span class="feature-sample">Sample bookmark · no account data</span><h3>Your place in a book</h3><div class="feature-bookmark">Page 84 <span>Example position</span></div><p>Save a page, chapter or section and return to it later. Reader stores your position, not the book text.</p><a class="reader-feature-link" href="/reading">See reading checkpoints →</a></div>
             </div>
             <div class="reader-feature-card">
-              <div class="reader-feature-icon" aria-hidden="true">▣</div>
-              <h3>Saved books and Roll</h3>
-              <p>Keep a private to-be-read list, then Roll to pick one of your saved books at random. Saving a book here does not start a reading checkpoint.</p>
-              <a class="reader-feature-link" href="/tbr">Explore your TBR →</a>
+              <button class="reader-feature-choice" type="button" aria-expanded="false" aria-controls="feature-preview-tbr"><span aria-hidden="true">▣</span> Saved books and Roll <span aria-hidden="true">→</span></button>
+              <div class="reader-feature-preview" id="feature-preview-tbr" hidden><span class="feature-sample">Sample list · no account data</span><h3>A shelf for later</h3><div class="feature-bookmark">2666 <span>Example saved title</span></div><p>Keep a private list of books you want to read. Roll chooses one of your saved titles when you want a surprise.</p><a class="reader-feature-link" href="/tbr">Explore your TBR →</a></div>
             </div>
             <div class="reader-feature-card">
-              <div class="reader-feature-icon" aria-hidden="true">↗</div>
-              <h3>Literary trails</h3>
-              <p>Follow four short, sourced routes through books. Explore an author, a theme, an entry point, or a region; keep your place with reading checkpoints.</p>
-              <a class="reader-feature-link" href="/trails">Explore literary trails →</a>
+              <button class="reader-feature-choice" type="button" aria-expanded="false" aria-controls="feature-preview-trails"><span aria-hidden="true">↗</span> Literary trails <span aria-hidden="true">→</span></button>
+              <div class="reader-feature-preview" id="feature-preview-trails" hidden><span class="feature-sample">Reading Toni Morrison · Reader trail</span><h3>Follow a reading route</h3><ol id="feature-trail-stops"><li>The Bluest Eye</li><li>Song of Solomon</li><li>Beloved</li></ol><p>These first stops move through beauty, inheritance and memory. The order is a suggestion, not a requirement.</p><a class="reader-feature-link" href="/trails/toni-morrison">Follow this trail →</a></div>
             </div>
             <div class="reader-feature-card">
-              <div class="reader-feature-icon" aria-hidden="true">?</div>
-              <h3>Reader companion</h3>
-              <p>Ask what books and authors are in the library, find a trail, and get help with saved books or checkpoints. Book-specific chapter explanations are still being developed.</p>
-              <a class="reader-feature-link" href="/companion">Ask the Reader guide →</a>
+              <button class="reader-feature-choice" type="button" aria-expanded="false" aria-controls="feature-preview-guide"><span aria-hidden="true">?</span> Reader companion <span aria-hidden="true">→</span></button>
+              <div class="reader-feature-preview" id="feature-preview-guide" hidden><span class="feature-sample">Example question</span><h3>Find your way around Reader</h3><blockquote>“Is Toni Morrison in the library?”</blockquote><p>Ask about books and authors in the library, literary trails, saved books or checkpoints.</p><a class="reader-feature-link" href="/companion">Ask the Reader guide →</a></div>
             </div>
             <div class="reader-feature-card">
-              <div class="reader-feature-icon">📚</div>
-
-              <h3>Discover</h3>
-
-              <p>
-                Find books based on your tastes, moods, favorite authors and the
-                things you already love.
-              </p>
-
-              <button
-                type="button"
-                class="reader-feature-link"
-                id="feature-discover"
-              >
-                Find a book →
-              </button>
+              <button class="reader-feature-choice" type="button" aria-expanded="false" aria-controls="feature-preview-discover"><span aria-hidden="true">⌕</span> Discover <span aria-hidden="true">→</span></button>
+              <div class="reader-feature-preview" id="feature-preview-discover" hidden><span class="feature-sample">From the Reader library · example book</span><h3>A Bird in the House <small>by Margaret Laurence</small></h3><p>Eight connected stories follow Vanessa MacLeod as she grows up among relatives and neighbours whose lives are more complicated than she first understands.</p><button type="button" class="reader-feature-link" id="feature-discover">Find a book →</button></div>
             </div>
-
-
             <div class="reader-feature-card">
-              <div class="reader-feature-icon">✍️</div>
-
-              <h3>Behind the Book</h3>
-
-              <p>
-                Explore authors, their lives, their influences, and the stories
-                behind the books they wrote.
-              </p>
-
-              <a href="/authors.html" class="reader-feature-link">
-                Explore authors →
-              </a>
-
-              <a href="/regions.html" class="reader-feature-link">
-                Explore by region →
-              </a>
+              <button class="reader-feature-choice" type="button" aria-expanded="false" aria-controls="feature-preview-author"><span aria-hidden="true">✎</span> Behind the Book <span aria-hidden="true">→</span></button>
+              <div class="reader-feature-preview" id="feature-preview-author" hidden><span class="feature-sample">From the Reader library · author fact</span><h3>Margaret Laurence</h3><p>Canadian novelist Margaret Laurence wrote <em>A Bird in the House</em> as eight connected stories about Vanessa MacLeod's childhood. Explore the authors and the lives behind their books.</p><a class="reader-feature-link" href="/authors.html">Explore authors →</a></div>
             </div>
           </div>
         </section>
