@@ -1924,6 +1924,7 @@
     <link rel="stylesheet" href="/reading-room.css" />
     <link rel="stylesheet" href="/feature-selector.css" />
     <link rel="stylesheet" href="/catalog-panel.css" />
+    <link rel="stylesheet" href="/book-covers.css" />
     <script src="/companion-mascot.js" defer></script>
     <script src="/feature-selector.js" defer></script>
   </head>
@@ -2711,14 +2712,9 @@
           .slice(0, visibleBooksLimit)
           .map((book) => {
             const bookIntro = book.description || book.editorialHook || "A fuller spoiler-free introduction is being researched.";
-            const genres = (book.genres || [])
+            const tags = [...(book.genres || []), ...(book.moods || [])]
               .slice(0, 2)
-              .map((g) => `<span class="chip">${escapeHtml(g.name)}</span>`)
-              .join("");
-
-            const moods = (book.moods || [])
-              .slice(0, 2)
-              .map((m) => `<span class="chip">${escapeHtml(m.name)}</span>`)
+              .map((item) => `<span class="chip">${escapeHtml(item.name)}</span>`)
               .join("");
 
             return `
@@ -2726,22 +2722,8 @@
         <article 
         class="book-card">
 
-          <div class="book-cover" aria-hidden="true">
-            ${escapeHtml(book.title)}
-          </div>
-
-          <h3>
-            <a class="book-title-link" referrerpolicy="same-origin" href="${escapeHtml(bookUrl(book.id))}">${escapeHtml(book.title)}</a>
-          </h3>
-
-          <div class="book-author">
-            by
-            <a
-              href="${escapeHtml(authorUrl(book.author.id))}"
-              class="author-page-link" referrerpolicy="same-origin"
-            >
-              ${escapeHtml(book.author.name)}
-            </a>
+          <div class="book-cover cover-design-${Number(book.id) % 6}">
+            <h3><a class="book-title-link" referrerpolicy="same-origin" href="${escapeHtml(bookUrl(book.id))}" aria-label="Open ${escapeHtml(book.title)} by ${escapeHtml(book.author.name)}"><span>${escapeHtml(book.title)}</span><small>${escapeHtml(book.author.name)}</small></a></h3>
           </div>
 
           <div class="book-description">
@@ -2749,8 +2731,7 @@
           </div>
 
           <div class="chips">
-            ${genres}
-            ${moods}
+            ${tags}
           </div>
 
           <button type="button" data-tbr-book="${Number(book.id)}">Add to TBR</button>

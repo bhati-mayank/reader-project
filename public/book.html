@@ -68,10 +68,6 @@
         border-top: 0; border-right: 0; border-bottom: 0;
       }
       .cover-wrap { width: min(100%, 330px); margin: 0; }
-      .cover-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; }
-      .cover.has-image { background: #e5e6d8; }
-      .cover.has-image .cover-image { opacity: 1; }
-      .cover.has-image .cover-title { visibility: hidden; }
       .cover-preview { border: 0; cursor: pointer; }
       .cover-preview:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
       .cover-passage {
@@ -89,8 +85,6 @@
       @media (hover: hover) {
         .cover-preview:not([data-dismissed]):hover .cover-passage { visibility: visible; }
       }
-      .cover-source { display: block; margin-top: 5px; color: var(--green); font-size: 13px; font-weight: 700; text-align: center; text-underline-offset: 3px; }
-      .cover-source[hidden] { display: none; }
       .profile-sections { display: grid; gap: 20px; }
       .profile-sections > section { scroll-margin-top: 24px; }
       .profile-sections .editorial-notes { margin-bottom: 0; }
@@ -174,6 +168,7 @@
     </style>
     <link rel="stylesheet" href="/layout.css" />
     <link rel="stylesheet" href="/reading-room.css" />
+    <link rel="stylesheet" href="/book-covers.css" />
   </head>
   <body class="reader-site">
     <div class="shell">
@@ -294,8 +289,6 @@
           const dossier = book.editorial?.dossier || {};
           const titleNote = book.editorial?.titleNote || (dossier.titleOrigin ? { text: dossier.titleOrigin } : null);
           const quoteHeading = quote?.status === "attributed" ? "Attributed passage" : "From the book";
-          const coverImage = book.editorial?.cover;
-          const hasCover = !coverImage?.hidden && coverImage?.url?.startsWith("https://");
           const facts = [
             ["Atmosphere", book.content?.atmosphere],
             ["Pacing", book.content?.pacing],
@@ -361,11 +354,9 @@
             <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="${escapeHtml(resultsUrl)}">Books</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(book.title)}</span></nav>
             <article class="book-hero">
               <figure class="cover-wrap">
-                ${quote?.text ? '<button class="cover cover-preview" type="button" aria-label="Keep cover passage visible" aria-describedby="cover-passage-text" aria-pressed="false">' : '<div class="cover">'}
-                  <span class="cover-title" aria-hidden="true">${escapeHtml(book.title)}</span>
-                  ${hasCover ? `<img class="cover-image" hidden src="${escapeHtml(coverImage.url)}" alt="Cover of ${escapeHtml(book.title)}" referrerpolicy="no-referrer" />` : ""}
+                ${quote?.text ? `<button class="cover cover-preview cover-design-${Number(book.id) % 6}" type="button" aria-label="${escapeHtml(book.title)} by ${escapeHtml(book.author.name)}. Keep cover passage visible" aria-describedby="cover-passage-text" aria-pressed="false">` : `<div class="cover cover-design-${Number(book.id) % 6}" role="img" aria-label="${escapeHtml(book.title)} by ${escapeHtml(book.author.name)}">`}
+                  <span class="cover-title" aria-hidden="true">${escapeHtml(book.title)}<small>${escapeHtml(book.author.name)}</small></span>
                   ${quote?.text ? `<span class="cover-passage" aria-hidden="true"><span class="cover-passage-label">${quoteHeading}</span><q>${escapeHtml(quote.text)}</q></span></button>` : "</div>"}
-                ${hasCover && coverImage.source?.url?.startsWith("https://") ? `<figcaption class="cover-source" hidden><a href="${escapeHtml(coverImage.source.url)}" target="_blank" rel="noopener noreferrer">Cover: ${escapeHtml(coverImage.source.label || "Edition record")}</a></figcaption>` : ""}
               </figure>
               <div>
                 <h1>${escapeHtml(book.title)}</h1>
@@ -425,18 +416,6 @@
             };
           } else {
             content.onkeydown = null;
-          }
-          const image = content.querySelector(".cover-image");
-          if (image) {
-            const revealCover = () => {
-              if (image.naturalWidth <= 1) return;
-              image.hidden = false;
-              image.parentElement.classList.add("has-image");
-              const credit = content.querySelector(".cover-source");
-              if (credit) credit.hidden = false;
-            };
-            image.addEventListener("load", revealCover, { once: true });
-            if (image.complete) revealCover();
           }
           loading.hidden = true;
           content.hidden = false;
